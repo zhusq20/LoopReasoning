@@ -1,0 +1,244 @@
+{
+  "model": "huginn-0125",
+  "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+  "item": "gsm-0",
+  "input_ids": [
+    65504,
+    19392,
+    344,
+    3002,
+    36893,
+    7854,
+    345,
+    54,
+    13671,
+    725,
+    2913,
+    46,
+    4110,
+    22234,
+    1618,
+    330,
+    22549,
+    1121,
+    11758,
+    295,
+    293,
+    8430,
+    46185,
+    330,
+    1541,
+    5147,
+    1121,
+    2913,
+    379,
+    2509,
+    46,
+    4110,
+    17315,
+    264,
+    6108,
+    494,
+    264,
+    18976,
+    39,
+    4464,
+    8087,
+    330,
+    269,
+    50,
+    725,
+    9816,
+    25068,
+    20634,
+    46,
+    1512,
+    2360,
+    291,
+    10772,
+    1364,
+    1791,
+    1697,
+    1121,
+    2913,
+    494,
+    264,
+    18976,
+    39,
+    4464,
+    63,
+    10,
+    8718,
+    58
+  ],
+  "initial_seed": 116,
+  "random_probe_seed": 3133,
+  "dtype": "float32",
+  "torch_version": "2.8.0+cu128",
+  "results": {
+    "1": {
+      "input_step_relative_to_state": 0.8897618651390076,
+      "observed_gain": 0.7906367778778076,
+      "start_jvp_gain": 0.915705144405365,
+      "start_random_direction_gain": 0.644459068775177,
+      "start_jvp": {
+        "relative_vector_error": 0.8088914994576281,
+        "cosine": 0.7283329706706627,
+        "predicted_over_actual_length": 1.1581868691766113
+      },
+      "midpoint": {
+        "relative_vector_error": 0.24313507202593435,
+        "cosine": 0.9790788758964739,
+        "predicted_over_actual_length": 1.1121582074087693
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 1.7310401813397651,
+        "cosine": -0.15685153583589395,
+        "predicted_over_actual_length": 1.2648033145785398
+      },
+      "native_endpoint_error": 5.6840258416789e-07,
+      "quadrature": {
+        "2": {
+          "relative_vector_error": 0.047631133322144664,
+          "cosine": 0.998867447627118,
+          "predicted_over_actual_length": 1.0010816722464453
+        },
+        "4": {
+          "relative_vector_error": 0.003919820210885414,
+          "cosine": 0.9999923183067121,
+          "predicted_over_actual_length": 0.9999515394142824
+        },
+        "8": {
+          "relative_vector_error": 5.287085167479711e-05,
+          "cosine": 0.9999999986049042,
+          "predicted_over_actual_length": 0.9999977324728152
+        }
+      },
+      "native_update_error": 1.1340280278049538e-06,
+      "midpoint_finite_difference_error": 0.0001511952538059659
+    },
+    "3": {
+      "input_step_relative_to_state": 0.5742309093475342,
+      "observed_gain": 0.8311194181442261,
+      "start_jvp_gain": 0.9068341851234436,
+      "start_random_direction_gain": 0.6614325046539307,
+      "start_jvp": {
+        "relative_vector_error": 0.552509660523493,
+        "cosine": 0.8639135616097605,
+        "predicted_over_actual_length": 1.0910997559637465
+      },
+      "midpoint": {
+        "relative_vector_error": 0.1112996250390388,
+        "cosine": 0.9953677752488855,
+        "predicted_over_actual_length": 1.0514446380155078
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 1.5575504608013757,
+        "cosine": 0.009025349958649703,
+        "predicted_over_actual_length": 1.2031965666962052
+      },
+      "native_endpoint_error": 5.37165798937372e-07,
+      "quadrature": {
+        "2": {
+          "relative_vector_error": 0.012225765139897659,
+          "cosine": 0.9999254716925479,
+          "predicted_over_actual_length": 0.999278731543553
+        },
+        "4": {
+          "relative_vector_error": 0.000329315991553025,
+          "cosine": 0.999999945783226,
+          "predicted_over_actual_length": 1.0000038799416022
+        },
+        "8": {
+          "relative_vector_error": 2.3026514093882475e-06,
+          "cosine": 0.9999999999973493,
+          "predicted_over_actual_length": 1.0000000309425456
+        }
+      },
+      "native_update_error": 1.5665591124067908e-06,
+      "midpoint_finite_difference_error": 0.00011117377566968032
+    },
+    "8": {
+      "input_step_relative_to_state": 0.24557511508464813,
+      "observed_gain": 0.8477926254272461,
+      "start_jvp_gain": 0.8707453608512878,
+      "start_random_direction_gain": 0.6809485554695129,
+      "start_jvp": {
+        "relative_vector_error": 0.2580223632188292,
+        "cosine": 0.9679465217060705,
+        "predicted_over_actual_length": 1.027073578151574
+      },
+      "midpoint": {
+        "relative_vector_error": 0.02560099220935302,
+        "cosine": 0.9997189795611006,
+        "predicted_over_actual_length": 1.0093858765188437
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 1.3873484648187595,
+        "cosine": 0.19777490930621658,
+        "predicted_over_actual_length": 1.1795338805339057
+      },
+      "native_endpoint_error": 5.060012847769025e-07,
+      "quadrature": {
+        "2": {
+          "relative_vector_error": 0.0017768470658948803,
+          "cosine": 0.99999842151957,
+          "predicted_over_actual_length": 1.0000134922604529
+        },
+        "4": {
+          "relative_vector_error": 1.9933914616857833e-05,
+          "cosine": 0.9999999998014462,
+          "predicted_over_actual_length": 1.0000005032350159
+        },
+        "8": {
+          "relative_vector_error": 4.587124051530572e-06,
+          "cosine": 0.9999999999894797,
+          "predicted_over_actual_length": 0.9999999645025301
+        }
+      },
+      "native_update_error": 3.4342313214318548e-06,
+      "midpoint_finite_difference_error": 0.00022430045359324055
+    },
+    "30": {
+      "input_step_relative_to_state": 0.01147057581692934,
+      "observed_gain": 0.8727347254753113,
+      "start_jvp_gain": 0.8723740577697754,
+      "start_random_direction_gain": 0.6798271536827087,
+      "start_jvp": {
+        "relative_vector_error": 0.020100385384603472,
+        "cosine": 0.9997979891502726,
+        "predicted_over_actual_length": 0.9995867983873666
+      },
+      "midpoint": {
+        "relative_vector_error": 0.0014335585808350547,
+        "cosine": 0.9999990070119334,
+        "predicted_over_actual_length": 1.000261904439919
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 1.1703884031793836,
+        "cosine": 0.41153922546543875,
+        "predicted_over_actual_length": 1.145823603886688
+      },
+      "native_endpoint_error": 5.038064463320533e-07,
+      "quadrature": {
+        "2": {
+          "relative_vector_error": 9.415462048204246e-05,
+          "cosine": 0.9999999955679704,
+          "predicted_over_actual_length": 0.9999989790293344
+        },
+        "4": {
+          "relative_vector_error": 9.401786894572393e-05,
+          "cosine": 0.9999999955803556,
+          "predicted_over_actual_length": 0.9999997294752557
+        },
+        "8": {
+          "relative_vector_error": 9.401910797637866e-05,
+          "cosine": 0.9999999955802399,
+          "predicted_over_actual_length": 0.9999997264354117
+        }
+      },
+      "native_update_error": 7.123393198150358e-05,
+      "midpoint_finite_difference_error": 0.004684919199069654
+    }
+  }
+}

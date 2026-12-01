@@ -1,0 +1,25 @@
+{
+ "dory1.0-4b-bf16": {
+  "order_events": 9,
+  "n": 714,
+  "null_mean": 2.867,
+  "null_95": [
+   0.0,
+   6.0
+  ],
+  "p_upper": 0.0009995002498750624,
+  "cand_order_events": 35,
+  "intermediate_first_written_after_R": 19,
+  "keys": [
+   "GSM8K:217",
+   "GSM8K:476",
+   "GSM8K:492",
+   "GSM8K:720",
+   "GSM8K:1036",
+   "GSM8K:1074",
+   "GSM8K:347",
+   "GSM8K:1120",
+   "GSM8K:1169"
+  ]
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "parcae-770m": {
+  "order_events": 1,
+  "n": 714,
+  "null_mean": 0.8415,
+  "null_95": [
+   0.0,
+   3.0
+  ],
+  "p_upper": 0.6066966516741629,
+  "cand_order_events": 1,
+  "intermediate_first_written_after_R": 2,
+  "keys": [
+   "GSM8K:504"
+  ]
+ }
+}

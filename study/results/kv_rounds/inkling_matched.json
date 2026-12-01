@@ -1,0 +1,10 @@
+{
+  "questions": 128,
+  "rounds_per_position": 3,
+  "effect": "change in accuracy from sharing round 1 to round 3",
+  "fixed_minus_variable": {
+    "mean": 0.4140625,
+    "low": 0.3125,
+    "high": 0.515625
+  }
+}

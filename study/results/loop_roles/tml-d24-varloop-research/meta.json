@@ -1,0 +1,8 @@
+{
+ "model": "tml-d24-varloop-research",
+ "R": 5,
+ "K": 20,
+ "items": 714,
+ "batch": 8,
+ "skipped_candidates": {}
+}

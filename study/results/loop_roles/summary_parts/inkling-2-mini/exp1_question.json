@@ -1,0 +1,14 @@
+{
+ "inkling-2-mini": {
+  "tdec_eq1_withinR": 0.5585396892730261,
+  "tdec_mean_withinR": 1.7886420276790922,
+  "post_decision_kl_share_pooled_withinR": 0.3360718486397444,
+  "tdec_eq1_withinK": 0.42300758258656346,
+  "tdec_mean_withinK": 5.211278434699613,
+  "post_decision_kl_share_pooled_withinK": 0.2919937785343086,
+  "n_positions": 37718,
+  "acc_k1": 0.45145553846969616,
+  "acc_kR": 0.5141576965904873,
+  "first_token_unchanged_1_to_R": 0.5585396892730261
+ }
+}

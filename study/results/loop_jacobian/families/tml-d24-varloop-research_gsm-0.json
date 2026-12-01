@@ -1,0 +1,393 @@
+{
+  "model": "tml-d24-varloop-research",
+  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "item": "gsm-0",
+  "ids": [
+    42748,
+    23064,
+    82,
+    220,
+    33118,
+    82,
+    157985,
+    220,
+    68080,
+    174837,
+    149944,
+    150580,
+    13,
+    151243,
+    155645,
+    82,
+    150396,
+    149887,
+    192379,
+    150710,
+    158559,
+    149880,
+    220,
+    31540,
+    82,
+    220,
+    42257,
+    82,
+    149887,
+    150080,
+    156017,
+    150710,
+    150580,
+    149899,
+    150792,
+    13,
+    151243,
+    157324,
+    82,
+    149876,
+    167296,
+    149922,
+    149876,
+    171198,
+    6,
+    151594,
+    155595,
+    149887,
+    196979,
+    17,
+    149944,
+    157712,
+    220,
+    33118,
+    158710,
+    13,
+    151337,
+    150548,
+    149881,
+    162295,
+    150441,
+    150295,
+    150259,
+    150710,
+    150580,
+    149922,
+    149876,
+    171198,
+    6,
+    151594,
+    30,
+    198,
+    3256,
+    25
+  ],
+  "seed": 116,
+  "normal_rounds": 5,
+  "cross_depth_rounds": [
+    1,
+    4
+  ],
+  "rows": {
+    "1": {
+      "input_relative_step": 0.40907490430759713,
+      "output_relative_step": 0.46747469614974296,
+      "actual_gain": 0.9504222763683883,
+      "native_abs_error_over_state": 1.071993113251763e-06,
+      "native_update_error": 2.29315751650519e-06,
+      "local_gain": 0.9951154294545921,
+      "local": {
+        "relative_error": 1.0827831755348687,
+        "cosine": 0.4411744542914822
+      },
+      "random_gains": [
+        0.32509896777323877,
+        0.3581313686509731,
+        0.3180731340086953,
+        0.30245609309817406
+      ],
+      "route_sets_changed": 824,
+      "route_sets_total": 888,
+      "integral4": {
+        "relative_error": 0.45274219784967357,
+        "cosine": 0.8938089430813242
+      },
+      "integral8": {
+        "relative_error": 0.4476330528757334,
+        "cosine": 0.8964188028916584
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.012084149293767797,
+        "cosine": 0.999927251201562
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.010772261426885798,
+        "cosine": 0.9999420542041104
+      },
+      "switch_over_actual": 0.5234208596884772
+    },
+    "3": {
+      "input_relative_step": 0.25895992555567215,
+      "output_relative_step": 0.18937408569382533,
+      "actual_gain": 0.7106399424637273,
+      "native_abs_error_over_state": 8.827463404523431e-07,
+      "native_update_error": 4.661389319547884e-06,
+      "local_gain": 0.5599803294884155,
+      "local": {
+        "relative_error": 0.9046378481104301,
+        "cosine": 0.5092457288990143
+      },
+      "random_gains": [
+        0.35135666793311854,
+        0.3291133642101479,
+        0.33597472764767916,
+        0.3711414809910649
+      ],
+      "route_sets_changed": 568,
+      "route_sets_total": 888,
+      "integral4": {
+        "relative_error": 0.572642859271476,
+        "cosine": 0.8235429076597433
+      },
+      "integral8": {
+        "relative_error": 0.5670304448997717,
+        "cosine": 0.8280401965375318
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.00211326964921635,
+        "cosine": 0.9999977682206729
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0016549051048592302,
+        "cosine": 0.9999986309509151
+      },
+      "switch_over_actual": 0.6346599788153966
+    },
+    "4": {
+      "input_relative_step": 0.18937408569382533,
+      "output_relative_step": 0.15755318360738318,
+      "actual_gain": 0.8457872244979616,
+      "native_abs_error_over_state": 8.47928658843543e-07,
+      "native_update_error": 5.381856712946852e-06,
+      "local_gain": 0.5554858089064906,
+      "local": {
+        "relative_error": 0.8484020039205863,
+        "cosine": 0.5417119880753144
+      },
+      "random_gains": [
+        0.3428643363537119,
+        0.35103401783665367,
+        0.34716464254209806,
+        0.3416022710108873
+      ],
+      "route_sets_changed": 470,
+      "route_sets_total": 888,
+      "integral4": {
+        "relative_error": 0.5948977873065243,
+        "cosine": 0.8114890112296756
+      },
+      "integral8": {
+        "relative_error": 0.5827101093158611,
+        "cosine": 0.8236370238850167
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.006373219882966656,
+        "cosine": 0.9999800625758674
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.004972586408976698,
+        "cosine": 0.9999877869496178
+      },
+      "switch_over_actual": 0.608621741472299
+    },
+    "8": {
+      "input_relative_step": 0.13154661890041017,
+      "output_relative_step": 0.12222413884192904,
+      "actual_gain": 0.9337005446763985,
+      "native_abs_error_over_state": 8.602475336243482e-07,
+      "native_update_error": 7.03827854117177e-06,
+      "local_gain": 0.6243785336111122,
+      "local": {
+        "relative_error": 0.8689652873833418,
+        "cosine": 0.5174691371625881
+      },
+      "random_gains": [
+        0.3215266968190899,
+        0.3267478423819673,
+        0.32918524991427967,
+        0.33240250788009784
+      ],
+      "route_sets_changed": 363,
+      "route_sets_total": 888,
+      "integral4": {
+        "relative_error": 0.6383629940654187,
+        "cosine": 0.7853391461197928
+      },
+      "integral8": {
+        "relative_error": 0.6225048070521976,
+        "cosine": 0.7957128933569984
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0018083875572483666,
+        "cosine": 0.9999983887215848
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0013053286012336622,
+        "cosine": 0.9999991589888692
+      },
+      "switch_over_actual": 0.6274347553031955
+    },
+    "30": {
+      "input_relative_step": 0.11178785449157295,
+      "output_relative_step": 0.10057399216477841,
+      "actual_gain": 0.9011829404252197,
+      "native_abs_error_over_state": 8.369212017087746e-07,
+      "native_update_error": 8.321447560096647e-06,
+      "local_gain": 0.46851944704219584,
+      "local": {
+        "relative_error": 0.8638288684353026,
+        "cosine": 0.504034910753486
+      },
+      "random_gains": [
+        0.3368860895477611,
+        0.34933134069218197,
+        0.34848074978667504,
+        0.3372061742934403
+      ],
+      "route_sets_changed": 317,
+      "route_sets_total": 888,
+      "integral4": {
+        "relative_error": 0.6805363474660999,
+        "cosine": 0.7452634393667612
+      },
+      "integral8": {
+        "relative_error": 0.6719263617742517,
+        "cosine": 0.752829398000289
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0014609817596849294,
+        "cosine": 0.9999991300786315
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0010161190077520297,
+        "cosine": 0.9999995264612477
+      },
+      "switch_over_actual": 0.6704819220807721
+    }
+  },
+  "cross_depth": {
+    "1,1": {
+      "local_gain": 0.9951153936645265,
+      "finite_gain": 11.362731895942822,
+      "epsilon": 2.623615779494373,
+      "finite_vs_local": {
+        "relative_error": 11.409471034356182,
+        "cosine": 0.05282075974203701
+      }
+    },
+    "1,4": {
+      "local_gain": 0.5106085829755592,
+      "finite_gain": 9.8633729000373,
+      "epsilon": 2.623615779494373,
+      "finite_vs_local": {
+        "relative_error": 19.245811869496873,
+        "cosine": 0.09683742692856363
+      }
+    },
+    "4,1": {
+      "local_gain": 0.9998971889333947,
+      "finite_gain": 10.856043511334176,
+      "epsilon": 2.623615779494373,
+      "finite_vs_local": {
+        "relative_error": 10.780567667379124,
+        "cosine": 0.12237447977959132
+      }
+    },
+    "4,4": {
+      "local_gain": 0.5554857946990917,
+      "finite_gain": 9.615028694076367,
+      "epsilon": 2.623615779494373,
+      "finite_vs_local": {
+        "relative_error": 17.26041102209924,
+        "cosine": 0.07763163835296912
+      }
+    }
+  },
+  "implementation_check": {
+    "native_logits_max_abs": 0.0,
+    "bf16_official_input_ids": [
+      1775,
+      149884,
+      149876,
+      150520,
+      150131,
+      149879,
+      189297,
+      31758,
+      82,
+      149881,
+      149878,
+      152287,
+      150761,
+      30,
+      198,
+      32,
+      13,
+      150305,
+      163820,
+      150932,
+      150905,
+      149880,
+      171197,
+      152190,
+      198,
+      33,
+      13,
+      150305,
+      152528,
+      153888,
+      152443,
+      149910,
+      152409,
+      151985,
+      198,
+      34,
+      13,
+      150305,
+      171197,
+      154819,
+      150905,
+      149920,
+      152190,
+      198,
+      35,
+      13,
+      150305,
+      150389,
+      149876,
+      152825,
+      149879,
+      149876,
+      150761,
+      198,
+      3256,
+      25
+    ]
+  }
+}

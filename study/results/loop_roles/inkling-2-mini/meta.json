@@ -1,0 +1,8 @@
+{
+ "model": "inkling-2-mini",
+ "R": 3,
+ "K": 12,
+ "items": 714,
+ "batch": 8,
+ "skipped_candidates": {}
+}

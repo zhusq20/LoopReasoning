@@ -1,0 +1,16 @@
+% Include from the repository root. Requires \usepackage{graphicx}.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/loop64_fixed_point/loop64_fixed_point.pdf}
+  \caption{How much does one more loop change the hidden state?
+    At pass \(t\), each curve shows the median of
+    \(100\|H_{t+1}-H_t\|_F/\|H_t\|_F\) across the same eight
+    ARC science questions and eight GSM8K math problems. The prompt stays fixed.
+    Large dots mark the default inference pass counts listed in the legend.
+    The dashed guide marks a 1\% change on the logarithmic axis.
+    The median stays below 1\% through pass~64 from pass~2 for Dory, pass~5
+    for Parcae, and pass~31 for Huginn. The medians for the two Ouro and two
+    Inkling checkpoints stay above 1\% throughout. The final point measures the update from
+    pass~64 to pass~65.}
+  \label{fig:loop-fixed-point-residual}
+\end{figure*}

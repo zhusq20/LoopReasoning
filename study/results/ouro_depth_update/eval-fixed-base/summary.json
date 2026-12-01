@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "samples": 384,
+  "depth": 4,
+  "mode": "fixed",
+  "accuracy": 0.7109375,
+  "truncation_rate": 0.018229166666666668,
+  "mean_response_tokens": 662.5390625,
+  "mean_loop_tokens": 2650.15625,
+  "mean_executed_loop_tokens": 3061.78125,
+  "mean_depth": 4.0,
+  "seconds": 279.2679630275816
+}

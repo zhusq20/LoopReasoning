@@ -1,0 +1,221 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+  "item": "gsm-1",
+  "ids": [
+    1065,
+    57302,
+    9368,
+    1032,
+    1050,
+    98477,
+    1307,
+    10991,
+    19511,
+    1321,
+    6420,
+    1455,
+    3315,
+    7496,
+    19511,
+    1046,
+    1032,
+    3075,
+    3325,
+    98477,
+    1294,
+    3788,
+    3120,
+    1494,
+    4069,
+    9551,
+    31106,
+    1058
+  ],
+  "seed": 117,
+  "normal_rounds": 2,
+  "cross_depth_rounds": [
+    0,
+    1
+  ],
+  "rows": {
+    "0": {
+      "input_relative_step": 1.3851368043369523,
+      "output_relative_step": 0.031417374201838995,
+      "actual_gain": 0.022681779261933127,
+      "native_abs_error_over_state": 4.66236592261215e-07,
+      "native_update_error": 1.4840087821022427e-05,
+      "local_gain": 0.016859097366611092,
+      "local": {
+        "relative_error": 0.9395761499977973,
+        "cosine": 0.450480693444646
+      },
+      "random_gains": [
+        0.09184089622307232,
+        0.10644144664517718,
+        0.0987367922088624,
+        0.1070591750084726
+      ],
+      "integral8": {
+        "relative_error": 0.023036637004680026,
+        "cosine": 0.9997412489741963
+      },
+      "abs_error8_over_state": 0.0007237506451279637,
+      "integral16": {
+        "relative_error": 0.0007412941251238326,
+        "cosine": 0.9999997326145392
+      },
+      "abs_error16_over_state": 2.3289514922640307e-05
+    },
+    "1": {
+      "input_relative_step": 0.031417374201838995,
+      "output_relative_step": 0.015354876370429423,
+      "actual_gain": 0.4887383691428068,
+      "native_abs_error_over_state": 4.1224557959597207e-07,
+      "native_update_error": 2.6847860552617588e-05,
+      "local_gain": 1.2145913319440937,
+      "local": {
+        "relative_error": 1.8430344911119934,
+        "cosine": 0.7603598955195585
+      },
+      "random_gains": [
+        0.15218020303874497,
+        0.17255652749492373,
+        0.14021648461424818,
+        0.1911813147793595
+      ],
+      "integral8": {
+        "relative_error": 7.884528008471831e-05,
+        "cosine": 0.999999997037967
+      },
+      "abs_error8_over_state": 1.2106595280927307e-06,
+      "integral16": {
+        "relative_error": 2.5056813354360126e-05,
+        "cosine": 0.9999999996876993
+      },
+      "abs_error16_over_state": 3.8474427129312467e-07
+    },
+    "3": {
+      "input_relative_step": 0.00764445097203025,
+      "output_relative_step": 0.003914781869071144,
+      "actual_gain": 0.5121076563896249,
+      "native_abs_error_over_state": 4.2939105890682604e-07,
+      "native_update_error": 0.00010968454265593785,
+      "local_gain": 0.5433522186930486,
+      "local": {
+        "relative_error": 0.2192329783600988,
+        "cosine": 0.9791045329137897
+      },
+      "random_gains": [
+        0.1469442340823834,
+        0.12959190080411837,
+        0.1428281981351672,
+        0.13277576591398196
+      ],
+      "integral8": {
+        "relative_error": 0.00010217080359786087,
+        "cosine": 0.9999999948008207
+      },
+      "abs_error8_over_state": 3.9997640947333457e-07,
+      "integral16": {
+        "relative_error": 0.00010238397893186348,
+        "cosine": 0.9999999947901795
+      },
+      "abs_error16_over_state": 4.008109444058212e-07
+    },
+    "8": {
+      "input_relative_step": 0.00040848282211501533,
+      "output_relative_step": 0.00024142828919530867,
+      "actual_gain": 0.5910365829500611,
+      "native_abs_error_over_state": 4.3454331575910106e-07,
+      "native_update_error": 0.001799885660489305,
+      "local_gain": 0.5904167975444228,
+      "local": {
+        "relative_error": 0.016036629530999824,
+        "cosine": 0.9998718286752406
+      },
+      "random_gains": [
+        0.13332777318762382,
+        0.1302282091722455,
+        0.13773579978074063,
+        0.1345711120023976
+      ],
+      "integral8": {
+        "relative_error": 0.0016346371160325442,
+        "cosine": 0.9999986651730874
+      },
+      "abs_error8_over_state": 3.946476423788904e-07,
+      "integral16": {
+        "relative_error": 0.0016347376814022708,
+        "cosine": 0.9999986650001738
+      },
+      "abs_error16_over_state": 3.946719217040558e-07
+    },
+    "30": {
+      "input_relative_step": 3.067462575665481e-07,
+      "output_relative_step": 2.8835758544796846e-07,
+      "actual_gain": 0.9400524957380672,
+      "native_abs_error_over_state": 3.4487111098648876e-07,
+      "native_update_error": 1.195984182107523,
+      "local_gain": 0.21034221923842278,
+      "local": {
+        "relative_error": 1.0370224601821048,
+        "cosine": -0.056644145879583725
+      },
+      "random_gains": [
+        0.14211393977819906,
+        0.145601125226573,
+        0.13179861053395242,
+        0.1281345406494873
+      ],
+      "integral8": {
+        "relative_error": 1.0370223991191008,
+        "cosine": -0.056643817817115936
+      },
+      "abs_error8_over_state": 2.9903327506544337e-07,
+      "integral16": {
+        "relative_error": 1.0370224298684398,
+        "cosine": -0.056643915716665535
+      },
+      "abs_error16_over_state": 2.9903328393224853e-07
+    }
+  },
+  "cross_depth": {
+    "0,0": {
+      "local_gain": 0.01685909492301707,
+      "finite_gain": 0.016847642669157056,
+      "epsilon": 0.005291499759834996,
+      "finite_vs_local": {
+        "relative_error": 0.012634462990579841,
+        "cosine": 0.9999203617938816
+      }
+    },
+    "0,1": {
+      "local_gain": 0.2878660072606086,
+      "finite_gain": 0.2878084857583695,
+      "epsilon": 0.005291499759834996,
+      "finite_vs_local": {
+        "relative_error": 0.0009617280195437502,
+        "cosine": 0.9999995574152682
+      }
+    },
+    "1,0": {
+      "local_gain": 0.05040112123214824,
+      "finite_gain": 0.05037086420613932,
+      "epsilon": 0.005291499759834996,
+      "finite_vs_local": {
+        "relative_error": 0.003991333573242684,
+        "cosine": 0.9999922101464442
+      }
+    },
+    "1,1": {
+      "local_gain": 1.2145913892701523,
+      "finite_gain": 1.2046937615665712,
+      "epsilon": 0.005291499759834996,
+      "finite_vs_local": {
+        "relative_error": 0.012044901041651913,
+        "cosine": 0.9999603395694816
+      }
+    }
+  }
+}

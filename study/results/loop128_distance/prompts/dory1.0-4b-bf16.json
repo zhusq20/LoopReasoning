@@ -1,0 +1,8 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+  "recurrent_dtype": "float32",
+  "distance_dtype": "float64",
+  "passes": 128,
+  "torch": "2.8.0+cu128"
+}

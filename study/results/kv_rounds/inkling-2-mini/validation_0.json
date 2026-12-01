@@ -1,0 +1,1 @@
+{"model": "inkling-2-mini", "torch": "2.15.0+cu132", "transformers": "5.24.1", "depth": 3, "batch": 12, "core_layers_checked": 12, "every_core_KV_checked_at_first_generated_position": true, "prompt_and_conv_histories": "depth specific", "weights_dtype": "torch.bfloat16"}

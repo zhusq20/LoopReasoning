@@ -1,0 +1,86 @@
+{
+ "ouro-1.4b": {
+  "tdec_eq1_withinR": 0.5647370746796289,
+  "tdec_mean_withinR": 1.808716305788776,
+  "post_decision_kl_share_pooled_withinR": 0.44961820330779756,
+  "tdec_eq1_withinK": 0.4413113124171454,
+  "tdec_mean_withinK": 5.875165709235528,
+  "post_decision_kl_share_pooled_withinK": 0.28772482235648367,
+  "n_positions": 36208,
+  "acc_k1": 0.4536842686699072,
+  "acc_kR": 0.5510936809544852,
+  "first_token_unchanged_1_to_R": 0.5647370746796289
+ },
+ "ouro-2.6b": {
+  "tdec_eq1_withinR": 0.6262704374723818,
+  "tdec_mean_withinR": 1.665460671674768,
+  "post_decision_kl_share_pooled_withinR": 0.39270870827840487,
+  "tdec_eq1_withinK": 0.5184765797613787,
+  "tdec_mean_withinK": 4.439709456473707,
+  "post_decision_kl_share_pooled_withinK": 0.30672346157034536,
+  "n_positions": 36208,
+  "acc_k1": 0.49845338046840476,
+  "acc_kR": 0.555264030048608,
+  "first_token_unchanged_1_to_R": 0.6262704374723818
+ },
+ "huginn-0125": {
+  "tdec_eq1_withinR": 0.2581078712090224,
+  "tdec_mean_withinR": 6.154443989949161,
+  "post_decision_kl_share_pooled_withinR": 0.293663309817184,
+  "tdec_eq1_withinK": 0.2572313445918308,
+  "tdec_mean_withinK": 10.290422485829486,
+  "post_decision_kl_share_pooled_withinK": 0.3090425101464435,
+  "n_positions": 34226,
+  "acc_k1": 0.24989773856132766,
+  "acc_kR": 0.5118915444398995,
+  "first_token_unchanged_1_to_R": 0.2581078712090224
+ },
+ "parcae-770m": {
+  "tdec_eq1_withinR": 0.5348445003430139,
+  "tdec_mean_withinR": 2.5524525497370227,
+  "post_decision_kl_share_pooled_withinR": 0.3690907544222464,
+  "tdec_eq1_withinK": 0.5128916075920421,
+  "tdec_mean_withinK": 5.176509261376629,
+  "post_decision_kl_share_pooled_withinK": 0.3773725535025217,
+  "n_positions": 34984,
+  "acc_k1": 0.380373885204665,
+  "acc_kR": 0.44809055568259776,
+  "first_token_unchanged_1_to_R": 0.5348445003430139
+ },
+ "dory1.0-4b-bf16": {
+  "tdec_eq1_withinR": 0.9400323261101827,
+  "tdec_mean_withinR": 1.0599676738898174,
+  "post_decision_kl_share_pooled_withinR": 0.7451349558218293,
+  "tdec_eq1_withinK": 0.9094594964797413,
+  "tdec_mean_withinK": 1.274388406432348,
+  "post_decision_kl_share_pooled_withinK": 0.6970886388062582,
+  "n_positions": 36503,
+  "acc_k1": 0.5108621209215681,
+  "acc_kR": 0.5136838068103992,
+  "first_token_unchanged_1_to_R": 0.9400323261101827
+ },
+ "tml-d24-varloop-research": {
+  "tdec_eq1_withinR": 0.51142690492603,
+  "tdec_mean_withinR": 2.239090089612387,
+  "post_decision_kl_share_pooled_withinR": 0.36159391643138833,
+  "tdec_eq1_withinK": 0.48555066546476483,
+  "tdec_mean_withinK": 4.951906251657034,
+  "post_decision_kl_share_pooled_withinK": 0.38912513103952984,
+  "n_positions": 37718,
+  "acc_k1": 0.2461424253671987,
+  "acc_kR": 0.25695954186330133,
+  "first_token_unchanged_1_to_R": 0.51142690492603
+ },
+ "inkling-2-mini": {
+  "tdec_eq1_withinR": 0.5585396892730261,
+  "tdec_mean_withinR": 1.7886420276790922,
+  "post_decision_kl_share_pooled_withinR": 0.3360718486397444,
+  "tdec_eq1_withinK": 0.42300758258656346,
+  "tdec_mean_withinK": 5.211278434699613,
+  "post_decision_kl_share_pooled_withinK": 0.2919937785343086,
+  "n_positions": 37718,
+  "acc_k1": 0.45145553846969616,
+  "acc_kR": 0.5141576965904873,
+  "first_token_unchanged_1_to_R": 0.5585396892730261
+ }
+}

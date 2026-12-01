@@ -1,0 +1,1 @@
+{"shares": {"0.03": 0.2413793103448276, "0.06": 0.3793103448275862, "0.125": 0.6551724137931034, "0.25": 0.7586206896551724, "0.5": 0.6551724137931034, "1.0": 0.3793103448275862, "2.0": 0.3793103448275862}, "alpha": 0.125, "dev_items": 29, "rule": "smallest alpha whose loop-R push makes the loop-R exit read a' on >=50% of dev items; if none, the alpha with the highest rate"}

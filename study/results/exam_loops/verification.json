@@ -1,0 +1,16 @@
+{
+  "primary_replies": 130,
+  "primary_ended": 130,
+  "primary_message_end": 130,
+  "numeric_first_token_replays": 130,
+  "numeric_first_token_matches": 130,
+  "prompts_verified": 78,
+  "additional_new_replies": 34,
+  "additional_new_ended": 34,
+  "exam_state_shape_each_context": [
+    26,
+    5,
+    4608
+  ],
+  "source_paper_hashes": 44
+}

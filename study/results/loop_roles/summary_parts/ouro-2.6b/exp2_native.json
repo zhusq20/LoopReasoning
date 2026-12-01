@@ -1,0 +1,43 @@
+{
+ "ouro-2.6b": {
+  "order_events": 27,
+  "n": 714,
+  "null_mean": 9.7295,
+  "null_95": [
+   4.0,
+   16.0
+  ],
+  "p_upper": 0.0004997501249375312,
+  "cand_order_events": 78,
+  "intermediate_first_written_after_R": 20,
+  "keys": [
+   "GSM8K:71",
+   "GSM8K:89",
+   "GSM8K:105",
+   "GSM8K:253",
+   "GSM8K:262",
+   "GSM8K:278",
+   "GSM8K:285",
+   "GSM8K:329",
+   "GSM8K:365",
+   "GSM8K:418",
+   "GSM8K:485",
+   "GSM8K:697",
+   "GSM8K:1214",
+   "GSM8K:1311",
+   "GSM8K:49",
+   "GSM8K:130",
+   "GSM8K:347",
+   "GSM8K:738",
+   "GSM8K:742",
+   "GSM8K:892",
+   "GSM8K:1120",
+   "GSM8K:1125",
+   "SVAMP:chal-48",
+   "SVAMP:chal-271",
+   "SVAMP:chal-400",
+   "SVAMP:chal-710",
+   "SVAMP:chal-838"
+  ]
+ }
+}

@@ -1,0 +1,201 @@
+id,stopped,output_tokens,reference,visible_text,last_visible_number_after_128,matches_reference,position,step,top_changed,correct_piece_sharpen_1pp,top1,top2,emitted_piece
+1210,True,506,288,"Here’s the breakdown:
+
+1. **Total balloons:**  
+   10 packs × 30 balloons per pack = **300 balloons**
+
+2. **Balloons left:**  
+   12 balloons
+
+3. **Balloons thrown:**  
+   300 − 12 = **288 balloons**
+
+They threw **288** balloons.",288,True,498,0.012869616970419884,False,False,2,2,2
+1150,True,288,21,"Patricia started with 30 roses.
+
+- After giving 24 to her mother: 30 − 24 = 6 roses remaining
+- After buying 15 more: 6 + 15 = 21 roses
+
+She now has **21 roses**.",21,True,283,0.028166919946670532,False,False,2,2,2
+744,False,768,4,,,,,,,,,,
+1085,True,401,26,"The crocodile grows at a rate of **2 inches per year** (since 8 inches ÷ 4 years = 2 inches/year).
+
+Over **13 years**, it will grow:
+2 inches/year × 13 years = **26 inches**.",26,True,396,0.012887450866401196,False,False,2,2,2
+668,False,768,3,,,,,,,,,,
+241,False,768,6,,,,,,,,,,
+375,True,577,48,"Here is the step-by-step solution:
+
+1. **Total rolls made:** A dozen is 12 rolls.
+2. **Rolls given to the children:** 6 children each receive 1 roll, so 6 rolls are given away.
+   - Remaining rolls: \(12 - 6 = 6\) rolls.
+3. **Breaking the remaining rolls:** Each of the 6 rolls is broken into 8 pieces.
+   - Total pieces: \(6 \times 8 = 48\) pieces.
+4. **Pieces fed to the chickens:** All of these broken pieces were fed to the chickens.
+
+She fed **48 pieces** of rolls to the chickens.",48,True,566,0.013752494938671589,False,False,4,4,4
+490,False,768,4,,,,,,,,,,
+491,True,575,16,"Each tray holds 24 eggs, so 2 trays can hold:
+
+2 × 24 = 48 eggs
+
+Jaime has 64 eggs in total. The number of eggs that won’t fit is:
+
+64 − 48 = 16
+
+**16 eggs** won’t be able to be placed on the trays.",16,True,558,0.014145738445222378,False,False,1,1,1
+0,True,499,18,"Janet’s ducks lay 16 eggs per day.
+
+After accounting for what she uses:
+- Eats at breakfast: 3 eggs
+- Uses for muffins: 4 eggs
+- Remaining to sell: 16 − 3 − 4 = 9 eggs
+
+She sells the remainder at $2 per egg:
+9 eggs × $2 = $18
+
+She makes **$18 every day** at the farmers' market.",18,True,487,0.016518181189894676,False,False,1,1,1
+767,True,528,60,"To make 4 liters of juice, Sam needs:
+
+- Oranges: \(4 \times 5 = 20\) kilograms  
+- Cost: \(20 \times \$3 = \$60\)
+
+Sam would have to spend **$60**.",60,True,524,0.022581594064831734,False,False,6,6,6
+949,False,768,42,,,,,,,,,,
+28,False,768,25,,,,,,,,,,
+272,False,768,5,,,,,,,,,,
+520,False,768,63,,,,,,,,,,
+166,False,768,5,,,,,,,,,,
+950,False,768,5,,,,,,,,,,
+1108,True,240,38,"My mom spent **$38**.
+
+Here’s the breakdown:
+- Pots: $19
+- Garden soil: $26
+- **Subtotal:** $19 + $26 = $45
+- Coupon discount: –$7
+- **Total spend:** $45 – $7 = **$38**",38,True,236,0.03086477890610695,False,False,3,3,3
+1127,False,768,750,,,,,,,,,,
+1278,False,768,665,,,,,,,,,,
+329,False,768,14,,,,,,,,,,
+253,True,219,18,"Bill starts on the **3rd floor**.
+
+The elevator goes to a floor equal to 4 times his starting floor plus 6:
+- 4 × 3 = 12
+- 12 + 6 = 18
+
+Bill is now on the **18th floor**.",18,True,213,0.014646854251623154,False,False,1,1,1
+597,False,768,90,,,,,,,,,,
+305,True,688,4,"He lost to **4** people.
+
+- John beats 80% of 20: 80% of 20 = 0.8 × 20 = **16 wins**
+- Remaining opponents he lost to: 20 − 16 = **4 losses**
+
+Equivalently, 20% of 20 is 0.2 × 20 = **4**.",4,True,685,0.019415555521845818,False,False,4,4,4
+697,False,768,27,,,,,,,,,,
+755,False,768,7,,,,,,,,,,
+225,False,768,9,,,,,,,,,,
+462,True,473,71,"Ali had $21. Leila gave him half of her $100, which is **$50**.
+
+So Ali now has:
+**$21 + $50 = $71**
+
+Ali has **$71** now.",71,True,467,0.01904771476984024,False,False,7,7,7
+1237,False,768,78,,,,,,,,,,
+907,True,302,16,"Joseph currently has **16 books**.
+
+Here is the breakdown:
+- Sarah has 9 books.
+- Joseph had twice as many as Sarah: 2 × 9 = 18 books.
+- He lost 2 books: 18 − 2 = 16.
+
+So Joseph currently has **16 books**.",16,True,297,0.01976669579744339,False,False,1,1,1
+1033,False,768,2,,,,,,,,,,
+1074,False,768,750,,,,,,,,,,
+1023,True,576,77,"The family eats:
+
+- Man: 5 sandwiches/day  
+- Wife: 4 sandwiches/day  
+- Son: 2 sandwiches/day  
+
+Total per day: 5 + 4 + 2 = **11 sandwiches**
+
+In one week (7 days):  
+11 × 7 = **77 sandwiches**
+
+So the family eats **77 sandwiches** in one week.",77,True,566,0.010193306021392345,False,False,7,7,7
+89,False,768,24,,,,,,,,,,
+33,False,768,70,,,,,,,,,,
+79,True,746,70,"The grooming originally costs **$100**.
+
+With a **30% discount**, John saves 30% of the cost:
+- 30% of $100 = $30 off
+- $100 − $30 = **$70**
+
+The grooming cost is **$70**.",70,True,742,0.023768911138176918,False,False,7,7,7
+1117,False,768,9,,,,,,,,,,
+131,True,534,940,"May expenditure: $500  
+June expenditure: $500 − $60 = $440  
+
+Total expenditure for the two months:  
+$500 + $440 = **$940**",940,True,529,0.013071410357952118,False,False,9,9,9
+481,False,768,84,,,,,,,,,,
+705,True,609,120,"The cat’s speed is 15 feet/second. Since the cat is 5 times faster than the turtle, the turtle’s speed is:
+
+\[
+\frac{15}{5} = 3 \text{ feet/second}
+\]
+
+In 40 seconds, the turtle crawls:
+
+\[
+3 \text{ ft/s} \times 40 \text{ s} = 120 \text{ feet}
+\]
+
+**The turtle can crawl 120 feet.**",120,True,603,0.017960049211978912,False,False,1,1,1
+202,True,317,100,"Here is the breakdown:
+
+- **Total tons of grapes:** 10 acres × 5 tons per acre = 50 tons  
+- **Total barrels of wine:** 50 tons × 2 barrels per ton = 100 barrels  
+
+Josie’s farm produces **100 barrels of wine per year**.",100,True,307,0.011616556905210018,False,False,1,1,1
+1065,True,617,95,"To find the average:
+
+1. **Total score:**  
+   - First 3 tests: 100 × 3 = 300  
+   - 4th test: 80  
+   - Total: 300 + 80 = **380**
+
+2. **Average:**  
+   - 380 ÷ 4 tests = **95**
+
+John's average score across the 4 tests was **95**.",95,True,613,0.028516244143247604,False,False,9,9,9
+951,False,768,300,,,,,,,,,,
+278,True,517,40,"Each person will age 10 years, so together their combined age increases by 20.
+
+- Current sum: 20  
+- Sum after 10 years: 20 + 20 = **40**",40,True,513,0.014805280603468418,False,False,4,4,4
+645,False,768,48,,,,,,,,,,
+126,True,707,82,"Dylan bought 38 chicken sausages.
+
+He bought 6 more fish sausages than chicken sausages, so:
+38 + 6 = 44 fish sausages
+
+Total sausages:
+38 + 44 = 82
+
+Dylan bought **82 sausages** in all.",82,True,698,0.017952872440218925,False,False,8,8,8
+1170,False,768,2,,,,,,,,,,
+670,True,570,4,"First, find the total amount of candy they have together:
+
+- Robert: 3 pounds
+- Cindy: 5 pounds
+- Aaron: 4 pounds
+
+Total: 3 + 5 + 4 = **12 pounds**
+
+There are 3 people sharing equally, so divide the total by 3:
+
+12 ÷ 3 = **4 pounds**
+
+Each person would have **4 pounds** of candy.",4,True,563,0.01290678046643734,False,False,4,4,4

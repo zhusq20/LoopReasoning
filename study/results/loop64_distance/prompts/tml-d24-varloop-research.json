@@ -1,0 +1,8 @@
+{
+  "model": "tml-d24-varloop-research",
+  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "recurrent_dtype": "float32",
+  "distance_dtype": "float64",
+  "passes": 64,
+  "torch": "2.8.0+cu128"
+}

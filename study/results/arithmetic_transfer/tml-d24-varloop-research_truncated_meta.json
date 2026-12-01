@@ -1,0 +1,16 @@
+{
+  "model": "tml-d24-varloop-research",
+  "reference": 5,
+  "batch": 1,
+  "pairs_sha256": "121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71",
+  "checkpoint": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "engine": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "site_features": [
+    "clean",
+    "donor",
+    "sham"
+  ],
+  "truncate_sources": true
+}

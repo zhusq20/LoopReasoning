@@ -1,0 +1,14 @@
+{
+ "dory1.0-4b-bf16": {
+  "tdec_eq1_withinR": 0.9400323261101827,
+  "tdec_mean_withinR": 1.0599676738898174,
+  "post_decision_kl_share_pooled_withinR": 0.7451349558218293,
+  "tdec_eq1_withinK": 0.9094594964797413,
+  "tdec_mean_withinK": 1.274388406432348,
+  "post_decision_kl_share_pooled_withinK": 0.6970886388062582,
+  "n_positions": 36503,
+  "acc_k1": 0.5108621209215681,
+  "acc_kR": 0.5136838068103992,
+  "first_token_unchanged_1_to_R": 0.9400323261101827
+ }
+}

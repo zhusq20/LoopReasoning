@@ -1,0 +1,15 @@
+% Include from the repository root. Requires \usepackage{graphicx}.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/loop64_distance/loop64_distance.pdf}
+  \caption{Distance to the pass-64 state across seven looped language models.
+    Each line shows the median across the same 16 prompts (eight ARC science
+    questions and eight GSM8K math problems). For each prompt, we divide the
+    Euclidean distance from the current hidden state to the pass-64 state by
+    that distance at pass~1. The number beside each model gives its default
+    inference pass count. A large dot marks the corresponding point on its
+    curve. Both Inkling checkpoints default to three passes. When run beyond
+    this depth, fixed-depth Inkling shows a trough every third pass late in
+    the run. All curves end at zero because pass~64 supplies the reference state.}
+  \label{fig:distance-to-pass-64}
+\end{figure*}

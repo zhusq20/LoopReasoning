@@ -1,0 +1,8 @@
+{
+ "model": "ouro-1.4b",
+ "R": 4,
+ "K": 16,
+ "items": 714,
+ "batch": 16,
+ "skipped_candidates": {}
+}

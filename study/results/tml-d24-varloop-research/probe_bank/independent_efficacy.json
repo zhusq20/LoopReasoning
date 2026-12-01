@@ -1,0 +1,1 @@
+{"training_groups": 300, "recipient_groups": 200, "rank": 4, "clean_acc": 0.985, "patched_donor": 0.31, "switched_from_original_to_donor": 0.295, "median_relative_patch": 0.019786108285188675}

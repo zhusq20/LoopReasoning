@@ -1,0 +1,3 @@
+both_correct_at_3,n,fixed_correct_at_5,mixed_correct_at_5,difference_pp,lo_pp,hi_pp
+False,209,6,15,4.30622009569378,0.0,8.61244019138756
+True,387,134,373,61.75710594315246,56.84754521963824,66.66666666666666

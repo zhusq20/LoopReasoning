@@ -1,0 +1,106 @@
+{
+  "ouro-1.4b": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "behavior": {
+      "fictional": 1000,
+      "csqa": 128,
+      "natural_chains": 1024
+    }
+  },
+  "ouro-2.6b": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16
+    ],
+    "behavior": {
+      "fictional": 1000,
+      "csqa": 128
+    }
+  },
+  "huginn-0125": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "behavior": {
+      "fictional": 1000,
+      "csqa": 128,
+      "csqa5": 128,
+      "natural_chains": 1024
+    }
+  },
+  "parcae-770m": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "behavior": {
+      "fictional": 1000,
+      "csqa": 128
+    }
+  },
+  "tml-d24-varloop-research": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      3,
+      5,
+      10
+    ],
+    "behavior": {
+      "fictional": 1000,
+      "csqa": 128,
+      "natural_chains": 1024,
+      "sensitivity": 1600,
+      "fixed_budget_confirm": 1200
+    }
+  },
+  "inkling-2-mini": {
+    "pilot": 440,
+    "stress": 14,
+    "depths": [
+      1,
+      2,
+      3,
+      5,
+      10,
+      16
+    ],
+    "behavior": {}
+  }
+}

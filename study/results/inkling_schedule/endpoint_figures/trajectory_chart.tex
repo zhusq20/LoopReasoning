@@ -1,0 +1,83 @@
+% Compile a fixed_ref*.tex or variable_ref*.tex wrapper next to its CSV.
+\documentclass[tikz,border=1.5pt]{standalone}
+\usepackage{lmodern}
+\usepackage{pgfplots}
+\ifdefined\ShowDifference\usepackage{pgfplotstable}\fi
+\pgfplotsset{compat=1.18}
+\definecolor{ink}{HTML}{202D36}
+\definecolor{rulegray}{HTML}{75828B}
+\definecolor{gridgray}{HTML}{DCE2E5}
+\definecolor{original}{HTML}{48515B}
+\definecolor{trainthree}{HTML}{006993}
+\definecolor{trainvar}{HTML}{BA521B}
+\pgfplotsset{
+ base axis/.style={
+   scale only axis, tick align=outside,major tick length=2pt,
+   tick label style={font=\sffamily\fontsize{11.5}{13}\selectfont,text=ink},
+   label style={font=\sffamily\fontsize{13.5}{15}\selectfont,text=ink},
+   axis line style={color=rulegray,line width=.45pt},
+   tick style={color=rulegray,line width=.45pt},
+   ymajorgrids=true,grid style={color=gridgray,line width=.35pt},
+   axis x line*=bottom, axis y line*=left,
+ },
+ original curve/.style={original,dash pattern=on 4pt off 2.3pt,mark=o,mark options={solid,fill=white},mark phase=1},
+ three curve/.style={trainthree,solid,mark=triangle*,mark phase=3},
+ variable curve/.style={trainvar,dash pattern=on 5.5pt off 1.8pt on .95pt off 1.8pt,mark=square*,mark phase=5},
+}
+\newcommand{\plotcurves}[1]{%
+  \addplot[original curve,#1] table[x=pass,y=\OriginKey_baseline]{\curves};
+  \addplot[three curve,#1] table[x=pass,y=\OriginKey_three]{\curves};
+  \addplot[variable curve,#1] table[x=pass,y=\OriginKey_mixed]{\curves};
+}
+\begin{document}
+\pgfplotstableread[col sep=comma]{reference_\ReferencePass.csv}\curves
+\ifdefined\ShowDifference
+  \pgfplotsset{main x labels/.style={xticklabel=\empty,xlabel={}}}
+\else
+  \pgfplotsset{main x labels/.style={xlabel={Loop pass (\OriginText\ start)}}}
+\fi
+\begin{tikzpicture}
+\begin{axis}[base axis,name=full,
+    width=154mm,height=53mm,
+    xmin=.5,xmax=64.5,ymin=-3,ymax=\Ymax,
+    xtick={1,8,16,24,32,40,48,56,64},ytick={\Yticks},
+    main x labels,ylabel={Distance to pass \ReferencePass\ (\%)},
+    legend columns=3,legend cell align=left,
+    legend style={at={(.5,1.022)},anchor=south,draw=none,fill=none,inner sep=0pt,
+                  font=\sffamily\fontsize{12}{14}\selectfont,text=ink,
+                  /tikz/every even column/.append style={column sep=6pt}},
+]
+\plotcurves{line width=1.12pt,mark size=1.6pt,mark repeat=5,line join=round,line cap=round}
+\legend{Released model,After 3-pass training,After 1--5-pass training}
+\ifdefined\ZoomMin
+  \draw[color=rulegray,line width=.45pt] (axis cs:48,\ZoomMin) rectangle (axis cs:63,\ZoomMax);
+\fi
+\end{axis}
+\ifdefined\ZoomMin
+  \begin{axis}[base axis,at={(full.\ZoomCorner)},anchor=\ZoomCorner,
+      xshift=-4mm,yshift=\ZoomShift,width=77mm,height=19mm,
+      xmin=47.8,xmax=63.2,ymin=\ZoomMin,ymax=\ZoomMax,
+      restrict x to domain=48:63,unbounded coords=discard,filter discard warning=false,
+      xtick={48,53,58,63},ytick={\ZoomTicks},axis lines=box,
+      xtick pos=bottom,ytick pos=left,major tick length=1.1pt,
+      tick label style={font=\sffamily\fontsize{10.5}{12}\selectfont,text=ink},
+      axis background/.style={fill=white}]
+    \plotcurves{line width=.95pt,mark size=1.2pt,mark repeat=5,line join=round,line cap=round}
+  \end{axis}
+\fi
+\ifdefined\ShowDifference
+  \begin{axis}[base axis,at={(full.south west)},anchor=north west,yshift=-4mm,
+      width=154mm,height=29mm,xmin=.5,xmax=64.5,ymin=-1,ymax=6.4,
+      xtick={1,8,16,24,32,40,48,56,64},ytick={0,2,4,6},
+      xlabel={Loop pass (\OriginText\ start)},ylabel={\shortstack{Gap in\\percentage points}},
+      legend cell align=left,
+      legend style={at={(.018,.98)},anchor=north west,draw=none,fill=white,inner sep=1.5pt,
+                    font=\sffamily\fontsize{11.5}{13}\selectfont,text=ink}]
+    \draw[color=rulegray,line width=.6pt] (axis cs:.5,0) -- (axis cs:64.5,0);
+    \addplot[ybar,bar width=1.25mm,draw=none,fill=ink!78!white,area legend]
+      table[x=pass,y expr={\thisrow{variable_mixed}-\thisrow{variable_three}}]{\curves};
+    \addlegendentry{1--5-pass training minus 3-pass training}
+  \end{axis}
+\fi
+\end{tikzpicture}
+\end{document}

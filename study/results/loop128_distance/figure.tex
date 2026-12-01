@@ -1,0 +1,15 @@
+% Include from a manuscript at the repository root. Requires \usepackage{graphicx}.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/loop128_distance/loop128_distance.pdf}
+  \caption{Distance to the pass-128 state across seven looped language models.
+    Each model reads the same eight ARC science questions and eight GSM8K math
+    problems. For each prompt and each pass from 1 through 128, we measure the
+    Euclidean distance between the full recurrent state and its pass-128 value,
+    then divide by the corresponding distance at pass 1. Lines show the median
+    across the 16 prompts. Shaded bands cover the middle 50\%. All panels use
+    the same linear axes. Dory, Parcae, and Huginn approach their endpoints early.
+    Fixed-loop Inkling repeatedly approaches and moves away from its endpoint.
+    Every curve ends at zero by construction.}
+  \label{fig:distance-to-pass-128}
+\end{figure*}

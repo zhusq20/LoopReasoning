@@ -1,0 +1,146 @@
+[
+  {
+    "source": 3,
+    "gsm8k_index": 273,
+    "position": 121,
+    "choice_depth": 1,
+    "choice_id": 38236,
+    "choice": "Whole",
+    "p_each_pass": [
+      0.8322147130966187,
+      0.0189245343208313,
+      0.007747598923742771,
+      0.003563293954357505,
+      0.004433748312294483
+    ],
+    "text": "Whole 1800. Remaining for two sleeves = 630. Each sleeve = 315. Need final answer last line exactly ANSWER: 315. Could include brief explanation. Ensure last line format.",
+    "length": 42,
+    "stop": 200010
+  },
+  {
+    "source": 3,
+    "gsm8k_index": 273,
+    "position": 121,
+    "choice_depth": 3,
+    "choice_id": 136248,
+    "choice": "Remaining",
+    "p_each_pass": [
+      0.14845958352088928,
+      0.9805054068565369,
+      0.9912364482879639,
+      0.9960575103759766,
+      0.9952017068862915
+    ],
+    "text": "Remaining for two sleeves = 1800 - 1170 = 630. Each sleeve = 315. Need final answer last line exactly ANSWER: 315. Could include brief explanation. Ensure last line format.",
+    "length": 44,
+    "stop": 200010
+  },
+  {
+    "source": 1,
+    "gsm8k_index": 98,
+    "position": 526,
+    "choice_depth": 1,
+    "choice_id": 150793,
+    "choice": " But",
+    "p_each_pass": [
+      0.41033414006233215,
+      0.1806022822856903,
+      0.11035715043544769,
+      0.10008168965578079,
+      0.06369106471538544
+    ],
+    "text": " But wait \"Some of the cars drive through in the first 15 minutes ... then 20 more cars drive through in remaining 15 minutes\" Could mean after first 15, 20 more cars drive through (i.e., total 20 in second half). 5 cars take exit. Originally 30. So x + 20 + 5 = 30 => x=5.\n\nNeed final answer only? User says give final answer on own last line as ANSWER: <number>. We can include brief explanation and last line ANSWER: 5. Ensure last line exactly.",
+    "length": 123,
+    "stop": 200010
+  },
+  {
+    "source": 1,
+    "gsm8k_index": 98,
+    "position": 526,
+    "choice_depth": 3,
+    "choice_id": 170289,
+    "choice": " Need",
+    "p_each_pass": [
+      0.12048382312059402,
+      0.35089051723480225,
+      0.45715078711509705,
+      0.45441293716430664,
+      0.4597264230251312
+    ],
+    "text": " Need answer only maybe with brief explanation and final line. Ensure last line exactly ANSWER: 5.",
+    "length": 20,
+    "stop": 200010
+  },
+  {
+    "source": 3,
+    "gsm8k_index": 1216,
+    "position": 226,
+    "choice_depth": 1,
+    "choice_id": 90507,
+    "choice": "Alternative",
+    "p_each_pass": [
+      0.5392965078353882,
+      0.46465346217155457,
+      0.29132550954818726,
+      0.16578669846057892,
+      0.08715911954641342
+    ],
+    "text": "Alternative: \"number of passengers on the bus doubled at the third station\" could mean doubled (added same number) = 90 more, total 180. Same result. Remaining 20.\nNeed final with maybe brief explanation and last line ANSWER: 20. Ensure last line exactly.",
+    "length": 62,
+    "stop": 200010
+  },
+  {
+    "source": 3,
+    "gsm8k_index": 1216,
+    "position": 226,
+    "choice_depth": 3,
+    "choice_id": 33175,
+    "choice": "Need",
+    "p_each_pass": [
+      0.32048821449279785,
+      0.3687719404697418,
+      0.5490901470184326,
+      0.7023094296455383,
+      0.8008081316947937
+    ],
+    "text": "Need answer 20.\nCheck alternative: \"number of passengers on the bus doubled at the third station\" could mean at third station number doubled (from 90 to 180). Yes.\nNeed provide concise reasoning and final line. Ensure last line exactly ANSWER: 20.",
+    "length": 61,
+    "stop": 200010
+  },
+  {
+    "source": 3,
+    "gsm8k_index": 997,
+    "position": 354,
+    "choice_depth": 1,
+    "choice_id": 179027,
+    "choice": " Could",
+    "p_each_pass": [
+      0.2904699742794037,
+      0.14661379158496857,
+      0.051308225840330124,
+      0.0385112464427948,
+      0.030217580497264862
+    ],
+    "text": " Could include $? They said number. Use 6600.",
+    "length": 13,
+    "stop": 200010
+  },
+  {
+    "source": 3,
+    "gsm8k_index": 997,
+    "position": 354,
+    "choice_depth": 3,
+    "choice_id": 200010,
+    "choice": "<|end_message|>",
+    "p_each_pass": [
+      0.2904699742794037,
+      0.5815057754516602,
+      0.7959398031234741,
+      0.8441142439842224,
+      0.8658878207206726
+    ],
+    "text": "",
+    "length": 0,
+    "stop": 200010
+  }
+]

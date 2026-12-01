@@ -1,0 +1,8 @@
+{
+  "model": "parcae-770m",
+  "revision": "86c1403b16941e746ecbfbcc35885f51d060892e",
+  "recurrent_dtype": "float32",
+  "distance_dtype": "float64",
+  "passes": 64,
+  "torch": "2.8.0+cu128"
+}

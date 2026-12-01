@@ -1,0 +1,14 @@
+{
+ "huginn-0125": {
+  "tdec_eq1_withinR": 0.2581078712090224,
+  "tdec_mean_withinR": 6.154443989949161,
+  "post_decision_kl_share_pooled_withinR": 0.293663309817184,
+  "tdec_eq1_withinK": 0.2572313445918308,
+  "tdec_mean_withinK": 10.290422485829486,
+  "post_decision_kl_share_pooled_withinK": 0.3090425101464435,
+  "n_positions": 34226,
+  "acc_k1": 0.24989773856132766,
+  "acc_kR": 0.5118915444398995,
+  "first_token_unchanged_1_to_R": 0.2581078712090224
+ }
+}

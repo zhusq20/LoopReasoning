@@ -1,0 +1,32 @@
+{
+  "dataset_sha256": "a1bc94be1c1a2352969a3a62e1578163d9c6f94f736a649a81230d219f28120b",
+  "status": "Secondary follow-up selected after observing errors in primary first-answer generation. Official A values fixed before this additional condition was generated. Retain the identical original text and B results on correct-A items. Replace only wrong A with the key, using a numerical answer only, and regenerate B at 1 and 5 loops.",
+  "official_a": {
+    "cereal": "7",
+    "cars": "100",
+    "fares": "54",
+    "rabbit": "12",
+    "triangle": "96",
+    "television": "535.5",
+    "zoo": "39",
+    "spheres": "56.5486677646",
+    "roses": "6",
+    "dice": "1/18",
+    "school": "0.945",
+    "quartile": "9.5",
+    "languages": "40",
+    "cone": "191.148",
+    "stamps": "3.5",
+    "hemisphere": "4869.7994",
+    "balls": "7/12",
+    "car_loan": "22697.5",
+    "metal": "135π",
+    "disc": "678.584013",
+    "aircraft": "240000",
+    "marks": "5.92777778",
+    "compost": "796393.7377",
+    "square": "3.5",
+    "bridge": "232",
+    "angles": "36"
+  }
+}

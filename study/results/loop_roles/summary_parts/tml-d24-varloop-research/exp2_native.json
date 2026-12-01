@@ -1,0 +1,47 @@
+{
+ "tml-d24-varloop-research": {
+  "order_events": 31,
+  "n": 714,
+  "null_mean": 8.0585,
+  "null_95": [
+   3.0,
+   14.0
+  ],
+  "p_upper": 0.0004997501249375312,
+  "cand_order_events": 69,
+  "intermediate_first_written_after_R": 17,
+  "keys": [
+   "GSM8K:21",
+   "GSM8K:241",
+   "GSM8K:486",
+   "GSM8K:623",
+   "GSM8K:639",
+   "GSM8K:833",
+   "GSM8K:913",
+   "GSM8K:1032",
+   "GSM8K:1103",
+   "GSM8K:1167",
+   "GSM8K:1311",
+   "GSM8K:93",
+   "GSM8K:130",
+   "GSM8K:504",
+   "GSM8K:527",
+   "GSM8K:555",
+   "GSM8K:738",
+   "GSM8K:790",
+   "GSM8K:847",
+   "GSM8K:897",
+   "GSM8K:981",
+   "GSM8K:1112",
+   "GSM8K:1155",
+   "GSM8K:1258",
+   "SVAMP:chal-181",
+   "SVAMP:chal-240",
+   "SVAMP:chal-313",
+   "SVAMP:chal-567",
+   "SVAMP:chal-829",
+   "SVAMP:chal-849",
+   "SVAMP:chal-880"
+  ]
+ }
+}

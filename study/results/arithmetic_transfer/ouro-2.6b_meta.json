@@ -1,0 +1,16 @@
+{
+  "model": "ouro-2.6b",
+  "reference": 4,
+  "batch": 2,
+  "pairs_sha256": "121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71",
+  "checkpoint": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+  "engine": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "site_features": [
+    "clean",
+    "donor",
+    "sham"
+  ],
+  "truncate_sources": false
+}

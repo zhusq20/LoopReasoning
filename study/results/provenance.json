@@ -1,0 +1,142 @@
+{
+  "models": {
+    "ouro-1.4b": {
+      "tokenizer.json": [
+        "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+        "5046b313b3e16fa14cd3662ef70c105b08c92092"
+      ],
+      "model.safetensors": [
+        "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+        "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+      ],
+      "tokenizer_config.json": [
+        "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+        "b5a0c01a64da3076bcbb3ea0251f57cf0c7af7d4"
+      ],
+      "config.json": [
+        "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+        "3c30cf9918b3a881cc2d020f490deb01b75556a8"
+      ]
+    },
+    "ouro-2.6b": {
+      "tokenizer.json": [
+        "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+        "5046b313b3e16fa14cd3662ef70c105b08c92092"
+      ],
+      "model.safetensors": [
+        "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+        "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+      ],
+      "tokenizer_config.json": [
+        "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+        "b5a0c01a64da3076bcbb3ea0251f57cf0c7af7d4"
+      ],
+      "config.json": [
+        "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+        "f29483da162da618ea731debdbf6ddb059e26ed4"
+      ]
+    },
+    "huginn-0125": {
+      "model-00004-of-00004.safetensors": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "40ce4f159938857dbbfa1020962045e1b96303ff902cfa76051ce54d2d51dea4"
+      ],
+      "tokenizer.json": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "ba898bc0ca9d948ef26ad339d5bf041b2de604ef"
+      ],
+      "generation_config.json": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "5d625768ec0e6f0b4aacd266ca3fc0ed8a930cd5"
+      ],
+      "model-00003-of-00004.safetensors": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "07160dce9da01918d0b0bf2159ffe11d007e1fbe661d687ad4a7b0e65bde4e84"
+      ],
+      "tokenizer_config.json": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "33657b7f5efddc9b9a71ce613d42b58cbad23306"
+      ],
+      "config.json": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "f448f9b60b283751af64243818b5965d1cd7ab8c"
+      ],
+      "model-00001-of-00004.safetensors": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "5b461584b74249e87eabec34b59a13e188791dd8a7ccf2c7be95bb7fa8383e43"
+      ],
+      "model-00002-of-00004.safetensors": [
+        "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+        "44bac332b204abb687b2820eb0fadcb5795fdb0cfc06b3b6f2ac5241eec5c591"
+      ]
+    },
+    "tml-d24-varloop-research": {
+      "tokenizer.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6"
+      ],
+      "generation_config.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "1b5d49d129001d2be58c2f254bfae3221eab6d96"
+      ],
+      "processor_config.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "0e6df76a75a15f8af795dc08346dad6741f6421e"
+      ],
+      "mtp.safetensors": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "905d548692b1eb1d1aa278b8798db66ff88d94d0fc7609bf77baab90e99c76c7"
+      ],
+      "model-00001-of-00001.safetensors": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595"
+      ],
+      "hf_quant_config.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "ec915fa4d2b07bfe26240f71e981d34778022baf"
+      ],
+      "tokenizer_config.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "abf8fb60451e6c33d2cfa3c4dfab9f8c1e7516aa"
+      ],
+      "config.json": [
+        "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+        "f05d31a6952614228c06b5f25490996432415fb0"
+      ]
+    },
+    "inkling-2-mini": {
+      "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195"
+    }
+  },
+  "mquake_source": {
+    "url": "https://github.com/princeton-nlp/MQuAKE",
+    "file": "MQuAKE-CF-3k-v2.json",
+    "sha256": "f82091cbb668cef8f2537f79f1768af1840184450b347ff8c344336090ddc71e"
+  },
+  "parcae_weights": "SandyResearch/parcae-770m@86c1403b16941e746ecbfbcc35885f51d060892e",
+  "parcae_tokenizer": "SandyResearch/parcae-tokenizer@6247b5d0592876b73660f34c2dd16c9db9e9045c",
+  "parcae_source": "sandyresearch/parcae@4b86c2a34f6e8ca40d2f5e0bd3fc7925bf3db062",
+  "data_sha256": {
+    "pilot.jsonl": "b353a0cde78f223751cd2a6043c57d3134db014134e0da3394da16f42c46199d",
+    "sensitivity.jsonl": "eb6781444f6dd795d7d0a902c15c15de1e4c11aec50a4d24e734eeb891a50f75",
+    "fixed_budget_confirm.jsonl": "c67c42691dd173538dea5ee1746d46c2e190b814b8433c10e7ca141a53a5cc44",
+    "csqa5.jsonl": "88dd7fc31d80e972a4198acac287cb384ca3a732c2fbc05c0573112169ab8de8",
+    "csqa_validation.parquet": "bdbd9bf9cc4d2349b24901038b2ab2f58e10e4e507ad2fd425dca55cd3cb6660",
+    "fictional1000.jsonl": "a70c182be9dc9e281fda0cdb3f8e5397aa3abf4b5a629bbbe38d644cd67e4bed",
+    "csqa_train.parquet": "b0449767ed986bfc2ca52b1244a46ef12f732756727f3cb0a4ab69ac8b3d282b",
+    "natural_chains.jsonl": "7f8d967650e0544e709fab8300c361d77ee20f8a063cfa6b9f77afe17cea537d",
+    "csqa.jsonl": "d847035a423f2416c4d054cd66a580395a0f9a64dc9ecad1e4d1a2c8043134c1",
+    "arc_test.parquet": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+  },
+  "local_runtime": {
+    "torch": "2.8.0+cu128",
+    "triton": "3.4.0",
+    "numpy": "2.5.4",
+    "matplotlib": "3.11.2",
+    "tokenizers": "0.21.4",
+    "pyarrow": "26.0.1",
+    "scipy": "1.17.1"
+  },
+  "inkling_transformers": "5.24.1",
+  "rlt_commit": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3"
+}

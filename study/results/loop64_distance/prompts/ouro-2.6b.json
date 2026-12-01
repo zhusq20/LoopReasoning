@@ -1,0 +1,8 @@
+{
+  "model": "ouro-2.6b",
+  "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+  "recurrent_dtype": "float32",
+  "distance_dtype": "float64",
+  "passes": 64,
+  "torch": "2.8.0+cu128"
+}

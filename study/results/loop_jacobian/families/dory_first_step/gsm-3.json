@@ -1,0 +1,10 @@
+{
+  "relative_vector": {
+    "relative_error": 1.8255796987042304e-05,
+    "cosine": 0.9999999998335262
+  },
+  "jvp_evaluations": 24,
+  "intervals": 2,
+  "max_subdivision": 1,
+  "sum_interval_errors": 3.571100283878316e-05
+}

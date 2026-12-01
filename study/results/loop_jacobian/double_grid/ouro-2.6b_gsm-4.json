@@ -1,0 +1,250 @@
+{
+  "model": "ouro-2.6b",
+  "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+  "item": "gsm-4",
+  "input_ids": [
+    8600,
+    1194,
+    28,
+    30079,
+    89,
+    17586,
+    971,
+    282,
+    874,
+    18345,
+    1296,
+    12382,
+    282,
+    6468,
+    9610,
+    2645,
+    28,
+    5085,
+    5035,
+    28,
+    6960,
+    18456,
+    284,
+    5136,
+    288,
+    724,
+    1446,
+    601,
+    2458,
+    30,
+    216,
+    2306,
+    3894,
+    260,
+    18345,
+    480,
+    2645,
+    281,
+    1296,
+    4447,
+    7052,
+    30,
+    533,
+    260,
+    5738,
+    28,
+    1041,
+    3894,
+    874,
+    20147,
+    282,
+    18345,
+    216,
+    33,
+    37,
+    12382,
+    282,
+    2645,
+    30,
+    216,
+    533,
+    260,
+    11342,
+    28,
+    1041,
+    3894,
+    874,
+    18345,
+    1372,
+    216,
+    34,
+    37,
+    12382,
+    282,
+    2645,
+    30,
+    216,
+    1073,
+    800,
+    12382,
+    282,
+    2645,
+    1072,
+    1041,
+    737,
+    288,
+    1928,
+    874,
+    18345,
+    281,
+    260,
+    3403,
+    6960,
+    282,
+    260,
+    1194,
+    585,
+    260,
+    2203,
+    282,
+    30079,
+    89,
+    506,
+    20147,
+    314,
+    216,
+    34,
+    32,
+    18345,
+    47,
+    198,
+    21350,
+    42
+  ],
+  "initial_seed": null,
+  "random_probe_seed": 3137,
+  "dtype": "float32",
+  "torch_version": "2.8.0+cu128",
+  "results": {
+    "1": {
+      "input_step_relative_to_state": 0.7597748637199402,
+      "observed_gain": 0.8647362589836121,
+      "start_jvp_gain": 1.0400810241699219,
+      "start_random_direction_gain": 3.6764705181121826,
+      "start_jvp": {
+        "relative_vector_error": 1.20616785123892,
+        "cosine": 0.41230602085702905,
+        "predicted_over_actual_length": 1.2027724276051404
+      },
+      "midpoint": {
+        "relative_vector_error": 1.05733145659719,
+        "cosine": 0.7993182708680181,
+        "predicted_over_actual_length": 1.6692949988632986
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 1.4541421282810438,
+        "cosine": 0.0963240076390865,
+        "predicted_over_actual_length": 1.1564219482508862
+      },
+      "native_endpoint_error": 1.440581361780253e-06,
+      "native_update_error": 3.876006710834929e-06,
+      "quadrature": {
+        "128": {
+          "relative_vector_error": 0.00010531486658721509,
+          "cosine": 0.9999999944603878,
+          "predicted_over_actual_length": 1.0000034581253427
+        }
+      },
+      "midpoint_finite_difference_error": 0.016619744052167186
+    },
+    "3": {
+      "input_step_relative_to_state": 0.32084596157073975,
+      "observed_gain": 0.47760719060897827,
+      "start_jvp_gain": 0.630443274974823,
+      "start_random_direction_gain": 2.8632662296295166,
+      "start_jvp": {
+        "relative_vector_error": 0.8783552654388059,
+        "cosine": 0.7465516089725797,
+        "predicted_over_actual_length": 1.3200036794925338
+      },
+      "midpoint": {
+        "relative_vector_error": 0.216194118852295,
+        "cosine": 0.9804309675531101,
+        "predicted_over_actual_length": 1.069788559079782
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 2.361957762830252,
+        "cosine": -0.04655890279512419,
+        "predicted_over_actual_length": 2.093771026169936
+      },
+      "native_endpoint_error": 1.0193404593891232e-06,
+      "native_update_error": 9.1414601119661e-06,
+      "quadrature": {
+        "32": {
+          "relative_vector_error": 8.197030679666198e-06,
+          "cosine": 0.9999999999664049,
+          "predicted_over_actual_length": 0.9999999715620801
+        }
+      },
+      "midpoint_finite_difference_error": 0.0003697527840169041
+    },
+    "8": {
+      "input_step_relative_to_state": 0.058902595192193985,
+      "observed_gain": 1.0302250385284424,
+      "start_jvp_gain": 1.0548046827316284,
+      "start_random_direction_gain": 2.539489507675171,
+      "start_jvp": {
+        "relative_vector_error": 0.2067223102249859,
+        "cosine": 0.9794088321435157,
+        "predicted_over_actual_length": 1.0238585118440569
+      },
+      "midpoint": {
+        "relative_vector_error": 0.021086124200694716,
+        "cosine": 0.9998474485258311,
+        "predicted_over_actual_length": 1.0116603633829593
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 0.6263952620607448,
+        "cosine": 0.7983281526278699,
+        "predicted_over_actual_length": 0.9706617349917743
+      },
+      "native_endpoint_error": 8.626455354484582e-07,
+      "native_update_error": 1.9862733466372077e-05,
+      "quadrature": {
+        "16": {
+          "relative_vector_error": 1.702542789498081e-05,
+          "cosine": 0.9999999998550795,
+          "predicted_over_actual_length": 0.9999998432082523
+        }
+      },
+      "midpoint_finite_difference_error": 0.0008409902200534351
+    },
+    "30": {
+      "input_step_relative_to_state": 0.1753229945898056,
+      "observed_gain": 0.984921395778656,
+      "start_jvp_gain": 1.0697320699691772,
+      "start_random_direction_gain": 2.8442587852478027,
+      "start_jvp": {
+        "relative_vector_error": 0.3924351353803444,
+        "cosine": 0.932515731660768,
+        "predicted_over_actual_length": 1.0861091080668055
+      },
+      "midpoint": {
+        "relative_vector_error": 0.0725450270000513,
+        "cosine": 0.9978201741139029,
+        "predicted_over_actual_length": 1.027951234684972
+      },
+      "copy_previous_step": {
+        "relative_vector_error": 0.6993891980671119,
+        "cosine": 0.7592306171819617,
+        "predicted_over_actual_length": 1.015309473082757
+      },
+      "native_endpoint_error": 8.343413013568385e-07,
+      "native_update_error": 6.838905627014426e-06,
+      "quadrature": {
+        "16": {
+          "relative_vector_error": 6.112338335680529e-06,
+          "cosine": 0.9999999999813213,
+          "predicted_over_actual_length": 1.00000005670931
+        }
+      },
+      "midpoint_finite_difference_error": 0.00029693865626981975
+    }
+  }
+}

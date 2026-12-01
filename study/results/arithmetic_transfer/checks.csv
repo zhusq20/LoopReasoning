@@ -1,0 +1,7 @@
+model,source_condition,n,identity_argmax_mismatches,identity_max_digit_logp_difference,alternate_decoded_digit_tokens,matched_dataset_sha256
+parcae-770m,complete_prompt,50,0,0,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71
+ouro-2.6b,complete_prompt,50,0,0,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71
+huginn-0125,complete_prompt,50,0,0,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71
+dory1.0-4b-bf16,complete_prompt,50,0,0,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71
+tml-d24-varloop-research,complete_prompt,50,0,9.5367431640625e-07,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71
+tml-d24-varloop-research,suffix_removed,50,0,9.5367431640625e-07,0,121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71

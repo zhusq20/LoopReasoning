@@ -1,0 +1,33 @@
+{
+  "sources": {
+    "math_train": "17f347dc51477c50d4efb83959dbb7c56297aba886e5544ee2aaed3024813465",
+    "math_test": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "wiki_train": "74da360f23826045b3e6ac6375411fdb15f003030aa74f2596ed08b857cb9212",
+    "wiki_test": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91"
+  },
+  "tokenizer_sha256": "06d15cd440cbbffd821c43b4c8f416507a3a209082a0bf925f038c2f0d228de7",
+  "windows": {
+    "train_wiki": "060b962b2986ffa746f8a8af4496e77595b382289a5cf87074d8a7643e682ce4",
+    "repeat_wiki": "c1c499a1a24b11b34f810be5bf307702e006ec270f30fbd061eb390edf5b5391",
+    "test_wiki": "99c499b3499bbaf7d04ad1dfbfb4d3f5caefe2ca03549f5e73cd83126c95013d",
+    "train_math": "b4f0608d4315d975e8b74df0d1ec4c6df65046789a5488e0e4142cf202325dbd",
+    "repeat_math": "7d57d842f7366735f1dad4e56bd5bf9588698041fb18b29b78ff27dbdafd85cc",
+    "test_math": "f53e65d87873040bbce25ec6b7639c13957f0d1bb0ec9cf7cbac9d3f00742665"
+  },
+  "train_steps": 256,
+  "batch": 24,
+  "context": 64,
+  "held_out_per_domain": 64,
+  "seeds": [
+    11,
+    23,
+    37,
+    53,
+    67,
+    79,
+    97,
+    109
+  ],
+  "torch": "2.8.0+cu128",
+  "numpy": "2.5.4"
+}

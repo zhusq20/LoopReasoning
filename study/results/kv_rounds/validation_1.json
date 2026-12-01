@@ -1,0 +1,1 @@
+{"graph_all_arms_initial_logits_equal": true, "all_physical_layers_and_planes_checked": true, "ordinary_full_prefix_top": 260, "graph_top": 260, "max_abs_logit_error": 0.140625, "mean_abs_logit_error": 0.020434964448213577, "torch_version": "2.8.0+cu128", "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "batch": 4, "capacity": 644, "question_id": 932}

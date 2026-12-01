@@ -1,0 +1,51 @@
+{
+ "inkling-2-mini": {
+  "order_events": 35,
+  "n": 714,
+  "null_mean": 22.027,
+  "null_95": [
+   14.0,
+   30.0
+  ],
+  "p_upper": 0.001999000499750125,
+  "cand_order_events": 87,
+  "intermediate_first_written_after_R": 139,
+  "keys": [
+   "GSM8K:71",
+   "GSM8K:79",
+   "GSM8K:105",
+   "GSM8K:164",
+   "GSM8K:241",
+   "GSM8K:269",
+   "GSM8K:278",
+   "GSM8K:733",
+   "GSM8K:761",
+   "GSM8K:907",
+   "GSM8K:1162",
+   "GSM8K:276",
+   "GSM8K:306",
+   "GSM8K:555",
+   "GSM8K:713",
+   "GSM8K:718",
+   "GSM8K:742",
+   "GSM8K:784",
+   "GSM8K:807",
+   "GSM8K:848",
+   "GSM8K:892",
+   "GSM8K:1001",
+   "GSM8K:1125",
+   "GSM8K:1157",
+   "GSM8K:1211",
+   "GSM8K:1284",
+   "SVAMP:chal-33",
+   "SVAMP:chal-147",
+   "SVAMP:chal-169",
+   "SVAMP:chal-179",
+   "SVAMP:chal-181",
+   "SVAMP:chal-246",
+   "SVAMP:chal-353",
+   "SVAMP:chal-476",
+   "SVAMP:chal-670"
+  ]
+ }
+}

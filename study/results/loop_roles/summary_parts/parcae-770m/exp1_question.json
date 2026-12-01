@@ -1,0 +1,14 @@
+{
+ "parcae-770m": {
+  "tdec_eq1_withinR": 0.5348445003430139,
+  "tdec_mean_withinR": 2.5524525497370227,
+  "post_decision_kl_share_pooled_withinR": 0.3690907544222464,
+  "tdec_eq1_withinK": 0.5128916075920421,
+  "tdec_mean_withinK": 5.176509261376629,
+  "post_decision_kl_share_pooled_withinK": 0.3773725535025217,
+  "n_positions": 34984,
+  "acc_k1": 0.380373885204665,
+  "acc_kR": 0.44809055568259776,
+  "first_token_unchanged_1_to_R": 0.5348445003430139
+ }
+}

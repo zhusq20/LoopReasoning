@@ -1,0 +1,9 @@
+% Compile the two individual figures first; this file stacks their PDFs.
+\documentclass[border=0pt]{standalone}
+\usepackage{graphicx}
+\begin{document}
+\begin{tabular}{@{}c@{}}
+\includegraphics[width=174mm]{fixed_ref1.pdf}\\[2mm]
+\includegraphics[width=174mm]{variable_ref1.pdf}
+\end{tabular}
+\end{document}

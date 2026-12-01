@@ -1,0 +1,16 @@
+{
+  "model": "parcae-770m",
+  "reference": 8,
+  "batch": 2,
+  "pairs_sha256": "121a4fefc1d6aed3935f3bf96731d69c67bf97e102c66b140106ac5e4eeb1e71",
+  "checkpoint": "86c1403b16941e746ecbfbcc35885f51d060892e",
+  "engine": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+  "torch": "2.8.0+cu128",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "site_features": [
+    "clean",
+    "donor",
+    "sham"
+  ],
+  "truncate_sources": false
+}

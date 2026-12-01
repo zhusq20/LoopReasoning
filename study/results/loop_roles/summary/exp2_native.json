@@ -1,0 +1,231 @@
+{
+ "ouro-1.4b": {
+  "order_events": 24,
+  "n": 714,
+  "null_mean": 5.739,
+  "null_95": [
+   2.0,
+   10.0
+  ],
+  "p_upper": 0.0004997501249375312,
+  "cand_order_events": 73,
+  "intermediate_first_written_after_R": 34,
+  "keys": [
+   "GSM8K:89",
+   "GSM8K:105",
+   "GSM8K:125",
+   "GSM8K:190",
+   "GSM8K:202",
+   "GSM8K:248",
+   "GSM8K:262",
+   "GSM8K:400",
+   "GSM8K:492",
+   "GSM8K:668",
+   "GSM8K:907",
+   "GSM8K:1178",
+   "GSM8K:1214",
+   "GSM8K:1308",
+   "GSM8K:118",
+   "GSM8K:317",
+   "GSM8K:742",
+   "GSM8K:886",
+   "GSM8K:892",
+   "GSM8K:1153",
+   "SVAMP:chal-276",
+   "SVAMP:chal-300",
+   "SVAMP:chal-838",
+   "SVAMP:chal-889"
+  ]
+ },
+ "ouro-2.6b": {
+  "order_events": 27,
+  "n": 714,
+  "null_mean": 9.7295,
+  "null_95": [
+   4.0,
+   16.0
+  ],
+  "p_upper": 0.0004997501249375312,
+  "cand_order_events": 78,
+  "intermediate_first_written_after_R": 20,
+  "keys": [
+   "GSM8K:71",
+   "GSM8K:89",
+   "GSM8K:105",
+   "GSM8K:253",
+   "GSM8K:262",
+   "GSM8K:278",
+   "GSM8K:285",
+   "GSM8K:329",
+   "GSM8K:365",
+   "GSM8K:418",
+   "GSM8K:485",
+   "GSM8K:697",
+   "GSM8K:1214",
+   "GSM8K:1311",
+   "GSM8K:49",
+   "GSM8K:130",
+   "GSM8K:347",
+   "GSM8K:738",
+   "GSM8K:742",
+   "GSM8K:892",
+   "GSM8K:1120",
+   "GSM8K:1125",
+   "SVAMP:chal-48",
+   "SVAMP:chal-271",
+   "SVAMP:chal-400",
+   "SVAMP:chal-710",
+   "SVAMP:chal-838"
+  ]
+ },
+ "huginn-0125": {
+  "order_events": 4,
+  "n": 714,
+  "null_mean": 3.239,
+  "null_95": [
+   0.0,
+   7.0
+  ],
+  "p_upper": 0.40879560219890054,
+  "cand_order_events": 55,
+  "intermediate_first_written_after_R": 0,
+  "keys": [
+   "GSM8K:271",
+   "GSM8K:823",
+   "GSM8K:839",
+   "SVAMP:chal-771"
+  ]
+ },
+ "parcae-770m": {
+  "order_events": 1,
+  "n": 714,
+  "null_mean": 0.8415,
+  "null_95": [
+   0.0,
+   3.0
+  ],
+  "p_upper": 0.6066966516741629,
+  "cand_order_events": 1,
+  "intermediate_first_written_after_R": 2,
+  "keys": [
+   "GSM8K:504"
+  ]
+ },
+ "dory1.0-4b-bf16": {
+  "order_events": 9,
+  "n": 714,
+  "null_mean": 2.867,
+  "null_95": [
+   0.0,
+   6.0
+  ],
+  "p_upper": 0.0009995002498750624,
+  "cand_order_events": 35,
+  "intermediate_first_written_after_R": 19,
+  "keys": [
+   "GSM8K:217",
+   "GSM8K:476",
+   "GSM8K:492",
+   "GSM8K:720",
+   "GSM8K:1036",
+   "GSM8K:1074",
+   "GSM8K:347",
+   "GSM8K:1120",
+   "GSM8K:1169"
+  ]
+ },
+ "tml-d24-varloop-research": {
+  "order_events": 31,
+  "n": 714,
+  "null_mean": 8.0585,
+  "null_95": [
+   3.0,
+   14.0
+  ],
+  "p_upper": 0.0004997501249375312,
+  "cand_order_events": 69,
+  "intermediate_first_written_after_R": 17,
+  "keys": [
+   "GSM8K:21",
+   "GSM8K:241",
+   "GSM8K:486",
+   "GSM8K:623",
+   "GSM8K:639",
+   "GSM8K:833",
+   "GSM8K:913",
+   "GSM8K:1032",
+   "GSM8K:1103",
+   "GSM8K:1167",
+   "GSM8K:1311",
+   "GSM8K:93",
+   "GSM8K:130",
+   "GSM8K:504",
+   "GSM8K:527",
+   "GSM8K:555",
+   "GSM8K:738",
+   "GSM8K:790",
+   "GSM8K:847",
+   "GSM8K:897",
+   "GSM8K:981",
+   "GSM8K:1112",
+   "GSM8K:1155",
+   "GSM8K:1258",
+   "SVAMP:chal-181",
+   "SVAMP:chal-240",
+   "SVAMP:chal-313",
+   "SVAMP:chal-567",
+   "SVAMP:chal-829",
+   "SVAMP:chal-849",
+   "SVAMP:chal-880"
+  ]
+ },
+ "inkling-2-mini": {
+  "order_events": 35,
+  "n": 714,
+  "null_mean": 22.027,
+  "null_95": [
+   14.0,
+   30.0
+  ],
+  "p_upper": 0.001999000499750125,
+  "cand_order_events": 87,
+  "intermediate_first_written_after_R": 139,
+  "keys": [
+   "GSM8K:71",
+   "GSM8K:79",
+   "GSM8K:105",
+   "GSM8K:164",
+   "GSM8K:241",
+   "GSM8K:269",
+   "GSM8K:278",
+   "GSM8K:733",
+   "GSM8K:761",
+   "GSM8K:907",
+   "GSM8K:1162",
+   "GSM8K:276",
+   "GSM8K:306",
+   "GSM8K:555",
+   "GSM8K:713",
+   "GSM8K:718",
+   "GSM8K:742",
+   "GSM8K:784",
+   "GSM8K:807",
+   "GSM8K:848",
+   "GSM8K:892",
+   "GSM8K:1001",
+   "GSM8K:1125",
+   "GSM8K:1157",
+   "GSM8K:1211",
+   "GSM8K:1284",
+   "SVAMP:chal-33",
+   "SVAMP:chal-147",
+   "SVAMP:chal-169",
+   "SVAMP:chal-179",
+   "SVAMP:chal-181",
+   "SVAMP:chal-246",
+   "SVAMP:chal-353",
+   "SVAMP:chal-476",
+   "SVAMP:chal-670"
+  ]
+ }
+}

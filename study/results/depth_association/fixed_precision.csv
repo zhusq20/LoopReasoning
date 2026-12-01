@@ -1,0 +1,7 @@
+mode,task,n,ref_acc,double_acc,delta,prediction_disagreements_ref,prediction_disagreements_double
+batch12,regular,256,0.88671875,0.8515625,-0.03515625,4,9
+batch12,arc,128,0.9921875,0.96875,-0.0234375,1,1
+batch12,csqa,128,0.78125,0.734375,-0.046875,3,8
+batch1,regular,256,0.87890625,0.83984375,-0.0390625,4,9
+batch1,arc,128,0.984375,0.9609375,-0.0234375,1,1
+batch1,csqa,128,0.7734375,0.71875,-0.0546875,3,8

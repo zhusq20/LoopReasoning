@@ -1,0 +1,8 @@
+{
+ "model": "huginn-0125",
+ "R": 32,
+ "K": 128,
+ "items": 714,
+ "batch": 16,
+ "skipped_candidates": {}
+}

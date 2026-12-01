@@ -1,0 +1,845 @@
+gsm8k_index,source_depth,sentence,start,end,label,text
+997,1,1,0,6,transition,We need solve word problem.
+997,1,2,6,10,transition, Need parse carefully.
+997,1,3,10,22,answer_format, Need provide final answer last line ANSWER: <number>.
+997,1,4,22,26,transition," Need think.
+
+"
+997,1,5,26,35,given_information,Problem: Walter collecting money for charity.
+997,1,6,35,44,given_information, First he collects $500 from neighbors.
+997,1,7,44,59,given_information, Then he collects $1500 from a fund he set up online.
+997,1,8,59,75,given_information, His lawyer offers to donate three times as much as everyone else donates.
+997,1,9,75,98,given_information, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,1,10,98,110,given_information," How much is Walter's lawyer going to contribute?
+
+"
+997,1,11,110,119,transition,Need infer: everyone else donates? 
+997,1,12,119,133,repeat,"Neighbors $500, online fund $1500, friend $200."
+997,1,13,133,150,repeat, Lawyer offers to donate three times as much as everyone else donates. 
+997,1,14,150,188,new_reasoning,"Ambiguity: ""everyone else donates"" could mean total of everyone else's donations (500+1500+200=2200), three times = 6600."
+997,1,15,188,199,new_reasoning," Or ""everyone else"" excluding lawyer and friend?"
+997,1,16,199,205,transition," Let's parse.
+
+"
+997,1,17,205,213,repeat,Walter collects $500 from neighbors.
+997,1,18,213,221,repeat, Then $1500 from online fund.
+997,1,19,221,237,repeat, His lawyer offers to donate three times as much as everyone else donates.
+997,1,20,237,260,repeat, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,1,21,260,272,repeat," How much is Walter's lawyer going to contribute?
+
+"
+997,1,22,272,297,repeat,"Need identify donors: neighbors ($500), online fund ($1500), friend ($200)."
+997,1,23,297,305,repeat, Lawyer is the one being asked.
+997,1,24,305,329,repeat," ""everyone else donates"" likely all other donors: 500+1500+200 = 2200."
+997,1,25,329,336,repeat, Three times = 6600.
+997,1,26,336,365,new_reasoning," The phrase ""until his friend gives him $200 as well"" indicates friend's $200 is included in everyone else's donations."
+997,1,27,365,389,repeat," So lawyer = 3*(500+1500+200)=3*2200=6600.
+
+"
+997,1,28,389,396,answer_format,Need final answer only last line.
+997,1,29,396,401,answer_format, Could include brief explanation?
+997,1,30,401,417,answer_format, User says give final answer on own last line as ANSWER: <number>.
+997,1,31,417,428,answer_format, We can provide concise reasoning and last line exact.
+997,1,32,428,433,answer_format, Ensure last line format.
+638,1,1,0,7,transition,We need answer math word problem.
+638,1,2,7,10,transition, Need compute.
+638,1,3,10,30,given_information," Problem: four apples cost $5.20, three oranges cost $3.30."
+638,1,4,30,43,given_information, How much for 5 apples and 5 oranges?
+638,1,5,43,63,new_reasoning, Need infer unit prices: apple unit = 5.20/4 = 1.30.
+638,1,6,63,79,new_reasoning, Orange unit = 3.30/3 = 1.10. 
+638,1,7,79,98,new_reasoning,"5 apples = 6.50, 5 oranges = 5.50."
+638,1,8,98,105,new_reasoning, Sum = 12.00.
+638,1,9,105,120,answer_format, Need final answer on own last line as ANSWER: <number>. 
+638,1,10,120,129,answer_format,Probably include brief calculation and last line exactly.
+638,1,11,129,134,answer_format, Ensure final line format.
+638,1,12,134,154,repeat," Could say: Apple unit price $1.30, orange unit price $1.10. "
+638,1,13,154,177,repeat,"5 apples $6.50 and 5 oranges $5.50, total $12.00."
+638,1,14,177,184,answer_format, ANSWER: $12.00?
+638,1,15,184,201,answer_format," They said <number>, maybe ANSWER: 12.00 or 12."
+638,1,16,201,209,answer_format, Use ANSWER: $12.00?
+638,1,17,209,225,answer_format, It says final answer on its own last line as ANSWER: <number>.
+638,1,18,225,234,answer_format, Use ANSWER: 12.00 maybe.
+638,1,19,234,239,answer_format, Need no extra after.
+395,1,1,0,6,transition,We need solve word problem.
+395,1,2,6,9,transition, Need compute.
+395,1,3,9,16,transition," Let's parse carefully.
+
+"
+395,1,4,16,29,given_information,Erica made 20 Valentine's cards to pass out.
+395,1,5,29,52,given_information, Her dad brought her 2 boxes of pre-made Valentine's cards that had 15 cards each.
+395,1,6,52,75,given_information," She passed out 24 to classmates, 5 to family and received 17 from family and friends."
+395,1,7,75,90,given_information," How many Valentine's Day cards does Erica now have?
+
+"
+395,1,8,90,113,new_reasoning,"Need determine initial cards: made 20 + dad brought 2 boxes *15 =30, total 50."
+395,1,9,113,133,new_reasoning," Passed out 24 to classmates, 5 to family =29 passed out. "
+395,1,10,133,141,repeat,Received 17 from family and friends.
+395,1,11,141,152,new_reasoning, Net change = -29 +17 = -12.
+395,1,12,152,162,new_reasoning, Cards now =50 -12 =38.
+395,1,13,162,201,repeat," Need consider ""passed out 24 to classmates, 5 to her family"" maybe passed out 24 to classmates and 5 to family (total 29). "
+395,1,14,201,205,repeat,Received 17.
+395,1,15,205,216,repeat," So 50 -29 +17 =38.
+
+"
+395,1,16,216,230,answer_format,Need final answer on own last line as ANSWER: <number>.
+395,1,17,230,239,answer_format, Could include brief explanation and last line exact.
+395,1,18,239,248,answer_format, Ensure last line only ANSWER: 38.
+1275,1,1,0,7,transition,We need answer math word problem.
+1275,1,2,7,31,new_reasoning, Need compute total weight: car 1200 + luggage 250 + two children 75 each = 150.
+1275,1,3,31,46,new_reasoning, Total = 1200+250+150 = 1600 pounds.
+1275,1,4,46,69,new_reasoning, Force to move car is 1% of weight = 0.01*1600 = 16 pounds.
+1275,1,5,69,83,answer_format, Need final answer on own last line as ANSWER: <number>.
+1275,1,6,83,93,answer_format, Need maybe include brief calculation and final line exactly.
+1275,1,7,93,98,answer_format, Ensure last line format.
+1275,1,8,98,122,repeat, Could say: Total weight = 1200 + 250 + 75 + 75 = 1600 lb.
+1275,1,9,122,136,repeat, Force = 1% of 1600 = 16 lb.
+1275,1,10,136,142,answer_format, ANSWER: 16 pounds.
+1275,1,11,142,149,answer_format, Last line ANSWER: 16.
+1275,1,12,149,154,answer_format, Need maybe number only?
+1275,1,13,154,170,answer_format, User says final answer on its own last line as ANSWER: <number>.
+1275,1,14,170,180,answer_format, So last line should be ANSWER: 16.
+1275,1,15,180,183,answer_format, Include units?
+1275,1,16,183,190,answer_format, <number> maybe 16.
+1275,1,17,190,196,answer_format, Use ANSWER: 16.
+98,1,1,0,6,transition,We need solve word problem.
+98,1,2,6,10,transition, Need parse carefully.
+98,1,3,10,22,answer_format, Need provide final answer last line ANSWER: <number>.
+98,1,4,22,26,transition," Need think.
+
+"
+98,1,5,26,40,given_information,"Problem: ""Cars have lined up on the motorway."
+98,1,6,40,75,given_information," Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. "
+98,1,7,75,96,given_information,5 cars from the line take an exit so they don't have to drive through the traffic jam.
+98,1,8,96,126,given_information," If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?""
+
+"
+98,1,9,126,129,transition,Need infer.
+98,1,10,129,135,transition," Let's parse.
+
+"
+98,1,11,135,144,repeat,There is a traffic jam on motorway.
+98,1,12,144,150,repeat, Cars lined up.
+98,1,13,150,174,repeat," Some cars drive through in first 15 min, then 20 more cars drive through in remaining 15 min. "
+98,1,14,174,194,repeat,5 cars from the line take an exit so they don't have to drive through jam. 
+98,1,15,194,202,repeat,Originally 30 cars on motorway.
+98,1,16,202,216,repeat," How many cars drove through jam in first 15 minutes?
+
+"
+98,1,17,216,221,transition,We need determine number.
+98,1,18,221,233,new_reasoning, Let x = cars drive through in first 15 min.
+98,1,19,233,247,repeat," In remaining 15 min, 20 more cars drive through. "
+98,1,20,247,262,repeat,5 cars from line take exit (don't drive through). 
+98,1,21,262,270,repeat,Originally 30 cars on motorway.
+98,1,22,270,278,repeat, Need count cars that drove through?
+98,1,23,278,285,transition," Let's set equation.
+
+"
+98,1,24,285,293,repeat,Original 30 cars on motorway.
+98,1,25,293,318,repeat," Some drive through in first 15 min (x), then 20 more drive through in remaining 15 min. "
+98,1,26,318,333,repeat,5 cars from line take exit so don't have to drive through.
+98,1,27,333,346,repeat," How many cars drove through in first 15 minutes?
+
+"
+98,1,28,346,360,new_reasoning,Potential equation: x + 20 + 5 = 30?
+98,1,29,360,366,new_reasoning, Then x = 5.
+98,1,30,366,398,repeat," Because 5 take exit, 20 drive through in second half, x drive through first half; total accounted = x+20+5 = 30."
+98,1,31,398,403,repeat, So x=5.
+98,1,32,403,442,repeat," But check: ""Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. "
+98,1,33,442,463,repeat,5 cars from the line take an exit so they don't have to drive through the traffic jam.
+98,1,34,463,493,repeat," If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?""
+
+"
+98,1,35,493,521,repeat,Yes likely: 30 original = x (first 15) + 20 (second 15) + 5 (exit).
+98,1,36,521,526,repeat, x = 5.
+98,1,37,526,556,new_reasoning," But wait if x=5, then first 15 cars drive through = 5, second 20, exit 5, total 30."
+98,1,38,556,560,transition," That works.
+
+"
+98,1,39,560,565,answer_format,Need final answer only?
+98,1,40,565,581,answer_format, User says give final answer on own last line as ANSWER: <number>.
+98,1,41,581,594,answer_format, We can include brief reasoning and last line ANSWER: 5.
+98,1,42,594,599,answer_format, Ensure last line exactly.
+98,1,43,599,604,answer_format, Need not overexplain.
+98,1,44,604,614,answer_format, Use final with maybe one sentence and last line.
+509,1,1,0,6,transition,We need solve word problem.
+509,1,2,6,10,transition, Need be careful.
+509,1,3,10,23,answer_format, Need output final answer last line exactly ANSWER: <number>.
+509,1,4,23,27,transition," Need compute.
+
+"
+509,1,5,27,45,given_information,Problem: Sophia and Rose went together to market to buy onions and potatoes.
+509,1,6,45,62,given_information, Rose bought 4 times the number of onions and potatoes Sophia bought.
+509,1,7,62,93,given_information," If Rose bought 12 onions and 4 potatoes, how many onions and potatoes in total did Sophia buy at the market?
+
+"
+509,1,8,93,114,repeat,Interpretation: Rose bought 4 times the number of onions and potatoes Sophia bought. 
+509,1,9,114,141,new_reasoning,Ambiguous: Rose bought 4 times as many onions as Sophia and 4 times as many potatoes as Sophia?
+509,1,10,141,174,repeat," Likely yes: Rose bought 4 times the number of onions and potatoes Sophia bought (i.e., 4 times each type)."
+509,1,11,174,186,repeat, Rose bought 12 onions and 4 potatoes.
+509,1,12,186,207,new_reasoning, Then Sophia bought 12/4=3 onions and 4/4=1 potato.
+509,1,13,207,215,new_reasoning," Total Sophia = 4.
+
+"
+509,1,14,215,222,answer_format,Need final answer only last line.
+509,1,15,222,227,answer_format, Could include brief reasoning?
+509,1,16,227,243,answer_format, User says give final answer on own last line as ANSWER: <number>.
+509,1,17,243,254,answer_format, We can provide concise explanation and last line answer.
+509,1,18,254,259,answer_format, Ensure last line exactly.
+651,1,1,0,7,transition,We need solve math word problem.
+651,1,2,7,11,transition, Need be careful.
+651,1,3,11,24,answer_format, Need output final answer last line exactly ANSWER: <number>.
+651,1,4,24,31,transition," Let's parse problem.
+
+"
+651,1,5,31,49,given_information,"""Ariadne has a shop selling hats of two different colors, red and green."
+651,1,6,49,75,given_information," Her sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."
+651,1,7,75,107,given_information," Calculate the total amount she made in two months if in the second month her sales were 3/4 of the total sales of the first month.""
+
+"
+651,1,8,107,110,transition,Need infer.
+651,1,9,110,118,new_reasoning, Let first month total sales = x.
+651,1,10,118,127,repeat, Red sales in first month = $400.
+651,1,11,127,142,repeat, Red sales are half total amount she earned from selling green hats. 
+651,1,12,142,173,repeat,"Ambiguity: ""Her sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."""
+651,1,13,173,187,new_reasoning," Could mean in that month, red sales = half of green sales?"
+651,1,14,187,218,repeat," Wording: ""Her sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."""
+651,1,15,218,233,repeat, Likely red sales = half of green sales (in that month).
+651,1,16,233,240,new_reasoning, So green sales = 800.
+651,1,17,240,252,new_reasoning, Total first month = 400+800=1200.
+651,1,18,252,277,new_reasoning, Second month sales = 3/4 of total sales of first month = 3/4*1200=900.
+651,1,19,277,303,new_reasoning," Total amount she made in two months = first month total + second month total = 1200+900=2100.
+
+"
+651,1,20,303,324,new_reasoning,"Need check if ""total amount she earned from selling green hats"" could mean over two months? "
+651,1,21,324,354,repeat,"Sentence: ""Her sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."""
+651,1,22,354,379,repeat," It says in a particular month, red sales were $400, half the total amount she earned from selling green hats."
+651,1,23,379,398,repeat, Could mean red sales in that month = half of green sales (maybe in that month).
+651,1,24,398,414,repeat, Then second month sales = 3/4 of total sales of first month.
+651,1,25,414,423,repeat, Calculate total amount she made in two months.
+651,1,26,423,426,transition," Yes.
+
+"
+651,1,27,426,439,answer_format,Let's formulate concise with steps and final line.
+651,1,28,439,453,answer_format, Need final answer on own last line as ANSWER: <number>.
+651,1,29,453,456,answer_format, Include dollar?
+651,1,30,456,472,answer_format," They said <number>, so ANSWER: 2100 maybe with $?"
+651,1,31,472,479,answer_format, Use ANSWER: $2100?
+651,1,32,479,492,answer_format," It says <number>, likely ANSWER: 2100."
+651,1,33,492,497,answer_format, Need last line exactly.
+651,1,34,497,502,answer_format, Ensure no extra after.
+273,1,1,0,7,transition,We need solve math word problem.
+273,1,2,7,10,transition, Need compute.
+273,1,3,10,16,transition," Let's parse.
+
+"
+273,1,4,16,35,given_information,"Terri knitting sweater with two sleeves, collar, decorative rosette."
+273,1,5,35,44,given_information, Body takes 900 stitches. 
+273,1,6,44,64,new_reasoning,Collar takes a tenth of that number: 900/10 = 90 stitches.
+273,1,7,64,86,new_reasoning, Rosette takes twice as many as collar: 2*90 = 180 stitches. 
+273,1,8,86,97,given_information,Whole sweater is 1800-stitch project.
+273,1,9,97,108,given_information," How many stitches does each sleeve take?
+
+"
+273,1,10,108,114,new_reasoning,Need account two sleeves.
+273,1,11,114,136,new_reasoning, Sum known: body 900 + collar 90 + rosette 180 = 1170. 
+273,1,12,136,153,new_reasoning,Remaining for two sleeves = 1800 - 1170 = 630.
+273,1,13,153,164,new_reasoning, Each sleeve = 630/2 = 315.
+273,1,14,164,175,answer_format, Need final answer last line exactly ANSWER: 315.
+273,1,15,175,183,answer_format, Could include brief explanation and final line.
+273,1,16,183,188,answer_format, Ensure last line format.
+1216,1,1,0,6,transition,We need solve word problem.
+1216,1,2,6,10,transition, Need parse carefully.
+1216,1,3,10,22,answer_format, Need provide final answer last line ANSWER: <number>.
+1216,1,4,22,26,transition," Need compute.
+
+"
+1216,1,5,26,33,given_information,Problem: Bus capacity 200.
+1216,1,6,33,45,given_information," Departed Chengli city, had 20 people."
+1216,1,7,45,54,given_information," First stop, 40 people entered bus."
+1216,1,8,54,79,given_information," Second station, 3/4 of the total number of people who entered the bus at the first station entered the bus."
+1216,1,9,79,105,given_information," If number of passengers on bus doubled at third station, calculate total number of people required to fill remaining spaces on bus.
+
+"
+1216,1,10,105,108,transition,Need interpret.
+1216,1,11,108,114,transition," Let's parse.
+
+"
+1216,1,12,114,119,repeat,Bus capacity 200.
+1216,1,13,119,124,repeat, Initial passengers 20.
+1216,1,14,124,135,new_reasoning, First stop: 40 entered => total 60.
+1216,1,15,135,155,repeat, Second station: 3/4 of total number of people who entered at first station entered bus.
+1216,1,16,155,176,new_reasoning," First station entered 40, 3/4 of 40 = 30 entered at second station."
+1216,1,17,176,188,new_reasoning, Total passengers = 60 + 30 = 90.
+1216,1,18,188,199,repeat, Third station: number of passengers on bus doubled.
+1216,1,19,199,209,new_reasoning, Doubled from 90 to 180. 
+1216,1,20,209,226,new_reasoning,Remaining spaces = capacity - current passengers = 200 - 180 = 20.
+1216,1,21,226,231,repeat," Answer 20.
+
+"
+1216,1,22,231,269,repeat,"Need ensure no ambiguity: ""If the number of passengers on the bus doubled at the third station"" means at third station passengers doubled (from 90 to 180). "
+1216,1,23,269,275,repeat,Remaining spaces = 20.
+1216,1,24,275,284,answer_format, Provide concise reasoning and final line exactly.
+1216,1,25,284,289,answer_format, Ensure last line format.
+407,1,1,0,6,transition,We need solve word problem.
+407,1,2,6,9,transition, Need compute.
+407,1,3,9,25,given_information," Problem: Elliott trying to walk 10,000 steps/day. "
+407,1,4,25,52,given_information,"Finished half of his steps on walks to and from school and did another 1,000 steps going for a short walk with friend."
+407,1,5,52,84,given_information," He also went for a short jog around the block and realized that after he had finished his jog, he only had 2,000 steps left to take."
+407,1,6,84,96,given_information," How many steps did Elliott take during his jog?
+
+"
+407,1,7,96,100,transition,Need parse carefully.
+407,1,8,100,107,repeat," Total target 10,000."
+407,1,9,107,123,new_reasoning," Half of his steps = 5,000 on walks to/from school."
+407,1,10,123,134,repeat," Another 1,000 steps short walk with friend."
+407,1,11,134,166,repeat," He also went for a short jog around the block and realized that after he had finished his jog, he only had 2,000 steps left to take."
+407,1,12,166,178,repeat," How many steps did Elliott take during his jog?
+
+"
+407,1,13,178,215,repeat,"Interpretation: After jog, only 2,000 steps left to take (i.e., remaining steps needed to reach 10,000 are 2,000)."
+407,1,14,215,236,new_reasoning," So steps taken so far = 10,000 - 2,000 = 8,000."
+407,1,15,236,260,new_reasoning," Steps taken before jog = half (5,000) + 1,000 = 6,000. "
+407,1,16,260,279,new_reasoning,"Jog steps = 8,000 - 6,000 = 2,000.
+
+"
+407,1,17,279,291,answer_format,Need final answer last line exactly ANSWER: <number>.
+407,1,18,291,299,answer_format, Could include brief explanation and final line.
+407,1,19,299,304,answer_format, Ensure last line format.
+889,1,1,0,7,transition,We need answer math word problem.
+889,1,2,7,10,transition, Need compute.
+889,1,3,10,32,given_information, Problem: Joelle has 5 orchids and 4 African daisies on balcony. 
+889,1,4,32,51,given_information,Orchids have 5 petals and daisies have 10 petals.
+889,1,5,51,69,given_information," How many more petals do daisies have compared to orchids?
+"
+889,1,6,69,87,new_reasoning,Need interpret: total petals daisies = 4*10=40.
+889,1,7,87,101,new_reasoning, total petals orchids =5*5=25.
+889,1,8,101,105,new_reasoning, Difference=15.
+889,1,9,105,119,answer_format, Need final answer on own last line as ANSWER: <number>.
+889,1,10,119,129,answer_format, We can include brief explanation and last line exact.
+889,1,11,129,134,answer_format, Ensure last line format.
+1299,1,1,0,7,transition,We need answer math word problem.
+1299,1,2,7,10,transition, Need compute.
+1299,1,3,10,22,answer_format, Need final answer last line exactly ANSWER: <number>.
+1299,1,4,22,28,transition," Let's solve.
+"
+1299,1,5,28,38,given_information,Janet spends $3.50 ice cream.
+1299,1,6,38,68,new_reasoning," Movie tickets for herself and younger sister: $7.50 each, so 2 tickets * 7.50 = $15.00. "
+1299,1,7,68,75,given_information,Bracelet $8.50.
+1299,1,8,75,99,new_reasoning, Total spent = 3.50 + 15.00 + 8.50 = 27.00? 
+1299,1,9,99,118,new_reasoning,3.5+15=18.5; +8.5=27.00.
+1299,1,10,118,124,given_information, Parents gave $40.
+1299,1,11,124,137,new_reasoning, Left = 40 - 27 = $13.00.
+1299,1,12,137,152,answer_format, Need final answer on own last line as ANSWER: <number>. 
+1299,1,13,152,158,answer_format,Probably ANSWER: 13.
+1299,1,14,158,163,answer_format, Ensure no extra after.
+1299,1,15,163,168,answer_format, Could include brief calculation?
+1299,1,16,168,179,answer_format, User says give final answer on its own last line.
+1299,1,17,179,193,answer_format, We can provide concise explanation and last line ANSWER: 13.
+1299,1,18,193,201,answer_format, Need maybe dollars left: $13.
+1299,1,19,201,207,answer_format, Use ANSWER: 13.
+997,3,1,0,6,transition,We need solve word problem.
+997,3,2,6,10,transition, Need parse carefully.
+997,3,3,10,21,answer_format, Need final answer last line ANSWER: <number>.
+997,3,4,21,25,transition," Need compute.
+
+"
+997,3,5,25,34,given_information,Problem: Walter collecting money for charity.
+997,3,6,34,43,given_information, First he collects $500 from neighbors.
+997,3,7,43,58,given_information, Then he collects $1500 from a fund he set up online.
+997,3,8,58,74,given_information, His lawyer offers to donate three times as much as everyone else donates.
+997,3,9,74,97,given_information, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,3,10,97,109,given_information," How much is Walter's lawyer going to contribute?
+
+"
+997,3,11,109,112,transition,Need interpret.
+997,3,12,112,127,repeat," Walter collects $500 from neighbors, $1500 from online fund."
+997,3,13,127,143,repeat, Lawyer offers to donate three times as much as everyone else donates.
+997,3,14,143,166,repeat, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,3,15,166,175,repeat," How much is lawyer going to contribute?
+
+"
+997,3,16,175,195,repeat,Need infer sequence: Walter tells lawyer about neighbors and online fund until friend gives $200 as well.
+997,3,17,195,227,new_reasoning," So before lawyer donates, Walter tells lawyer about neighbors ($500) and online fund ($1500), and friend gives $200 as well."
+997,3,18,227,245,new_reasoning, Thus everyone else donates total 500+1500+200 = 2200.
+997,3,19,245,269,new_reasoning, Lawyer donates three times as much as everyone else donates = 3*2200 = 6600.
+997,3,20,269,278,new_reasoning," Need ensure ""everyone else"" includes Walter?"
+997,3,21,278,286,new_reasoning," Walter collecting money, not donating?"
+997,3,22,286,310,repeat," Everyone else donates = neighbors 500, online fund 1500, friend 200 = 2200."
+997,3,23,310,318,repeat," Lawyer = 6600.
+
+"
+997,3,24,318,329,answer_format,Need final with maybe brief explanation and last line exact.
+997,3,25,329,341,answer_format, Ensure last line ANSWER: 6600 maybe with dollar?
+997,3,26,341,347,answer_format, User says <number>.
+997,3,27,347,354,answer_format, Use ANSWER: 6600.
+638,3,1,0,7,transition,We need answer math word problem.
+638,3,2,7,10,transition, Need compute.
+638,3,3,10,33,new_reasoning, Four apples cost $5.20 => apple price 5.20/4 = 1.30.
+638,3,4,33,56,new_reasoning, Three oranges cost $3.30 => orange price 3.30/3 = 1.10.
+638,3,5,56,74,new_reasoning," Five apples = 6.50, five oranges = 5.50."
+638,3,6,74,81,new_reasoning, Total = 12.00.
+638,3,7,81,96,answer_format, Need final answer on own last line as ANSWER: <number>. 
+638,3,8,96,105,answer_format,Probably include brief calculation and last line exactly.
+638,3,9,105,110,answer_format, Ensure final line format.
+638,3,10,110,119,answer_format, Could say ANSWER: $12.00?
+638,3,11,119,134,answer_format," User says <number>, likely ANSWER: 12.00 maybe."
+638,3,12,134,142,answer_format, Use ANSWER: $12.00?
+638,3,13,142,158,answer_format, They said final answer on its own last line as ANSWER: <number>.
+638,3,14,158,167,answer_format, Use ANSWER: 12.00 maybe.
+638,3,15,167,172,answer_format, Need no extra after.
+395,3,1,0,6,transition,We need solve word problem.
+395,3,2,6,9,transition, Need compute.
+395,3,3,9,16,transition," Let's parse carefully.
+
+"
+395,3,4,16,29,given_information,Erica made 20 Valentine's cards to pass out.
+395,3,5,29,52,given_information, Her dad brought her 2 boxes of pre-made Valentine's cards that had 15 cards each.
+395,3,6,52,75,given_information," She passed out 24 to classmates, 5 to family and received 17 from family and friends."
+395,3,7,75,90,given_information," How many Valentine's Day cards does Erica now have?
+
+"
+395,3,8,90,113,new_reasoning,"Need determine initial cards: made 20 + dad brought 2 boxes *15 =30, total 50."
+395,3,9,113,125,new_reasoning, She passed out 24+5=29 cards. 
+395,3,10,125,129,repeat,Received 17.
+395,3,11,129,140,new_reasoning, Now has 50 -29 +17 =38.
+395,3,12,140,151,answer_format, Need final answer last line exactly ANSWER: 38.
+395,3,13,151,155,answer_format, Ensure no extra?
+395,3,14,155,171,answer_format, User says give final answer on own last line as ANSWER: <number>.
+395,3,15,171,178,answer_format, We can include brief calculation maybe.
+395,3,16,178,182,answer_format, Last line format.
+395,3,17,182,209,repeat," Need be careful: ""passed out 24 to classmates, 5 to her family"" means gave away 29. "
+395,3,18,209,213,repeat,Received 17.
+395,3,19,213,221,repeat, Start 20+30=50.
+395,3,20,221,232,repeat," End 50-29+17=38.
+
+"
+395,3,21,232,237,answer_format,Need final concise.
+1275,3,1,0,7,transition,We need answer math word problem.
+1275,3,2,7,31,new_reasoning, Need compute total weight: car 1200 + luggage 250 + two children 75 each = 150.
+1275,3,3,31,46,new_reasoning, Total = 1200+250+150 = 1600 pounds.
+1275,3,4,46,69,new_reasoning, Force to move car is 1% of weight = 0.01*1600 = 16 pounds.
+1275,3,5,69,84,answer_format, Need final answer on own last line as ANSWER: <number>. 
+1275,3,6,84,93,answer_format,Probably include brief calculation and last line exactly.
+1275,3,7,93,98,answer_format, Ensure final line format.
+98,3,1,0,6,transition,We need solve word problem.
+98,3,2,6,11,transition," Need parse carefully.
+
+"
+98,3,3,11,23,given_information,Problem: Cars have lined up on motorway.
+98,3,4,23,58,given_information," Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. "
+98,3,5,58,79,given_information,5 cars from the line take an exit so they don't have to drive through the traffic jam.
+98,3,6,79,108,given_information," If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?
+
+"
+98,3,7,108,124,repeat,Need infer: originally 30 cars on motorway (in line). 
+98,3,8,124,137,new_reasoning,"5 take exit, so 25 remain to drive through jam."
+98,3,9,137,149,repeat," In remaining 15 minutes, 20 cars drive through."
+98,3,10,149,165,new_reasoning, Therefore first 15 minutes cars = 25 - 20 = 5.
+98,3,11,165,174,answer_format, Need answer last line ANSWER: 5.
+98,3,12,174,182,answer_format, Ensure concise maybe include brief reasoning.
+98,3,13,182,188,answer_format, Final answer last line exactly.
+509,3,1,0,6,transition,We need solve word problem.
+509,3,2,6,10,transition, Need parse carefully.
+509,3,3,10,28,given_information, Problem: Sophia and Rose went together to market to buy onions and potatoes.
+509,3,4,28,45,given_information, Rose bought 4 times the number of onions and potatoes Sophia bought.
+509,3,5,45,76,given_information," If Rose bought 12 onions and 4 potatoes, how many onions and potatoes in total did Sophia buy at the market?
+"
+509,3,6,76,97,repeat,Need infer: Rose bought 4 times the number of onions and potatoes Sophia bought. 
+509,3,7,97,121,new_reasoning,Ambiguous: Rose bought 4 times as many onions and 4 times as many potatoes as Sophia?
+509,3,8,121,159,repeat," Wording ""4 times the number of onions and potatoes Sophia bought"" likely means for both onions and potatoes, Rose bought 4 times Sophia's quantity."
+509,3,9,159,171,repeat, Rose bought 12 onions and 4 potatoes.
+509,3,10,171,192,new_reasoning, Then Sophia bought 12/4=3 onions and 4/4=1 potato.
+509,3,11,192,199,new_reasoning, Total Sophia = 4.
+509,3,12,199,208,answer_format, Need answer last line ANSWER: 4.
+509,3,13,208,214,answer_format, Need maybe include brief reasoning.
+509,3,14,214,221,answer_format, Ensure final answer last line exactly.
+651,3,1,0,7,transition,We need solve math word problem.
+651,3,2,7,10,transition, Need compute.
+651,3,3,10,17,transition," Let's parse carefully.
+
+"
+651,3,4,17,29,given_information,Problem: Ariadne shop selling hats red and green.
+651,3,5,29,54,given_information," Sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."
+651,3,6,54,83,given_information," Calculate total amount she made in two months if in second month her sales were 3/4 of the total sales of the first month.
+
+"
+651,3,7,83,106,repeat,"Need infer first month sales: red = 400, which is half the total amount earned from green hats."
+651,3,8,106,135,new_reasoning, So green sales = 800 (since red is half of green: 400 = 1/2 * green => green=800).
+651,3,9,135,147,new_reasoning, Total first month = red + green = 1200.
+651,3,10,147,173,new_reasoning, Second month sales = 3/4 of total sales of first month = 3/4*1200 = 900.
+651,3,11,173,189,new_reasoning," Total amount in two months = 1200+900=2100.
+
+"
+651,3,12,189,204,answer_format,Need final answer on own last line as ANSWER: <number>. 
+651,3,13,204,213,answer_format,Probably include brief calculation and last line exactly.
+651,3,14,213,218,answer_format, Ensure final line format.
+651,3,15,218,223,answer_format, Could answer with $?
+651,3,16,223,234,answer_format," They said <number>, likely 2100."
+651,3,17,234,243,answer_format, Need last line ANSWER: 2100.
+273,3,1,0,7,transition,We need solve math word problem.
+273,3,2,7,10,transition, Need compute.
+273,3,3,10,16,transition," Let's parse.
+
+"
+273,3,4,16,37,given_information,"Terri knitting sweater with two sleeves, a collar, and decorative rosette."
+273,3,5,37,46,given_information, Body takes 900 stitches. 
+273,3,6,46,60,new_reasoning,Collar takes a tenth of body: 90 stitches.
+273,3,7,60,77,new_reasoning, Rosette takes twice as many as collar: 180 stitches. 
+273,3,8,77,88,given_information,Whole sweater is 1800-stitch project.
+273,3,9,88,99,given_information," How many stitches does each sleeve take?
+
+"
+273,3,10,99,121,new_reasoning,Total known: body 900 + collar 90 + rosette 180 = 1170. 
+273,3,11,121,138,new_reasoning,Remaining for two sleeves = 1800 - 1170 = 630.
+273,3,12,138,144,new_reasoning, Each sleeve = 315.
+273,3,13,144,155,answer_format, Need final answer last line exactly ANSWER: 315.
+273,3,14,155,160,answer_format, Could include brief explanation.
+273,3,15,160,165,answer_format, Ensure last line format.
+1216,3,1,0,6,transition,We need solve word problem.
+1216,3,2,6,10,transition, Need be careful.
+1216,3,3,10,23,answer_format, Need output final answer last line exactly ANSWER: <number>.
+1216,3,4,23,27,transition," Need compute.
+
+"
+1216,3,5,27,34,given_information,Problem: bus capacity 200.
+1216,3,6,34,45,given_information, Departed Chengli city with 20 people.
+1216,3,7,45,53,given_information," First stop, 40 people entered."
+1216,3,8,53,78,given_information," Second station, 3/4 of the total number of people who entered the bus at the first station entered the bus."
+1216,3,9,78,104,given_information," If number of passengers on bus doubled at third station, calculate total number of people required to fill remaining spaces on bus.
+
+"
+1216,3,10,104,108,transition,"Interpretation:
+"
+1216,3,11,108,114,repeat,"Initial: 20.
+"
+1216,3,12,114,124,new_reasoning,"First stop: +40 => 60.
+"
+1216,3,13,124,144,repeat,Second station: 3/4 of total number of people who entered at first station entered bus.
+1216,3,14,144,162,new_reasoning," First station entered 40, so 3/4*40 = 30 entered."
+1216,3,15,162,172,new_reasoning," Total becomes 60+30=90.
+"
+1216,3,16,172,184,repeat,Third station: number of passengers on bus doubled. 
+1216,3,17,184,215,new_reasoning,"Ambiguity: at third station, passengers doubled (i.e., increased to twice current number) => 90*2=180. "
+1216,3,18,215,226,new_reasoning,"Remaining spaces = 200-180=20.
+"
+1216,3,19,226,232,repeat,"Need answer 20.
+"
+1216,3,20,232,262,new_reasoning,"Check alternative: ""number of passengers on the bus doubled at the third station"" could mean at third station number of people who entered equals double?"
+1216,3,21,262,270,new_reasoning, Usually means total passengers doubled.
+1216,3,22,270,279,repeat," So 180, remaining 20.
+"
+1216,3,23,279,288,answer_format,Need provide concise reasoning and final line.
+1216,3,24,288,297,answer_format, Ensure last line exactly ANSWER: 20.
+407,3,1,0,6,transition,We need solve word problem.
+407,3,2,6,9,transition, Need compute.
+407,3,3,9,16,transition," Let's parse carefully.
+
+"
+407,3,4,16,28,given_information,"Elliott trying to walk 10,000 steps/day."
+407,3,5,28,54,new_reasoning," He finished half of his steps on walks to and from school: half of 10,000 = 5,000 steps."
+407,3,6,54,74,new_reasoning," Did another 1,000 steps going for short walk with friend: cumulative 6,000."
+407,3,7,74,106,given_information," He also went for a short jog around the block and realized that after he had finished his jog, he only had 2,000 steps left to take."
+407,3,8,106,114,given_information," Need how many steps during jog.
+
+"
+407,3,9,114,130,repeat,"Interpretation: After jog, remaining steps to take = 2,000."
+407,3,10,130,137,repeat," Total target 10,000."
+407,3,11,137,158,repeat," Steps taken before jog = 5,000 + 1,000 = 6,000."
+407,3,12,158,190,new_reasoning," After jog, remaining = 2,000, so steps taken after jog = 10,000 - 2,000 = 8,000. "
+407,3,13,190,208,new_reasoning,"Jog steps = 8,000 - 6,000 = 2,000."
+407,3,14,208,220,answer_format, Need final answer last line exactly ANSWER: <number>.
+407,3,15,220,228,answer_format, Could include brief explanation and final line.
+407,3,16,228,233,answer_format, Ensure last line format.
+889,3,1,0,7,transition,We need answer math word problem.
+889,3,2,7,10,transition, Need compute.
+889,3,3,10,22,answer_format, Need final answer last line exactly ANSWER: <number>.
+889,3,4,22,44,new_reasoning, Let's solve: 5 orchids *5 petals =25 petals. 
+889,3,5,44,59,new_reasoning,4 daisies*10 petals=40 petals.
+889,3,6,59,70,new_reasoning, Difference daisies - orchids =15.
+889,3,7,70,84,answer_format, Need final with maybe brief explanation and last line ANSWER: 15.
+889,3,8,84,89,answer_format, Ensure last line format.
+1299,3,1,0,7,transition,We need answer math word problem.
+1299,3,2,7,10,transition, Need compute.
+1299,3,3,10,22,answer_format, Need final answer last line exactly ANSWER: <number>.
+1299,3,4,22,28,transition," Let's solve.
+
+"
+1299,3,5,28,38,given_information,Janet spends $3.50 ice cream.
+1299,3,6,38,63,new_reasoning," Movie tickets for herself and younger sister: $7.50 each, so 2 tickets = $15.00. "
+1299,3,7,63,70,given_information,Bracelet $8.50.
+1299,3,8,70,94,new_reasoning, Total spent = 3.50 + 15.00 + 8.50 = 27.00? 
+1299,3,9,94,113,new_reasoning,3.5+15=18.5; +8.5=27.00.
+1299,3,10,113,119,given_information, Parents gave $40.
+1299,3,11,119,126,new_reasoning, Left = 13.00.
+1299,3,12,126,140,answer_format, Need final answer on own last line as ANSWER: <number>.
+1299,3,13,140,152,answer_format, Could include brief explanation and last line ANSWER: 13.
+1299,3,14,152,158,answer_format, Ensure number maybe 13.
+997,5,1,0,6,transition,We need solve word problem.
+997,5,2,6,10,transition, Need parse carefully.
+997,5,3,10,21,answer_format, Need final answer last line ANSWER: <number>.
+997,5,4,21,25,transition," Need compute.
+
+"
+997,5,5,25,34,given_information,Problem: Walter collecting money for charity.
+997,5,6,34,43,given_information, First he collects $500 from neighbors.
+997,5,7,43,58,given_information, Then he collects $1500 from a fund he set up online.
+997,5,8,58,74,given_information, His lawyer offers to donate three times as much as everyone else donates.
+997,5,9,74,97,given_information, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,5,10,97,109,given_information," How much is Walter's lawyer going to contribute?
+
+"
+997,5,11,109,112,transition,Need interpret.
+997,5,12,112,132,new_reasoning, Walter collects $500 neighbors + $1500 online fund = $2000 from everyone else?
+997,5,13,132,140,repeat, Then friend gives $200 as well.
+997,5,14,140,155,repeat, Lawyer offers donate three times as much as everyone else donates.
+997,5,15,155,177,repeat, Walter is going to tell him about neighbors and online fund until his friend gives him $200 as well. 
+997,5,16,177,205,repeat,"Hmm phrase: ""Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well."""
+997,5,17,205,223,new_reasoning, Maybe means Walter will tell lawyer about neighbors and online fund only after friend gives $200?
+997,5,18,223,236,transition," Need determine total everyone else donates before lawyer donation.
+
+"
+997,5,19,236,249,repeat,Let's parse: Walter collects $500 from neighbors.
+997,5,20,249,257,repeat, Then $1500 from online fund.
+997,5,21,257,273,repeat, His lawyer offers to donate three times as much as everyone else donates.
+997,5,22,273,296,repeat, Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well.
+997,5,23,296,305,repeat," How much is lawyer going to contribute?
+
+"
+997,5,24,305,336,repeat,"Potential ambiguity: ""until his friend gives him $200 as well"" means Walter will not tell lawyer about neighbors and online fund until friend gives $200."
+997,5,25,336,365,new_reasoning," Once friend gives $200, Walter tells lawyer about all donations ($500+$1500+$200=$2200)."
+997,5,26,365,386,new_reasoning," Lawyer donates 3x everyone else = 3*2200 = $6600.
+
+"
+997,5,27,386,418,new_reasoning,"Alternative: Lawyer donates 3x as much as everyone else donates (neighbors + online fund = $2000), so $6000."
+997,5,28,418,426,repeat, The friend $200 maybe irrelevant?
+997,5,29,426,456,new_reasoning," But phrase ""until his friend gives him $200 as well"" suggests include friend's $200 in everyone else donates before lawyer donates."
+997,5,30,456,461,transition," Need infer intended.
+
+"
+997,5,31,461,493,repeat,"Let's examine wording: ""Walter is going to tell him about his neighbors and the online fund until his friend gives him $200 as well."""
+997,5,32,493,497,transition, This is odd.
+997,5,33,497,515,repeat, Could mean Walter will tell lawyer about neighbors and online fund only after friend gives $200.
+997,5,34,515,541,repeat," So at time lawyer donates, everyone else has donated $500+$1500+$200 = $2200."
+997,5,35,541,555,repeat," Lawyer = 3*2200 = $6600.
+
+"
+997,5,36,555,561,answer_format,Need answer only final line?
+997,5,37,561,577,answer_format, User says give final answer on own last line as ANSWER: <number>.
+997,5,38,577,594,answer_format, We can include brief explanation and last line ANSWER: 6600 maybe with dollar?
+997,5,39,594,599,answer_format, Format <number>.
+997,5,40,599,606,answer_format, Use ANSWER: 6600.
+997,5,41,606,611,answer_format, Ensure last line exactly.
+638,5,1,0,7,transition,We need answer math word problem.
+638,5,2,7,10,transition, Need compute.
+638,5,3,10,33,new_reasoning, Four apples cost $5.20 => apple price 5.20/4 = 1.30.
+638,5,4,33,56,new_reasoning, Three oranges cost $3.30 => orange price 3.30/3 = 1.10.
+638,5,5,56,74,new_reasoning," Five apples = 6.50, five oranges = 5.50."
+638,5,6,74,81,new_reasoning, Total = 12.00.
+638,5,7,81,96,answer_format, Need final answer on own last line as ANSWER: <number>. 
+638,5,8,96,111,answer_format,Probably include brief calculation and last line exactly ANSWER: $12.00?
+638,5,9,111,126,answer_format," User says <number>, likely ANSWER: 12.00 maybe."
+638,5,10,126,132,answer_format, Need ensure last line format.
+638,5,11,132,136,answer_format, Provide concise.
+395,5,1,0,6,transition,We need solve word problem.
+395,5,2,6,9,transition, Need compute.
+395,5,3,9,16,transition," Let's parse carefully.
+
+"
+395,5,4,16,29,given_information,Erica made 20 Valentine's cards to pass out.
+395,5,5,29,52,given_information, Her dad brought her 2 boxes of pre-made Valentine's cards that had 15 cards each.
+395,5,6,52,75,given_information," She passed out 24 to classmates, 5 to family and received 17 from family and friends."
+395,5,7,75,90,given_information," How many Valentine's Day cards does Erica now have?
+
+"
+395,5,8,90,94,transition,Need determine count.
+395,5,9,94,115,new_reasoning," Initial cards: made 20 + dad brought 2 boxes *15 =30, total 50."
+395,5,10,115,127,new_reasoning, She passed out 24+5=29 cards. 
+395,5,11,127,132,repeat,Received 17 cards.
+395,5,12,132,143,new_reasoning, Now has 50 -29 +17 =38.
+395,5,13,143,155,new_reasoning, Need consider passed out cards she made/pre-made?
+395,5,14,155,157,transition, Yes.
+395,5,15,157,162,repeat," Answer 38.
+
+"
+395,5,16,162,176,answer_format,Need final answer on own last line as ANSWER: <number>.
+395,5,17,176,185,answer_format, Could include brief explanation and last line exact.
+395,5,18,185,190,answer_format, Ensure last line format.
+1275,5,1,0,7,transition,We need answer math word problem.
+1275,5,2,7,31,new_reasoning, Need compute total weight: car 1200 + luggage 250 + two children 75 each = 150.
+1275,5,3,31,46,new_reasoning, Total = 1200+250+150 = 1600 pounds.
+1275,5,4,46,70,new_reasoning, Force to move car is 1% of weight = 0.01*1600 = 16 pounds force.
+1275,5,5,70,85,answer_format, Need final answer on own last line as ANSWER: <number>. 
+1275,5,6,85,94,answer_format,Probably include brief calculation and last line exactly.
+1275,5,7,94,100,answer_format, Ensure final last line format.
+98,5,1,0,6,transition,We need solve word problem.
+98,5,2,6,18,answer_format, Need provide final answer last line ANSWER: <number>.
+98,5,3,18,23,transition," Need think carefully.
+
+"
+98,5,4,23,34,given_information,Problem: Cars lined up on motorway.
+98,5,5,34,63,given_information," Some cars drive through in first 15 minutes of traffic jam, then 20 more cars drive through in remaining 15 minutes of jam. "
+98,5,6,63,84,given_information,5 cars from the line take an exit so they don't have to drive through the traffic jam.
+98,5,7,84,109,given_information," If originally 30 cars on motorway, how many cars drove through the traffic jam in first 15 minutes?
+
+"
+98,5,8,109,114,transition,We need parse. 
+98,5,9,114,127,repeat,Originally 30 cars on motorway (in line). 
+98,5,10,127,140,new_reasoning,"5 take exit, so 25 remain to drive through jam."
+98,5,11,140,152,repeat," In remaining 15 minutes, 20 cars drive through."
+98,5,12,152,168,new_reasoning, Thus first 15 minutes cars = 25 - 20 = 5.
+98,5,13,168,174,repeat," Need answer 5.
+
+"
+98,5,14,174,215,repeat,"Need ensure no trick: ""Some of the cars drive through in the first 15 minutes of the traffic jam, then 20 more cars drive through in the remaining 15 minutes of the jam. "
+98,5,15,215,236,repeat,5 cars from the line take an exit so they don't have to drive through the traffic jam.
+98,5,16,236,266,repeat," If there were originally 30 cars on the motorway, how many cars drove through the traffic jam in the first 15 minutes?""
+
+"
+98,5,17,266,270,repeat,30 total. 
+98,5,18,270,274,repeat,5 exit. 
+98,5,19,274,281,repeat,25 drive through jam total. 
+98,5,20,281,288,repeat,20 drive through in second half.
+98,5,21,288,294,repeat, First half = 5.
+98,5,22,294,302,answer_format, Final line exactly ANSWER: 5.
+98,5,23,302,307,answer_format, Could include brief explanation.
+98,5,24,307,312,answer_format, Ensure last line format.
+509,5,1,0,6,transition,We need solve word problem.
+509,5,2,6,10,transition, Need parse carefully.
+509,5,3,10,28,given_information, Problem: Sophia and Rose went together to market to buy onions and potatoes.
+509,5,4,28,45,given_information, Rose bought 4 times the number of onions and potatoes Sophia bought.
+509,5,5,45,76,given_information," If Rose bought 12 onions and 4 potatoes, how many onions and potatoes in total did Sophia buy at the market?
+"
+509,5,6,76,97,repeat,Need infer: Rose bought 4 times the number of onions and potatoes Sophia bought. 
+509,5,7,97,121,new_reasoning,Ambiguous: Rose bought 4 times as many onions and 4 times as many potatoes as Sophia?
+509,5,8,121,159,repeat," Wording ""4 times the number of onions and potatoes Sophia bought"" likely means for both onions and potatoes, Rose bought 4 times Sophia's quantity."
+509,5,9,159,171,repeat, Rose bought 12 onions and 4 potatoes.
+509,5,10,171,192,new_reasoning, Then Sophia bought 12/4=3 onions and 4/4=1 potato.
+509,5,11,192,199,new_reasoning, Total Sophia = 4.
+509,5,12,199,209,answer_format, Need final answer last line ANSWER: 4.
+509,5,13,209,215,answer_format, Need maybe include brief reasoning.
+509,5,14,215,220,answer_format, Ensure final line exactly.
+651,5,1,0,7,transition,We need solve math word problem.
+651,5,2,7,20,answer_format, Need provide final answer last line exactly ANSWER: <number>.
+651,5,3,20,24,transition," Need compute.
+
+"
+651,5,4,24,36,given_information,Problem: Ariadne shop selling hats red and green.
+651,5,5,36,61,given_information," Sales from red hats were $400 in a particular month, half the total amount she earned from selling green hats."
+651,5,6,61,88,given_information," Calculate total amount she made in two months if in second month her sales were 3/4 of total sales of first month.
+
+"
+651,5,7,88,96,repeat,Interpret: red sales = $400.
+651,5,8,96,108,repeat, This is half the total amount earned from green hats.
+651,5,9,108,120,new_reasoning, So green sales = 2*400 = $800.
+651,5,10,120,138,new_reasoning, Total first month sales = red + green = 400+800=$1200.
+651,5,11,138,164,new_reasoning, Second month sales = 3/4 of total sales of first month = 3/4*1200 = $900.
+651,5,12,164,179,new_reasoning," Total two months = 1200+900=$2100.
+
+"
+651,5,13,179,193,answer_format,Need final answer on own last line as ANSWER: <number>.
+651,5,14,193,209,answer_format, Could include brief explanation and last line ANSWER: 2100 maybe with $?
+651,5,15,209,222,answer_format," They said <number>, so ANSWER: 2100."
+651,5,16,222,227,answer_format, Ensure last line exactly.
+273,5,1,0,6,transition,We need solve word problem.
+273,5,2,6,9,transition, Need compute.
+273,5,3,9,15,transition," Let's parse.
+
+"
+273,5,4,15,23,given_information,Body 900 stitches. 
+273,5,5,23,34,new_reasoning,Collar takes a tenth of body: 90.
+273,5,6,34,48,new_reasoning, Rosette takes twice as many as collar: 180. 
+273,5,7,48,58,given_information,Whole sweater 1800 stitches.
+273,5,8,58,65,new_reasoning, Two sleeves unknown each same?
+273,5,9,65,76,given_information, Ask how many stitches does each sleeve take?
+273,5,10,76,98,new_reasoning, Total accounted: body 900 + collar 90 + rosette 180 = 1170. 
+273,5,11,98,115,new_reasoning,Remaining for two sleeves = 1800 - 1170 = 630.
+273,5,12,115,121,new_reasoning, Each sleeve = 315.
+273,5,13,121,132,answer_format, Need final answer last line exactly ANSWER: 315.
+273,5,14,132,137,answer_format, Could include brief explanation.
+273,5,15,137,142,answer_format, Ensure last line format.
+1216,5,1,0,6,transition,We need solve word problem.
+1216,5,2,6,11,transition, Need be careful interpretation.
+1216,5,3,11,23,answer_format, Need output final answer last line ANSWER: <number>.
+1216,5,4,23,27,transition," Need compute.
+
+"
+1216,5,5,27,34,given_information,Problem: Bus capacity 200.
+1216,5,6,34,46,given_information," Departed Chengli city, had 20 people."
+1216,5,7,46,54,given_information," First stop, 40 people entered."
+1216,5,8,54,79,given_information," Second station, 3/4 of the total number of people who entered the bus at the first station entered the bus."
+1216,5,9,79,108,given_information," If the number of passengers on the bus doubled at the third station, calculate total number of people required to fill remaining spaces on bus.
+
+"
+1216,5,10,108,112,transition,"Interpretation:
+"
+1216,5,11,112,118,repeat,"Start: 20.
+"
+1216,5,12,118,128,new_reasoning,"First stop: +40 => 60.
+"
+1216,5,13,128,148,repeat,Second station: 3/4 of total number of people who entered at first station entered bus.
+1216,5,14,148,158,repeat, People entered at first station = 40. 
+1216,5,15,158,169,new_reasoning,3/4 of 40 = 30 entered.
+1216,5,16,169,180,new_reasoning," So passengers become 60+30=90.
+"
+1216,5,17,180,191,repeat,Third station: number of passengers on bus doubled.
+1216,5,18,191,206,new_reasoning, Means at third station passengers doubled (perhaps doubled number entered?
+1216,5,19,206,235,new_reasoning," Wording: ""If the number of passengers on the bus doubled at the third station"" means total passengers doubled at third station)."
+1216,5,20,235,243,new_reasoning," So 90 -> 180.
+"
+1216,5,21,243,256,new_reasoning,"Remaining spaces = 200 - 180 = 20.
+"
+1216,5,22,256,261,answer_format,Need final answer only?
+1216,5,23,261,277,answer_format, They ask give final answer on own last line as ANSWER: <number>.
+1216,5,24,277,290,answer_format, We can include brief reasoning and last line ANSWER: 20.
+1216,5,25,290,295,answer_format, Ensure last line exactly.
+407,5,1,0,6,transition,We need solve word problem.
+407,5,2,6,19,answer_format, Need provide final answer last line exactly ANSWER: <number>.
+407,5,3,19,23,transition," Need compute.
+
+"
+407,5,4,23,39,given_information,"Problem: Elliott trying to walk 10,000 steps/day. "
+407,5,5,39,64,new_reasoning,"Finished half of his steps on walks to and from school: half of 10,000 = 5,000 steps."
+407,5,6,64,76,given_information," Did another 1,000 steps short walk with friend."
+407,5,7,76,100,given_information," Also went for short jog around block and realized after jog, he only had 2,000 steps left to take."
+407,5,8,100,107,given_information," How many steps during jog?
+
+"
+407,5,9,107,114,repeat,"Total target 10,000."
+407,5,10,114,134,new_reasoning," After jog, remaining 2,000, so completed by jog = 8,000. "
+407,5,11,134,154,new_reasoning,"Completed before jog = 5,000 + 1,000 = 6,000. "
+407,5,12,154,173,new_reasoning,"Jog = 8,000 - 6,000 = 2,000 steps.
+
+"
+407,5,13,173,178,answer_format,Need final answer only?
+407,5,14,178,194,answer_format, User says give final answer on own last line as ANSWER: <number>.
+407,5,15,194,208,answer_format, We can include brief explanation and last line ANSWER: 2000.
+407,5,16,208,213,answer_format, Ensure last line exact.
+889,5,1,0,7,transition,We need answer math word problem.
+889,5,2,7,11,transition, Need compute. 
+889,5,3,11,33,new_reasoning,Orchids: 5 orchids * 5 petals = 25 petals. 
+889,5,4,33,54,new_reasoning,Daisies: 4 daisies * 10 petals = 40 petals.
+889,5,5,54,66,new_reasoning, Difference daisies - orchids = 15.
+889,5,6,66,78,answer_format, Need final answer last line exactly ANSWER: <number>.
+889,5,7,78,86,answer_format, Could include brief explanation and last line.
+889,5,8,86,91,answer_format, Ensure final line format.
+1299,5,1,0,7,transition,We need answer math word problem.
+1299,5,2,7,10,transition, Need compute.
+1299,5,3,10,22,answer_format, Need final answer last line exactly ANSWER: <number>.
+1299,5,4,22,28,transition," Let's solve.
+
+"
+1299,5,5,28,38,given_information,Janet spends $3.50 ice cream.
+1299,5,6,38,63,new_reasoning," Movie tickets for herself and younger sister: $7.50 each, so 2 tickets = $15.00. "
+1299,5,7,63,70,given_information,Bracelet $8.50.
+1299,5,8,70,94,new_reasoning, Total spent = 3.50 + 15.00 + 8.50 = 27.00? 
+1299,5,9,94,113,new_reasoning,3.5+15=18.5; +8.5=27.00.
+1299,5,10,113,119,given_information, Parents gave $40.
+1299,5,11,119,126,new_reasoning, Left = 13.00.
+1299,5,12,126,142,answer_format, Need final answer on own last line as ANSWER: 13 maybe with dollars?
+1299,5,13,142,156,answer_format," User says how many dollars, final answer ANSWER: <number>."
+1299,5,14,156,162,answer_format, Use ANSWER: 13.
+1299,5,15,162,167,answer_format, Ensure last line exactly.
+1299,5,16,167,172,answer_format, Could include brief calculation?
+1299,5,17,172,182,answer_format, They said give final answer on own last line.
+1299,5,18,182,192,answer_format, We can include concise explanation then last line.
+1299,5,19,192,197,answer_format, Need not overdo.

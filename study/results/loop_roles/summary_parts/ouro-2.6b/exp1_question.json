@@ -1,0 +1,14 @@
+{
+ "ouro-2.6b": {
+  "tdec_eq1_withinR": 0.6262704374723818,
+  "tdec_mean_withinR": 1.665460671674768,
+  "post_decision_kl_share_pooled_withinR": 0.39270870827840487,
+  "tdec_eq1_withinK": 0.5184765797613787,
+  "tdec_mean_withinK": 4.439709456473707,
+  "post_decision_kl_share_pooled_withinK": 0.30672346157034536,
+  "n_positions": 36208,
+  "acc_k1": 0.49845338046840476,
+  "acc_kR": 0.555264030048608,
+  "first_token_unchanged_1_to_R": 0.6262704374723818
+ }
+}

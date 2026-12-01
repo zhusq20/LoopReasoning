@@ -1,0 +1,61 @@
+% Compile beside curves.csv to generate the vector figure without its caption.
+\documentclass[tikz,border=1pt]{standalone}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots,fillbetween}
+\pgfplotsset{compat=1.18}
+\definecolor{dorycolor}{HTML}{14756E}
+\definecolor{parcaecolor}{HTML}{665397}
+\definecolor{huginncolor}{HTML}{296896}
+\definecolor{ourosmallcolor}{HTML}{45754A}
+\definecolor{ourolargecolor}{HTML}{26564B}
+\definecolor{inkfixedcolor}{HTML}{AC4B36}
+\definecolor{inkvarcolor}{HTML}{9B650D}
+
+% The band and line use the same 128 rows of input data.
+\newcommand{\modelcurve}[3]{%
+  \addplot[name path=lower, draw=none, forget plot]
+    table[x=pass,y=#1_q25]{\curves};
+  \addplot[name path=upper, draw=none, forget plot]
+    table[x=pass,y=#1_q75]{\curves};
+  \addplot[draw=none, fill=#2!23, forget plot]
+    fill between[of=lower and upper];
+  \addplot[draw=#2, line width=0.95pt, line join=round, no marks]
+    table[x=pass,y=#1_median]{\curves};
+  \addlegendentry{#3}
+}
+
+\begin{document}
+\pgfplotstableread[col sep=comma]{curves.csv}\curves
+\begin{tikzpicture}[font=\sffamily]
+\begin{groupplot}[
+  group style={group size=1 by 7, vertical sep=1.45mm, x descriptions at=edge bottom},
+  scale only axis, width=121mm, height=11mm,
+  xmin=1, xmax=128, ymin=-0.055, ymax=1.65,
+  xtick={1,16,32,48,64,80,96,112,128}, ytick={0,1},
+  axis x line*=bottom, axis y line*=left,
+  axis line style={draw=black!33, line width=0.32pt},
+  tick style={draw=black!43, line width=0.32pt}, major tick length=1.4pt,
+  ticklabel style={font=\sffamily\scriptsize, text=black!83},
+  label style={font=\sffamily\small}, scaled ticks=false,
+  xmajorgrids, ymajorgrids, grid style={draw=black!11, line width=0.28pt},
+  legend style={at={(1.014,0.53)}, anchor=west, draw=none, fill=none,
+                font=\sffamily\footnotesize, inner sep=0pt},
+  legend cell align=left, legend image post style={line width=1.15pt},
+]
+  \nextgroupplot
+  \modelcurve{dory}{dorycolor}{Dory 4B}
+  \nextgroupplot
+  \modelcurve{parcae}{parcaecolor}{Parcae 770M}
+  \nextgroupplot
+  \modelcurve{huginn}{huginncolor}{Huginn-0125}
+  \nextgroupplot[ylabel={Distance to pass 128 relative to pass 1}]
+  \modelcurve{ouro14}{ourosmallcolor}{Ouro 1.4B}
+  \nextgroupplot
+  \modelcurve{ouro26}{ourolargecolor}{Ouro 2.6B}
+  \nextgroupplot
+  \modelcurve{inkfixed}{inkfixedcolor}{Inkling (fixed)}
+  \nextgroupplot[xlabel={Loop pass}]
+  \modelcurve{inkvar}{inkvarcolor}{Inkling (variable)}
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

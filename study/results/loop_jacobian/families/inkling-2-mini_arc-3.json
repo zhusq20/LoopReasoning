@@ -1,0 +1,317 @@
+{
+  "model": "inkling-2-mini",
+  "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "item": "arc-3",
+  "ids": [
+    4492,
+    149914,
+    168875,
+    176360,
+    154768,
+    151122,
+    150033,
+    152482,
+    149882,
+    152007,
+    191906,
+    68145,
+    150112,
+    169899,
+    176360,
+    151122,
+    30,
+    198,
+    32,
+    13,
+    194938,
+    151122,
+    151842,
+    150038,
+    149887,
+    171680,
+    13,
+    198,
+    33,
+    13,
+    189453,
+    151122,
+    151625,
+    151496,
+    171680,
+    13,
+    198,
+    34,
+    13,
+    194938,
+    151122,
+    152827,
+    150130,
+    150739,
+    155692,
+    13,
+    198,
+    35,
+    13,
+    189453,
+    151122,
+    149952,
+    149878,
+    151141,
+    150848,
+    13,
+    198,
+    3256,
+    25
+  ],
+  "seed": 103,
+  "normal_rounds": 3,
+  "cross_depth_rounds": [
+    1,
+    2
+  ],
+  "rows": {
+    "1": {
+      "input_relative_step": 0.488104999646302,
+      "output_relative_step": 0.9777192880476213,
+      "actual_gain": 1.9576223309082135,
+      "native_abs_error_over_state": 8.614641769071017e-07,
+      "native_update_error": 8.810956144961954e-07,
+      "local_gain": 1.1125095850480118,
+      "local": {
+        "relative_error": 0.9249231628578379,
+        "cosine": 0.411297624708191
+      },
+      "random_gains": [
+        0.49358842504286166,
+        0.4802213433418286,
+        0.5003581836586256,
+        0.4906736875841663
+      ],
+      "route_sets_changed": 701,
+      "route_sets_total": 708,
+      "integral4": {
+        "relative_error": 0.3164625869468463,
+        "cosine": 0.9637753366303332
+      },
+      "integral8": {
+        "relative_error": 0.22650863223709675,
+        "cosine": 0.9788580764568465
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.021942469625219323,
+        "cosine": 0.9998064464844734
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.02199361717555804,
+        "cosine": 0.999803286132728
+      },
+      "switch_over_actual": 0.34605381674900443
+    },
+    "2": {
+      "input_relative_step": 0.9777192880476213,
+      "output_relative_step": 0.8213218933131893,
+      "actual_gain": 0.8398682514187309,
+      "native_abs_error_over_state": 9.98056916126164e-07,
+      "native_update_error": 1.2151836256306656e-06,
+      "local_gain": 0.6051098741080303,
+      "local": {
+        "relative_error": 1.1132263154910849,
+        "cosine": 0.19419040190174794
+      },
+      "random_gains": [
+        0.5090011114595316,
+        0.5095183531134948,
+        0.4988605396876938,
+        0.5291465526716143
+      ],
+      "route_sets_changed": 702,
+      "route_sets_total": 708,
+      "integral4": {
+        "relative_error": 0.4534343553368194,
+        "cosine": 0.8943566542938148
+      },
+      "integral8": {
+        "relative_error": 0.3611900295081327,
+        "cosine": 0.9329547946970645
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.08465493436516905,
+        "cosine": 0.9964835238896556
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.07902019463216102,
+        "cosine": 0.9969254422771474
+      },
+      "switch_over_actual": 0.39437019821247826
+    },
+    "3": {
+      "input_relative_step": 0.8213218933131893,
+      "output_relative_step": 0.5215060626483221,
+      "actual_gain": 0.6025432366524208,
+      "native_abs_error_over_state": 1.017480176118634e-06,
+      "native_update_error": 1.9510418938404027e-06,
+      "local_gain": 0.8283355441546708,
+      "local": {
+        "relative_error": 1.5975671553512332,
+        "cosine": 0.12281214413413119
+      },
+      "random_gains": [
+        0.5718461626755035,
+        0.5727295731229348,
+        0.580834810860263,
+        0.5640636274746541
+      ],
+      "route_sets_changed": 690,
+      "route_sets_total": 708,
+      "integral4": {
+        "relative_error": 0.5590476578589014,
+        "cosine": 0.8390073214139937
+      },
+      "integral8": {
+        "relative_error": 0.48409763340968376,
+        "cosine": 0.8757831529343466
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0743364532754723,
+        "cosine": 0.9972369345965089
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0704831348528823,
+        "cosine": 0.9975173680378737
+      },
+      "switch_over_actual": 0.4238516073576233
+    },
+    "8": {
+      "input_relative_step": 0.6899549604633435,
+      "output_relative_step": 0.7377474161570218,
+      "actual_gain": 1.1016635581272385,
+      "native_abs_error_over_state": 1.0675960894953028e-06,
+      "native_update_error": 1.4471024447045657e-06,
+      "local_gain": 0.7109436242190861,
+      "local": {
+        "relative_error": 0.9324958255879333,
+        "cosine": 0.4237407159555442
+      },
+      "random_gains": [
+        0.5242228444497833,
+        0.5368044628818701,
+        0.5118266674129534,
+        0.5152672563481772
+      ],
+      "route_sets_changed": 685,
+      "route_sets_total": 708,
+      "integral4": {
+        "relative_error": 0.4341906234226436,
+        "cosine": 0.9027244204902615
+      },
+      "integral8": {
+        "relative_error": 0.36811825905468304,
+        "cosine": 0.9329891434691528
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0000000000000002
+      },
+      "frozen_integral8": {
+        "relative_error": 0.03856819053009648,
+        "cosine": 0.9992939641847115
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.035096133418691326,
+        "cosine": 0.9994062764960575
+      },
+      "switch_over_actual": 0.41914099928985526
+    },
+    "30": {
+      "input_relative_step": 0.740604830648596,
+      "output_relative_step": 0.5024859702748476,
+      "actual_gain": 0.6771651328403787,
+      "native_abs_error_over_state": 1.0208371634908472e-06,
+      "native_update_error": 2.031573464493892e-06,
+      "local_gain": 0.9589177523573725,
+      "local": {
+        "relative_error": 1.6414944366951663,
+        "cosine": 0.10972893606982348
+      },
+      "random_gains": [
+        0.6470904740314884,
+        0.609722466354308,
+        0.6174609983066006,
+        0.629770524968605
+      ],
+      "route_sets_changed": 678,
+      "route_sets_total": 708,
+      "integral4": {
+        "relative_error": 0.5125756289610655,
+        "cosine": 0.8603407487583861
+      },
+      "integral8": {
+        "relative_error": 0.4667269371447571,
+        "cosine": 0.884432423470691
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 0.9999999999999998
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0467889165199499,
+        "cosine": 0.9989083560407519
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.04333757174471425,
+        "cosine": 0.9990645841402049
+      },
+      "switch_over_actual": 0.4169958818738572
+    }
+  },
+  "cross_depth": {
+    "1,1": {
+      "local_gain": 1.1125095813127066,
+      "finite_gain": 5.888307145707897,
+      "epsilon": 2.37832520299979,
+      "finite_vs_local": {
+        "relative_error": 5.1749772669028,
+        "cosine": 0.2109934497634215
+      }
+    },
+    "1,2": {
+      "local_gain": 0.610728975001897,
+      "finite_gain": 5.906130640886003,
+      "epsilon": 2.37832520299979,
+      "finite_vs_local": {
+        "relative_error": 9.586653607868037,
+        "cosine": 0.13530938245734234
+      }
+    },
+    "2,1": {
+      "local_gain": 1.1273108124559599,
+      "finite_gain": 8.731891533551266,
+      "epsilon": 2.37832520299979,
+      "finite_vs_local": {
+        "relative_error": 7.666931356370673,
+        "cosine": 0.1429898827735447
+      }
+    },
+    "2,2": {
+      "local_gain": 0.6051098322434099,
+      "finite_gain": 7.792270617499816,
+      "epsilon": 2.37832520299979,
+      "finite_vs_local": {
+        "relative_error": 12.821825634966952,
+        "cosine": 0.09433016583773834
+      }
+    }
+  }
+}

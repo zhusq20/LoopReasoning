@@ -1,0 +1,22 @@
+{
+  "checkpoint": "tml-d24-varloop-research",
+  "files_sha256": {
+    "config.json": "89650f69a824ff354a3d70476c6eb6e09162ed0f5515d9f6e5f5953a44e87ed7",
+    "tokenizer.json": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "generation_config.json": "a08737c07a65a8fdf69f7cf086576210e5aad4b241437090b26d7b0c4f7905f7",
+    "chat_template.jinja": "53a9035f3255945704b5857657cfb00c1165090c0641c4f782a0cbf268cc16dc",
+    "model.safetensors.index.json": "c1631065b7b00787993522dddc66a68b3abee869192977fb3dcb796e63bc5838"
+  },
+  "backend": "BF16 dequantized, Transformers eager, full-prefix, matched-shape reference check on the first calibration and direct exam batches at five loops",
+  "checkpoint_architecture": [
+    "Inkling2LoopForConditionalGeneration"
+  ],
+  "calibration_gsm8k_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "scored_run_file_prefix": "exam_msg_",
+  "answer_message_end_token_id": 200010,
+  "generation_correction": "The first diagnostic run used the model sampling stop and newline but could join another message after <|end_message|>. All exam generations and written-answer contexts were rerun with message-end as a stop. Dataset, calibration states and scoring targets were fixed throughout.",
+  "checkpoint_revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "weight_file_sha256": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595",
+  "transformers_version": "5.24.1",
+  "torch_version": "2.8.0+cu128"
+}

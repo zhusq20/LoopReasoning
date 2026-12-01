@@ -1,0 +1,26 @@
+% Add \usepackage{graphicx} in the preamble. Paths are relative to the project root.
+% Use figure instead of figure* for a one-column manuscript.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=.96\linewidth]{study/results/inkling_schedule/endpoint_figures/fixed_ref64.pdf}\par\smallskip
+  \includegraphics[width=.96\linewidth]{study/results/inkling_schedule/endpoint_figures/variable_ref64.pdf}
+  \caption{Distance to each model's own pass-64 state on 32 held-out questions.
+    The top chart starts from the fixed-depth release and the bottom chart from the
+    variable-depth release. Each chart compares the release with two continuations,
+    one trained at three passes and one at one to five passes. Each question's
+    pass-1 to pass-64 distance sets the 100\% scale. The inset enlarges passes 48--63.
+    The bars show the one-to-five-pass value minus the three-pass value at each pass,
+    in percentage points, for the variable-depth release.}
+  \label{fig:inkling-continuation-pass64}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=.96\linewidth]{study/results/inkling_schedule/endpoint_figures/fixed_ref1.pdf}\par\smallskip
+  \includegraphics[width=.96\linewidth]{study/results/inkling_schedule/endpoint_figures/variable_ref1.pdf}
+  \caption{Distance from each model's own state after its first pass.
+    Both charts follow the same questions, models and training schedules as
+    Figure~\ref{fig:inkling-continuation-pass64} and use the same pass-1 to
+    pass-64 distance as the 100\% scale. The inset enlarges passes 48--63.}
+  \label{fig:inkling-continuation-pass1}
+\end{figure*}

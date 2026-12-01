@@ -1,0 +1,20 @@
+{
+ "huginn-0125": {
+  "order_events": 4,
+  "n": 714,
+  "null_mean": 3.239,
+  "null_95": [
+   0.0,
+   7.0
+  ],
+  "p_upper": 0.40879560219890054,
+  "cand_order_events": 55,
+  "intermediate_first_written_after_R": 0,
+  "keys": [
+   "GSM8K:271",
+   "GSM8K:823",
+   "GSM8K:839",
+   "SVAMP:chal-771"
+  ]
+ }
+}

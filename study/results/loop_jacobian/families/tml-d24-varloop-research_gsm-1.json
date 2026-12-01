@@ -1,0 +1,350 @@
+{
+  "model": "tml-d24-varloop-research",
+  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "item": "gsm-1",
+  "ids": [
+    32,
+    165616,
+    153373,
+    220,
+    17,
+    152490,
+    5008,
+    149879,
+    152778,
+    158679,
+    149880,
+    152013,
+    149890,
+    150548,
+    152091,
+    158679,
+    13,
+    220,
+    151337,
+    150332,
+    152490,
+    5008,
+    149881,
+    150269,
+    150441,
+    149921,
+    150591,
+    30,
+    198,
+    3256,
+    25
+  ],
+  "seed": 117,
+  "normal_rounds": 5,
+  "cross_depth_rounds": [
+    1,
+    4
+  ],
+  "rows": {
+    "1": {
+      "input_relative_step": 0.3610912076976064,
+      "output_relative_step": 0.308942301623936,
+      "actual_gain": 0.7559819554274804,
+      "native_abs_error_over_state": 1.0832959869147832e-06,
+      "native_update_error": 3.5064670044228494e-06,
+      "local_gain": 0.6804061411294584,
+      "local": {
+        "relative_error": 0.8397512022188482,
+        "cosine": 0.6137971475674671
+      },
+      "random_gains": [
+        0.3221263329039449,
+        0.3173167914958391,
+        0.32778640601718745,
+        0.3369744625610656
+      ],
+      "route_sets_changed": 308,
+      "route_sets_total": 372,
+      "integral4": {
+        "relative_error": 0.43978156908289034,
+        "cosine": 0.8996511761200171
+      },
+      "integral8": {
+        "relative_error": 0.43674704920449536,
+        "cosine": 0.9011815335183538
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0010297054794095024,
+        "cosine": 0.9999994743493812
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0009306036205398499,
+        "cosine": 0.9999995684476406
+      },
+      "switch_over_actual": 0.49494243029521634
+    },
+    "3": {
+      "input_relative_step": 0.16173078073883332,
+      "output_relative_step": 0.10050157487383489,
+      "actual_gain": 0.6169233171074296,
+      "native_abs_error_over_state": 9.411346166380697e-07,
+      "native_update_error": 9.36437680523442e-06,
+      "local_gain": 0.4658389843429351,
+      "local": {
+        "relative_error": 0.7083010171508388,
+        "cosine": 0.7075127188743384
+      },
+      "random_gains": [
+        0.3057541841902515,
+        0.3008538651644648,
+        0.29495835064638615,
+        0.29625980881173364
+      ],
+      "route_sets_changed": 147,
+      "route_sets_total": 372,
+      "integral4": {
+        "relative_error": 0.6341981998543332,
+        "cosine": 0.775144075580405
+      },
+      "integral8": {
+        "relative_error": 0.6355923789693965,
+        "cosine": 0.7740325430433793
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0007524962624662562,
+        "cosine": 0.9999997170478324
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0005472296650585311,
+        "cosine": 0.9999998503274948
+      },
+      "switch_over_actual": 0.6300803860840725
+    },
+    "4": {
+      "input_relative_step": 0.10050157487383489,
+      "output_relative_step": 0.0822713572716312,
+      "actual_gain": 0.8197349338945862,
+      "native_abs_error_over_state": 9.35718962798832e-07,
+      "native_update_error": 1.1373569050397645e-05,
+      "local_gain": 0.5522476962930737,
+      "local": {
+        "relative_error": 0.751438046897752,
+        "cosine": 0.6599467807819587
+      },
+      "random_gains": [
+        0.31111409275604995,
+        0.30420673096484024,
+        0.30429234278580664,
+        0.2918957864622771
+      ],
+      "route_sets_changed": 128,
+      "route_sets_total": 372,
+      "integral4": {
+        "relative_error": 0.7006906804621092,
+        "cosine": 0.7153913423850258
+      },
+      "integral8": {
+        "relative_error": 0.6988994734814671,
+        "cosine": 0.7173239366718368
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0002456883415219682,
+        "cosine": 0.999999969907449
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.00016358629296820144,
+        "cosine": 0.9999999866325422
+      },
+      "switch_over_actual": 0.7129131854669307
+    },
+    "8": {
+      "input_relative_step": 0.07635261831580913,
+      "output_relative_step": 0.07644742094133548,
+      "actual_gain": 1.0004050153070476,
+      "native_abs_error_over_state": 9.361787578229722e-07,
+      "native_update_error": 1.2246047627183926e-05,
+      "local_gain": 0.47299236392140376,
+      "local": {
+        "relative_error": 0.844460705163009,
+        "cosine": 0.5397904405252633
+      },
+      "random_gains": [
+        0.30204495161833,
+        0.3188188679343854,
+        0.30488135978129755,
+        0.31091933137105593
+      ],
+      "route_sets_changed": 105,
+      "route_sets_total": 372,
+      "integral4": {
+        "relative_error": 0.809835453157165,
+        "cosine": 0.5988780338606903
+      },
+      "integral8": {
+        "relative_error": 0.8092237003745961,
+        "cosine": 0.5998394269736931
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.00012936850813394322,
+        "cosine": 0.9999999916399525
+      },
+      "frozen_plus_switch": {
+        "relative_error": 6.189785049442832e-05,
+        "cosine": 0.9999999980846618
+      },
+      "switch_over_actual": 0.8209843597904811
+    },
+    "30": {
+      "input_relative_step": 0.06094113730213565,
+      "output_relative_step": 0.053219874766503514,
+      "actual_gain": 0.8702754948825832,
+      "native_abs_error_over_state": 9.403066598299239e-07,
+      "native_update_error": 1.7668336574548855e-05,
+      "local_gain": 0.5065762872292905,
+      "local": {
+        "relative_error": 0.8365179936753275,
+        "cosine": 0.5489410859076662
+      },
+      "random_gains": [
+        0.3230936558336374,
+        0.357265629823859,
+        0.3164126005196347,
+        0.3913133981743958
+      ],
+      "route_sets_changed": 77,
+      "route_sets_total": 372,
+      "integral4": {
+        "relative_error": 0.831983437474487,
+        "cosine": 0.5553379753806712
+      },
+      "integral8": {
+        "relative_error": 0.8305349894002284,
+        "cosine": 0.5575365691695375
+      },
+      "frozen_left_identity": {
+        "relative_error": 0.0,
+        "cosine": 1.0
+      },
+      "frozen_integral8": {
+        "relative_error": 0.0002926315217116461,
+        "cosine": 0.9999999571874042
+      },
+      "frozen_plus_switch": {
+        "relative_error": 0.0001586209816878582,
+        "cosine": 0.9999999874200443
+      },
+      "switch_over_actual": 0.8377810521607443
+    }
+  },
+  "cross_depth": {
+    "1,1": {
+      "local_gain": 0.6804060995259517,
+      "finite_gain": 13.672730039438884,
+      "epsilon": 1.759057974178631,
+      "finite_vs_local": {
+        "relative_error": 20.08666320293982,
+        "cosine": 0.03317208218881461
+      }
+    },
+    "1,4": {
+      "local_gain": 0.5054453015743076,
+      "finite_gain": 9.720672100954626,
+      "epsilon": 1.759057974178631,
+      "finite_vs_local": {
+        "relative_error": 19.186118302234767,
+        "cosine": 0.07172292874745201
+      }
+    },
+    "4,1": {
+      "local_gain": 0.6738427799785938,
+      "finite_gain": 5.792350138613631,
+      "epsilon": 1.759057974178631,
+      "finite_vs_local": {
+        "relative_error": 8.515129836191567,
+        "cosine": 0.1386528429810789
+      }
+    },
+    "4,4": {
+      "local_gain": 0.5522477127086511,
+      "finite_gain": 5.445048989530082,
+      "epsilon": 1.759057974178631,
+      "finite_vs_local": {
+        "relative_error": 9.782791878125558,
+        "cosine": 0.12741298402111603
+      }
+    }
+  },
+  "implementation_check": {
+    "native_logits_max_abs": 0.0,
+    "bf16_official_input_ids": [
+      1775,
+      149884,
+      149876,
+      150520,
+      150131,
+      149879,
+      189297,
+      31758,
+      82,
+      149881,
+      149878,
+      152287,
+      150761,
+      30,
+      198,
+      32,
+      13,
+      150305,
+      163820,
+      150932,
+      150905,
+      149880,
+      171197,
+      152190,
+      198,
+      33,
+      13,
+      150305,
+      152528,
+      153888,
+      152443,
+      149910,
+      152409,
+      151985,
+      198,
+      34,
+      13,
+      150305,
+      171197,
+      154819,
+      150905,
+      149920,
+      152190,
+      198,
+      35,
+      13,
+      150305,
+      150389,
+      149876,
+      152825,
+      149879,
+      149876,
+      150761,
+      198,
+      3256,
+      25
+    ]
+  }
+}

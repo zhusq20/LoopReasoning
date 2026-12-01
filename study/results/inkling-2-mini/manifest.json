@@ -1,0 +1,23 @@
+{
+  "grid": [
+    1,
+    2,
+    3,
+    5,
+    10,
+    16
+  ],
+  "checkpoint": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+  "fixed_pass": true,
+  "native_passes": 3,
+  "official_same_shape_tolerance": 1e-05,
+  "precision": "HF BF16 dequantized eager, RLT packed message pass on full prompt",
+  "single_row_head_max_diff": {
+    "1": 0.09309768676757812,
+    "2": 0.09231281280517578,
+    "3": 0.09465980529785156,
+    "5": 0.0942697525024414,
+    "10": 0.09387874603271484,
+    "16": 0.0934896469116211
+  }
+}

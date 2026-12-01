@@ -1,0 +1,866 @@
+[
+  {
+    "id": 0,
+    "depth": 8,
+    "text": "A. To absorb light energy",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 1,
+    "depth": 8,
+    "text": "Option A\nThe correct answer",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 2,
+    "depth": 8,
+    "text": "A. The planet closest to",
+    "first_token": 394,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 3,
+    "depth": 8,
+    "text": "A\nThe correct answer is",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 4,
+    "depth": 8,
+    "text": "Option D\nExplanation: The",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 5,
+    "depth": 8,
+    "text": "D. Boulders weather",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 6,
+    "depth": 8,
+    "text": "D. temperature.\nThe",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 7,
+    "depth": 8,
+    "text": "D. 3.3 kilometers",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 8,
+    "depth": 8,
+    "text": "B. rub the sample on",
+    "first_token": 446,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 9,
+    "depth": 8,
+    "text": "B\nThe largest organ in",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 10,
+    "depth": 8,
+    "text": "Option B\nThe correct answer",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 11,
+    "depth": 8,
+    "text": "Option B\nExplanation: The",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 128,
+    "depth": 8,
+    "text": "D, E, D,",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 129,
+    "depth": 8,
+    "text": "B\nThe correct answer is",
+    "first_token": 446,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 130,
+    "depth": 8,
+    "text": "C\nClara ->",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 131,
+    "depth": 8,
+    "text": "C\nExplanation: The mappings",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 132,
+    "depth": 8,
+    "text": "B\nThe answer is:",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 133,
+    "depth": 8,
+    "text": "C\nThe answer is:",
+    "first_token": 417,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 134,
+    "depth": 8,
+    "text": "B\nThe correct answer is",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 135,
+    "depth": 8,
+    "text": "B. pearl\nThe",
+    "first_token": 446,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 136,
+    "depth": 8,
+    "text": "C\nThe correct answer is",
+    "first_token": 417,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 137,
+    "depth": 8,
+    "text": "E\nExplanation: The mappings",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 138,
+    "depth": 8,
+    "text": "B\nThe correct answer is",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 139,
+    "depth": 8,
+    "text": "B\nThe correct answer is",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 140,
+    "depth": 8,
+    "text": "C\nStep 1: The",
+    "first_token": 417,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 141,
+    "depth": 8,
+    "text": "B. bear\nThe correct",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 142,
+    "depth": 8,
+    "text": "B\nThe answer is B",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 143,
+    "depth": 8,
+    "text": "C\nThe correct answer is",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 144,
+    "depth": 8,
+    "text": "B\nThe correct answer is",
+    "first_token": 446,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 145,
+    "depth": 8,
+    "text": "E\nExplanation: Bob ends",
+    "first_token": 513,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 146,
+    "depth": 8,
+    "text": "C\nExplanation: The mappings",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 147,
+    "depth": 8,
+    "text": "C\nThe correct answer is",
+    "first_token": 417,
+    "parity": false,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 0,
+    "depth": 32,
+    "text": "A. To absorb light energy",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 1,
+    "depth": 32,
+    "text": "Option B\nThe fertilizer contains",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 2,
+    "depth": 32,
+    "text": "A. The planet closest to",
+    "first_token": 394,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 3,
+    "depth": 32,
+    "text": "B. Rapid changes require little",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 4,
+    "depth": 32,
+    "text": "A sudden change in the weather",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 5,
+    "depth": 32,
+    "text": "D. Boulders weather",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 6,
+    "depth": 32,
+    "text": "A balance is used to measure",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 7,
+    "depth": 32,
+    "text": "Option B\nExplanation: The",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 8,
+    "depth": 32,
+    "text": "D. scratch the sample with",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 9,
+    "depth": 32,
+    "text": "B. brain\nThe brain",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 10,
+    "depth": 32,
+    "text": "B. 5\nSelenium",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 11,
+    "depth": 32,
+    "text": "B. 50\u00b0F.",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 128,
+    "depth": 32,
+    "text": "D. black\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 129,
+    "depth": 32,
+    "text": "E. gold\nClara",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 130,
+    "depth": 32,
+    "text": "C. Oslo\nC",
+    "first_token": 417,
+    "parity": false,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 131,
+    "depth": 32,
+    "text": "D. dog\nDavid ends",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 132,
+    "depth": 32,
+    "text": "D. pine\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 133,
+    "depth": 32,
+    "text": "D. Mars\nDavid ends",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 134,
+    "depth": 32,
+    "text": "C. milk\nThe answer",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 135,
+    "depth": 32,
+    "text": "D. ruby\nThe",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 136,
+    "depth": 32,
+    "text": "C. harp\nThe",
+    "first_token": 417,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 137,
+    "depth": 32,
+    "text": "E. flax\nC",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 138,
+    "depth": 32,
+    "text": "D. blue\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 139,
+    "depth": 32,
+    "text": "D. iron\nClara",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 140,
+    "depth": 32,
+    "text": "D. Oslo\nEmma",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 141,
+    "depth": 32,
+    "text": "D. cat\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 142,
+    "depth": 32,
+    "text": "C. oak\nClara",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 143,
+    "depth": 32,
+    "text": "C. Venus\nClara",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 144,
+    "depth": 32,
+    "text": "E. tea\nClara",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 145,
+    "depth": 32,
+    "text": "C. opal\nThe",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 146,
+    "depth": 32,
+    "text": "D. piano\nEmma is",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 147,
+    "depth": 32,
+    "text": "D. hemp\nEmma",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 0,
+    "depth": 64,
+    "text": "A. To absorb light energy",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 1,
+    "depth": 64,
+    "text": "Option B\nThe fertilizer contains",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 2,
+    "depth": 64,
+    "text": "A. The planet closest to",
+    "first_token": 394,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 3,
+    "depth": 64,
+    "text": "B. Rapid changes require little",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 4,
+    "depth": 64,
+    "text": "A sudden change in the weather",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 5,
+    "depth": 64,
+    "text": "D. Boulders weather",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 6,
+    "depth": 64,
+    "text": "A balance is used to measure",
+    "first_token": 394,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 7,
+    "depth": 64,
+    "text": "Option B\nExplanation: The",
+    "first_token": 10298,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 8,
+    "depth": 64,
+    "text": "B. rub the sample on",
+    "first_token": 446,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 9,
+    "depth": 64,
+    "text": "B. brain\nThe brain",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 10,
+    "depth": 64,
+    "text": "B. 5\nSelenium",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 11,
+    "depth": 64,
+    "text": "B. 50\u00b0F.",
+    "first_token": 446,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 128,
+    "depth": 64,
+    "text": "D. black\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 129,
+    "depth": 64,
+    "text": "E. gold\nClara",
+    "first_token": 513,
+    "parity": false,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 130,
+    "depth": 64,
+    "text": "C. Oslo\nC",
+    "first_token": 417,
+    "parity": false,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 131,
+    "depth": 64,
+    "text": "D. dog\nDavid ends",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 132,
+    "depth": 64,
+    "text": "D. pine\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 133,
+    "depth": 64,
+    "text": "D. Mars\nDavid ends",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 134,
+    "depth": 64,
+    "text": "C. milk\nThe answer",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 135,
+    "depth": 64,
+    "text": "D. ruby\nThe",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 136,
+    "depth": 64,
+    "text": "C. harp\nThe",
+    "first_token": 417,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 137,
+    "depth": 64,
+    "text": "E. flax\nC",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 138,
+    "depth": 64,
+    "text": "D. blue\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 139,
+    "depth": 64,
+    "text": "D. iron\nClara",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 140,
+    "depth": 64,
+    "text": "D. Oslo\nThe",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 141,
+    "depth": 64,
+    "text": "D. cat\nThe answer",
+    "first_token": 533,
+    "parity": true,
+    "correct": true,
+    "exact": false
+  },
+  {
+    "id": 142,
+    "depth": 64,
+    "text": "C. oak\nClara",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 143,
+    "depth": 64,
+    "text": "C. Venus\nClara",
+    "first_token": 417,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 144,
+    "depth": 64,
+    "text": "E. tea\nClara",
+    "first_token": 513,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 145,
+    "depth": 64,
+    "text": "D. pearl\nThe",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 146,
+    "depth": 64,
+    "text": "D. piano\nEmma is",
+    "first_token": 533,
+    "parity": false,
+    "correct": false,
+    "exact": false
+  },
+  {
+    "id": 147,
+    "depth": 64,
+    "text": "D. hemp\nEmma",
+    "first_token": 533,
+    "parity": true,
+    "correct": false,
+    "exact": false
+  }
+]

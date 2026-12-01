@@ -1,0 +1,14 @@
+{
+ "tml-d24-varloop-research": {
+  "tdec_eq1_withinR": 0.51142690492603,
+  "tdec_mean_withinR": 2.239090089612387,
+  "post_decision_kl_share_pooled_withinR": 0.36159391643138833,
+  "tdec_eq1_withinK": 0.48555066546476483,
+  "tdec_mean_withinK": 4.951906251657034,
+  "post_decision_kl_share_pooled_withinK": 0.38912513103952984,
+  "n_positions": 37718,
+  "acc_k1": 0.2461424253671987,
+  "acc_kR": 0.25695954186330133,
+  "first_token_unchanged_1_to_R": 0.51142690492603
+ }
+}

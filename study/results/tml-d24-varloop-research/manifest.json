@@ -1,0 +1,18 @@
+{
+  "grid": [
+    1,
+    2,
+    3,
+    5,
+    10
+  ],
+  "checkpoint": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "precision": "HF BF16 dequantized eager, RLT packed message pass on full prompt",
+  "single_row_head_max_diff": {
+    "1": 0.0950469970703125,
+    "2": 0.09465980529785156,
+    "3": 0.09465980529785156,
+    "5": 0.09309768676757812,
+    "10": 0.09033870697021484
+  }
+}

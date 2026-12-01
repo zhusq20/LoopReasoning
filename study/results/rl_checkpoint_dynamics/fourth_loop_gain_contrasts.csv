@@ -1,0 +1,5 @@
+training_condition,reference_condition,n_test_questions,fourth_loop_gain_pp,reference_fourth_loop_gain_pp,paired_difference_pp,question_bootstrap_95_low_pp,question_bootstrap_95_high_pp
+grpo@150,base,500,4.4,1.8,2.6,-2.6,7.8
+trunc2@150,grpo@150,500,3.8,4.4,-0.6,-5.4,4.2
+trunc1@150,grpo@150,500,-1.0,4.4,-5.4,-10.2,-0.4
+trunc2@150,trunc1@150,500,3.8,-1.0,4.8,0.2,9.4

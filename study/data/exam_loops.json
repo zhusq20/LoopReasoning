@@ -1,0 +1,262 @@
+[
+  {
+    "id": "cereal",
+    "paper": "0607_s19_31",
+    "parts": "3(a), both answer blanks",
+    "stem": "A packet of cereal costs $2.80. You have $20.",
+    "a": "What is the largest number of these packets you can buy?",
+    "b": "How much change do you get in dollars?",
+    "gold_a": "7",
+    "gold_b": "0.4"
+  },
+  {
+    "id": "cars",
+    "paper": "0607_s19_31",
+    "parts": "5(b), 5(c)(iii)",
+    "stem": "Henri counts people in cars passing through his village. Cars with 1, 2, 3, 4 and 5 people have frequencies 35, 25, 20, 10 and 10 respectively.",
+    "a": "How many cars did Henri record in total?",
+    "b": "What is the mean number of people per car?",
+    "gold_a": "100",
+    "gold_b": "2.35"
+  },
+  {
+    "id": "fares",
+    "paper": "0607_s19_32",
+    "parts": "2(a)(i–ii)",
+    "stem": "Mr and Mrs Tan take their three children on a boat trip. The fare is $15 per adult and $8 per child.",
+    "a": "What is the total fare in dollars?",
+    "b": "How many dollars in change do they receive from $100?",
+    "gold_a": "54",
+    "gold_b": "46"
+  },
+  {
+    "id": "rabbit",
+    "paper": "0607_s19_32",
+    "parts": "5(a)(i–ii)",
+    "stem": "Siobhan builds a right-triangular rabbit run. A length x of garden fence forms one side. Wire mesh forms the other two sides, measuring 16 m and 20 m. The 20 m side is the hypotenuse.",
+    "a": "Find x in metres.",
+    "b": "Find the area of garden used for the run in square metres.",
+    "gold_a": "12",
+    "gold_b": "96"
+  },
+  {
+    "id": "triangle",
+    "paper": "0607_s19_33",
+    "parts": "8(a)(ii–iii)",
+    "stem": "Right triangle ABC has sides 12 cm, 16 cm and 20 cm. The perpendicular from the right angle to the 20 cm side has length x.",
+    "a": "Find the area of ABC in square centimetres.",
+    "b": "Use that area to find x in centimetres.",
+    "gold_a": "96",
+    "gold_b": "9.6"
+  },
+  {
+    "id": "television",
+    "paper": "0607_s19_41",
+    "parts": "1(a), 1(c)",
+    "stem": "A shop reduces every price by 15% in a sale. A television originally cost $630.",
+    "a": "Calculate its sale price in dollars.",
+    "b": "After one week the shop reduces the television's price by a further 5% each week until it is sold. How many weeks from the start of the sale does it take to reach half the original price?",
+    "gold_a": "535.5",
+    "gold_b": "12"
+  },
+  {
+    "id": "zoo",
+    "paper": "0607_s20_31",
+    "parts": "5(a), both answer blanks",
+    "stem": "Cinzia, aged 12, visits the zoo with her mother. Admission costs $25 per adult and $14 per child under 16.",
+    "a": "What is their total entrance fee in dollars?",
+    "b": "How much change in dollars do they receive from $50?",
+    "gold_a": "39",
+    "gold_b": "11"
+  },
+  {
+    "id": "spheres",
+    "paper": "0607_s20_42",
+    "parts": "4(c)(i–ii)",
+    "stem": "A metal cylinder, length 18 cm and radius 4 cm, is removed from a cuboid. The cylinder is melted to form 16 identical spheres.",
+    "a": "Find the volume of one sphere in cubic centimetres.",
+    "b": "Find the radius of one sphere in centimetres.",
+    "gold_a": "18*pi;56.5;56.6;56.54:56.56",
+    "gold_b": "13.5**(1/3);2.38:2.382"
+  },
+  {
+    "id": "roses",
+    "paper": "0607_s21_32",
+    "parts": "1(b)(i–ii)",
+    "stem": "Roses cost $1.50 each. Ruri has $10.00 to spend.",
+    "a": "What is the greatest number of roses she can buy?",
+    "b": "How much money in dollars does she have left?",
+    "gold_a": "6",
+    "gold_b": "1"
+  },
+  {
+    "id": "dice",
+    "paper": "0607_s21_32",
+    "parts": "7(b)(i–ii)",
+    "stem": "A fair blue die has a cross on two faces and a circle on the other four. A fair red die has a cross on one face and a circle on the other five. Derk rolls both dice.",
+    "a": "Find the probability of a cross on both dice.",
+    "b": "If Derk rolls the two dice 360 times, how many times is he expected to roll a cross on both?",
+    "gold_a": "1/18;0.0556",
+    "gold_b": "20"
+  },
+  {
+    "id": "school",
+    "paper": "0607_s21_43",
+    "parts": "10(a)(ii–iii)",
+    "stem": "Kris travels to school by bus with probability 0.9 and otherwise by taxi. She is late with probability 0.06 if travelling by bus and 0.01 if travelling by taxi.",
+    "a": "Find the probability that Kris is not late on a given day.",
+    "b": "On how many of 200 school days is she expected not to be late?",
+    "gold_a": "0.945",
+    "gold_b": "189"
+  },
+  {
+    "id": "quartile",
+    "paper": "0607_w19_41",
+    "parts": "1(d–e)",
+    "stem": "Twelve students score 9, 5, 10, 9, 11, 7, 7, 6, 6, 7, 8 and 11 on a spelling test.",
+    "a": "Find the upper quartile.",
+    "b": "Find the interquartile range.",
+    "gold_a": "9.5",
+    "gold_b": "3"
+  },
+  {
+    "id": "languages",
+    "paper": "0607_w19_42",
+    "parts": "8(b)(ii–iii)",
+    "stem": "Each of 100 students studies French, Italian or Spanish, or a combination. Exactly 74 study one language. Exactly 18 study Italian only. Four study French and Italian only, 12 French and Spanish only, and two Italian and Spanish only. Twice as many study French as Italian.",
+    "a": "How many study French only?",
+    "b": "How many study Spanish only?",
+    "gold_a": "40",
+    "gold_b": "16"
+  },
+  {
+    "id": "cone",
+    "paper": "0607_w19_43",
+    "parts": "7(b–c)",
+    "stem": "A child's toy is a cone joined at its base to a hemisphere. Both radii are 4 cm. The cone has perpendicular height 6 cm.",
+    "a": "Find the total external surface area in square centimetres.",
+    "b": "A similar toy has a cone of height 9 cm. Find its total external surface area in square centimetres.",
+    "gold_a": "191;191.1:191.2",
+    "gold_b": "430;429.7:430.2"
+  },
+  {
+    "id": "stamps",
+    "paper": "0607_w20_32",
+    "parts": "3(a–b)",
+    "stem": "A supermarket sells saving stamps at $0.10 each. Each page of a special stamp book holds 35 stamps.",
+    "a": "How much in dollars does it cost to fill one page?",
+    "b": "It costs $49 to fill the book. How many pages does it have?",
+    "gold_a": "3.5",
+    "gold_b": "14"
+  },
+  {
+    "id": "hemisphere",
+    "paper": "0607_w20_41",
+    "parts": "9(a)(i–ii)",
+    "stem": "A solid consists of a 12 cm by 16 cm by 24 cm cuboid and a solid hemisphere of radius 5 cm.",
+    "a": "Find the volume of the whole solid in cubic centimetres.",
+    "b": "Find the volume in cubic centimetres of a similar solid whose hemisphere has radius 3 cm.",
+    "gold_a": "4869:4870",
+    "gold_b": "1050;1051:1052"
+  },
+  {
+    "id": "balls",
+    "paper": "0607_w20_41",
+    "parts": "11(a)(i–ii)",
+    "stem": "A bag contains only 4 red, 5 black and 3 white balls. In an experiment one ball is chosen at random.",
+    "a": "Find the probability that it is not black.",
+    "b": "If this experiment is carried out 1440 times, how many times is the ball expected not to be black?",
+    "gold_a": "7/12;0.583",
+    "gold_b": "840"
+  },
+  {
+    "id": "car_loan",
+    "paper": "0607_w20_42",
+    "parts": "1(b)(i–ii)",
+    "stem": "Asif buys a car costing $19,975. Option 1 is to pay 10% of this price and then $345 per month for five years. Option 2 is to borrow the whole price and repay it at the end of five years with 2.5% annual compound interest.",
+    "a": "How much in dollars would Asif pay in total under Option 1?",
+    "b": "By how many dollars is Option 2 cheaper than Option 1?",
+    "gold_a": "22697.5",
+    "gold_b": "97.62"
+  },
+  {
+    "id": "metal",
+    "paper": "0607_w20_43",
+    "parts": "6(a), 6(b)(i)",
+    "stem": "A solid consists of a cylinder and two hemispheres. The cylinder has radius 3 cm and length 11 cm. Each hemisphere has radius 3 cm.",
+    "a": "Find the volume in cubic centimetres, giving your answer in terms of pi.",
+    "b": "The solid is melted and all its metal is made into a cylinder of length 15 cm. Use the volume to find the radius of this cylinder in centimetres.",
+    "gold_a": "135*pi",
+    "gold_b": "3"
+  },
+  {
+    "id": "disc",
+    "paper": "0607_w21_31",
+    "parts": "9(a–b)",
+    "stem": "A metal disc is a cylinder of radius 15 cm with a cylindrical hole of radius 3 cm cut through its centre. The disc is 2 cm high.",
+    "a": "Find the area of its ring-shaped face in square centimetres.",
+    "b": "Find the volume of the disc in cubic centimetres.",
+    "gold_a": "216*pi;679;678.5:678.7",
+    "gold_b": "432*pi;1360;1357:1358"
+  },
+  {
+    "id": "aircraft",
+    "paper": "0607_w21_32",
+    "parts": "7(c)(i–ii)",
+    "stem": "An aircraft flies 40,000 km around the Earth in 67 hours.",
+    "a": "Change 67 hours to seconds, giving the answer to two significant figures.",
+    "b": "Find the average speed of the aircraft in metres per second.",
+    "gold_a": "240000",
+    "gold_b": "166;167;165.8:166.7"
+  },
+  {
+    "id": "marks",
+    "paper": "0607_w21_43",
+    "parts": "1(a)(v), 1(b)",
+    "stem": "In a group of 180 examination students, marks 0 through 10 have respective frequencies 3, 7, 16, 11, 7, 32, 20, 26, 28, 19 and 11.",
+    "a": "Find the mean mark of these students.",
+    "b": "A different group of 140 students takes the same examination. The combined mean of all 320 students is 6.5. Find the mean mark for the additional 140 students.",
+    "gold_a": "5.93;5.927:5.928",
+    "gold_b": "7.23;7.24;7.232:7.237"
+  },
+  {
+    "id": "compost",
+    "paper": "0607_w22_31",
+    "parts": "8(a)(i–ii)",
+    "stem": "A circular flower bed has radius 130 cm. Compost is to cover it to a depth of 15 cm.",
+    "a": "Find the volume of compost needed in cubic centimetres.",
+    "b": "Compost comes in 120-litre bags. What is the minimum number of bags required?",
+    "gold_a": "796000;796300:796500",
+    "gold_b": "7"
+  },
+  {
+    "id": "square",
+    "paper": "0607_s18_32",
+    "parts": "10(a)(i–ii)",
+    "stem": "A square of side 8 cm contains a smaller square with one vertex on each side of the larger square, 1 cm from the corresponding corner. The four corner triangles are congruent.",
+    "a": "Find the area of one corner triangle in square centimetres.",
+    "b": "Using that area, find the area of the smaller square in square centimetres.",
+    "gold_a": "3.5",
+    "gold_b": "50"
+  },
+  {
+    "id": "bridge",
+    "paper": "0607_s18_33",
+    "parts": "9(a–b)",
+    "stem": "A model train bridge is a cuboid, 38 cm wide, 12 cm high and 8 cm deep. Two identical rectangular tunnels pass all the way through it, each 7 cm high. The three upright strips at the front (left, middle and right) are each 2 cm wide.",
+    "a": "Find the area of the front face excluding the tunnel openings, in square centimetres.",
+    "b": "Find the volume of the bridge in cubic centimetres.",
+    "gold_a": "232",
+    "gold_b": "1856"
+  },
+  {
+    "id": "angles",
+    "paper": "0607_s22_32",
+    "parts": "4(b–c)",
+    "stem": "A, Q, B lie on one straight line in that order and P, B, C on another in that order. PQ = PB and angle QBC is 108 degrees.",
+    "a": "Find angle QPB in degrees.",
+    "b": "Find angle AQP in degrees.",
+    "gold_a": "36",
+    "gold_b": "108"
+  }
+]

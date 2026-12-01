@@ -1,0 +1,39 @@
+diff --git a/xllm/modules/fused_ops/attention/flash.py b/xllm/modules/fused_ops/attention/flash.py
+index f9db686..6b8c95f 100644
+--- a/xllm/modules/fused_ops/attention/flash.py
++++ b/xllm/modules/fused_ops/attention/flash.py
+@@ -18,7 +18,10 @@ elif FLASH_ATTN_3:
+     FLASH_ATTN_4 = False
+     FLASH_ATTN_3 = True
+ else:
+-    import flash_attn_2_cuda as flash_attn_gpu
++    try:
++        import flash_attn_2_cuda as flash_attn_gpu
++    except ModuleNotFoundError:
++        flash_attn_gpu = None  # The native eager causal-attention path does not call FlashAttention.
+     FLASH_ATTN_4 = False
+     FLASH_ATTN_3 = False
+ 
+diff --git a/xllm/modules/fused_ops/conv/fla_causal_conv1d.py b/xllm/modules/fused_ops/conv/fla_causal_conv1d.py
+index 22dde35..6eddb96 100644
+--- a/xllm/modules/fused_ops/conv/fla_causal_conv1d.py
++++ b/xllm/modules/fused_ops/conv/fla_causal_conv1d.py
+@@ -4,11 +4,13 @@ import torch
+ from torch import Tensor
+ import torch.nn.functional as F
+ 
+-from fla.modules.conv.triton import (
+-    causal_conv1d_fwd,
+-    causal_conv1d_bwd
+-)
+-from fla.ops.utils import prepare_chunk_indices
++try:
++    from fla.modules.conv.triton import causal_conv1d_fwd, causal_conv1d_bwd
++    from fla.ops.utils import prepare_chunk_indices
++except ModuleNotFoundError:
++    def _missing_fla(*args, **kwargs):
++        raise ImportError("Install fla to run a convolution backend")
++    causal_conv1d_fwd = causal_conv1d_bwd = prepare_chunk_indices = _missing_fla
+ from einops import rearrange
+ from xllm.modules.utils import get_cu_seqlens_from_bos_mask
+ 
