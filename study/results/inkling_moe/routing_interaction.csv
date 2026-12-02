@@ -1,0 +1,3 @@
+anchor,n,fixed_gain_pp,variable_gain_pp,fixed_minus_variable_pp,ci_lo_pp,ci_hi_pp
+reuse_first,500,5.4,1.2,4.2,0.4,8.0
+reuse_second,500,1.2,-0.4,1.6,-0.6,3.8

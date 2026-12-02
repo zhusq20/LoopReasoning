@@ -1,0 +1,12 @@
+contrast,tie_rule,delta_correct,n,difference_pp,ci_low_pp,ci_high_pp
+ouro_minus_d112:composed_minus_bridge_given,first_A_to_E,24,256,9.375,1.953125,16.796875
+ouro:bridge_given_minus_composed,first_A_to_E,28,256,10.9375,5.859375,16.015625
+d112:bridge_given_minus_composed,first_A_to_E,52,256,20.3125,14.453125,26.171875
+d28:bridge_given_minus_composed,first_A_to_E,15,256,5.859375,0.390625,11.71875
+ouro_minus_d112:composed,first_A_to_E,-35,256,-13.671875,-19.53125,-7.8125
+ouro_minus_d112:bridge_given,first_A_to_E,-59,256,-23.046875,-30.078125,-16.015625
+ouro_minus_d28:composed,first_A_to_E,-2,256,-0.78125,-7.03125,5.46875
+ouro_minus_d28:bridge_given,first_A_to_E,11,256,4.296875,-2.734375,11.71875
+d112_minus_d28:composed,first_A_to_E,33,256,12.890625,5.859375,19.921875
+d112_minus_d28:bridge_given,first_A_to_E,70,256,27.34375,19.53125,34.765625
+ouro_minus_d112:composed_minus_bridge_given,uniform_over_ties,21.916666666666664,256,8.561197916666666,1.822916666666666,15.33203125

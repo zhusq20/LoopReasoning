@@ -1,0 +1,37 @@
+{
+  "dataset": "HuggingFaceH4/MATH-500",
+  "split": "test",
+  "questions": 500,
+  "dataset_revision": "6e4ed1a2a79af7d8630a6b768ec859cb5af4d3be",
+  "sha256": "35dc41080a3680858b27fa7e0533d2d547825316fc5dafe5d316f4ccc5a06132",
+  "weights": {
+    "fixed": "thinkingmachines/Inkling-2-Mini",
+    "variable": "thinkingmachines/TML-d24-varloop-research"
+  },
+  "revisions": {
+    "inkling-2-mini": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+    "tml-d24-varloop-research": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2"
+  },
+  "task": "Direct, open-ended generation of the final LaTeX answer, native no-thinking chat with assistant opening box provided, greedy, 96 new token ceiling. End at first balanced closing brace of the supplied outer box or native stop. Incomplete or empty answers score zero.",
+  "arms": {
+    "one": "1 native pass",
+    "two": "2 native passes",
+    "three": "3 native passes",
+    "reuse_first": "3 passes; passes 2 and 3 use pass 1 IDs at the same position and physical layer, with current normalized scores",
+    "reuse_second": "3 passes; pass 3 uses pass 2 IDs, with current normalized scores"
+  },
+  "primary": [
+    "native three vs native one at fixed resident parameters",
+    "native three vs reuse_first at equal expert invocation count"
+  ],
+  "secondary": [
+    "two vs one",
+    "three vs two",
+    "three vs reuse_second"
+  ],
+  "grading": "Project Math-Verify boxed equivalence, one output per problem, all 500 in the denominator.",
+  "uncertainty": "Question-paired bootstrap 95% percentile intervals, exact two-sided McNemar tests. Report wrong-to-right, right-to-wrong, invalids, cap hits and breakdown by official subject and difficulty. Secondary comparisons descriptive.",
+  "timing": "Paired fixed input token sequences and 16 decode steps, B=1 and B=8, warm up each condition, alternate condition order, synchronize CUDA. Measure elapsed forward including prefill and decode, resident weights, attention KV and allocated peak; report hardware, co-tenancy and runtime.",
+  "routing": "Compute per-token expert unions over the three native passes, at the same final prompt position of each of the 500 questions and each of 12 middle layers. These logical ID counts do not measure memory traffic or inter-device communication.",
+  "supplement_after_quality": "Repeat all 500 complete answers per policy without capturing routes, timing the five policies on the same physical GPU in each matched batch of ten; stratify policy order by groups of five batches. Grade the timed answers independently and report summed elapsed time divided by correct answers, including time spent on incorrect items. Paired bootstrap by entire batch. Supplementary one versus three passes with the first expert IDs held uses the original per-question results. Compare the two checkpoints’ routing effects descriptively by computing their difference in paired correctness changes on each common problem. Bootstrap problems jointly across checkpoints for these exploratory intervals."
+}

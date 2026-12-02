@@ -1,0 +1,8 @@
+# Per-question replay records and hidden states are kept in the experiment workspace.
+/eval/
+/train/
+/validation/
+/pilot/
+coverage.tmp
+/feature_archives/*.tar.zst
+/feature_archives/*.part

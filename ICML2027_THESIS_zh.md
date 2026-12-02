@@ -2,9 +2,11 @@
 
 ICML 2027 论文主线
 
-在已经读到的文字上再算一轮，模型会推进一步推理，还是重新衡量已有的答案？本文研究预训练循环语言模型的**归纳偏置**（inductive bias），即同一组共享层在许多新题上反复表现出的计算倾向。**额外轮数偶尔能推进多跳推理，但“一轮多推一跳”没有成为这些模型的一般规律。浅轮对隐藏状态的改动通常较大，多数时候保留或重新排列已有的下一词候选，少数改选足以改变后续解法。晚轮通常较少换词，保留首选时有些预测变得更确定，有些几乎不动。在常用轮数的末段，整题成绩的净收益也可能已经很小。** 这种前后分工在深轮状态仍持续移动的模型上同样可见。
+在已经读到的文字上再算一轮，模型会推进一步推理，还是重新衡量已有的答案？本文研究预训练循环语言模型的**归纳偏置**（inductive bias），即同一组共享层在许多新题上反复表现出的计算倾向。**额外轮数偶尔能推进多跳推理，但“一轮多推一跳”没有成为这些模型的一般规律。浅轮对隐藏状态的改动通常较大，多数时候保留或重新排列已有的下一词候选，少数改选足以改变后续解法。晚轮通常较少换词，保留首选时有些预测变得更确定，有些几乎不动。在常用轮数的末段，整题成绩的净收益也可能已经很小。** 深轮状态仍持续移动的模型上也能观察到选词趋稳。第五节沿层和轮两个方向追踪证据与答案何时可辨，并与等深的普通 Transformer 比较。
 
-这一倾向让模型在推理时有两种增加计算的方式。多写一步思维链（chain of thought，CoT），可以把中间结果写下来、换一种运算或回头检查。多算一轮 loop，则在写出下一个文字片段前，用同一组参数再更新一次已有状态。两者可以在同一份解答中互补。在 Ouro-1.4B 的 512 道 GSM8K 复核题上，把已生成文字的缓存改为跨轮共享，同时让浅轮草拟、深轮核验，每获得一个正确答案所用的 GPU 时间减少了 41%，整题正确率的点估计下降 2.54 个百分点。
+智谱在 GLM-5.4 的 750B 基座上让中间 28 层运行两轮。在另做的 30B 同构模型对照中，参数量相同，循环版多用约 10% 的总训练计算量。监督微调后，循环版在 GPQA-Diamond、MMLU-Pro 等评测上得分提高，平均输出长度缩短约 10% 至 14%，缩短的主要是作答前写出的思维链（chain of thought，CoT）。智谱也报告旗舰模型在长程任务中有时会花很久反复检查。输出缩短来自 30B 的受控比较，长时间自查是对旗舰模型的定性观察。我们可以在同一份权重上追问，模型少写一段推导，究竟是因为它在落笔前已经算出了下一步，还是因为答案已经写下，它决定不再验算？[智谱的模型说明与 30B 对照](https://www.zhipuai.cn/zh/news/164)
+
+**一次循环给同一段已读文字增加计算深度。写下一步推导，则给后文增加一处可以重新读取的记录。** 两者可以接力。在一道真实试卷题里，我们把第一问的结果“抽到非黑球的概率为 7/12”写给可变轮数版 Inkling，再让它直接答 1,440 次中预计抽到多少次非黑球。每个位置都取概率最高的片段，只算一轮答 1,080，算五轮答对 840。即使中间结果已经写明，额外循环仍可能帮助模型用好它。把循环称为“隐式思维链”时，值得检验的是后轮实际使用了什么中间结果，以及它改变了此后哪一步选择。[真实试卷的两问与完整答案](study/EXAM_LOOPS_zh.md)
 
 基础预训练权重的主要证据来自两份 Ouro、Huginn 和 Parcae。单列两份经过后训练的 Inkling，区分可变轮数版和固定三轮版。Dory 的常用两轮只提供一次相邻更新。公开成品模型的比较能描述学到的倾向。进一步归因于哪种训练数据、目标或架构，需要成对训练对照。[模型与权重说明](study/README.md) · [成对预训练权重的对照](study/REAL_LOOP_PATHS_zh.md)
 
@@ -16,7 +18,7 @@ ICML 2027 论文主线
 
 可变轮数版 Inkling 给出了正例。在 256 条真实两跳链上，从 1 到 5 轮的正确率提高了 12.5 个百分点。原题比直接给出中间实体时多提高 **9.4 个百分点**，配对 95% 区间为 **2.7 至 16.4**。这个增益在中期训练覆盖的 1–5 轮之内。从 5 轮加到 10 轮，发布方的六跳查表题仍从 **32.1% 提高到 43.4%**。我们独立构造的查表题上，同样取六跳、同样从 5 到 10 轮，正确率是 **30% 到 29%**。另一个 1,200 题确认集的各跳等权平均增益为 **0.5 个百分点**（95% 区间 **−1.4 至 2.4**）。深度外推可以发生，其收益也会随题目分布改变。[真实两跳与独立确认集](study/RESULTS_zh.md) · [同跳数比较](study/KHOP_zh.md) · [Inkling 发布方的逐跳结果](https://thinkingmachines.ai/news/inkling-2-mini/#mini-multi-hop-lookup)
 
-**一个与这些结果相符的解释是，下一步是否还要做同一种事。** 六跳查表题里，拿到一个名字就可以去下一张表再查一次。只要后续轮让下一项对应关系更容易读出，就有机会改对终答。在独立的三跳题上，可变版 Inkling 从 1 到 5 轮时，第二、三跳实体都逐渐更容易从答案位置读出，两个读数同时增强。数学题的下一步却可能要换一种运算、改走另一条解法，或者决定可以交卷。加强已有候选，既可能纠正犹豫中的选择，也可能让模型坚持原来的错误。在科学选择题 ARC-Challenge 上，Ouro-2.6B 从 4 到 16 轮正确率由 94.5% 降到 81.2%。这些结果与循环可以重复应用已学运算的解释相符。要确定模型在哪一轮实际利用了哪一跳，还需要看到先前得到的实体怎样影响后来的答案。[中间实体的逐轮读出与干预](study/RESULTS_zh.md) · [通用任务的深度对照](study/results/depth_contrasts.csv)
+**当下一步可以接着用上一步的结果时，循环有机会在落笔前完成这段推理。** 六跳查表就是这样的单向合成。查到一个名字，把它当作下一次查询的起点，同一个操作就可以继续。在独立的三跳题上，可变版 Inkling 从 1 到 5 轮时，第二、三跳实体都逐渐更容易从答案位置读出，两个读数同时增强。要从这里认定模型先算出第二跳、再拿它算第三跳，还需要看到改变前一个结果会怎样影响后一个。数学题则可能要换一种运算、改走另一条解法，或者决定可以交卷。加强已有候选，既可能纠正犹豫中的选择，也可能让模型坚持原来的错误。在科学选择题 ARC-Challenge 上，Ouro-2.6B 从 4 到 16 轮正确率由 94.5% 降到 81.2%。[中间实体的逐轮读出与干预](study/RESULTS_zh.md) · [通用任务的深度对照](study/results/depth_contrasts.csv)
 
 ## 浅轮改动通常较大，深轮仍可能持续移动
 
@@ -32,6 +34,8 @@ ICML 2027 论文主线
 
 两次离同一参照点一样远，也可能走到了不同位置。直接在每题上比较当前状态与一至五轮前的状态，固定版有 **15/16** 题离三轮前最近，在另抽的题上复现为 **45/48**。可变版在原样本上只有 **2/16**。这给出了固定版在观测范围内近似三轮往返的证据。Blayney 等发现，多份模型反复运行到循环块内的同一层时，其状态会趋稳。固定版 Inkling 每次运行完整个循环块后仍反复走远，构成了将这种不动点解释推广到所有模型的反例。某个更新函数存在不动点、一道实际题能否走到那里，以及深轮是否仍有助于作答，是三个不同的判断。[逐题返回检验与独立复核](study/results/loop64_distance/inkling_summary.csv) · [延长到 128 轮的观测](study/results/loop128_distance/README.md) · [Blayney 等，NeurIPS 2026](https://arxiv.org/abs/2604.11791)
 
+固定三轮版 Inkling 的跨轮消息门会随状态改变开度。固定消息门或专家名单对深轮往返的影响见附录实验。这些测量定位了三轮节奏的来源。下文另在模型常用的前三轮检验中间层计算和专家重选对完整答题的作用。[深轮部件干预](study/results/inkling_schedule/phase_probe/README.md) · [MATH-500 完整答题](study/results/inkling_moe/README.md)
+
 ## 早期偶尔推进解法，晚期更多保留并调整已有预测
 
 **浅轮多在已有候选中选择，偶尔可见一步计算。** 让模型读完来自 GSM8K 和 SVAMP 的 714 道数学原题，停在“答案是”后。分别让每个位置只算指定轮数，每次都取概率最高的片段，直到写出完整整数。Ouro-2.6B 在弹珠题上只算 1、2、3 轮时分别答 **120、250、270**。250 是 5 盒各 50 颗的总数，270 再计入新得的 20 颗。该模型有 **27/714** 题先写出参考中间数、随后首次写出终答，打乱同类题的中间数标签后平均有 9.7 题。看全部 714 题的答案首片段，Ouro-2.6B 从第 1 到第 2 轮有 **407** 题保留首选，**273** 题改选第一轮已排前五的片段，仅 **34** 题改选前五以外的片段。七份权重按同样口径统计，保留首选或改选原前五的比例为 70.4%–98.5%。这里的“精化”指下一片段的候选排序。仅看答案的开头会低估后续数字的变化。中间数先出现，也仍需证据说明后轮实际用过它。[完整答案与打乱标签对照](study/LOOP_ROLES_zh.md) · [相邻轮的选词与改对计数](study/results/loop_roles/summary/exp1_transitions.csv)
@@ -42,29 +46,76 @@ ICML 2027 论文主线
 
 **“锐化”要说明对什么量、在哪些位置发生。** 在每个自然生成位置，首选保持、其概率上升、整张词表的概率更集中（熵下降），就记为一次输出锐化。下列比例的分母均为各模型在 48 题上的全部实际生成位置，包括生成的停止符。Ouro-2.6B 在第 3→4 轮的全部生成位置中有 **97.8%** 保留首选，**53.5%** 满足锐化，若要求首选概率至少上升 1 个百分点则为 **12.7%**。Huginn 第 31→32 轮三项分别为 **99.6%、46.7%、5.9%**。所以跨模型最稳的结论是“深轮多保留首选，部分位置继续锐化”。“多数深轮都在锐化隐藏状态”仍是更强的假设。若要检验隐藏状态本身，可以固定浅轮的首选和次选，用同一输出读出器测量两者的分差随轮数怎样变化，并在归一化后的状态上复测，以区分状态变长和方向改变。应分别报告分差增大、减小、几乎不动和首选改变的位置比例。现有 Inkling 答案位结果也提示，简单把第一轮分布整体调尖，最多解释第 1 到第 5 轮平均分布差异的 21.2%。[按轮次和位置统计](study/results/natural_profile/by_loop.csv) · [整体调尖的对照](study/CODA_TRAJECTORY_zh.md)
 
-## Loop 与思维链怎样分配推理时的计算
+### 已写出中间结果后，额外循环会怎样改变后续推导？
 
-CoT 每写下一步，都能把新的事实、算式或疑问留给后文，解法和长度可以随题改变。Loop 在相同文字上重复计算，省去了写出一步再读回的过程，但能利用的仍是已有文字和上一轮留下的状态。堵车题中，CoT 把算出的结果留在了前文，接下来的 loop 影响模型会不会再写一遍验算。节省下来的文字能抵消多少额外循环计算，取决于每个位置多算的成本。[自然生成时的草稿、答案和选词](study/INKLING_DRAFT_DYNAMICS_zh.md)
+《Loop Transformer 不是隐式思维链》提出，顺着已有条件往下算，与保留几种解法以便回头检查，对记忆的要求不同。试过一种解法又遇到错误时，模型从哪里找回另一个假设和当时的依据？显式草稿可以把两种假设写在不同位置。测试报错后，模型可以重读原先的条件，把新收到的报错与另一种解释对照，失败的尝试也仍然可读。在写出下一个片段前多算一轮，题文的位置数保持不变，注意力仍能读取前文，有些架构也会传递多组跨轮消息。在这些状态中能同时保留多少假设、后来能否分别取用，要看模型学会了怎样计算。[Inkling 的跨轮消息](https://thinkingmachines.ai/news/inkling-2-mini/#looping-design)
 
-**Can a shallow loop write the next token early enough to save time?** After reading a math problem, each checkpoint starts a solution using its highest-probability token at every step. A shallow pass proposes the next token and its own full-depth pass verifies the proposal. The same draft depths transfer from GSM8K to MATH-500. On MATH-500, Dory accepts 95.1% of drafts and gains 1.02× in decode speed. TML-d24-varloop-research accepts 94.6% and gains 1.48×. Writing a token already takes Dory only two loops. How much work remains after a shallow prediction helps explain why similar acceptance can yield different wall-clock savings.
+**落笔前能算出什么，与算出之后还想写什么，可以在同一道题上分开看。** 让可变版 Inkling 读上述 12 道 GSM8K 的原题，要求马上写最终数值，每个位置只算指定轮数，每次取概率最高的片段。只给题目时，1、3、5 轮都答对 **2/12**。给同一份一轮草稿，停在一项中间计算后，分别答对 **5、6、4** 题。停在首次把正确数值写作题目所求结果之后，三个轮数都答对 **12/12**。[同一份草稿上的直接作答](study/INKLING_REASONING_LENGTH_zh.md)
 
-![Final-loop state change during decoding, draft acceptance, normalized output length and decode speedup.](study/results/infra_figures/speculation.png)
+让同一个模型自行写到交卷，更多循环也可能把它带回已经算过的问题。募捐题上，三轮和五轮都得出 6,600，五轮又回头考虑朋友捐的 200 是否应计入，草稿 token 数从 354 增至 611。这里只数草稿正文，排除题目、正式回答、通道标记和停止符。结合前面的堵车题，同一模型既能省掉一次复核，也能发起一次复核。对于长程工程任务，一种可能是，如果多算一轮让模型更容易发现疏漏，按最终通过率给奖励就可能鼓励它花更多时间自测。要检验这个解释，需要在同一任务与预算下比较首次提交是否正确、每次自测实际修正了什么，以及通过后是否仍反复检查。[草稿标注与分叉续写](study/INKLING_DRAFT_DYNAMICS_zh.md)
 
-*Figure 1. Shallow prediction with full-depth verification.* For each checkpoint we measure the final update it actually executes while writing each token, from loop $T-1$ to loop $T$. The left panel averages the relative state change over 23 post-prefill positions per question and 32 questions per benchmark. Each model keeps the same color in both figures. The other panels report draft acceptance, tokens generated per full-depth budget of sequential loops, and measured decode speedup. [Metric, data and English caption](study/results/infra_figures/README.md#shallow-prediction-on-two-mathematics-benchmarks) · [Dory implementation controls](study/results/dory_decode/README.md)
+发布方也让可变版 Inkling 写出解法，在 GPQA Diamond 与 DeepSWE v1.1 上比较一至五轮。在其测试范围内，增加轮数通常能让模型在相同的显式推理 token 数下取得更高得分，三轮之后的收益趋缓。给定生成长度的正确率与给定运行时间的正确率对应不同预算。前者衡量写了多少，后者还取决于每个位置执行了多少层、保存多少注意力记录。本研究的 MATH-500 直接作答隔离了长草稿策略，第六节在完整解法上同时测量 KV 共享与浅轮草拟的答对题数和用时。[Inkling 的显式推理长度对照](https://thinkingmachines.ai/news/inkling-2-mini/#monitorability-of-looped-transformers) · [跨模型解码与缓存实测](study/results/infra_figures/README.md)
 
-**Which earlier positions can share the final loop’s keys and values?** Seven checkpoints read the same three examples and 128 GSM8K questions. Keeping each loop’s prompt KV and sharing only the generated history saves 9.7–29.7% of resident attention KV at the observed stopping lengths. Among the six checkpoints with nonzero baseline accuracy, five have a net change of one question in either direction (0.8 percentage points), and TML-d24-varloop-research gains four (3.1 points). On Ouro 1.4B, per-loop KV gives 75.0% accuracy, output-only sharing gives 74.2%, prompt-only sharing gives 4.7%, and sharing both gives 0.0%. TML-d24-varloop-research favors prompt-only sharing on this sample (89.8% versus 82.8% for output-only). Parcae scores zero even with independent per-loop KV. For Ouro 1.4B the paired 95% interval spans −7.0 to +5.5 points, so this sample still allows a practically important loss. [Paired accuracies and memory](study/results/infra_figures/README.md#terminal-kv-sharing) · [Decoded answers and implementation controls](study/results/terminal_kv/zero_audit/README.md)
+## 第五节　一轮内部和不同轮次之间，层怎样分工？
 
-![GSM8K final-answer accuracy and attention KV memory saved when sharing the prompt, the generated history, or both.](study/results/infra_figures/terminal_kv.png)
+模型读完四段材料和一道两跳问题，停在短答开头。比如题目问 Julien Bernard 的父亲出生在哪里，有一段告诉它父亲是谁，另一段给出出生地。我们沿着计算过程，从同一题末位置检验四件事：能否指出这两条证据各在哪一段，能否从候选中认出父亲，以及能否认出出生地。各项探测都从四个选项中取读出器评分最高的一项。模型此时还没有写答案。[原题与读出方法](study/EARLY_LATE_LOOP_ROLES_PLAN_zh.md)
 
-*Figure 2. Retaining loop-specific KV for the prompt and the generated solution.* Each layer shares across its own loop visits. Accuracy counts final numerical answers over 128 questions. The right panel reports resident attention KV at the observed stopping length of each run, with a 16-position allocation block for the output. The companion table holds lengths fixed to isolate the saving due to the cache layout. [Figure, caption, data and LaTeX](study/results/infra_figures/README.md#terminal-kv-sharing) · [Terminal-KV reference protocol](https://arxiv.org/pdf/2610.06833)
+### 5.1 一轮的入口、中部和出口分别能读到什么？
 
-A separate dual-proposal pipeline reaches 2.61–2.93× on the three checkpoints supported by the frozen local engine. In archived full MATH-500 solutions, Ouro-1.4B reduces mean decode time from 39.47 to 12.53 seconds with 230/500 correct in both arms at a 512-token cap. With both generated-history KV sharing and speculation enabled, an independent 512-question GSM8K run on Ouro-1.4B cuts mean whole-request time from 4.42 to 2.52 seconds, with accuracy changing from 412/512 to 399/512. This misses the prespecified two-percentage-point noninferiority margin. The evidence supports complementary ways of spending test-time compute. CoT can extend the written solution, and a shallow loop can lower the cost of producing it. [Paired full-solution results and stopping limits](study/LOOP_INFRA_zh.md) · [Per-model draft depths and pipeline coverage](study/results/infra_figures/README.md#evidence-behind-the-checkpoint-coverage)
+IFM middle 先执行 8 个独立层（prelude），再将同一组 12 层执行 8 轮，最后执行另外 8 个独立层（coda）。只有第一轮的入口直接接在 prelude 后，只有最后一轮的出口直接连到 coda。中间各轮的出口把状态交给下一轮的入口。与它对照的普通 Transformer 语言模型 IFM D112 从头到尾执行 112 个独立层。两者来自同一训练系列，训练文本量和前向深度匹配，D112 的独立参数更多。每种架构各测一份权重。[架构与训练条件](study/IFM_LOOP_VS_DEPTH_PLAN_zh.md)
 
-## 小型循环语言模型的预训练对照（拟做）
+![两套模型在同一批 2Wiki 题上的逐层四选一读出。横向为组内层号，纵向为轮次或对应深度组。下图补全第 1 至 112 层。](study/results/early_late_loop/summary/layer_roles/2Wiki_layer_map.png)
 
-**同样的循环架构，经过语言预训练以后，会不会自发学会把多给的轮数用于更长的链？** 复用项目已有的约 73 万参数循环语言模型和配对初值。一组在自然文本上预测下一片段，另一组在合成的多跳事实链上学习相同的预测目标，作为专门学习组合运算的对照。两组使用相同的模型、分词器、训练轮数上限和计算预算。合成组记录训练见过的最长链，测评时另生成事实表。自然语料中的潜在推理步数未知。给两组同样的格式示例，再用单跳和训练长度内的题确认它们会读题和作答。[已有小模型预训练设置及其状态测量](study/CONVERGENCE_CAUSES_zh.md)
+**从左向右读第一行。** 在 2Wiki 的 2,048 道题上，分别用入口四层、中间四层、出口四层的题末状态辨认第一条证据。每组对四层和题目等权平均，第一轮的正确率依次为 **35.3%、39.9%、53.6%**。到第八轮，相同三组权重的顺序变成 **70.7%、68.7%、66.8%**。D112 也有相似的变化。取累计深度相同的层，其第一组为 **36.1%、49.2%、71.1%**，第八组为 **65.1%、63.2%、59.5%**。D112 在更浅的累计深度就已容易读出第一条证据，循环模型则在中间几轮逐渐追上。换到 MuSiQue，循环模型首轮出口比入口高 14.2 个百分点，末轮差距只剩 −1.1 个百分点（95% 区间 −2.8 至 +0.5）。图中另两列将中间实体和最终答案限制在相同的可检题目上；2Wiki 为 984 题，MuSiQue 为 622 题。[逐组读数与配对区间](study/results/early_late_loop/summary/layer_roles/layer_groups.csv) · [MuSiQue 同图](study/results/early_late_loop/summary/layer_roles/MuSiQue_layer_map.pdf) · [七份发布权重的逐层图册](study/results/early_late_loop/summary/layer_roles/2Wiki_released_models.pdf)
 
-结果用一张图报告。在训练范围内的短链和超出该范围的长链上，分别让两组模型直接作答，横轴为测试时循环轮数，纵轴为终答正确率，标出训练轮数上限，给出跨训练种子的差异。**同一道题超过训练轮数后还能否提高**衡量深度外推。**多给轮数能否帮助答对训练长度以外的链**衡量链长外推。若两组短链都能答对，只有专门训练组持续受益，才支持训练分布塑造这一倾向。若语言预训练组也受益，就报告使它出现的条件。若该组连短链也做不好，长链低分对归纳偏置的解释力有限。已有小模型实验测量的是预训练后的状态变化，以上多跳成绩有待测量。
+**中间层有单独的职能吗？** 在每题每轮，把中间四层的正确率减去前后两组的均值，再对八轮等权平均。在循环模型里，中间实体的差值在 2Wiki 为 −0.06 个百分点（95% 区间 −0.74 至 +0.61），在 MuSiQue 为 +0.26 个百分点（−0.71 至 +1.21）。两端与中间在这个具体探测目标上十分接近。第一条证据的差值则为 −0.66 和 −1.64 个百分点。这个对照给出了“中间擅长辨认什么”的直接检验，也保留了不同目标之间的差别。[三组层的同题比较](study/results/early_late_loop/summary/layer_roles/layer_groups.csv)
+
+### 5.2 同一组权重再次执行时，证据还能用同一种方式读出吗？
+
+![在循环模型和普通 Transformer 的入口侧、中部、出口侧，固定某一轮或层段训练的读出器，跨深度辨认第一条证据。](study/results/early_late_loop/summary/layer_roles/2Wiki_transfer.png)
+
+第一张图允许每层各自学会怎样认出证据。第二张图固定在某次执行上学到的读出器，再用它读其他轮的同一层。以中部第 6 层为例，在第 4 轮训练的读出器，在独立的 2Wiki 题上读第 4、5、8 轮，正确率依次为 **70.5%、65.7%、31.7%**。固定第 8 轮训练的读出器去读第 8 轮，正确率为 **71.7%**。同一份末轮状态仍含有容易辨认的证据信息，只是第四轮学到的读法到这里已经很难沿用。MuSiQue 的相同四个数字是 **57.7%、54.6%、28.7%、57.1%**。D112 对应中部层也有近处较容易沿用、远处较难沿用的例子。2Wiki 上，其第 4 段读出器用于第 4、5、8 段分别为 **79.5%、70.8%、39.8%**。读出器跨轮失效也可能来自状态整体分布的变化，这些数字只定位了证据读法的适用范围。[读出训练、材料倒序和去问题对照](study/results/early_late_loop/summary/layer_roles/README.md) · [MuSiQue 同图](study/results/early_late_loop/summary/layer_roles/MuSiQue_transfer.pdf)
+
+### 5.3 从可辨认的信息到实际续写
+
+固定版 Inkling 已经写出 `300 - 12 left =`，接下来要填扔掉的水球数。停在同一个等号后，每轮都取概率最高的片段，三轮依次选 12、300、288。在同一回答要写单位的地方，三轮都选 `balloon`。下一步是在这类真实回答上并排画出一层执行前后各候选的分差，核对这层究竟加强了哪个候选，并用局部干预验证少数具体解释。上述事实题热图给出信息何时可辨认；这项回答级检验才能确定某次更新是否帮助模型选中了那个数或词。[水球题原始记录](study/NATURAL_PROFILE_zh.md) · [逐层测量与干预方案](study/EARLY_LATE_LOOP_ROLES_PLAN_zh.md)
+
+扩散模型提供了一种描写轮间变化的方式。在图像扩散中，同一个去噪网络在不同噪声水平上反复使用，图像的轮廓与细节可以在不同阶段显现。对语言模型，可以在同一个等号后分开追踪两件事：各个数字候选合计得到多少概率，以及在这些数字内部，正确结果分到多少概率。前者先稳定、后者在晚轮继续改变，才是这个位置上可检验的“由粗到细”。这些语言模型的轮次没有图像扩散那样预设的噪声日程，第一、第二条证据的标注顺序也不代表粗细层级。[Ho 等的扩散模型与渐进重建](https://hojonathanho.github.io/diffusion/)
+
+## 第六节　逐轮 KV 共享与推测解码
+
+模型写解法时，同一位置的计算有两个可观察的结果。它要选出紧接着写的片段，也要留下后文可以读取的信息。比较后文读取不同轮次的记录，可以检验较浅的记录能否支撑后续作答。让浅轮先提出下一个片段、再由深轮核验，可以检验模型多算几轮后有多少次会保留先前的选择。
+
+### 6.1 KV 共享时，后文能用哪一轮留下的记录？
+
+模型先读完三个示例和一道 GSM8K 原题，再逐步写解法。以四轮 Ouro 为例，注意力层为每个位置保存键和值（KV），让后文能找到并读取它。完整缓存让后文第一轮读前文第一轮留下的 KV，第二轮读第二轮的，依此类推。共享时，题文仍保留各轮 KV，模型在当前位置也算满四轮，取第四轮概率最高的片段。改变的是后文读取已生成位置的哪一轮 KV。
+
+**首轮与末轮有差距，最大的改善出现在第 1→2 轮。** 在随机抽取的 128 道 GSM8K 题上，将 Ouro-2.6B 的共享来源依次设为已生成位置的第 1、2、3、4 轮，分别答对 **79、111、111、104 题**，完整缓存答对 **112 题**。主要对照第 1→4 轮改对 31 题、改错 6 题，净增 **19.5 个百分点**（配对 95% 区间 **10.9 至 28.1**）。第 1→2 轮改对 33 题、改错 1 题，净增 **25.0 个百分点**（**17.2 至 32.8**）。第 2→3 轮有 7 题改对、7 题改错。第 3→4 轮有 3 题改对、10 题改错，净变化为 **−5.5 个百分点**（**−10.9 至 0.0**）。第 2、3 轮的正确题数只比完整缓存少一题，这个样本仍不足以判定等效。[实验结果和误差区间](study/KV_ROUNDS_zh.md)
+
+**固定三轮版 Inkling 在最后一轮留下的记录仍会改变整题结果。** 它读同一组题，每个位置算满三轮，取第三轮概率最高的片段。只改变后文能读取已生成位置的哪一轮 KV，从第 2 轮换成第 3 轮，自由作答时从 **98/128 升到 115/128**。再逐词读回完整缓存生成的同一份解答，和完整缓存选同一个片段的比例反而从 **97.35% 降到 96.47%**。分母是每题被预测的位置，再对 128 题等权平均。两种缓存按逐词一致率和整题正确率排序，结果正好相反。这个对照固定了每个位置实际运行的轮数，单独检验了后文能读取哪份记录的影响。[缓存来源、逐词对照与完整答案](study/KV_ROUNDS_zh.md)
+
+### 6.2 推测解码时，哪些浅轮预测会被深轮接受？
+
+推测解码让浅轮先提出接下来的文字，再由运行到完整轮数的同一模型核验。Huginn 已讨论少轮草拟、多轮核验，LayerSkip 也在浅层退出模型上实现了这一做法。这里用这一规则衡量在不同作答位置上浅轮预测能被保留的概率。[Huginn，NeurIPS 2025](https://arxiv.org/abs/2502.05171) · [LayerSkip，ACL 2024](https://aclanthology.org/2024.acl-long.681/)
+
+![Ouro-2.6B 在不同上文后预测答案开头的理论接受率，以及后文共享不同轮次的 KV 时答对的题数。](study/results/kv_rounds/loop_reuse.png)
+
+*额外一轮对当前词和后文各有多大作用？* **左图看当前词。** Ouro-2.6B 在同一批 264 道 GSM8K 题上准备写最终答案的第一个数字。只读原题和作答提示时，第 1 轮按自己的概率提出一个片段，第 4 轮按标准推测采样规则接受它的理论概率平均为 **35.0%**。读过参考解法、已经看到末步算式时，同一指标为 **92.6%**。两组各有 264 个位置，每题一个。**右图看留给后文的记录。** 模型在另抽的 128 道原题上以四轮生成完整解法，每步取概率最高的片段。横轴标出后文能读取哪一轮的 KV，纵轴为最后答对的题数。[图的 PDF](study/results/kv_rounds/loop_reuse.pdf) · [左图的逐位置统计](study/results/token_positions/by_position.csv) · [右图的整题统计](study/KV_ROUNDS_zh.md) · [推测采样规则](https://proceedings.mlr.press/v202/leviathan23a.html)
+
+左图与下表采用同一批 264 道 GSM8K 题。补写解法普通词时，模型已经看过题面和参考解法的前半句。直接写答案首片段时，只看到题面和作答提示。每处都让两轮看同一上文。下表按标准推测采样计算单步接受率。对每个候选词取浅、深两轮概率的较小值，把这些值加起来，再按本类所有位置取平均。两轮各自独立抽一次得到相同词的概率是另一个量。[双方分布和位置计数](study/results/token_positions/by_position.csv) · [推测采样的接受规则，ICML 2023](https://proceedings.mlr.press/v202/leviathan23a.html)
+
+| Ouro-2.6B 已读到哪里、接着预测什么 | 实际比较位置数 | 第 1 与第 4 轮各取最高概率，首选相同 | 浅轮按概率提出一个片段，第 4 轮接受的理论概率 |
+|---|---:|---:|---:|
+| 已读题面和部分参考解法，补下一个普通词 | 5,626 | 80.1% | 70.5% |
+| 只读题面和作答提示，开始直接写答案 | 264 | 41.3% | 35.0% |
+
+两行同时改变了可见文字和预测目标，差距刻画的是这两种使用情形。另可在模型自己生成的完整草稿上固定上文，比较早、晚两次更新。以 Inkling 可变轮数版自己用五轮写出的 12 份草稿为例，覆盖 2,734 个草稿正文位置，不含题目和停止符。每题等权，第 1 与第 3 轮首选一致率为 93.9%，第 3 与第 5 轮为 97.6%。[各题草稿来源、比较轮次和换词率](study/results/inkling_draft_dynamics/features_by_draft.csv)
+
+**保留各轮独立 KV，只让浅轮草拟。** Dory 和可变版 Inkling 各读完四个示例和一道 MATH-500 原题，开始写解法。两者都用第一轮的首选草拟，Dory 用第二轮核验，Inkling 用第五轮核验。在 32 道题的解法开头，以所有实际草拟片段为分母，分别有 **95.1% 和 94.6%** 通过核验。相对各自每步算满轮数、取概率最高片段的基线，读题后的解码加速分别为 **1.02 倍和 1.48 倍**。接受率相近，每次核验所需的时间和能提前完成的计算仍会影响实测加速。[解码计时与各模型草拟深度](study/results/infra_figures/README.md#shallow-prediction-on-two-mathematics-benchmarks)
+
+**同时启用两项复用后，写完一道题要花多久？** Ouro-1.4B 读完三个示例和一道 GSM8K 原题，自行写出解法，每步取概率最高的片段。基线保留各轮 KV，每个位置串行算满四轮。联合方案读题时也保留四份 KV，生成后只存第二轮的记录。第二轮提出下一片段时，可以提前开始下一位置的计算。第四轮使用这套共享缓存核验，若改选便丢弃草拟状态，按第四轮首选继续。[实现与核验](study/LOOP_INFRA_zh.md)
+
+在独立抽取的 512 道题上，实际提出的 49,084 个片段中有 47,862 个通过核验（97.5%，分母排除读题时选出的首个片段）。每道题的两种设置在同一张卡上计时。从读题到写完答案，平均每题由 **4.42 秒降至 2.52 秒**。完整缓存答对 **412/512** 题，联合方案答对 **399/512** 题，其中 32 题改对、45 题改错。正确率差为 −2.54 个百分点，配对 95% 区间从 −7.92 到 +2.88，包含超过预设 2 个百分点的损失。按全部题目的总用时除以答对题数，平均每答对一题由 5.49 降至 3.23 GPU 秒。附录 C 给出保留逐轮缓存、单独启用草拟时的跨模型对照。[整题质量与用时图](study/results/loop_infra/joint_quality_cost.pdf) · [独立样本与配对统计](study/results/loop_infra/comparisons.csv)
 
 ## 附录 A　深轮的一步为什么会变小？
 
@@ -170,7 +221,41 @@ $$
 
 **每轮读回题文究竟改变了什么？** 若两个同长度前缀共用同一个无注入循环、相同位置和掩码，并且全局压缩系数为 $q<1$，那么 $\|H_t(E)-H_t(E')\|\le q^t\|H_0(E)-H_0(E')\|$。只从初态进入的题文差异在无限深度会消失。有注入时，不同题文可以对应不同的不动点。最简单的例子是 $F_E(H)=aH+b_E$，其中 $|a|<1$。不动点为 $b_E/(1-a)$，而步长每轮都乘 $|a|$。在这个例子中题文能改变最终位置，收缩速度保持相同。实际 Huginn 用 $F_{\alpha,E}(H)=G(W_hH+\alpha W_eE)$ 合并旧状态与题文，$G$ 是后续的四个共享层。改变注入强度 $\alpha$ 也会改变 $G$ 的求导位置，因而可能改变步长衰减，方向取决于学得的权重。具体地，旧状态的微小改动经过一轮时由 $J_G(W_hH+\alpha W_eE)W_h$ 传递。对同一份发布权重，从相同的第八轮状态出发，第九轮起将注入减半，后四步相对位移从 1.77% 升到 53.81%（32 道题各自求四步均值，再取中位数）。这识别了该输入通路对有限轮轨迹的作用。[Huginn 同题干预](study/CONVERGENCE_CAUSES_zh.md)
 
-## 附录 C　推测采样和逐轮 KV 的完整比较
+## 附录 C　逐轮缓存与浅轮草拟的补充对照
+
+### 固定解答开头的草拟与分区缓存测量
+
+**Can a shallow loop write the next token early enough to save time?** After reading a math problem, each checkpoint starts a solution using its highest-probability token at every step. A shallow pass proposes the next token and its own full-depth pass verifies the proposal. The same draft depths transfer from GSM8K to MATH-500. On MATH-500, Dory accepts 95.1% of drafts and gains 1.02× in decode speed. TML-d24-varloop-research accepts 94.6% and gains 1.48×. Writing a token already takes Dory only two loops. How much work remains after a shallow prediction helps explain why similar acceptance can yield different wall-clock savings.
+
+![Final-loop state change during decoding, draft acceptance, normalized output length and decode speedup.](study/results/infra_figures/speculation.png)
+
+*Figure 1. Shallow prediction with full-depth verification.* For each checkpoint we measure the final update it actually executes while writing each token, from loop $T-1$ to loop $T$. The left panel averages the relative state change over 23 post-prefill positions per question and 32 questions per benchmark. Each model keeps the same color in both figures. The other panels report draft acceptance, tokens generated per full-depth budget of sequential loops, and measured decode speedup. [Metric, data and English caption](study/results/infra_figures/README.md#shallow-prediction-on-two-mathematics-benchmarks) · [Dory implementation controls](study/results/dory_decode/README.md)
+
+**Which earlier positions can share the final loop’s keys and values?** Seven checkpoints read the same three examples and 128 GSM8K questions. Keeping each loop’s prompt KV and sharing only the generated history saves 9.7–29.7% of resident attention KV at the observed stopping lengths. Among the six checkpoints with nonzero baseline accuracy, five have a net change of one question in either direction (0.8 percentage points), and TML-d24-varloop-research gains four (3.1 points). On Ouro 1.4B, per-loop KV gives 75.0% accuracy, output-only sharing gives 74.2%, prompt-only sharing gives 4.7%, and sharing both gives 0.0%. TML-d24-varloop-research favors prompt-only sharing on this sample (89.8% versus 82.8% for output-only). Parcae scores zero even with independent per-loop KV. For Ouro 1.4B the paired 95% interval spans −7.0 to +5.5 points, so this sample still allows a practically important loss. [Paired accuracies and memory](study/results/infra_figures/README.md#terminal-kv-sharing) · [Decoded answers and implementation controls](study/results/terminal_kv/zero_audit/README.md)
+
+![GSM8K final-answer accuracy and attention KV memory saved when sharing the prompt, the generated history, or both.](study/results/infra_figures/terminal_kv.png)
+
+*Figure 2. Retaining loop-specific KV for the prompt and the generated solution.* Each layer shares across its own loop visits. Accuracy counts final numerical answers over 128 questions. The right panel reports resident attention KV at the observed stopping length of each run, with a 16-position allocation block for the output. The companion table holds lengths fixed to isolate the saving due to the cache layout. [Figure, caption, data and LaTeX](study/results/infra_figures/README.md#terminal-kv-sharing) · [Terminal-KV reference protocol](https://arxiv.org/pdf/2610.06833)
+
+A separate dual-proposal pipeline reaches 2.61–2.93× on the three checkpoints supported by the frozen local engine. In archived full MATH-500 solutions, Ouro-1.4B reduces mean decode time from 39.47 to 12.53 seconds with 230/500 correct in both arms at a 512-token cap. [Paired full-solution results and stopping limits](study/LOOP_INFRA_zh.md) · [Per-model draft depths and pipeline coverage](study/results/infra_figures/README.md#evidence-behind-the-checkpoint-coverage)
+
+### 末轮 KV 共享能检验一个位置留给后文的信息何时可用
+
+注意力在每层为前文每个位置保存两组向量，供后续位置定位和读取信息，合称 **KV**。Ouro 解码时采用的一个代表性做法是**共享已完成位置的末轮 KV**。例如前一个词已算完四轮，只留下各层第 4 轮的 KV。处理下一个词时，它的第 1、2、3、4 轮都从那里读取前一个词的信息，每一轮照常计算当前位置自己的 KV。逐轮缓存的基线则让第几轮读取前一个词第几轮的 KV。此前比较 vLLM-RLT 缓存布局时，`shared` 对已完成位置采用末轮语义。正文联合实验明确指定第 2 轮。`last_exited` 按轮保存，只在历史位置提早退出时用退出轮补足更深的读取。还有专门按首轮共享设计的模型，如 Mixture-of-Recursions。[引擎的逐词示例](https://github.com/InferMatrixLab/vllm-rlt/blob/4821d47cec92aa1d7d2ec4be5f589d19b2794ae3/docs/kv_layout_computation.md) · [Ouro，第 5.4.2 节](https://arxiv.org/pdf/2510.25741#page=18) · [Mixture-of-Recursions，NeurIPS 2025](https://arxiv.org/abs/2507.10524)
+
+**已有工作的结果。** Ouro 表 14 专门比较生成阶段。在 GSM8K 上，逐轮保留、只留末轮、只留首轮的准确率依次为 **78.92%、78.85%、18.73%**。MATH-500 上依次为 **82.40%、80.40%、8.43%**。作者另测了读入题目时也复用 KV，在 GSM8K 上损失超过 10 个百分点。因此需要明确共享作用于题目还是已生成的文字。仅保留末轮能接近基线，说明这种读法足以支撑该设定下的作答。它没有测出前几轮的状态是否相同，也没有测出后轮是否在做多跳推理。[Ouro 原文表 14 与读入阶段对照](https://arxiv.org/pdf/2510.25741#page=18)
+
+让所有条件逐词读完整缓存实际写出的同一段解法，再各自预测下一个片段。按题等权，后文只读第 1 轮或第 2 轮 KV 时，两种读法有 **95.36%** 的位置选同一片段。只读第 3 或第 4 轮时提高到 **98.58%**。在这批题上，第 2 轮留下的记录已经能让后文的选词和整题表现接近完整缓存，最后两轮留下的记录仍有可影响个题答案的差异。这项干预始终运行四轮，结论限于后文读取哪一份 KV，也不直接识别某一轮执行了哪一步推理。[逐题原始解法与结果图](study/KV_ROUNDS_zh.md) · [已有上下文深度先导](study/RESULTS_zh.md#额外循环在哪里起作用)
+
+**跨模型能复现到哪里。** 增加 Ouro-1.4B、Parcae-770M 和经过后训练的 Dory-4B，对同一批 128 题测完各自常用范围的每一个共享来源。固定上文后，衡量与完整缓存选同一片段的比例。第 1→2 轮带来的增益比最后一次相邻换轮的增益大，Ouro-1.4B、Ouro-2.6B 和 Parcae 三份基础权重的差额分别为 **4.92、2.42、4.24 个百分点**，按题配对的 95% 区间均在零以上。Parcae 的一致率从第 1 轮的 **89.82%** 升到第 2 轮的 **94.22%**，到第 8 轮仍能升至 **99.13%**，说明后面较小的单次改善可以累积。整题正确率留下了不同的边界。两份 Ouro 只读第 2 轮时都只比完整缓存少答对一题。Parcae 用完整缓存也只答对 **1/128**，只能支撑选词层面的分析。原生两轮的 Dory 只读末轮比只读首轮净多答对三题，差值区间覆盖零。正文可用三份基础权重说明早晚 KV 对后文选词的作用，用两份 Ouro 报告基础模型上的数学解题收益，再用 Inkling 检验这种分工的边界。[四份权重的逐轮结果与区间](study/KV_ROUNDS_zh.md) · [跨模型配对图](study/results/kv_rounds/cross_model.pdf)
+
+**后训练的 Inkling 给出了深轮仍能影响后文的例子。** 让固定三轮版与可变版都算满三轮，读题时保留完整缓存，只改变后文读取哪个生成轮次留下的 KV。固定版从只留第 1 轮换为只留第 3 轮，答对数从 **50/128 升到 115/128**，65 题改对、0 题改错。可变版同一对照从 **100/128 升到 112/128**，15 题改对、3 题改错。两份权重的净收益相差 **41.4 个百分点**（按题配对 95% 区间 **31.25 至 51.56**）。固定版仅从第 2 轮换到第 3 轮也净多答对 **17 题**，但它与完整缓存的逐词首选一致率从 **97.35% 降到 96.47%**。在学生人数题上，两种读法写出同样的算式 6 + 12 + 38，一个算成 46，另一个算出 56。可变版算满五轮时，共享第 1 至第 5 轮分别答对 **96、107、113、112、110 题**，完整缓存答对 112 题。第 4→5 轮净少答对 2 题，配对区间覆盖零。即使逐词选项大多保持，在固定版上末轮留下的记录仍能影响最终答案。先前在固定版观察到的较大末轮位移，与这里的行为结果来自两项不同测量，二者之间的因果联系仍待检验。[Inkling 的同轮数比较和五轮结果](study/KV_ROUNDS_zh.md#inkling-的同轮数对照与最后一轮的作用) · [人数题的原始解法](study/results/kv_rounds/inkling-2-mini/item_918.json)
+
+### 全局检索与逐词早退的相关对照
+
+多保留一轮记录的价值，还取决于后轮需要到哪里找证据。GLM-5.4 的第二轮复用首轮选出的远处位置，可以重新分配对这些位置的注意力，并读取本轮更新的局部记录。智谱报告在此设置下，每轮重选远处位置与复用索引的效果接近。值得检验的预训练设想是，让稀疏模型的中间层从早期训练就运行两三轮，各轮独立选择远处位置、保留各自的全局 KV，并按当轮状态选择专家。若后轮能凭刚找到的实体定位另一条远处证据，收益应体现在确实依赖这两条证据的答案上，同时也要计入额外缓存的成本。[GLM-5.4 的注意力与索引对照](https://z.ai/blog/glm-5.4)
+
+TaH2 用“再算一轮会把原文下一个片段预测得好多少”训练模型逐词决定何时退出。在 Qwen3-1.7B 上，作者比较了两份训练上限分别为 2 轮和 8 轮的权重。测试时各用自己的训练上限，每题抽样 32 次，AIME24–26 平均正确率分别为 **15.5% 和 16.2%**。只看按 8 轮上限训练的同一份权重，把测试上限设为 4、8、12 轮，正确率依次为 **13.4%、16.2%、16.2%**。收益在哪一轮趋平，要结合训练深度来读。只有终局奖励时，模型自由生成的解法缺少逐词参考答案，还要判断较早的一轮计算对后来的纠错有多少贡献。在部署端，TaH2 已在稠密模型上将不同深度的请求合批并测量用时。只循环中间层的稀疏模型还会遇到部分请求进入末段、其他请求继续调用中间层专家的情形。能省下多少时间，需要在相同作答质量和实际批量下计时。[TaH2 的训练方法](https://arxiv.org/html/2609.35748v1#S4.SS2) · [推理轮数对照，表 12](https://arxiv.org/html/2609.35748v1#A2.T12) · [实际批处理与延迟，表 2](https://arxiv.org/html/2609.35748v1#S5.T2)
 
 ### 长期收敛、实际工作深度和硬件收益
 
@@ -180,33 +265,46 @@ A separate half-depth control measured all seven checkpoints on 32 GSM8K questio
 
 FlashLoop's published configuration combines sparse updates with cross-loop KV compression. On an L20X with a 4,096-token prompt and 16 output tokens, its KV allocation fell from 3,083 to 561 MiB and request time rose from 0.873 to 1.358 seconds. Full inference and FlashLoop scored 442/512 and 413/512 on ARC-Challenge (paired accuracy difference −5.66 percentage points, 95% interval −9.92 to −1.30). [FlashLoop paper](https://arxiv.org/abs/2609.29812) · [Hardware, settings and paired measurements](study/LOOP_INFRA_zh.md)
 
-### 浅轮草拟与深轮核验能呈现哪些位置改变了选词
+## 附录 D　专家权重存储、整题用时与服务吞吐
 
-推测解码让浅轮先提出接下来的文字，再由运行到完整轮数的同一模型核验。Huginn 已讨论少轮草拟、多轮核验，LayerSkip 也在浅层退出模型上实现了这一做法。这里用这一规则衡量在不同作答位置上浅轮预测能被保留的概率。[Huginn，NeurIPS 2025](https://arxiv.org/abs/2502.05171) · [LayerSkip，ACL 2024](https://aclanthology.org/2024.acl-long.681/)
+### 专家权重与工作缓存各占多少空间
 
-*额外一轮对当前词和后文各有多大作用？* **左图看当前词。** Ouro-2.6B 在同一批 264 道 GSM8K 题上准备写最终答案的第一个数字。只读原题和作答提示时，第 1 轮按自己的概率提出一个片段，第 4 轮按标准推测采样规则接受它的理论概率平均为 **35.0%**。读过参考解法、已经看到末步算式时，同一指标为 **92.6%**。两组各有 264 个位置，每题一个。**右图看留给后文的记录。** 注意力为已经写出的各个位置保存键和值（KV），供后文定位和读取信息。在另抽的 128 道 GSM8K 题上，题文照常保留各轮 KV，生成解法时每个位置都算满四轮、每步取概率最高的片段。只共享已生成位置第 1、2、3、4 轮的 KV，依次答对 **79、111、111、104** 题，保留各轮独立 KV 则答对 **112** 题。换成固定三轮版 Inkling，仅把共享来源从第 2 轮改到第 3 轮就净多答对 **17/128** 题。[图的 PDF](study/results/kv_rounds/loop_reuse.pdf) · [左图的逐位置统计](study/results/token_positions/by_position.csv) · [右图的整题统计](study/KV_ROUNDS_zh.md) · [推测采样规则](https://proceedings.mlr.press/v202/leviathan23a.html)
+权重容量和单步执行时间对应两种预算。稀疏层让每个文字位置只执行少数专家，但同一台设备或同一组设备仍需容纳整套专家库。一个 12 层的中段运行三遍，与三个各有专家的 12 层中段先后运行，可以有相同的专家调用次数。共享权重直接减少的是要存放的专家参数。若相隔 12 层后仍要从显存重新读入专家，每步的读取开销依然存在。若引擎把省下的空间用于保留更多请求的上下文，部署收益则可能首先体现在并发容量上。检验后一项，需要在相同质量和延迟要求下观察随请求到达率变化的服务能力。[推理中的容量与带宽，MLSys 2023](https://proceedings.mlsys.org/paper_files/paper/2023/hash/c4be71ab8d24cdfb45e3d06dbfca2780-Abstract-mlsys2023.html) · [Inkling 的等深度性能模型](https://people.eecs.berkeley.edu/~krishna/kernel/memory-networks-1.html#figure-17) · [DistServe 的延迟约束](https://www.usenix.org/conference/osdi24/presentation/zhong-yinmin)
 
-本节左图与下表采用同一批 264 道 GSM8K 题。补写解法普通词时，模型已经看过题面和参考解法的前半句。直接写答案首片段时，只看到题面和作答提示。每处都让两轮看同一上文。下表按标准推测采样计算单步接受率。对每个候选词取浅、深两轮概率的较小值，把这些值加起来，再按本类所有位置取平均。两轮各自独立抽一次得到相同词的概率是另一个量。[双方分布和位置计数](study/results/token_positions/by_position.csv) · [推测采样的接受规则，ICML 2023](https://proceedings.mlr.press/v202/leviathan23a.html)
+Inkling 的 24 个语言层中，中间 12 层共享，每层为一个位置从 128 个专家中选 8 个。后轮可以从前轮传来的消息中提取信息，据此改变专家选择。运行一、二、三轮时，模型依次执行 24、36、48 层，每个位置相应调用专家 192、288、384 次。三种设置加载相同的权重。若给中间层额外两次执行各存一份专家，复制发布文件中的打包权重和量化尺度需要额外 **12.81 GiB**，复制本实验解量化后的 BF16 专家矩阵则需要 **45.56 GiB**。训练成本是另一个比较。发布方对未剪枝模型的规模定律外推表明，无循环模型要达到三轮循环版的验证损失，预计需超过后者 1.5 倍的训练计算量。[Inkling 架构与训练对照](https://thinkingmachines.ai/news/inkling-2-mini/#looping-design) · [两种权重表示的字节核算](study/results/inkling_moe/README.md#发布权重中的专家存储)
 
-| Ouro-2.6B 已读到哪里、接着预测什么 | 实际比较位置数 | 第 1 与第 4 轮各取最高概率，首选相同 | 浅轮按概率提出一个片段，第 4 轮接受的理论概率 |
-|---|---:|---:|---:|
-| 已读题面和部分参考解法，补下一个普通词 | 5,626 | 80.1% | 70.5% |
-| 只读题面和作答提示，开始直接写答案 | 264 | 41.3% | 35.0% |
+### 单卡在延迟要求内能完成多少请求
 
-两行同时改变了可见文字和预测目标，差距刻画的是这两种使用情形。另可在模型自己生成的完整草稿上固定上文，比较早、晚两次更新。以 Inkling 可变轮数版自己用五轮写出的 12 份草稿为例，覆盖 2,734 个草稿正文位置，不含题目和停止符。每题等权，第 1 与第 3 轮首选一致率为 93.9%，第 3 与第 5 轮为 97.6%。[各题草稿来源、比较轮次和换词率](study/results/inkling_draft_dynamics/features_by_draft.csv)
+单卡部署同一份三轮 Inkling 时，可以让三轮共享专家权重，也可以为各轮分别存放数值完全相同的副本。两种存法均执行 48 层，700 道留出题逐题得分相同。共享时加载显存从 30.49 GiB 降至 17.64 GiB。单卡预算设为 37.75 GiB，每秒到达 8 条长请求时，各存一套与共享的达标吞吐分别为每秒 2.49 条和 7.73 条。达到延迟要求指首个片段在 3 秒内返回，随后片段平均间隔不超过 100 毫秒。预算放宽至 118.84 GiB 后，两种存法在相同到达率下均有 576/576 条按时完成。[服务回放与质量核验](study/results/inkling_serving/README.md) · [各档逐次记录](study/results/inkling_serving/repetitions.csv)
 
-本节的单位置概率随模型已读到的文字改变。正文图 1 在七份权重的固定长度解答开头统计实际候选和解码时间。完整解答的停止条件与计时另见 [Ouro 联合实验](study/LOOP_INFRA_zh.md)。
+### 直接作答的整题用时
 
-### 末轮 KV 共享能检验一个位置留给后文的信息何时可用
+**同一份专家权重可以支持更深的计算。这笔计算是否划算，取决于正确答案数的增幅能否超过整批推理时间的增幅。** 我们让每种设置重新做完同一组 500 题。每批十题在同一张 GPU 上轮换五种设置，自由写到答案框闭合或停止。把全部批次用时相加，再除以答对题数，答错题所花的时间也计入成本。可变版从一轮到三轮多答对 **38 题**，正确答案数变为 **1.26 倍**，用时从 **53.6 秒**增至 **111.3 秒**，变为 **2.07 倍**。每个正确答案因此从 **0.365 秒升至 0.602 秒**。固定三轮版则从 33 题恢复到 187 题，正确答案数变为 **5.67 倍**，整批用时变为 **2.00 倍**，每个正确答案从 **1.906 秒降至 0.673 秒**。可变版展示了同一份权重在推理时可以换取的精度。固定版展示了训练好的三轮分工被截短时，一轮计算省下的时间可能抵不过丢失的答案。[整题计时与逐批数据](study/results/inkling_moe/README.md#算完全部-500-题的实际成本) · [配对成本区间](study/results/inkling_moe/full_cost_pairs.csv)
 
-注意力在每层为前文每个位置保存两组向量，供后续位置定位和读取信息，合称 **KV**。Ouro 解码时采用的一个代表性做法是**共享已完成位置的末轮 KV**。例如前一个词已算完四轮，只留下各层第 4 轮的 KV。处理下一个词时，它的第 1、2、3、4 轮都从那里读取前一个词的信息，每一轮照常计算当前位置自己的 KV。逐轮缓存的基线则让第几轮读取前一个词第几轮的 KV。此前比较 vLLM-RLT 缓存布局时，`shared` 对已完成位置采用末轮语义。正文联合实验明确指定第 2 轮。`last_exited` 按轮保存，只在历史位置提早退出时用退出轮补足更深的读取。还有专门按首轮共享设计的模型，如 Mixture-of-Recursions。[引擎的逐词示例](https://github.com/InferMatrixLab/vllm-rlt/blob/4821d47cec92aa1d7d2ec4be5f589d19b2794ae3/docs/kv_layout_computation.md) · [Ouro，第 5.4.2 节](https://arxiv.org/pdf/2510.25741#page=18) · [Mixture-of-Recursions，NeurIPS 2025](https://arxiv.org/abs/2507.10524)
+![MATH-500 上两份 Inkling 的正确率与整批用时，以及相同三轮内重选专家带来的正确率变化。](study/results/inkling_moe/tradeoff.png)
 
-**已有工作的结果。** Ouro 表 14 专门比较生成阶段。在 GSM8K 上，逐轮保留、只留末轮、只留首轮的准确率依次为 **78.92%、78.85%、18.73%**。MATH-500 上依次为 **82.40%、80.40%、8.43%**。作者另测了读入题目时也复用 KV，在 GSM8K 上损失超过 10 个百分点。因此需要明确共享作用于题目还是已生成的文字。仅保留末轮能接近基线，说明这种读法足以支撑该设定下的作答。它没有测出前几轮的状态是否相同，也没有测出后轮是否在做多跳推理。[Ouro 原文表 14 与读入阶段对照](https://arxiv.org/pdf/2510.25741#page=18)
+*左图数字为中间层执行轮数，横轴是相对各自一轮的整批用时，纵轴是全部 500 题的正确率，误差线为 Wilson 95% 区间。同色点线给出维持单轮每个正确答案成本所需的正确率。右图在同样执行三轮的条件下，比较每轮重选专家与沿用指定轮名单的正确率差，误差线为按题配对的 95% 区间。*
 
-**首轮与末轮有差距，最大的改善出现在第 1→2 轮。** 在随机抽取的 128 道 GSM8K 题上，Ouro-2.6B 读题时保留四轮独立 KV，生成解法时每个位置也算满四轮，每步取概率最高的片段。只让后文读已生成位置的第 1、2、3、4 轮 KV，分别答对 **79、111、111、104 题**，完整缓存答对 **112 题**。主要对照第 1→4 轮改对 31 题、改错 6 题，净增 **19.5 个百分点**（配对 95% 区间 **10.9 至 28.1**）。第 1→2 轮改对 33 题、改错 1 题，净增 **25.0 个百分点**（**17.2 至 32.8**）。第 2→3 轮有 7 题改对、7 题改错。第 3→4 轮有 3 题改对、10 题改错，净变化为 **−5.5 个百分点**（**−10.9 至 0.0**）。第 2、3 轮的正确题数只比完整缓存少一题，这个样本仍不足以判定等效。[实验结果和误差区间](study/KV_ROUNDS_zh.md)
+固定同一段输入和随后 16 个片段，两份模型在每批八题时，三轮相对一轮的用时分别为 **2.37 倍**（固定版）和 **2.40 倍**（可变版），注意力保存的键和值均从 **186 MiB 增至 372 MiB**。这里固定权重、改变执行深度，增加的缓存和时间都计入多算两轮的代价。若固定 48 次层执行，逐轮独立缓存的共享权重模型和逐层独立权重模型都需保存对应 48 次访问的状态。上面的单卡量化服务回放测量了缓存容量对并发的影响。这批结果来自有其他进程共享的单张 L20X 上的 BF16 实现。[等长工作量与计时](study/results/inkling_moe/hardware_pairs.csv) · [实际注意力缓存](study/results/inkling_moe/hardware.csv) · [vLLM 中的逐轮缓存](https://vllm-project.github.io/2026/11/20/inkling2-mini.html#serving-the-loop-in-vllm)
 
-让所有条件逐词读完整缓存实际写出的同一段解法，再各自预测下一个片段。按题等权，后文只读第 1 轮或第 2 轮 KV 时，两种读法有 **95.36%** 的位置选同一片段。只读第 3 或第 4 轮时提高到 **98.58%**。在这批题上，第 2 轮留下的记录已经能让后文的选词和整题表现接近完整缓存，最后两轮留下的记录仍有可影响个题答案的差异。这项干预始终运行四轮，结论限于后文读取哪一份 KV，也不直接识别某一轮执行了哪一步推理。[逐题原始解法与结果图](study/KV_ROUNDS_zh.md) · [已有上下文深度先导](study/RESULTS_zh.md#额外循环在哪里起作用)
+沿用首轮名单仍须执行全部专家调用，在每批八题的等长测试上，两版用时分别为正常重选的 **0.997 倍**和 **0.999 倍**（可变版、固定版）。[等长计时](study/results/inkling_moe/hardware_pairs.csv)
 
-**跨模型能复现到哪里。** 增加 Ouro-1.4B、Parcae-770M 和经过后训练的 Dory-4B，对同一批 128 题测完各自常用范围的每一个共享来源。固定上文后，衡量与完整缓存选同一片段的比例。第 1→2 轮带来的增益比最后一次相邻换轮的增益大，Ouro-1.4B、Ouro-2.6B 和 Parcae 三份基础权重的差额分别为 **4.92、2.42、4.24 个百分点**，按题配对的 95% 区间均在零以上。Parcae 的一致率从第 1 轮的 **89.82%** 升到第 2 轮的 **94.22%**，到第 8 轮仍能升至 **99.13%**，说明后面较小的单次改善可以累积。整题正确率留下了不同的边界。两份 Ouro 只读第 2 轮时都只比完整缓存少答对一题。Parcae 用完整缓存也只答对 **1/128**，只能支撑选词层面的分析。原生两轮的 Dory 只读末轮比只读首轮净多答对三题，差值区间覆盖零。正文可用三份基础权重说明早晚 KV 对后文选词的作用，用两份 Ouro 报告基础模型上的数学解题收益，再用 Inkling 检验这种分工的边界。[四份权重的逐轮结果与区间](study/KV_ROUNDS_zh.md) · [跨模型配对图](study/results/kv_rounds/cross_model.pdf)
+### 计算轮数相同，重新选择专家有什么用？
 
-**后训练的 Inkling 给出了深轮仍能影响后文的例子。** 让固定三轮版与可变版都算满三轮，读题时保留完整缓存，只改变后文读取哪个生成轮次留下的 KV。固定版从只留第 1 轮换为只留第 3 轮，答对数从 **50/128 升到 115/128**，65 题改对、0 题改错。可变版同一对照从 **100/128 升到 112/128**，15 题改对、3 题改错。两份权重的净收益相差 **41.4 个百分点**（按题配对 95% 区间 **31.25 至 51.56**）。固定版仅从第 2 轮换到第 3 轮也净多答对 **17 题**，但它与完整缓存的逐词首选一致率从 **97.35% 降到 96.47%**。在学生人数题上，两种读法写出同样的算式 6 + 12 + 38，一个算成 46，另一个算出 56。可变版算满五轮时，共享第 1 至第 5 轮分别答对 **96、107、113、112、110 题**，完整缓存答对 112 题。第 4→5 轮净少答对 2 题，配对区间覆盖零。即使逐词选项大多保持，在固定版上末轮留下的记录仍能影响最终答案。先前在固定版观察到的较大末轮位移，与这里的行为结果来自两项不同测量，二者之间的因果联系仍待检验。[Inkling 的同轮数比较和五轮结果](study/KV_ROUNDS_zh.md#inkling-的同轮数对照与最后一轮的作用) · [人数题的原始解法](study/results/kv_rounds/inkling-2-mini/item_918.json)
+在 MATH-500 上，模型读完原题和给定的答案框开头，直接填写最终数学表达式，每个位置都取概率最高的片段。先看在中期训练接触过一至五轮的可变版。只用一轮答对 **147/500**，两轮答对 **167/500**，三轮答对 **185/500**。一轮到三轮有 62 题改对、24 题改错，净增 **7.6 个百分点**，按题配对的 95% 区间为 **4.0 至 11.2**。固定三轮版的对应答对数为 **33、93、187**。这里截成一轮是对三轮发布模型的消融，独立训练的一轮模型还需要自己的对照。[完整测试集与判分口径](study/results/inkling_moe/README.md) · [各轮成对翻转](study/results/inkling_moe/paired.csv)
+
+三轮都算满时，如果第 2、3 轮沿用同一位置、同一层在首轮选出的八个专家，但按当前状态重新计算混合权重，可变版仍答对 **179/500**，固定版答对 **160/500**。允许每轮重新选择名单，分别净增 **1.2** 和 **5.4** 个百分点，配对 95% 区间为 **−1.2 至 3.6** 和 **2.2 至 8.6**。因此，在两份权重上，即便用同一批专家处理更新后的状态，额外两轮仍能提高正确率。固定版还从重选专家中得到可辨认的额外收益。[全部路由条件](study/results/inkling_moe/quality.csv) · [首轮专家与第二轮专家对照](study/results/inkling_moe/paired.csv)
+
+模型开始写答案时，把每层三个名单中的专家编号合并。每层三轮一共调用 24 次专家，在全部 500 题和 12 个中间层上取平均，可变版用到 **11.20 个不同专家**，固定版用到 **14.08 个**。固定版换得更多，也在重新选择专家时多答对了题。在固定名单时，当前状态仍会改变专家的混合权重，注意力和跨轮消息也继续更新，因此保留下来的收益属于整个循环块。这项干预能量出重选专家对终答的贡献，识别具体推理步骤还需要同题的中间结果与后续作答证据。[跨轮专家编号与重合比例](study/results/inkling_moe/routes.csv)
+
+## 附录 E　训练与跨轮连接的补充对照
+
+训练时在哪一轮学习，会改变同一模型各轮的表现。固定版 Inkling 从同一份权重出发续训，在固定三轮和混合一至五轮两种安排下，深轮状态回到三轮前附近的频率出现分化。固定训练好的权重，还可以直接检验后轮怎样利用前轮信息。Inkling 的消息门决定当前轮读入多少前轮状态，路由器则根据当前状态从每层的 128 个专家中选出 8 个。[同起点续训](study/results/inkling_schedule/README.md) · [消息门干预](study/results/inkling_schedule/phase_probe/README.md)
+
+Ouro 的后训练、IFM 的短续训及相应成对权重用于说明各自条件下的训练效应。Inkling 改变训练输出轮次的对照只说明这份起始权重对续训的反应。各实验的训练预算、重复数和证据范围分别报告。[Ouro 后训练](study/RL_CHECKPOINT_DYNAMICS_zh.md) · [IFM 对照](study/PRETRAINING_DEPTH_WINDOW_zh.md) · [Inkling 续训](study/results/inkling_schedule/phase_probe/README.md)
+
+### 小型循环语言模型的预训练对照（拟做）
+
+**同样的循环架构，经过语言预训练以后，会不会自发学会把多给的轮数用于更长的链？** 复用项目已有的约 73 万参数循环语言模型和配对初值。一组在自然文本上预测下一片段，另一组在合成的多跳事实链上学习相同的预测目标，作为专门学习组合运算的对照。两组使用相同的模型、分词器、训练轮数上限和计算预算。合成组记录训练见过的最长链，测评时另生成事实表。自然语料中的潜在推理步数未知。给两组同样的格式示例，再用单跳和训练长度内的题确认它们会读题和作答。[已有小模型预训练设置及其状态测量](study/CONVERGENCE_CAUSES_zh.md)
+
+结果用一张图报告。在训练范围内的短链和超出该范围的长链上，分别让两组模型直接作答，横轴为测试时循环轮数，纵轴为终答正确率，标出训练轮数上限，给出跨训练种子的差异。**同一道题超过训练轮数后还能否提高**衡量深度外推。**多给轮数能否帮助答对训练长度以外的链**衡量链长外推。若两组短链都能答对，只有专门训练组持续受益，才支持训练分布塑造这一倾向。若语言预训练组也受益，就报告使它出现的条件。若该组连短链也做不好，长链低分对归纳偏置的解释力有限。已有小模型实验测量的是预训练后的状态变化，以上多跳成绩有待测量。

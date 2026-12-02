@@ -1,0 +1,4 @@
+model,before,after,n,fixed,lost,remained_correct,previously_wrong,previously_correct,first_correct,recovered
+ouro,28,56,2048,0,0,2,2046,2,0,0
+ouro,56,84,2048,0,2,0,2046,2,0,0
+ouro,84,112,2048,434,0,0,2048,0,434,0

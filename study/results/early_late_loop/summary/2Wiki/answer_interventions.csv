@@ -1,0 +1,13 @@
+model,condition,n,became_correct,became_wrong,prior_correct,prior_wrong,capped
+ouro,half_E,1024,6,17,221,803,12
+ouro,equal_E,1024,6,17,221,803,12
+ouro,swap_E,1024,8,9,221,803,12
+ouro,half_L,1024,16,129,221,803,14
+ouro,equal_L,1024,7,26,221,803,13
+ouro,swap_L,1024,10,15,221,803,12
+d112,half_E,1024,5,44,237,787,8
+d112,equal_E,1024,5,30,237,787,9
+d112,swap_E,1024,2,12,237,787,9
+d112,half_L,1024,111,20,237,787,1
+d112,equal_L,1024,16,0,237,787,7
+d112,swap_L,1024,2,12,237,787,8

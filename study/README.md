@@ -9,6 +9,8 @@
 
 [模型收敛性与 KV 共享、推测解码的跨模型实测](CONVERGENCE_INFRA_zh.md) 配对比较七份权重，并提供固定两轮对照、整题准确率、实际缓存字节和 GPU 用时。
 
+两份 Inkling 在完整 MATH-500 上各测试五种轮数与专家选择方式，记录每题答案、整批推理时间、每个正确答案的成本和实际注意力缓存。[稀疏 MoE 的循环收益与推理成本](results/inkling_moe/README.md)
+
 [浅轮预测与跨轮 KV 共享的实测成本](LOOP_INFRA_zh.md) 包含 GSM8K 上的联合解码、MATH-500 上的推测解码、官方 FlashLoop 在 ARC 上的对照，以及三张论文用图和复现命令。
 
 [循环架构、预训练语料与晚期状态位移](CONVERGENCE_CAUSES_zh.md) 比较六份公开权重，干预两个预训练阶段的 Huginn，并用从头训练的小模型独立更换架构、语料与训练轮数。

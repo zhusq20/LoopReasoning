@@ -32,7 +32,7 @@ class PackedPrompt(FullPrompt):
             new=layer(h,past,*msg,**batch[layer.attention_type])
             if layer.is_block_boundary:past=torch.cat((past,h.unsqueeze(-2)),dim=-2)
             h=new
-        if final:return self.tm.norm(self.tm.final_input(past,h)[0]).flatten(0,1).to(torch.bfloat16)
+        if final:return self.tm.norm(self.tm.final_input(past,h)[0]).flatten(0,1).to(getattr(self,"readout_dtype",torch.bfloat16))
         return torch.cat((past,h.unsqueeze(-2)),dim=-2).flatten(0,1)
 
 
