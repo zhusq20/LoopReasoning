@@ -86,6 +86,19 @@ def train(args, engine):
         max_error = (actual - expected).abs().max().item()
     del actual, expected
     print(label, "loaded", start, "steps", flush=True)
+    calibration = DEST / f"starting_predictions_{label}_96.json"
+    if start == START and not calibration.exists():
+        current_loss = heldout(model, validation)
+        historical_loss = prior["heldout_loss"]
+        save(calibration, {
+            "model": MODEL, "revision": engine.revision, "schedule": args.arm, "seed": args.seed,
+            "updates": START, "device": torch.cuda.get_device_name(), "test_windows": val_examples,
+            "heldout_loss": current_loss, "historical_heldout_loss": historical_loss,
+            "max_abs_historical_difference": max(abs(a-b) for d, values in current_loss.items()
+                for a, b in zip(values, historical_loss[str(d)], strict=True)),
+            "native_logit_max_abs": max_error,
+        })
+        print(label, "96-step predictions recalibrated on this host", flush=True)
     for i in range(start + 1, args.end + 1):
         batch = data[(i - 1) * BATCH:i * BATCH]
         depth = depths[i - 1]
@@ -123,6 +136,13 @@ def evaluate(args, engine):
         label = f"{args.arm}_{args.seed}_{args.step}"
         weights = torch.load(args.weights / f"{label}.pt", weights_only=True, map_location="cpu")
         put_weights(trainable(engine.model), weights)
+    else:
+        calibration = DEST / "starting_predictions_released_0.json"
+        if not calibration.exists():
+            blocks, examples = windows(engine.tokenizer, ROOT / "data/gsm8k_test.jsonl", 8670, 32)
+            save(calibration, {"model": MODEL, "revision": engine.revision, "updates": 0,
+                 "device": torch.cuda.get_device_name(), "test_windows": examples,
+                 "heldout_loss": heldout(engine.model, blocks)})
     engine.model.requires_grad_(False)
     with torch.no_grad():
         ids = engine.tokenizer.encode(questions(16)[0][1], add_special_tokens=False).ids[:24]

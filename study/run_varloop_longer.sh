@@ -17,7 +17,7 @@ if [[ $mode != score ]]; then
       "$py" study/inkling_varloop_longer.py evaluate released --model-dir "$MODEL_DIR" --panel fresh
       touch "$dest/fresh/baseline/.complete"
     fi
-    for seed in 117 519; do
+    for seed in 117; do
       if [[ ! -f "$dest/${arm}_${seed}_${end}.json" ]]; then
         "$py" study/inkling_varloop_longer.py train "$arm" --seed "$seed" --end "$end" --model-dir "$MODEL_DIR"
       fi

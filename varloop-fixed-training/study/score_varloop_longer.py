@@ -11,7 +11,7 @@ from score_inkling_schedule import load, metrics, write
 SCHEDULE = Path(__file__).resolve().parent / "results/inkling_schedule"
 OLD = SCHEDULE / "tml-d24-varloop-research"
 OUT = SCHEDULE / "variable_longer"
-SEEDS = (117, 519)
+SEEDS = (117,)
 
 
 def question_metrics(trajectories, order):
@@ -102,9 +102,11 @@ def score(end):
                                        **{f"loss_pass_{k}":v for k,v in loss.items()}))
     for arm in ("three","mixed"):
         for seed in SEEDS:
-            l=load(OLD/f"{arm}_{seed}.json")["heldout_loss"]
+            calibration=OUT/f"starting_predictions_{arm}_{seed}_96.json"
+            l=load(calibration if calibration.exists() else OLD/f"{arm}_{seed}.json")["heldout_loss"]
             prediction.append(dict(updates=96,seed=seed,schedule=arm,**{f"loss_pass_{k}":float(np.mean(v)) for k,v in l.items()}))
-    l=load(OLD/"baseline_three.json")["pretrained_heldout_loss"]
+    calibration=OUT/"starting_predictions_released_0.json"
+    l=load(calibration)["heldout_loss"] if calibration.exists() else load(OLD/"baseline_three.json")["pretrained_heldout_loss"]
     prediction.append(dict(updates=0,seed="",schedule="released",**{f"loss_pass_{k}":float(np.mean(v)) for k,v in l.items()}))
     summary,effects,curves = [],[],[]
     for panel in ("original","fresh"):

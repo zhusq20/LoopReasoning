@@ -11,13 +11,25 @@ if [[ $mode != score ]]; then
   : "${MODEL_DIR:?Set MODEL_DIR to the local Hugging Face release directory}"
   steps=(192 384)
   if [[ $end == 1536 ]]; then steps+=(1536); fi
+  # On the local multi-GPU host, finish the requested continuations before
+  # running the long trajectory measurements. Inputs and checkpoints are identical.
+  if [[ ${VARLOOP_TRAIN_FIRST:-0} == 1 ]]; then
+    for arm in three mixed; do
+      if [[ $mode != all && $mode != "$arm" ]]; then continue; fi
+      for seed in 117; do
+        if [[ ! -f "$dest/${arm}_${seed}_${end}.json" ]]; then
+          "$py" study/inkling_varloop_longer.py train "$arm" --seed "$seed" --end "$end" --model-dir "$MODEL_DIR"
+        fi
+      done
+    done
+  fi
   for arm in three mixed; do
     if [[ $mode != all && $mode != "$arm" ]]; then continue; fi
     if [[ $arm == three && ! -f "$dest/fresh/baseline/.complete" ]]; then
       "$py" study/inkling_varloop_longer.py evaluate released --model-dir "$MODEL_DIR" --panel fresh
       touch "$dest/fresh/baseline/.complete"
     fi
-    for seed in 117 519; do
+    for seed in 117; do
       if [[ ! -f "$dest/${arm}_${seed}_${end}.json" ]]; then
         "$py" study/inkling_varloop_longer.py train "$arm" --seed "$seed" --end "$end" --model-dir "$MODEL_DIR"
       fi

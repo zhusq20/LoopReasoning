@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-01T17:50:51.433643+00:00",
+  "reason": "User requested single-seed experiment",
+  "keep_seeds": [
+    117
+  ],
+  "cancelled_seeds": [
+    519
+  ],
+  "stopped_process_group": 1437290,
+  "prior_command": "bash /mnt/disk2_from_server2/siqizhu4/loop_knowledge/varloop-fixed-training/study/run_varloop_local.sh run "
+}

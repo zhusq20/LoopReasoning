@@ -1,0 +1,5 @@
+panel,updates,seed,fixed_minus_mixed_questions,difference_percentage_points,paired_low,paired_high
+original,96,117,1,3.125,0.0,9.375
+original,192,117,-1,-3.125,-9.375,0.0
+original,384,117,0,0.0,-9.375,9.375
+fresh,384,117,1,3.125,-6.25,12.5

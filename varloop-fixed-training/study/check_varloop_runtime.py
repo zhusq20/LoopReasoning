@@ -23,11 +23,17 @@ def main():
     torch.set_float32_matmul_precision("highest")
     torch.backends.cudnn.allow_tf32 = False
     assert torch.cuda.device_count() == 3
-    assert all(torch.cuda.is_bf16_supported() for _ in [0])
-    report = {"torch": str(torch.__version__), "devices": [torch.cuda.get_device_name(i) for i in range(3)]}
+    for i in range(3):
+        with torch.cuda.device(i):
+            assert torch.cuda.is_bf16_supported()
+    torch.cuda.set_device(0)
+    report = {"torch": str(torch.__version__), "devices": [torch.cuda.get_device_name(i) for i in range(3)],
+              "inter_device_transfer": "via_host_memory",
+              "cuda_visible_devices": os.environ.get("CUDA_VISIBLE_DEVICES")}
 
     # The actual extra operation is an autograd-preserving device copy. Check it
     # independently, with identical small networks on one GPU and three GPUs.
+    torch.manual_seed(20261201)
     small = torch.nn.ModuleList([
         torch.nn.ModuleDict({"mlp": torch.nn.ModuleDict({"experts": torch.nn.Linear(8, 8)})})
         for _ in range(3)
@@ -43,7 +49,7 @@ def main():
     a.sum().backward(); b.sum().backward()
     torch.testing.assert_close(x.grad, xref.grad, rtol=1e-12, atol=1e-12)
     for p, q in zip(small.parameters(), reference.parameters(), strict=True):
-        torch.testing.assert_close(p.grad.cuda(), q.grad, rtol=1e-12, atol=1e-12)
+        torch.testing.assert_close(p.grad.cpu(), q.grad.cpu(), rtol=1e-12, atol=1e-12)
     del small, reference, x, xref, a, b, p, q, block, ref
     torch.cuda.empty_cache()
     print("Placement forward/backward check passed", flush=True)
@@ -60,6 +66,7 @@ def main():
     batch, _ = windows(engine.tokenizer, ROOT / "data/gsm8k_test.jsonl", 8670, 2)
     report["model_load_seconds"] = time.monotonic() - started
     report["native_max_abs"] = {}
+    report["heldout_96_losses"] = {}
     ids = batch[:, :-1]
     with torch.no_grad():
         for depth in (1, 3, 5):
@@ -68,6 +75,8 @@ def main():
             actual = dict(scores(engine.model, ids, [depth]))[depth]
             torch.testing.assert_close(actual, expected, rtol=1e-5, atol=1e-5)
             report["native_max_abs"][depth] = float((actual - expected).abs().max())
+            report["heldout_96_losses"][depth] = F.cross_entropy(
+                actual.transpose(1, 2), batch[:, 1:], reduction="none").mean(1).tolist()
             del actual, expected
             print("Native logits match at depth", depth, flush=True)
     opt = torch.optim.AdamW(params.values(), lr=0.0003, betas=(0.9, 0.95), weight_decay=0.0)

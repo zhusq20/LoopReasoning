@@ -11,7 +11,7 @@ from score_inkling_schedule import load, metrics, write
 SCHEDULE = Path(__file__).resolve().parent / "results/inkling_schedule"
 OLD = SCHEDULE / "tml-d24-varloop-research"
 OUT = SCHEDULE / "variable_longer"
-SEEDS = (117, 519)
+SEEDS = (117,)
 
 
 def question_metrics(trajectories, order):

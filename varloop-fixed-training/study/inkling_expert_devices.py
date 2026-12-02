@@ -2,7 +2,9 @@
 
 Set INKLING_EXPERT_DEVICES to visible CUDA indices, e.g. 0,1,2. Other
 parameters, the recurrent state, and all returned activations stay on cuda:0.
-The copies are differentiable so gradients still reach the trainable gates.
+Cross-device activations go through host memory: direct peer copies on this
+host failed the forward/backward equivalence check. Both copies are
+differentiable so gradients still reach the trainable gates.
 """
 import os
 
@@ -32,6 +34,8 @@ def place_model(model):
 
     def move(value, device):
         if isinstance(value, torch.Tensor):
+            if value.device.type == "cuda" and device.type == "cuda" and value.device != device:
+                return value.cpu().to(device)
             return value.to(device)
         if isinstance(value, tuple):
             return tuple(move(v, device) for v in value)

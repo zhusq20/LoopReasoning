@@ -1,8 +1,11 @@
 {
-  "study/inkling_expert_devices.py": "01bb5407c13a56d44110228ddc5f0b923115456bd03b9e0499c2fe32c0434a55",
+  "study/inkling_expert_devices.py": "e5b79339acd473f22e4d4ac53fbc510e879e8824fee3f304cacb82d4b82bc8c0",
   "study/inkling_prefill.py": "77075d7c768410075c1af0c01680143de158afe6b7110436e13ac5615889d7e4",
-  "study/check_varloop_runtime.py": "38bbeec2597c4f8baf6d11db3659db90d1197dea5062074022a13fc0ceaeb3e8",
-  "study/run_varloop_local.sh": "350d9e2aa5fea5a7688d376461846650f75efe954622c98f0af3d709ae0f5d99",
+  "study/check_varloop_runtime.py": "84ef32da8485a53d7dd305d8d1e6da7c5891f0e86ae1fb9d1ebab0a7d38ea4c3",
+  "study/run_varloop_local.sh": "1fc90d856c5751017b8faeb887504c0e7d4cfe7ce84a984e0c153d091086f246",
+  "study/run_varloop_longer.sh": "93fb54531d0fc21612afb8fba32092ca60f4d6b6122826ac32318a49fc2c11d3",
+  "study/inkling_varloop_longer.py": "16a118de614bbcd28fa34bfd0d4b0b80babf40569c88e14d3532ff5d1853be48",
+  "study/score_varloop_longer.py": "b9936840839cf9e352244c89df18ca5b188452c2f678d4727a2a75d0273a3960",
   "requirements-varloop.txt": "9fc671052e06bd8d03095ef4e97ba8268ec4226427de6b49cdeca9254129eed2",
   "requirements-resolved.txt": "41e269ae4dda181dfd2be6bd9b72f75be5bdf60a53bb8db780e515bbc3f1cad1"
 }
