@@ -1,0 +1,34 @@
+[
+  {
+    "id": 900,
+    "layout": "generated",
+    "positions": 24,
+    "top1_equal": 24,
+    "bitwise_equal": 24,
+    "max_logit_difference": 0.0
+  },
+  {
+    "id": 900,
+    "layout": "prompt",
+    "positions": 24,
+    "top1_equal": 24,
+    "bitwise_equal": 24,
+    "max_logit_difference": 0.0
+  },
+  {
+    "id": 356,
+    "layout": "generated",
+    "positions": 24,
+    "top1_equal": 24,
+    "bitwise_equal": 24,
+    "max_logit_difference": 0.0
+  },
+  {
+    "id": 356,
+    "layout": "prompt",
+    "positions": 24,
+    "top1_equal": 24,
+    "bitwise_equal": 24,
+    "max_logit_difference": 0.0
+  }
+]

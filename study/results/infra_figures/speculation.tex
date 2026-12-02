@@ -1,0 +1,33 @@
+\documentclass[border=1pt]{standalone}
+\input{axes.tex}
+\pgfplotstableread[col sep=comma]{spec_gsm.csv}\gsmdata
+\pgfplotstableread[col sep=comma]{spec_math.csv}\mathdata
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[panel,at={(0mm,0mm)},width=31mm,
+  yticklabel={\RowLabel{depth_label}{\gsmdata}},yticklabel style={text width=38mm},
+  xmin=0,xmax=4.95,xtick={0,1.791759,3.258097,4.615121},
+  xticklabels={0,5,25,100},xlabel={Mean final-loop update (\%)\\$\log(1+x)$ scale}]
+  \Intervals{upper}{log_move}{lane}{\gsmdata}
+  \Intervals{lower}{log_move}{lane}{\mathdata}
+\end{axis}
+\begin{axis}[panel,at={(38mm,0mm)},width=29mm,
+  xmin=0,xmax=102,xtick={0,50,100},xlabel={Drafts\\accepted (\%)}]
+  \Intervals{upper}{accept}{lane}{\gsmdata}
+  \Intervals{lower}{accept}{lane}{\mathdata}
+\end{axis}
+\begin{axis}[panel,at={(74mm,0mm)},width=29mm,
+  xmin=1,xmax=1.68,xtick={1,1.3,1.6},xticklabels={1.0,1.3,1.6},
+  xlabel={Tokens per $T$\\loop steps ($\gamma$)}]
+  \Intervals{upper}{gamma}{lane}{\gsmdata}
+  \Intervals{lower}{gamma}{lane}{\mathdata}
+\end{axis}
+\begin{axis}[panel,key,at={(110mm,0mm)},width=29mm,
+  xmin=1,xmax=1.53,xtick={1,1.25,1.5},xticklabels={1.0,1.25,1.5},
+  xlabel={Decode\\speedup ($\times$)}]
+  \Intervals{upper}{speed}{lane}{\gsmdata}
+  \Intervals{lower}{speed}{lane}{\mathdata}
+  \PairLegend{GSM8K}{MATH-500}
+\end{axis}
+\end{tikzpicture}
+\end{document}

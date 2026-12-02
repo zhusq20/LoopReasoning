@@ -1,0 +1,1 @@
+{"model": "dory1.0-4b-bf16", "engine": "single", "selected": 1, "criterion": "post-prefill decode_s", "target": 2, "cal_sha256": "d1e5074279a9b0d98c6daa3de049ed14998a375a0073cd46198c174fd6b8dc75"}

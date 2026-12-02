@@ -1,0 +1,167 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+28,full,25,35,boundary,305,54,aa958c809ca5c0cccb67bb6b6157385f2ffd655d6cb993968cd60296a39af436,8b954a6fb399424882cc3a9837cc10d1e5694be07ecc09758ce76b8c214240c3,0.05094112455844879,2.381753630936146,239861760,201326592,0,0," Henry traveled 20 miles to his first stop. He then traveled 15 miles to his second stop. So he traveled 20 + 15 = 35 miles between his first and second stops. The answer is 35.
+
+"
+28,shared,25,35,boundary,305,51,aa958c809ca5c0cccb67bb6b6157385f2ffd655d6cb993968cd60296a39af436,08833ab2c6e9efd950c99c55321c999583954546d06d7fb21c4e4d40ccf0926d,0.051239222288131714,2.1739653199911118,239861760,50331648,0,0," Henry traveled 20 miles to his first stop. He traveled 15 miles to his second stop. So he traveled 20 + 15 = 35 miles to his second stop. The answer is 35.
+
+"
+28,joint,25,35,boundary,305,51,aa958c809ca5c0cccb67bb6b6157385f2ffd655d6cb993968cd60296a39af436,08833ab2c6e9efd950c99c55321c999583954546d06d7fb21c4e4d40ccf0926d,0.04612378403544426,1.379608977586031,239861760,50331648,45,50," Henry traveled 20 miles to his first stop. He traveled 15 miles to his second stop. So he traveled 20 + 15 = 35 miles to his second stop. The answer is 35.
+
+"
+12,shared,13,1,boundary,320,130,727e27417450c882663facf8df53d9f16b21b9b162527284f57208313da358ea,f840c3cf92df4303bf294c82504a71138ee8729d66edeadfdf89682d8cb8b8c9,0.055335529148578644,5.63755714520812,251658240,50331648,0,0," The tree costs $90 to plant. Each year it grows 7 lemons, which he can sell for $1.5 each, so he makes 7 * $1.5 = $10.50 per year. It costs $3 a year to water and feed the tree. To find out how many years it will take before he starts earning money, we need to find out when the money he makes per year is greater than the cost to water and feed the tree. Since $10.50 > $3, he will start earning money in the first year. The answer is 1 year.
+
+"
+12,joint,13,1,boundary,320,130,727e27417450c882663facf8df53d9f16b21b9b162527284f57208313da358ea,f840c3cf92df4303bf294c82504a71138ee8729d66edeadfdf89682d8cb8b8c9,0.04701867327094078,3.47187539935112,251658240,50331648,119,129," The tree costs $90 to plant. Each year it grows 7 lemons, which he can sell for $1.5 each, so he makes 7 * $1.5 = $10.50 per year. It costs $3 a year to water and feed the tree. To find out how many years it will take before he starts earning money, we need to find out when the money he makes per year is greater than the cost to water and feed the tree. Since $10.50 > $3, he will start earning money in the first year. The answer is 1 year.
+
+"
+12,full,13,12,boundary,320,109,727e27417450c882663facf8df53d9f16b21b9b162527284f57208313da358ea,913f3ced9be37e60bce7e19bc97d80eb2c0a3263ac51a587ee3ea71b9b2bd695,0.04741998389363289,4.841637533158064,251658240,201326592,0,0," The tree costs $90 to plant. Each year it grows 7 lemons, which he can sell for $1.5 each, so he earns 7 * $1.5 = $10.5. It costs $3 a year to water and feed the tree, so he earns $10.5 - $3 = $7.5 each year. To earn $90, it will take $90 / $7.5 = 12 years. The answer is 12.
+
+"
+989,joint,45,45,boundary,290,99,0a271418a6aa005abfb5b1b2729c7239cb2aee9089f2a00fed914d857a21b6dc,82ddcb32656adfe5abc60b6d1e5ba610feed9225db4e19bc7e21e7407d3640f0,0.04906892031431198,2.5410770289599895,228065280,50331648,95,98," Emily can peel 6 shrimp in 1 minute. So she can peel 90 shrimp in 90 / 6 = 15 minutes. She can saute 30 shrimp in 10 minutes. So she can saute 90 shrimp in 90 / 30 * 10 = 30 minutes. The total time is 15 + 30 = 45 minutes. The answer is 45.
+
+"
+989,full,45,45,boundary,290,99,0a271418a6aa005abfb5b1b2729c7239cb2aee9089f2a00fed914d857a21b6dc,8837111df76df03d0b760d2a1593d6d4c63e1893cfa8de17c15aaec6418d306e,0.04623551294207573,4.417647838592529,228065280,201326592,0,0," Emily can peel 6 shrimp in 1 minute, so she can peel 90 shrimp in 90 / 6 = 15 minutes. She can saute 30 shrimp in 10 minutes, so she can saute 90 shrimp in 90 / 30 * 10 = 30 minutes. The total time is 15 + 30 = 45 minutes. The answer is 45.
+
+"
+989,shared,45,45,boundary,290,99,0a271418a6aa005abfb5b1b2729c7239cb2aee9089f2a00fed914d857a21b6dc,82ddcb32656adfe5abc60b6d1e5ba610feed9225db4e19bc7e21e7407d3640f0,0.050996068865060806,4.271956894546747,228065280,50331648,0,0," Emily can peel 6 shrimp in 1 minute. So she can peel 90 shrimp in 90 / 6 = 15 minutes. She can saute 30 shrimp in 10 minutes. So she can saute 90 shrimp in 90 / 30 * 10 = 30 minutes. The total time is 15 + 30 = 45 minutes. The answer is 45.
+
+"
+246,full,27000,27000,boundary,342,162,b922836de30ed9604e98738147ef2048af4538b9ec0d63eb0a45d8ae040eb585,f66ad6db3b155883d1f0284482a791428cbde3cca333366d522da252c9dbe87b,0.05418376997113228,7.291896194219589,268959744,201326592,0,0," The makeup artist charges $250 per hour. She works 6 hours per day and does it 4 times a week. So she works 6 * 4 = 24 hours per week. The movie takes 5 weeks, so she works 24 * 5 = 120 hours. The total cost is 120 * $250 = $30,000. She gives a 10% discount, so the discount is 0.10 * $30,000 = $3,000. The final cost is $30,000 - $3,000 = $27,000. The answer is $27,000.
+
+"
+246,shared,27000,27000,boundary,342,116,b922836de30ed9604e98738147ef2048af4538b9ec0d63eb0a45d8ae040eb585,8ca52d5633e90735b5b0cca9cff75c81ab7ae39a1d2c85a70559e211256829ff,0.04950902611017227,5.010334938764572,268959744,50331648,0,0," The makeup artist charges $250 an hour. She works 6 hours a day, 4 days a week, for 5 weeks. So she works 6 * 4 * 5 = 120 hours. The total cost is 120 * $250 = $30,000. She gives a 10% discount, so she charges 0.9 * $30,000 = $27,000. The answer is $27,000.
+
+"
+246,joint,27000,27000,boundary,342,116,b922836de30ed9604e98738147ef2048af4538b9ec0d63eb0a45d8ae040eb585,8ca52d5633e90735b5b0cca9cff75c81ab7ae39a1d2c85a70559e211256829ff,0.04680836200714111,3.067077200859785,268959744,50331648,109,115," The makeup artist charges $250 an hour. She works 6 hours a day, 4 days a week, for 5 weeks. So she works 6 * 4 * 5 = 120 hours. The total cost is 120 * $250 = $30,000. She gives a 10% discount, so she charges 0.9 * $30,000 = $27,000. The answer is $27,000.
+
+"
+223,shared,20000,20000,boundary,299,78,22a52c71a669f54e006c9550fc552706bfb3f42710a81ef3de243c5137d07b1e,3e42af8bf319c365e67cd6318f925b1788a9c4cb4ebd3506143c5ddf7843f37f,0.05006861314177513,3.4087687134742737,235143168,50331648,0,0," The company spent $15000 on advertising for the first year. For the second year, they spent 1/3 * $15000 = $5000. The total amount spent is $15000 + $5000 = $20000. The answer is $20000.
+
+"
+223,joint,20000,20000,boundary,299,84,22a52c71a669f54e006c9550fc552706bfb3f42710a81ef3de243c5137d07b1e,8636a9a58ca1aa94667cdb54b487338cde84d289c6132c86d14494b1ebd35764,0.04721356928348541,2.1501732282340527,235143168,50331648,81,83," The company spent $15000 on advertising for the first year. For the second year, it spent 1/3 * $15000 = $5000. The total amount spent on advertising for the two years is $15000 + $5000 = $20000. The answer is $20000.
+
+"
+223,full,20000,20000,boundary,299,96,22a52c71a669f54e006c9550fc552706bfb3f42710a81ef3de243c5137d07b1e,965942a82d583644f2df7bbc90a569cefb36a3bacb559091a35f0e45c09d59e5,0.04632916301488876,4.3339664041996,235143168,201326592,0,0," The company spent $15000 on advertising for the first year. For the second year, it spent 1/3 of $15000, which is $15000 / 3 = $5000. The total amount spent on advertising for the two years is $15000 + $5000 = $20000. The answer is $20000.
+
+"
+1014,joint,3,3,boundary,343,126,767ef88e6eaa15c976dbe37d5ddad1619287fa5d0e2f517ff3323bb5dbda84cd,4f8c8d7129a170733f807507c4c232d7c27040c597e91e724453a40695388fd1,0.04971913620829582,3.198439333587885,269746176,50331648,123,125," The total cost of the fruits he has already purchased is 3 * $0.5 + 4 * $0.5 + 2 * $1 + 5 * $0.75 = $1.5 + $2 + $2 + $3.75 = $9.25. Since he has $10, he has $10 - $9.25 = $0.75 left. With $0.75, he can buy 0.75 / $0.25 = 3 plums. The answer is 3.
+
+"
+1014,full,3,3,boundary,343,112,767ef88e6eaa15c976dbe37d5ddad1619287fa5d0e2f517ff3323bb5dbda84cd,e7d8d4f8dee8a28e0f89753146debed5247f30909ef6550c458e6d83c7633ba2,0.04709451273083687,4.9972957000136375,269746176,201326592,0,0," The total cost of the fruits he has already purchased is 3 * $0.5 + 4 * $0.5 + 2 * $1 + 5 * $0.75 = $1.5 + $2 + $2 + $3.75 = $9.25. He has $10 - $9.25 = $0.75 left. He can buy $0.75 / $0.25 = 3 plums. The answer is 3.
+
+"
+1014,shared,3,3,boundary,343,126,767ef88e6eaa15c976dbe37d5ddad1619287fa5d0e2f517ff3323bb5dbda84cd,4f8c8d7129a170733f807507c4c232d7c27040c597e91e724453a40695388fd1,0.04704095795750618,5.472303580492735,269746176,50331648,0,0," The total cost of the fruits he has already purchased is 3 * $0.5 + 4 * $0.5 + 2 * $1 + 5 * $0.75 = $1.5 + $2 + $2 + $3.75 = $9.25. Since he has $10, he has $10 - $9.25 = $0.75 left. With $0.75, he can buy 0.75 / $0.25 = 3 plums. The answer is 3.
+
+"
+8,full,45,275,boundary,359,144,64f216ae0624e35defcd4e3f05063baf9b83047166af6860113b4ad52be2b773,80ffe74a7adb98f23e2c3ed8ff5c69ca23423c5da9094f528eaf8135c2ff8304,0.05365490913391113,6.422737196087837,282329088,201326592,0,0," John drove for 3 hours at 60 mph, so he drove 3 * 60 = 180 miles. Then he turned around and drove for 2 hours in standstill traffic, so he didn't move. Then he drove for 0.5 hours at 30 mph, so he drove 0.5 * 30 = 15 miles. Then he drove for 1 hour at 80 mph, so he drove 1 * 80 = 80 miles. The total distance he drove is 180 + 15 + 80 = 275 miles. The answer is 275.
+
+"
+8,shared,45,285,boundary,359,149,64f216ae0624e35defcd4e3f05063baf9b83047166af6860113b4ad52be2b773,155584ceebbae04b40812d499c9c98d923f3270d3e894c22cdc69e443f326288,0.04678257927298546,6.4099577479064465,282329088,50331648,0,0," John drove for 3 hours at 60 mph, so he drove 3 * 60 = 180 miles. Then he turned around and drove for 2 hours at 0 mph, so he didn't move. Then he drove for 0.5 hours at 30 mph, so he drove 0.5 * 30 = 15 miles. Then he drove for 1.5 hours at 80 mph, so he drove 1.5 * 80 = 120 miles. So he is 180 - 15 + 120 = 285 miles from home. The answer is 285.
+
+"
+8,joint,45,285,boundary,359,149,64f216ae0624e35defcd4e3f05063baf9b83047166af6860113b4ad52be2b773,155584ceebbae04b40812d499c9c98d923f3270d3e894c22cdc69e443f326288,0.04681047424674034,3.862698942422867,282329088,50331648,142,148," John drove for 3 hours at 60 mph, so he drove 3 * 60 = 180 miles. Then he turned around and drove for 2 hours at 0 mph, so he didn't move. Then he drove for 0.5 hours at 30 mph, so he drove 0.5 * 30 = 15 miles. Then he drove for 1.5 hours at 80 mph, so he drove 1.5 * 80 = 120 miles. So he is 180 - 15 + 120 = 285 miles from home. The answer is 285.
+
+"
+1181,shared,20,10,boundary,293,99,7324bd3d0a10f9c37f70abe0d36caebb6c47a48b69afe99c9d56681bf36dbc59,b5bd01b1eebf0e6e55ccaf00a26c1b5b45ed8a4761f1257b1ca7b0e6fbde30c5,0.048543334007263184,4.251389358192682,230424576,50331648,0,0," Let's denote Colin's age now as x. In 25 years, Colin will be x + 25 years old. Wendy is five times as old as Colin will be seven years from now, so Wendy is 5(x + 7) years old. According to the problem, x + 25 = 1/3 * 5(x + 7). Solving this equation gives x = 10. The answer is 10.
+
+"
+1181,joint,20,10,boundary,293,99,7324bd3d0a10f9c37f70abe0d36caebb6c47a48b69afe99c9d56681bf36dbc59,b5bd01b1eebf0e6e55ccaf00a26c1b5b45ed8a4761f1257b1ca7b0e6fbde30c5,0.046656087040901184,2.5479549393057823,230424576,50331648,95,98," Let's denote Colin's age now as x. In 25 years, Colin will be x + 25 years old. Wendy is five times as old as Colin will be seven years from now, so Wendy is 5(x + 7) years old. According to the problem, x + 25 = 1/3 * 5(x + 7). Solving this equation gives x = 10. The answer is 10.
+
+"
+1181,full,20,,boundary,293,142,7324bd3d0a10f9c37f70abe0d36caebb6c47a48b69afe99c9d56681bf36dbc59,7dfbb06ea2f2c59a381192b0a5e8e90f8948f4a7afe3161285d7e692638910fe,0.04894217476248741,6.3969730623066425,230424576,201326592,0,0," Let's denote Colin's current age as C. In 7 years, Colin will be C + 7. Wendy is 5 times as old as Colin will be in 7 years, so Wendy's current age is 5(C + 7). In 25 years, Colin will be C + 25, and Wendy will be 5(C + 7) + 25. According to the problem, in 25 years, Colin will be a third as old as Wendy is now, so C + 25 = (1/3) * 5(C + 7). Solving this equation will give us Colin's current age.
+
+"
+1204,joint,168,168,boundary,335,119,2e97ab103963746160f9c729f4657738fbbee4d2bfd05bde6bc95a248ec0856b,a8316c8ceb03a25afb7f773722b2e6ce009dd807b671af99e998f85e130d41be,0.05131702870130539,2.951803497970104,263454720,50331648,117,118," Team Alphas found 40% of 700, which is 0.4 * 700 = 280 shells. The remaining shells are 700 - 280 = 420. Team The finders found 60% of 420, which is 0.6 * 420 = 252 shells. The remaining shells for team Gogetters are 420 - 252 = 168. The answer is 168.
+
+"
+1204,full,168,168,boundary,335,115,2e97ab103963746160f9c729f4657738fbbee4d2bfd05bde6bc95a248ec0856b,7097173a52c4eeb8a0d0b65500dfc0848b29b5786df75352a7823230dffb469d,0.04586939886212349,5.06309263035655,263454720,201326592,0,0," Team Alphas found 40% of 700 = 0.4 * 700 = 280 shells. The remaining shells are 700 - 280 = 420. Team The finders found 60% of 420 = 0.6 * 420 = 252 shells. The shells found by team Gogetters are 420 - 252 = 168. The answer is 168.
+
+"
+1204,shared,168,168,boundary,335,125,2e97ab103963746160f9c729f4657738fbbee4d2bfd05bde6bc95a248ec0856b,f05d261f23548cdb36a59a7ab622824df4777c31b078ec0bfe37a7093312d89f,0.04586315155029297,5.3283944837749,263454720,50331648,0,0," Team Alphas found 40% of 700, which is 0.4 * 700 = 280 shells. The remaining shells are 700 - 280 = 420. Team The finders found 60% of 420, which is 0.6 * 420 = 252 shells. The remaining shells are 420 - 252 = 168. Team Gogetters found 168 shells. The answer is 168.
+
+"
+529,full,11,1,boundary,300,73,eb8e57c1c440b839402b9d6cd97185dc5afc0cee6042c152b3b2647295f9b266,df5b5e496609a9d68484ea591f6faf7679ca536d3bfec6944c85bfdc4c34082b,0.04843295365571976,3.1817086413502693,235929600,201326592,0,0," Tom bought a CD for $4 and a headphone set for $48 - $4 = $44. If he had not bought the headphone set, he would have had $48 - $44 = $4 left. He could have bought $4 / $4 = 1 more CD. The answer is 1.
+
+"
+529,shared,11,11,boundary,300,69,eb8e57c1c440b839402b9d6cd97185dc5afc0cee6042c152b3b2647295f9b266,0469fcee3cbc29f6b2993b6f6704e7ff0b8085f45df075b10e00ff0005fc247c,0.04593992233276367,2.9415386132895947,235929600,50331648,0,0," Tom bought a CD for $4 and a headphone set for $48 - $4 = $44. If he had not bought the headphone set, he would have spent $44 on CDs. He could have bought $44 / $4 = 11 CDs. The answer is 11.
+
+"
+529,joint,11,11,boundary,300,73,eb8e57c1c440b839402b9d6cd97185dc5afc0cee6042c152b3b2647295f9b266,e9226192c125c7c4c9add849e73b4bce0b233385efcbccef24e6f20d5a8956e5,0.046657171100378036,1.8823884986341,235929600,50331648,68,72," Tom bought a CD for $4 and a headphone set for $48 - $4 = $44. If he had not bought the headphone set, he would have spent $44 on CDs. So he would have been able to buy $44 / $4 = 11 CDs. The answer is 11.
+
+"
+1120,shared,560,280,boundary,300,76,201c407f89469f16015c83bcf9e79253d65e05e38329a7ea804937d7e7e87d88,10b9b738a9b5f3ef0e9e01c026da2c483c80bfba7270ee304d7fc1a6f342b15c,0.045573119074106216,3.2229974009096622,235929600,50331648,0,0," John visits his parents twice a month.  It takes him 2 hours to drive there at a speed of 70 mph.  So he drives 2 * 70 = 140 miles each time.  In total, he drives 2 * 140 = 280 miles. The answer is 280.
+
+"
+1120,joint,560,280,boundary,300,76,201c407f89469f16015c83bcf9e79253d65e05e38329a7ea804937d7e7e87d88,10b9b738a9b5f3ef0e9e01c026da2c483c80bfba7270ee304d7fc1a6f342b15c,0.04606924206018448,1.9210826754570007,235929600,50331648,73,75," John visits his parents twice a month.  It takes him 2 hours to drive there at a speed of 70 mph.  So he drives 2 * 70 = 140 miles each time.  In total, he drives 2 * 140 = 280 miles. The answer is 280.
+
+"
+1120,full,560,560,boundary,300,102,201c407f89469f16015c83bcf9e79253d65e05e38329a7ea804937d7e7e87d88,71c5ef937300df9d987b855faba4072f702acd0c60d209d3b484562b63303d04,0.04537427797913551,4.478653587400913,235929600,201326592,0,0," John visits his parents twice a month.  It takes him 2 hours to drive there at a speed of 70 mph.  So he drives 2 * 70 = 140 miles to his parents' house.  The round trip is 140 * 2 = 280 miles.  So he drives 280 * 2 = 560 miles a month when visiting his parents. The answer is 560.
+
+"
+1318,joint,14,14,boundary,302,61,cf1e66ce7086ce62355122c80e55f11ce3a028c9feff82444190abc646ea175a,fe888c3a3b677bb2e3064d2bf3109049f891e676df44f79cbf0daa23776f2a03,0.04817308485507965,1.5652668811380863,237502464,50331648,57,60," There are 7 pizzas, each cut into 8 slices, so there are 7 * 8 = 56 slices. If 4 people share them equally, each person gets 56 / 4 = 14 slices. The answer is 14.
+
+"
+1318,full,14,14,boundary,302,65,cf1e66ce7086ce62355122c80e55f11ce3a028c9feff82444190abc646ea175a,884ab08f73b6a2a7f1d08ec049141572ee44665c309c4541a06d92648feb7405,0.04518207162618637,2.8582133911550045,237502464,201326592,0,0," There are 7 pizzas, each cut into 8 slices, so there are 7 * 8 = 56 slices. Henry and his 3 friends make 4 people, so each person gets 56 / 4 = 14 slices. The answer is 14.
+
+"
+1318,shared,14,14,boundary,302,61,cf1e66ce7086ce62355122c80e55f11ce3a028c9feff82444190abc646ea175a,fe888c3a3b677bb2e3064d2bf3109049f891e676df44f79cbf0daa23776f2a03,0.04608067125082016,2.5823071524500847,237502464,50331648,0,0," There are 7 pizzas, each cut into 8 slices, so there are 7 * 8 = 56 slices. If 4 people share them equally, each person gets 56 / 4 = 14 slices. The answer is 14.
+
+"
+1115,full,5,5,boundary,320,86,4635a51729af46bc562fd2150fbfd2b08c12d5b35b80915dc1d6ea82985e7b5a,9713d15cea3190fe3987032863e4a5da3a27c7ca38d6b76e0959ac3dc077b20c,0.04692808538675308,3.7847936153411865,251658240,201326592,0,0," Anna had $16 to spend. She spent $4, so she had $16 - $4 = $12 left. She bought 2 books, and she has $2 left. So she spent $12 - $2 = $10 on the books. Since she bought 2 books, each book cost $10 / 2 = $5. The answer is $5.
+
+"
+1115,shared,5,5,boundary,320,96,4635a51729af46bc562fd2150fbfd2b08c12d5b35b80915dc1d6ea82985e7b5a,9cf5adae8aced8e555f3aaba44bb2467b88df4fed1100f341fbba9956fd7ac88,0.04574040323495865,4.065574463456869,251658240,50331648,0,0," Anna had $16 in her budget. She spent $4, so she had $16 - $4 = $12 left. She bought 2 books, and each book cost the same amount of money. She had $2 left, so she spent $12 - $2 = $10 on the books. Since she bought 2 books, each book cost $10 / 2 = $5. The answer is $5.
+
+"
+1115,joint,5,5,boundary,320,96,4635a51729af46bc562fd2150fbfd2b08c12d5b35b80915dc1d6ea82985e7b5a,9cf5adae8aced8e555f3aaba44bb2467b88df4fed1100f341fbba9956fd7ac88,0.045864004641771317,2.449071630835533,251658240,50331648,91,95," Anna had $16 in her budget. She spent $4, so she had $16 - $4 = $12 left. She bought 2 books, and each book cost the same amount of money. She had $2 left, so she spent $12 - $2 = $10 on the books. Since she bought 2 books, each book cost $10 / 2 = $5. The answer is $5.
+
+"
+1150,shared,21,21,boundary,288,62,c5fe6333b312844b79be01d3c76851c763b508d1f12d2050f5c65414154ae6df,d03c777ad7072e4a632c027981288f9b0ffd956dac6f63f6f4f8401b9d30323a,0.054856058210134506,2.617149166762829,226492416,50331648,0,0," Patricia had 30 roses. She gave 24 to her mother. She had 30 - 24 = 6 roses left. She bought 15 more. Now she has 6 + 15 = 21 roses. The answer is 21.
+
+"
+1150,joint,21,21,boundary,288,62,c5fe6333b312844b79be01d3c76851c763b508d1f12d2050f5c65414154ae6df,d03c777ad7072e4a632c027981288f9b0ffd956dac6f63f6f4f8401b9d30323a,0.04554128646850586,1.531001415103674,226492416,50331648,61,61," Patricia had 30 roses. She gave 24 to her mother. She had 30 - 24 = 6 roses left. She bought 15 more. Now she has 6 + 15 = 21 roses. The answer is 21.
+
+"
+1150,full,21,21,boundary,288,62,c5fe6333b312844b79be01d3c76851c763b508d1f12d2050f5c65414154ae6df,d806fd445b6617d09b6ff0f23b4bf1201cbb39c382b0a024940533201c7e61d8,0.04605379328131676,2.6996880546212196,226492416,201326592,0,0," Patricia had 30 roses. She gave 24 to her mother. She had 30 - 24 = 6 roses left. She bought 15 more. She now has 6 + 15 = 21 roses. The answer is 21.
+
+"
+1013,joint,2,2,boundary,334,116,38984704f8204d085193725a040923decc5782d58f314e8bc681649631aba81e,cbd6fe361256736cf64f3955d4ffd7f7171ad007ab7c42625bbeaedff1059849,0.05056861415505409,2.934158369898796,262668288,50331648,113,115," Janet makes $10 + $15 = $25 per hour. She works 40 hours a week, so she makes $25 * 40 = $1000 per week. She wants to save 20% of $10000, which is 0.2 * $10000 = $2000. To save $2000, she needs to work $2000 / $1000 = 2 weeks. The answer is 2.
+
+"
+1013,full,2,2,boundary,334,116,38984704f8204d085193725a040923decc5782d58f314e8bc681649631aba81e,cbd6fe361256736cf64f3955d4ffd7f7171ad007ab7c42625bbeaedff1059849,0.04550909623503685,5.105464816093445,262668288,201326592,0,0," Janet makes $10 + $15 = $25 per hour. She works 40 hours a week, so she makes $25 * 40 = $1000 per week. She wants to save 20% of $10000, which is 0.2 * $10000 = $2000. To save $2000, she needs to work $2000 / $1000 = 2 weeks. The answer is 2.
+
+"
+1013,shared,2,2,boundary,334,116,38984704f8204d085193725a040923decc5782d58f314e8bc681649631aba81e,cbd6fe361256736cf64f3955d4ffd7f7171ad007ab7c42625bbeaedff1059849,0.0458899550139904,4.944645561277866,262668288,50331648,0,0," Janet makes $10 + $15 = $25 per hour. She works 40 hours a week, so she makes $25 * 40 = $1000 per week. She wants to save 20% of $10000, which is 0.2 * $10000 = $2000. To save $2000, she needs to work $2000 / $1000 = 2 weeks. The answer is 2.
+
+"
+753,full,128,86,boundary,311,112,e76850be57f15d7448f94a676818734863c2218649875100d02b7064f6a50248,f087a0f4808fe4d0397353201279ca1e19109cc518dd5714b8721eeb14d8e800,0.04736105725169182,4.914997223764658,244580352,201326592,0,0," Jeff sent 8 dozen glasses and 4 dozen plates. 1 dozen = 12, so 8 dozen = 8 * 12 = 96 glasses and 4 dozen = 4 * 12 = 48 plates. 10 glasses were broken, so 96 - 10 = 86 glasses are left. 6 plates were broken, so 48 - 6 = 42 plates are left. The answer is 86 glasses and 42 plates.
+
+"
+753,shared,128,128,boundary,311,115,e76850be57f15d7448f94a676818734863c2218649875100d02b7064f6a50248,6cc7d7fdc9807f195ab6dc637db51febb5b1e32a644ec28defd1258ceba027ae,0.04611172154545784,4.8887772262096405,244580352,50331648,0,0," Jeff sent 8 dozen glasses and 4 dozen plates. 1 dozen = 12, so 8 dozen = 8 * 12 = 96 glasses and 4 dozen = 4 * 12 = 48 plates. 
+He received 96 - 10 = 86 glasses and 48 - 6 = 42 plates. 
+The total number of glasses and plates is 86 + 42 = 128. The answer is 128.
+
+"
+753,joint,128,128,boundary,311,115,e76850be57f15d7448f94a676818734863c2218649875100d02b7064f6a50248,6cc7d7fdc9807f195ab6dc637db51febb5b1e32a644ec28defd1258ceba027ae,0.046010058373212814,2.9473773576319218,244580352,50331648,109,114," Jeff sent 8 dozen glasses and 4 dozen plates. 1 dozen = 12, so 8 dozen = 8 * 12 = 96 glasses and 4 dozen = 4 * 12 = 48 plates. 
+He received 96 - 10 = 86 glasses and 48 - 6 = 42 plates. 
+The total number of glasses and plates is 86 + 42 = 128. The answer is 128.
+
+"
+397,shared,25,25,boundary,300,67,1c22bf8c0cb649de47bc9577dd5ea55cb5bec2adda48e00abcb0ad33f29321ad,49f18198640618c7a785ceacf7b082225dca555acf8753ed7c07efda88db7681,0.046052947640419006,2.827503517270088,235929600,50331648,0,0," Mark has $50 in his bank account. He earns $10 per day. To buy the bike, he needs $300 - $50 = $250. So he needs to save $250 / $10 = 25 days. The answer is 25.
+
+"
+397,joint,25,25,boundary,300,67,1c22bf8c0cb649de47bc9577dd5ea55cb5bec2adda48e00abcb0ad33f29321ad,49f18198640618c7a785ceacf7b082225dca555acf8753ed7c07efda88db7681,0.04576761648058891,1.7293568849563599,235929600,50331648,62,66," Mark has $50 in his bank account. He earns $10 per day. To buy the bike, he needs $300 - $50 = $250. So he needs to save $250 / $10 = 25 days. The answer is 25.
+
+"
+397,full,25,25,boundary,300,85,1c22bf8c0cb649de47bc9577dd5ea55cb5bec2adda48e00abcb0ad33f29321ad,659bc64a8adb7cf59da869a28b52e4f49ddcf7d12afc10b588ef861e2e0db04e,0.045576103031635284,3.7017296738922596,235929600,201326592,0,0," Mark has $50 in his bank account. He earns $10 per day. To buy the bike, he needs $300. So he needs to earn $300 - $50 = $250. Since he earns $10 per day, he needs to work $250 / $10 = 25 days. The answer is 25.
+
+"
+630,joint,10,10,boundary,326,81,e7c78b7d03fa957a4279145c2b58c5a7d62a29449ce25d1e8739330d8f680253,d2ccae46ec1725005dd90b4cd63c156eb67c328e7fff63d7abc5e8636b942b7b,0.04870285838842392,2.0691872909665108,256376832,50331648,77,80," 25% of 100 riders can stay upright, which is 0.25 * 100 = 25 riders. 60% of these are women, so 40% are men. 40% of 25 is 0.4 * 25 = 10 men. The answer is 10.
+
+"
+630,full,10,10,boundary,326,83,e7c78b7d03fa957a4279145c2b58c5a7d62a29449ce25d1e8739330d8f680253,8d7189bfe083b74c5913271a53971979704efb0397d3e569b9632fb3769fb049,0.0455700159072876,3.6447402834892273,256376832,201326592,0,0," 25% of 100 riders can stay upright, which is 0.25 * 100 = 25 riders. 60% of these riders are women, so 40% are men. 40% of 25 riders is 0.4 * 25 = 10 men. The answer is 10.
+
+"
+630,shared,10,10,boundary,326,81,e7c78b7d03fa957a4279145c2b58c5a7d62a29449ce25d1e8739330d8f680253,d2ccae46ec1725005dd90b4cd63c156eb67c328e7fff63d7abc5e8636b942b7b,0.046073753386735916,3.437597095966339,256376832,50331648,0,0," 25% of 100 riders can stay upright, which is 0.25 * 100 = 25 riders. 60% of these are women, so 40% are men. 40% of 25 is 0.4 * 25 = 10 men. The answer is 10.
+
+"

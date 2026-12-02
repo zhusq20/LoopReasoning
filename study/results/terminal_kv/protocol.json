@@ -1,0 +1,12 @@
+{
+  "wiki_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "wiki_source": "https://huggingface.co/datasets/Salesforce/wikitext/blob/b08601e04326c79dfdd32d625aee71d232d685c3/wikitext-103-raw-v1/test-00000-of-00001.parquet",
+  "wiki_starts": [
+    160,
+    730,
+    1380,
+    2300
+  ],
+  "wiki": "Four disjoint spans starting from the same nonempty WikiText-103 test records across tokenizers. Prefill 1024 tokens, consume 511 reference inputs and score targets 2..512. B1; checkpoint native R, identical per-visit prefill; all history terminal vs all history per-visit. All seven checkpoints; identical record starts and reference lengths across weights.",
+  "gsm": "The same sixteen GSM8K solution_test IDs in ../draft_depth/protocol.json, three-shot greedy, native R, max 256 tokens. All seven checkpoints. Measure cache bytes at same allocated capacity; split prefill, layout, post-prefill decode, report seconds and realized tokens/s plus paired accuracy."
+}

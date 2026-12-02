@@ -1,0 +1,25 @@
+{
+  "gpu": "NVIDIA L20X",
+  "driver": "570.148.08",
+  "torch": "2.6.0+cu126",
+  "cuda": "12.6",
+  "transformers": "4.56.2",
+  "tokenizers": "0.22.1",
+  "triton": "3.2.0",
+  "python": "3.10.16",
+  "compute_dtype": "BF16",
+  "batch_size": 1,
+  "checkpoint_sha256": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af",
+  "loop_suffix_commit": "25652856f0bdd480585a5bfbed35123b49400bcc",
+  "frozen_worker_sha256": {
+    "scripts/loop_batch_bench.py": "a1b338b6bca09bf34b1bf10bcb4bf292b5c21c9e21aafd50dcc91221762b0b63",
+    "scripts/loop_latency_worker.py": "dfe886d1bf1e72a2ea501a8ed1cd018de7c1770816f10a486929560def5c69b1",
+    "src/llm_memory_editability/loop_loopspec_decode.py": "44a93dc0ba0978c6c680df29b57eabf10a950a44fbf2785026d657e97c90c603",
+    "src/llm_memory_editability/loop_optimized_decode.py": "65f0c74564454c58fe81d89b3b07426c1e7352919c715a88774e834817630c6a",
+    "src/llm_memory_editability/loop_tree_decode.py": "4ed0c51f982296327ef74b2ac2c9a0a757cbd7e997ae498e79db4571291636b2"
+  },
+  "data_sha256": {
+    "gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "arc_test.parquet": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+  }
+}

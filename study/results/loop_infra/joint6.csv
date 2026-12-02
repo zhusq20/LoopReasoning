@@ -1,0 +1,161 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+794,full,32,32,boundary,296,69,e0b0b55fdcc8d2b1359ec26087cbcf69425448f5713144233673de6766c29c3d,350c9ebd9320241b298641251e5f6c443e3e968dbba07e6a7918469a4e070a7b,0.0541471466422081,3.03106527402997,232783872,201326592,0,0," There are 12 female lions. There are half as many male lions, so there are 12 / 2 = 6 male lions. There are 14 lion cubs. Altogether, there are 12 + 6 + 14 = 32 lions. The answer is 32.
+
+"
+794,shared,32,32,boundary,296,69,e0b0b55fdcc8d2b1359ec26087cbcf69425448f5713144233673de6766c29c3d,350c9ebd9320241b298641251e5f6c443e3e968dbba07e6a7918469a4e070a7b,0.046101443469524384,2.932051721960306,232783872,50331648,0,0," There are 12 female lions. There are half as many male lions, so there are 12 / 2 = 6 male lions. There are 14 lion cubs. Altogether, there are 12 + 6 + 14 = 32 lions. The answer is 32.
+
+"
+794,joint,32,32,boundary,296,69,e0b0b55fdcc8d2b1359ec26087cbcf69425448f5713144233673de6766c29c3d,350c9ebd9320241b298641251e5f6c443e3e968dbba07e6a7918469a4e070a7b,0.04596902057528496,1.735684409737587,232783872,50331648,67,68," There are 12 female lions. There are half as many male lions, so there are 12 / 2 = 6 male lions. There are 14 lion cubs. Altogether, there are 12 + 6 + 14 = 32 lions. The answer is 32.
+
+"
+454,shared,150,240,boundary,279,57,c294aa668c2020904f61d31fd8bafcc4a00d387f1bdbd530d4acf9d2b090ed77,d8a4d51c0fb7b8e6d9290ad48682b8f2052f01276c2bb9b75fc37a05a714b389,0.053584255278110504,2.4102127216756344,219414528,50331648,0,0," Each of them eats 4 apples a day. So together they eat 4 + 4 = 8 apples a day. In 30 days, they eat 8 * 30 = 240 apples. The answer is 240.
+
+"
+454,joint,150,240,boundary,279,57,c294aa668c2020904f61d31fd8bafcc4a00d387f1bdbd530d4acf9d2b090ed77,d8a4d51c0fb7b8e6d9290ad48682b8f2052f01276c2bb9b75fc37a05a714b389,0.04615672677755356,1.4245974086225033,219414528,50331648,55,56," Each of them eats 4 apples a day. So together they eat 4 + 4 = 8 apples a day. In 30 days, they eat 8 * 30 = 240 apples. The answer is 240.
+
+"
+454,full,150,240,boundary,279,57,c294aa668c2020904f61d31fd8bafcc4a00d387f1bdbd530d4acf9d2b090ed77,d8a4d51c0fb7b8e6d9290ad48682b8f2052f01276c2bb9b75fc37a05a714b389,0.04575875774025917,2.4816039502620697,219414528,201326592,0,0," Each of them eats 4 apples a day. So together they eat 4 + 4 = 8 apples a day. In 30 days, they eat 8 * 30 = 240 apples. The answer is 240.
+
+"
+918,joint,56,56,boundary,299,69,6d11a8e27b68ec4cbef44fddc6372b9a2f2d1994c9edf9289b1a7c6c50fd9618,d273d71495654dd7abef1bcbef4b0a1339b8ccc8bb199b1820d654180e8a4bc2,0.04912650212645531,1.7623476386070251,235143168,50331648,66,68," There are 6 students playing tennis and 2 * 6 = 12 students playing volleyball. There are 16 boys and 22 girls playing soccer. So there are 6 + 12 + 16 + 22 = 56 students in total. The answer is 56.
+
+"
+918,full,56,56,boundary,299,69,6d11a8e27b68ec4cbef44fddc6372b9a2f2d1994c9edf9289b1a7c6c50fd9618,d273d71495654dd7abef1bcbef4b0a1339b8ccc8bb199b1820d654180e8a4bc2,0.04634982720017433,3.026168502867222,235143168,201326592,0,0," There are 6 students playing tennis and 2 * 6 = 12 students playing volleyball. There are 16 boys and 22 girls playing soccer. So there are 6 + 12 + 16 + 22 = 56 students in total. The answer is 56.
+
+"
+918,shared,56,56,boundary,299,69,6d11a8e27b68ec4cbef44fddc6372b9a2f2d1994c9edf9289b1a7c6c50fd9618,d273d71495654dd7abef1bcbef4b0a1339b8ccc8bb199b1820d654180e8a4bc2,0.046261243522167206,2.934011347591877,235143168,50331648,0,0," There are 6 students playing tennis and 2 * 6 = 12 students playing volleyball. There are 16 boys and 22 girls playing soccer. So there are 6 + 12 + 16 + 22 = 56 students in total. The answer is 56.
+
+"
+430,full,132,132,boundary,328,169,0322db56752f098038ef36fdfff39045e68db6471ab8a61f4b9454de22166fde,0070df1c53e2056774bf2a15b3815368fed47a3c62058a94767f278f2bd8c02f,0.051198266446590424,7.438410893082619,257949696,201326592,0,0," The original price of the pot and pans is $120.00. The original price of the mixing bowls is $20.00. The original price of the utensils is 5 * $5.00 = $25.00. The total original price is $120.00 + $20.00 + $25.00 = $165.00. The discount is 20% of $165.00, which is 0.20 * $165.00 = $33.00. The final price is $165.00 - $33.00 = $132.00. The answer is $132.00.
+
+"
+430,shared,132,132,boundary,328,95,0322db56752f098038ef36fdfff39045e68db6471ab8a61f4b9454de22166fde,74a3e4bd565ffb1b0eeac3a2c8020a8e3f9de2f89e4a0b5a643119780ea7552d,0.046146851032972336,4.170531891286373,257949696,50331648,0,0," The original price of the order was $120 + $20 + 5 * $5 = $120 + $20 + $25 = $165. The discount is 20% of $165 = 0.2 * $165 = $33. The final price is $165 - $33 = $132. The answer is $132.
+
+"
+430,joint,132,132,boundary,328,95,0322db56752f098038ef36fdfff39045e68db6471ab8a61f4b9454de22166fde,74a3e4bd565ffb1b0eeac3a2c8020a8e3f9de2f89e4a0b5a643119780ea7552d,0.050857145339250565,2.3982292264699936,257949696,50331648,92,94," The original price of the order was $120 + $20 + 5 * $5 = $120 + $20 + $25 = $165. The discount is 20% of $165 = 0.2 * $165 = $33. The final price is $165 - $33 = $132. The answer is $132.
+
+"
+399,shared,12,42,boundary,296,69,28a77649b431646b37f237082d7ea97d9a4c0fb03d59b29669d9bfe4e5f2e4bb,0b7608b3586c9fc6c2258d7d02c30e5b5f8ba64c53ec3b37008e15a4ea1782f5,0.04605194553732872,2.936043158173561,232783872,50331648,0,0," Alice is 7 years older than Beth. Beth is 5 years older than Erica. So Alice is 7 + 5 = 12 years older than Erica. If Erica is 30, then Alice is 30 + 12 = 42. The answer is 42.
+
+"
+399,joint,12,42,boundary,296,69,28a77649b431646b37f237082d7ea97d9a4c0fb03d59b29669d9bfe4e5f2e4bb,0b7608b3586c9fc6c2258d7d02c30e5b5f8ba64c53ec3b37008e15a4ea1782f5,0.04687877371907234,1.7956940419971943,232783872,50331648,64,68," Alice is 7 years older than Beth. Beth is 5 years older than Erica. So Alice is 7 + 5 = 12 years older than Erica. If Erica is 30, then Alice is 30 + 12 = 42. The answer is 42.
+
+"
+399,full,12,42,boundary,296,69,28a77649b431646b37f237082d7ea97d9a4c0fb03d59b29669d9bfe4e5f2e4bb,0b7608b3586c9fc6c2258d7d02c30e5b5f8ba64c53ec3b37008e15a4ea1782f5,0.046154096722602844,3.0224551670253277,232783872,201326592,0,0," Alice is 7 years older than Beth. Beth is 5 years older than Erica. So Alice is 7 + 5 = 12 years older than Erica. If Erica is 30, then Alice is 30 + 12 = 42. The answer is 42.
+
+"
+177,joint,350,350,boundary,347,199,b869075f1a8a2388bb50b71ceabdee4103e203daf6c801576c01766312c6bc66,171f4a0d17b34b1981b171f50fd2a65338c5c6923025e5593d054c86ef015e4c,0.05350242927670479,4.964068077504635,272891904,50331648,196,198," Zaid spends 1/4 of his salary on rent, which is 6000 * 1/4 = 1500. He spends 1/3 on car fuel, which is 6000 * 1/3 = 2000. The remaining amount is 6000 - 1500 - 2000 = 2500. He donates half of this, which is 2500 / 2 = 1250. He gives his daughter 200 and his wife 700. The total amount spent is 1500 + 2000 + 1250 + 200 + 700 = 5650. The amount left is 6000 - 5650 = 350. The answer is 350.
+
+"
+177,full,350,350,boundary,347,233,b869075f1a8a2388bb50b71ceabdee4103e203daf6c801576c01766312c6bc66,1b4a4baefe22de4eecb940fdb73fdb058004e5105381c5c25033a7d7b37be0fe,0.04666734114289284,10.259209278970957,272891904,201326592,0,0," Zaid spends 1/4 of his salary on rent, which is 6000 * 1/4 = 1500. He spends 1/3 on car fuel, which is 6000 * 1/3 = 2000. The total spent on rent and car fuel is 1500 + 2000 = 3500. The remaining amount is 6000 - 3500 = 2500. He donates half of the remaining amount, which is 2500 * 1/2 = 1250. The amount left after donation is 2500 - 1250 = 1250. He gives his daughter 200 and his wife 700, so the total given is 200 + 700 = 900. The amount left after all expenses and donations is 1250 - 900 = 350. The answer is 350.
+
+"
+177,shared,350,350,boundary,347,199,b869075f1a8a2388bb50b71ceabdee4103e203daf6c801576c01766312c6bc66,171f4a0d17b34b1981b171f50fd2a65338c5c6923025e5593d054c86ef015e4c,0.04667538404464722,8.510275553911924,272891904,50331648,0,0," Zaid spends 1/4 of his salary on rent, which is 6000 * 1/4 = 1500. He spends 1/3 on car fuel, which is 6000 * 1/3 = 2000. The remaining amount is 6000 - 1500 - 2000 = 2500. He donates half of this, which is 2500 / 2 = 1250. He gives his daughter 200 and his wife 700. The total amount spent is 1500 + 2000 + 1250 + 200 + 700 = 5650. The amount left is 6000 - 5650 = 350. The answer is 350.
+
+"
+724,full,18,26,boundary,317,163,7c9ae26c371678a78cfc02e2642319c05723f6cac8b46d48b5495f77575684eb,6f513c108e4c598784af6317c2708dceafb5249e985a499ec679e72f41c86449,0.0489175021648407,7.204545613378286,249298944,201326592,0,0," There were 5 pizzas, each with 12 slices, so there were 5 * 12 = 60 slices. Bryce and two friends ate 2/3 of their pizzas, which is 2/3 * 12 = 8 slices per person. So they ate 2 * 8 = 16 slices. The two remaining friends ate ¾ of their pizzas, which is ¾ * 12 = 9 slices per person. So they ate 2 * 9 = 18 slices. In total, they ate 16 + 18 = 34 slices. So there were 60 - 34 = 26 slices left. The answer is 26.
+
+"
+724,shared,18,26,boundary,317,140,7c9ae26c371678a78cfc02e2642319c05723f6cac8b46d48b5495f77575684eb,ef9369ff66318d6d840e2092a7af21ef04262dee8758183baf68a300e8b7ba66,0.04627672955393791,5.975450798869133,249298944,50331648,0,0," There were 5 pizzas, each with 12 slices, so there were 5 * 12 = 60 slices. Bryce and two friends ate 2/3 of their pizzas, which is 2 * (2/3 * 12) = 16 slices. The two remaining friends ate ¾ of their pizzas, which is 2 * (3/4 * 12) = 18 slices. So they ate 16 + 18 = 34 slices. There were 60 - 34 = 26 slices left. The answer is 26.
+
+"
+724,joint,18,26,boundary,317,142,7c9ae26c371678a78cfc02e2642319c05723f6cac8b46d48b5495f77575684eb,6c21a66d504f6b439c938426a708723b0543f87e26360a4c31f0c4f430208f15,0.046031538397073746,3.529626090079546,249298944,50331648,139,141," There were 5 pizzas, each with 12 slices, so there were 5 * 12 = 60 slices. Bryce and two friends ate 2/3 of their pizzas, which is 2 * (2/3 * 12) = 16 slices. The two remaining friends ate 3/4 of their pizzas, which is 2 * (3/4 * 12) = 18 slices. So they ate 16 + 18 = 34 slices. There were 60 - 34 = 26 slices left. The answer is 26.
+
+"
+131,shared,940,940,boundary,288,64,ae11ad26b2de5c9decb0c68dfc76326da2f8001e3d49e5aeaf45c3f3ef67069d,2c051304bda40fabadf9d63cedcd6b77f078e8b1da32c7d5c3f5730ae5eee174,0.05317382887005806,2.7171532101929188,226492416,50331648,0,0," Joseph's expenditure in May was $500. In June, his expenditure was $500 - $60 = $440. His total expenditure for those two months was $500 + $440 = $940. The answer is $940.
+
+"
+131,joint,940,940,boundary,288,64,ae11ad26b2de5c9decb0c68dfc76326da2f8001e3d49e5aeaf45c3f3ef67069d,2c051304bda40fabadf9d63cedcd6b77f078e8b1da32c7d5c3f5730ae5eee174,0.048488400876522064,1.570983611047268,226492416,50331648,63,63," Joseph's expenditure in May was $500. In June, his expenditure was $500 - $60 = $440. His total expenditure for those two months was $500 + $440 = $940. The answer is $940.
+
+"
+131,full,940,940,boundary,288,64,ae11ad26b2de5c9decb0c68dfc76326da2f8001e3d49e5aeaf45c3f3ef67069d,2c051304bda40fabadf9d63cedcd6b77f078e8b1da32c7d5c3f5730ae5eee174,0.0454692505300045,2.7869180105626583,226492416,201326592,0,0," Joseph's expenditure in May was $500. In June, his expenditure was $500 - $60 = $440. His total expenditure for those two months was $500 + $440 = $940. The answer is $940.
+
+"
+393,joint,20,20,boundary,290,78,823c12715ab7ab4f1c2236f3a235bb706831f4f46df766db50038bce60408b6d,700f0c2aa47d35b317974cc2edc7147f7b9f0efd368d88942808824b40e86d6a,0.04830073192715645,1.9330166690051556,228065280,50331648,76,77," Carol spent 4 hours writing, 2 hours recording, and 1.5 hours editing. Her total work time is 4 + 2 + 1.5 = 7.5 hours. The percentage of time spent editing is (1.5 / 7.5) * 100 = 20%. The answer is 20%.
+
+"
+393,full,20,20,boundary,290,79,823c12715ab7ab4f1c2236f3a235bb706831f4f46df766db50038bce60408b6d,3490d56a0b76eab85c9e519b8aa774349a53d9734eecd69044419de554c0e76b,0.04525831341743469,3.570873938500881,228065280,201326592,0,0," Carol spent 4 hours writing, 2 hours recording, and 1.5 hours editing. Her total work time is 4 + 2 + 1.5 = 7.5 hours. She spent 1.5 / 7.5 = 0.2 or 20% of her total work time editing. The answer is 20%.
+
+"
+393,shared,20,20,boundary,290,78,823c12715ab7ab4f1c2236f3a235bb706831f4f46df766db50038bce60408b6d,700f0c2aa47d35b317974cc2edc7147f7b9f0efd368d88942808824b40e86d6a,0.04562845453619957,3.293266661465168,228065280,50331648,0,0," Carol spent 4 hours writing, 2 hours recording, and 1.5 hours editing. Her total work time is 4 + 2 + 1.5 = 7.5 hours. The percentage of time spent editing is (1.5 / 7.5) * 100 = 20%. The answer is 20%.
+
+"
+13,full,18,,limit,315,256,35c00f81d462d68233d9d36ecf13580303509b414a311160b942ff49082f6ef3,3b78390f871ced30bb0a6104a05da53247c9027dca49cd63644889b2e7e44191,0.04808225482702255,11.29529071599245,247726080,201326592,0,0," Melanie sold 1/3 of her vacuum cleaners at the green house, leaving 2/3. She sold 2 more to the red house, leaving 2/3 - 2. She sold half of what was left at the orange house, leaving 1/2 * (2/3 - 2) = 1/2 * (2/3 - 6/3) = 1/2 * (-4/3) = -2/3. Since she has 5 vacuum cleaners left, we can set up the equation: 2/3 - 2 + 1/2 * (2/3 - 2) = 5. Solving for the initial number of vacuum cleaners, we get: 2/3 - 2 + 1/2 * (2/3 - 2) = 5, 2/3 - 2 + 1/2 * (-4/3) = 5, 2/3 - 2 - 2/3 = 5, -2 = 5, which is not possible. However, if we consider that Melanie sold 1/3 of her vacuum cleaners at the green house, leaving 2/3, and"
+13,shared,18,36,boundary,315,132,35c00f81d462d68233d9d36ecf13580303509b414a311160b942ff49082f6ef3,c4b9516206d74ca6723a413ea392adba0004250363d0801207b7f1201b9e15dd,0.04666699096560478,5.636502414941788,247726080,50331648,0,0," Melanie sold 1/3 of her vacuum cleaners at the green house. She sold 2 more to the red house. She sold half of what was left at the orange house. She has 5 left. Let's work backwards. If she has 5 left, she must have had 10 before selling half. She sold 2 to the red house, so she had 10 + 2 = 12 before the red house. She sold 1/3 at the green house, so she had 12 * 3 = 36 before the green house. The answer is 36.
+
+"
+13,joint,18,36,boundary,315,132,35c00f81d462d68233d9d36ecf13580303509b414a311160b942ff49082f6ef3,c4b9516206d74ca6723a413ea392adba0004250363d0801207b7f1201b9e15dd,0.046090055257081985,3.4152185656130314,247726080,50331648,123,131," Melanie sold 1/3 of her vacuum cleaners at the green house. She sold 2 more to the red house. She sold half of what was left at the orange house. She has 5 left. Let's work backwards. If she has 5 left, she must have had 10 before selling half. She sold 2 to the red house, so she had 10 + 2 = 12 before the red house. She sold 1/3 at the green house, so she had 12 * 3 = 36 before the green house. The answer is 36.
+
+"
+467,shared,1200,1120,boundary,306,85,71f264c8884d55e3c7c2567c8557c1f43815e144897e139b380faee9f32c5a4c,d5c2cd337bcdc781d89c3d2acaea5dff0afbb7a12212c1cde5016c0e2e210e94,0.047329746186733246,3.6033272594213486,240648192,50331648,0,0," Each room has 2 sheets, 2 * 2 = 4 pillow cases, and 2 * 4 = 8 towels. So each room has 2 + 4 + 8 = 14 pieces of laundry. For 80 rooms, there are 14 * 80 = 1120 pieces of laundry. The answer is 1120.
+
+"
+467,joint,1200,1120,boundary,306,85,71f264c8884d55e3c7c2567c8557c1f43815e144897e139b380faee9f32c5a4c,d5c2cd337bcdc781d89c3d2acaea5dff0afbb7a12212c1cde5016c0e2e210e94,0.04603356122970581,2.1316238306462765,240648192,50331648,83,84," Each room has 2 sheets, 2 * 2 = 4 pillow cases, and 2 * 4 = 8 towels. So each room has 2 + 4 + 8 = 14 pieces of laundry. For 80 rooms, there are 14 * 80 = 1120 pieces of laundry. The answer is 1120.
+
+"
+467,full,1200,1200,boundary,306,94,71f264c8884d55e3c7c2567c8557c1f43815e144897e139b380faee9f32c5a4c,906b0ff2b860677bcc23b03a9c77fb6422c893ee1e6fc3bbac5e7f36e66b4bea,0.04568107798695564,4.115605987608433,240648192,201326592,0,0," Each room has 2 sheets, 1 comforter, 2 * 2 = 4 pillow cases, and 2 * 4 = 8 towels. So each room has 2 + 1 + 4 + 8 = 15 pieces of laundry. For 80 rooms, there are 80 * 15 = 1200 pieces of laundry. The answer is 1200.
+
+"
+800,joint,428,428,boundary,296,71,bb8529e205fd55dbb8a334a8feaacf8252392e782d60ec846e3839e6592f47f6,75e046388cfa7e86fc2fc08cfd53310638272118e81cede5376b51874138fbe1,0.04589962586760521,1.767872143536806,232783872,50331648,69,70," Pierson scored 278 points. Nikita scored 11 more than half of 278, which is 139 + 11 = 150 points. Together, they scored 278 + 150 = 428 points. The answer is 428.
+
+"
+800,full,428,418,boundary,296,74,bb8529e205fd55dbb8a334a8feaacf8252392e782d60ec846e3839e6592f47f6,01c7655fc51b8ed504a55c0c0976f3602290bd7149de44640980e8e1f0ca3e5c,0.04560403525829315,3.2198644801974297,232783872,201326592,0,0," Pierson scored 278 points. Nikita scored 11 more than half as many as Pierson, which is 278 / 2 + 11 = 140 points. Together, they scored 278 + 140 = 418 points. The answer is 418.
+
+"
+800,shared,428,428,boundary,296,71,bb8529e205fd55dbb8a334a8feaacf8252392e782d60ec846e3839e6592f47f6,75e046388cfa7e86fc2fc08cfd53310638272118e81cede5376b51874138fbe1,0.045938946306705475,2.993982672691345,232783872,50331648,0,0," Pierson scored 278 points. Nikita scored 11 more than half of 278, which is 139 + 11 = 150 points. Together, they scored 278 + 150 = 428 points. The answer is 428.
+
+"
+247,full,32,32,boundary,330,58,999d9b776687e02a0931bba5b245549a12e1267fe99815a0c2cf0af04b401f02,aa9df54c22ca70698b8d9ba2137117733313df110ed60229389e85448436e6f1,0.0487317256629467,2.540223840624094,259522560,201326592,0,0," Isabelle spent $12 + $43 + $15 + $4 + $22 = $96. She split the cost evenly three ways, so each person paid $96 / 3 = $32. The answer is $32.
+
+"
+247,shared,32,32,boundary,330,58,999d9b776687e02a0931bba5b245549a12e1267fe99815a0c2cf0af04b401f02,aa9df54c22ca70698b8d9ba2137117733313df110ed60229389e85448436e6f1,0.046001702547073364,2.4551693685352802,259522560,50331648,0,0," Isabelle spent $12 + $43 + $15 + $4 + $22 = $96. She split the cost evenly three ways, so each person paid $96 / 3 = $32. The answer is $32.
+
+"
+247,joint,32,32,boundary,330,58,999d9b776687e02a0931bba5b245549a12e1267fe99815a0c2cf0af04b401f02,aa9df54c22ca70698b8d9ba2137117733313df110ed60229389e85448436e6f1,0.04587952047586441,1.4288096576929092,259522560,50331648,57,57," Isabelle spent $12 + $43 + $15 + $4 + $22 = $96. She split the cost evenly three ways, so each person paid $96 / 3 = $32. The answer is $32.
+
+"
+913,shared,6,6,boundary,325,139,7a11107bdbe337edcb660a403e69576624fc0b1baee8ed458810690e68a98346,34d22cfc021873093a74ccc8f9a75f30cfc0405d3c78ec81e54fe9d5e080c18c,0.04861639067530632,5.9415707513689995,255590400,50331648,0,0," Benny threw 2 pieces of bologna at each red balloon. There were 20 red balloons, so he threw 2 * 20 = 40 pieces of bologna at the red balloons. Benny threw 3 pieces of bologna at each yellow balloon. Let's say there were y yellow balloons. So he threw 3y pieces of bologna at the yellow balloons. The total number of pieces of bologna thrown is 58. So we have the equation: 40 + 3y = 58. Solving for y, we get 3y = 18, y = 6. The answer is 6.
+
+"
+913,joint,6,6,boundary,325,139,7a11107bdbe337edcb660a403e69576624fc0b1baee8ed458810690e68a98346,34d22cfc021873093a74ccc8f9a75f30cfc0405d3c78ec81e54fe9d5e080c18c,0.0464889332652092,3.5358148999512196,255590400,50331648,134,138," Benny threw 2 pieces of bologna at each red balloon. There were 20 red balloons, so he threw 2 * 20 = 40 pieces of bologna at the red balloons. Benny threw 3 pieces of bologna at each yellow balloon. Let's say there were y yellow balloons. So he threw 3y pieces of bologna at the yellow balloons. The total number of pieces of bologna thrown is 58. So we have the equation: 40 + 3y = 58. Solving for y, we get 3y = 18, y = 6. The answer is 6.
+
+"
+913,full,6,6,boundary,325,139,7a11107bdbe337edcb660a403e69576624fc0b1baee8ed458810690e68a98346,61f7687385effe6ec633cecab22914da63f9352396ebc7aebdb3def1fdd28cef,0.04599716514348984,6.266169898211956,255590400,201326592,0,0," Benny threw 2 pieces of bologna at each red balloon. There were 20 red balloons, so he threw 2 * 20 = 40 pieces of bologna at the red balloons. He threw 3 pieces of bologna at each yellow balloon. Let's say there were y yellow balloons. Then he threw 3y pieces of bologna at the yellow balloons. The total number of pieces of bologna thrown is 40 + 3y = 58. So 3y = 58 - 40 = 18. y = 18 / 3 = 6. The answer is 6.
+
+"
+1065,joint,95,95,boundary,289,49,bf64384c683a43b6a3ab996d34673d900c1d3dad66207473f6c5ee3ece9a0d4b,41fe94555aee01b95cb52602439fa0cb9747eed41164aa60c9cb05ef5423ce6c,0.04856899753212929,1.2069788724184036,227278848,50331648,48,48," John's average score is (100 + 100 + 100 + 80) / 4 = 380 / 4 = 95. The answer is 95.
+
+"
+1065,full,95,95,boundary,289,49,bf64384c683a43b6a3ab996d34673d900c1d3dad66207473f6c5ee3ece9a0d4b,41fe94555aee01b95cb52602439fa0cb9747eed41164aa60c9cb05ef5423ce6c,0.0456046387553215,2.1387050971388817,227278848,201326592,0,0," John's average score is (100 + 100 + 100 + 80) / 4 = 380 / 4 = 95. The answer is 95.
+
+"
+1065,shared,95,95,boundary,289,49,bf64384c683a43b6a3ab996d34673d900c1d3dad66207473f6c5ee3ece9a0d4b,41fe94555aee01b95cb52602439fa0cb9747eed41164aa60c9cb05ef5423ce6c,0.045898400247097015,2.05558180809021,227278848,50331648,0,0," John's average score is (100 + 100 + 100 + 80) / 4 = 380 / 4 = 95. The answer is 95.
+
+"
+1153,full,20,20,boundary,321,100,6ee7718827ec45f20b4d5b407f008a90a1b87fbd9da519ba30fea2b03d7570e3,cb1ee7b4eb87d2bdd3b39cc799d06d8eeb88f4b0116ba938d870a1319f59e523,0.048430442810058594,4.402323063462973,252444672,201326592,0,0," Jim collected 27 seashells. Carlos collected 27 - 5 = 22 seashells. Carlos collected twice as many as Carrey, so Carrey collected 22 / 2 = 11 seashells. They gathered 27 + 22 + 11 = 60 seashells. They divided them equally, so each person got 60 / 3 = 20 seashells. The answer is 20.
+
+"
+1153,shared,20,20,boundary,321,100,6ee7718827ec45f20b4d5b407f008a90a1b87fbd9da519ba30fea2b03d7570e3,cb1ee7b4eb87d2bdd3b39cc799d06d8eeb88f4b0116ba938d870a1319f59e523,0.0457003116607666,4.271198719739914,252444672,50331648,0,0," Jim collected 27 seashells. Carlos collected 27 - 5 = 22 seashells. Carlos collected twice as many as Carrey, so Carrey collected 22 / 2 = 11 seashells. They gathered 27 + 22 + 11 = 60 seashells. They divided them equally, so each person got 60 / 3 = 20 seashells. The answer is 20.
+
+"
+1153,joint,20,20,boundary,321,100,6ee7718827ec45f20b4d5b407f008a90a1b87fbd9da519ba30fea2b03d7570e3,cb1ee7b4eb87d2bdd3b39cc799d06d8eeb88f4b0116ba938d870a1319f59e523,0.0459589883685112,2.4695510044693947,252444672,50331648,99,99," Jim collected 27 seashells. Carlos collected 27 - 5 = 22 seashells. Carlos collected twice as many as Carrey, so Carrey collected 22 / 2 = 11 seashells. They gathered 27 + 22 + 11 = 60 seashells. They divided them equally, so each person got 60 / 3 = 20 seashells. The answer is 20.
+
+"
+221,shared,90,90,boundary,314,97,09ec2d0e5eb55be676098d1bc8ca443024059c0b562940de7acc6139ef6db18e,5f5b64ef4b4afef3e4a8bbea1f5ea447b8c9f3f6554ab296c5735830557b49ec,0.048332881182432175,4.131040263921022,246939648,50331648,0,0," The tank was filled with 120 liters of water. Celine used 90 liters, so there were 120 - 90 = 30 liters left. She collected rainwater that is twice as much as what was left, so she collected 2 * 30 = 60 liters. Now there are 30 + 60 = 90 liters of water in the tank. The answer is 90.
+
+"
+221,joint,90,90,boundary,314,97,09ec2d0e5eb55be676098d1bc8ca443024059c0b562940de7acc6139ef6db18e,5f5b64ef4b4afef3e4a8bbea1f5ea447b8c9f3f6554ab296c5735830557b49ec,0.04596547409892082,2.446640845388174,246939648,50331648,94,96," The tank was filled with 120 liters of water. Celine used 90 liters, so there were 120 - 90 = 30 liters left. She collected rainwater that is twice as much as what was left, so she collected 2 * 30 = 60 liters. Now there are 30 + 60 = 90 liters of water in the tank. The answer is 90.
+
+"
+221,full,90,90,boundary,314,97,09ec2d0e5eb55be676098d1bc8ca443024059c0b562940de7acc6139ef6db18e,5f5b64ef4b4afef3e4a8bbea1f5ea447b8c9f3f6554ab296c5735830557b49ec,0.04596933722496033,4.258198697119951,246939648,201326592,0,0," The tank was filled with 120 liters of water. Celine used 90 liters, so there were 120 - 90 = 30 liters left. She collected rainwater that is twice as much as what was left, so she collected 2 * 30 = 60 liters. Now there are 30 + 60 = 90 liters of water in the tank. The answer is 90.
+
+"
+882,joint,5,9,boundary,369,93,999997aadf5d26f165aba1fce8fb70c93d035a1eb31f87f8e52525188fc09abc,d2abd348aeebbf3c6c5c337aa1154eb08d61ad4f434320e80ed57d10dbb66116,0.053038518875837326,2.3363983407616615,290193408,50331648,90,92," The bacon costs $10. The chicken costs 2 * $10 = $20. The strawberries cost 3 * $4 = $12. The apples cost 7 * $2 = $14. The total cost is $10 + $20 + $12 + $14 = $56. Kelly has $65 - $56 = $9 left. The answer is $9.
+
+"
+882,full,5,9,boundary,369,93,999997aadf5d26f165aba1fce8fb70c93d035a1eb31f87f8e52525188fc09abc,d2abd348aeebbf3c6c5c337aa1154eb08d61ad4f434320e80ed57d10dbb66116,0.04617941007018089,4.086901314556599,290193408,201326592,0,0," The bacon costs $10. The chicken costs 2 * $10 = $20. The strawberries cost 3 * $4 = $12. The apples cost 7 * $2 = $14. The total cost is $10 + $20 + $12 + $14 = $56. Kelly has $65 - $56 = $9 left. The answer is $9.
+
+"
+882,shared,5,9,boundary,369,93,999997aadf5d26f165aba1fce8fb70c93d035a1eb31f87f8e52525188fc09abc,d2abd348aeebbf3c6c5c337aa1154eb08d61ad4f434320e80ed57d10dbb66116,0.04616425186395645,3.9603016413748264,290193408,50331648,0,0," The bacon costs $10. The chicken costs 2 * $10 = $20. The strawberries cost 3 * $4 = $12. The apples cost 7 * $2 = $14. The total cost is $10 + $20 + $12 + $14 = $56. Kelly has $65 - $56 = $9 left. The answer is $9.
+
+"

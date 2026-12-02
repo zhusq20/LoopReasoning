@@ -1,0 +1,32 @@
+% Load graphicx in the preamble. Paths are relative to the repository root.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{study/results/infra_figures/speculation.pdf}
+  \caption{The last loop at decoding depth and the benefit of shallow proposals.
+  Parentheses give the draft and verification depths. At each ordinary decoding
+  position, we measure $100\| h_T-h_{T-1}\|_2/\| h_{T-1}\|_2$
+  before the output readout. The first panel averages over positions and questions.
+  Its ticks give percentages on a $\log(1+x)$ scale. The remaining panels show
+  the fraction of proposals accepted, tokens produced per $T$ sequential loop
+  steps ($\gamma=T\sum n/\sum K$), and speedup over ordinary decoding after
+  prefill. Each dataset contains 32 questions with 23 timed output tokens per
+  question. Whiskers give 95\% question-bootstrap intervals. Hue identifies the
+  checkpoint throughout both figures.}
+  \label{fig:loop-shallow-decoding}
+\end{figure*}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{study/results/infra_figures/terminal_kv.pdf}
+  \caption{Which part of a solution's history can share attention KV across loops?
+  Each of the 128 GSM8K prompts contains three worked examples and one test
+  question. After full-depth prefill, each recurrent attention layer retains its last loop's KV
+  for the indicated positions. The current position always uses its own loop's KV.
+  Left, final-answer accuracy from greedy decoding, with 95\% Wilson intervals.
+  Right, mean paired savings in resident attention KV at the observed stopping
+  lengths relative to per-loop KV, measured by allocating the corresponding
+  banks on the GPU. Prompt storage fits the input and output
+  storage grows in blocks of 16 positions. Whiskers give 95\% question-bootstrap
+  intervals for savings. The decoding cap is 256 output tokens.}
+  \label{fig:loop-terminal-kv}
+\end{figure*}

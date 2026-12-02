@@ -1,0 +1,160 @@
+{
+  "calibration": [
+    602,
+    947,
+    1040,
+    16,
+    527,
+    663,
+    839,
+    1166,
+    286,
+    1216,
+    214,
+    1306,
+    1224,
+    248,
+    811,
+    305
+  ],
+  "test": [
+    900,
+    356,
+    224,
+    58,
+    219,
+    117,
+    78,
+    687,
+    886,
+    969,
+    197,
+    1082,
+    443,
+    750,
+    145,
+    615,
+    1281,
+    852,
+    207,
+    1101,
+    136,
+    457,
+    523,
+    744,
+    915,
+    1173,
+    308,
+    1157,
+    24,
+    872,
+    1184,
+    593
+  ],
+  "warmup": 1280,
+  "solution_test": [
+    900,
+    356,
+    224,
+    58,
+    219,
+    117,
+    78,
+    687,
+    886,
+    969,
+    197,
+    1082,
+    443,
+    750,
+    145,
+    615
+  ],
+  "target": {
+    "ouro-1.4b": 4,
+    "ouro-2.6b": 4,
+    "huginn-0125": 32,
+    "parcae-770m": 8,
+    "dory1.0-4b-bf16": 2,
+    "inkling-2-mini": 3,
+    "tml-d24-varloop-research": 5
+  },
+  "candidates": {
+    "ouro-1.4b": [
+      1,
+      2,
+      3
+    ],
+    "ouro-2.6b": [
+      1,
+      2,
+      3
+    ],
+    "huginn-0125": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      12,
+      16,
+      24
+    ],
+    "parcae-770m": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "dory1.0-4b-bf16": [
+      1
+    ],
+    "inkling-2-mini": [
+      1,
+      2
+    ],
+    "tml-d24-varloop-research": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "anchors": {
+    "huginn-0125": 4,
+    "ouro-1.4b": 1,
+    "ouro-2.6b": 1
+  },
+  "pipeline_candidates": {
+    "huginn-0125": [
+      "2:0",
+      "4:0",
+      "8:0",
+      "16:0",
+      "2:8",
+      "2:10",
+      "4:8",
+      "4:16",
+      "8:16"
+    ],
+    "ouro-1.4b": [
+      "1:2",
+      "1:3",
+      "2:0",
+      "1:0"
+    ],
+    "ouro-2.6b": [
+      "1:2",
+      "1:3",
+      "2:0",
+      "1:0"
+    ]
+  },
+  "notes": "All candidates use full target verification and full per-pass KV. Baseline AR and all draft depths run on the same 16 calibration questions with fixed 24 new tokens. Select lowest total synchronized request seconds (including prefill) across speculative candidates, with shallower first for exact ties. Compare separately to disabling speculation. Freeze selected depths before evaluating the 32 test questions. Rerun AR, midpoint, selected and source anchor on those same 32, then selected vs AR on first 16 of these 32 to natural stop or 256 new tokens. AR and all settings are counterbalanced within question across positions. Native one-candidate kernel across seven checkpoints; local pipelined engine has its own selection.",
+  "pipeline_notes": "Calibrate the frozen local pipeline separately. A second depth of 0 means a single greedy pipelined proposal. Test AR, best single, best overall, midpoint single, literature single anchor and the project dual anchor. Identical fixed 24-token workload and question splits. All pipeline targets run to full depth.",
+  "metric_amendment": "At user request the primary selection and reported speed use post-prefill decoding time (decode_s). Preserve initial end-to-end selection records for audit. Recompute selection on the 16 calibration ids only; confirm chosen configurations appear in the held-out arms. Gamma excludes the first prefill output, uses actual sequential recurrent calls after prefill, and the pooled result is sum(n)*R/sum(K). Also report mean request gamma."
+}

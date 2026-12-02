@@ -1,6 +1,15 @@
 # 冻结 Looped LM 的深度实验
 
+[Seven-checkpoint paper figures, English captions and LaTeX](results/infra_figures/README.md) cover shallow prediction on GSM8K and MATH-500, and four prompt and output KV layouts on 128 GSM8K questions.
+
+
+[逐模型选择草拟深度及纯解码收益](CONVERGENCE_INFRA_zh.md) 比较 16 道校准题选出的轮数在 32 道留出题上的接受率、每 T 个串行循环步产生的 token 数和解码加速。同一批 128 道 GSM8K 另测每轮独立、只共享生成历史、只共享题文和两者均共享四种配置，比较终答准确率与实际注意力 KV 显存。[草拟深度数据](results/draft_depth/README.md) · [四种 KV 配置及逐题数据](results/infra_figures/README.md#terminal-kv-sharing)
+
 工作目录为本文件的上一级。研究输入为根目录的 v3 计划。逐题提示和标签在 `study/data`，逐题输出、参考实现核对、统计表与图在 `study/results`。所有查表数据均由确定性生成器产生。公开模型的深度实验冻结语言模型权重，只训练诊断读出器。
+
+[模型收敛性与 KV 共享、推测解码的跨模型实测](CONVERGENCE_INFRA_zh.md) 配对比较七份权重，并提供固定两轮对照、整题准确率、实际缓存字节和 GPU 用时。
+
+[浅轮预测与跨轮 KV 共享的实测成本](LOOP_INFRA_zh.md) 包含 GSM8K 上的联合解码、MATH-500 上的推测解码、官方 FlashLoop 在 ARC 上的对照，以及三张论文用图和复现命令。
 
 [循环架构、预训练语料与晚期状态位移](CONVERGENCE_CAUSES_zh.md) 比较六份公开权重，干预两个预训练阶段的 Huginn，并用从头训练的小模型独立更换架构、语料与训练轮数。
 

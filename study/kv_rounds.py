@@ -160,21 +160,47 @@ def protocol(rows, name="ouro-2.6b"):
 
 
 class Decoder:
-    def __init__(self, model, questions_per_batch, capacity, name="ouro-2.6b"):
+    def __init__(
+        self,
+        model,
+        questions_per_batch,
+        capacity,
+        name="ouro-2.6b",
+        *,
+        shared_sources=None,
+        target_depth=None,
+    ):
         from run import KVCacheManager
         from vllm_rlt.worker.metadata import DeviceKVMetadata
 
         self.meta_type = DeviceKVMetadata
         self.model = model
-        self.depth = DEPTH[name]
-        shared = tuple(range(1, self.depth + 1))
+        self.depth = DEPTH[name] if target_depth is None else target_depth
+        shared = (
+            tuple(range(1, self.depth + 1))
+            if shared_sources is None
+            else tuple(shared_sources)
+        )
+        assert len(set(shared)) == len(shared) and all(
+            1 <= r <= self.depth for r in shared
+        )
         self.sources = (0, *shared, *shared)
         self.boundary = hasattr(model, "prelude_prepared")
-        self.bos = 0 if name == "parcae-770m" else None
+        self.bos = (
+            model.config.bos_token_id
+            if name in ("parcae-770m", "huginn-0125")
+            else None
+        )
         self.initial = None
         self.eos = getattr(model.config, "eos_token_id", None)
-        if name == "parcae-770m":
-            self.eos = 1
+        if name in ("parcae-770m", "huginn-0125"):
+            if name == "parcae-770m":
+                self.eos = 1
+                self.init_std = model.cfg.init.get_std("embedding")
+                self.init_scale = model.m.emb_scale
+            else:
+                self.init_std = model.config.initializer_range
+                self.init_scale = math.sqrt(model.config.n_embd)
             self.initial = torch.zeros(
                 (questions_per_batch, capacity, model.config.n_embd),
                 device="cuda",
@@ -347,16 +373,16 @@ class Decoder:
 
 def run_batch(decoder, tk, rows, check):
     width = len(decoder.sources)
-    arms_count = decoder.depth + 1
+    arms_count = (width + 1) // 2
     if decoder.initial is not None:
         for i, r in enumerate(rows):
             generator = torch.Generator().manual_seed(SEED + r["id"])
             init = torch.empty(decoder.capacity, decoder.model.config.n_embd)
-            std = decoder.model.cfg.init.get_std("embedding")
+            std = decoder.init_std
             torch.nn.init.trunc_normal_(
                 init, std=std, a=-3 * std, b=3 * std, generator=generator
             )
-            decoder.initial[i].copy_(init * decoder.model.m.emb_scale)
+            decoder.initial[i].copy_(init * decoder.init_scale)
     prompts = [
         tk.encode(
             EXAMPLES + "Q: " + r["question"] + "\nA:", add_special_tokens=False
@@ -418,7 +444,7 @@ def run_batch(decoder, tk, rows, check):
                 ids.append(int(values[arm]))
                 reasons[i][arm] = stop_reason(tk, ids, eos)
         current = torch.cat(
-            [tops[:, :arms_count], reference.expand(-1, decoder.depth)], dim=1
+            [tops[:, :arms_count], reference.expand(-1, arms_count - 1)], dim=1
         ).reshape(-1)
         if all(all(s is not None for s in rr) for rr in reasons):
             break
@@ -434,7 +460,7 @@ def run_batch(decoder, tk, rows, check):
             number = score(text, stop)
             arms.append(
                 {
-                    "source": arm,
+                    "source": decoder.sources[arm],
                     "ids": ids,
                     "text": text,
                     "stop": stop,

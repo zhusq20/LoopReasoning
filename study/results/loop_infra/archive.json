@@ -1,0 +1,122 @@
+[
+  {
+    "model": "ouro-1.4b",
+    "dataset": "gsm8k",
+    "mode": "ar",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "63f54f66c43291257407e42da23a94800a725e37ad3a12d8fd273d60384d7841",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "ouro-1.4b",
+    "dataset": "gsm8k",
+    "mode": "loopspec-dual",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "55c63d65fdf720463dbfed9faddd1a6f7d9265816c75bc104faf21758db15378",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "ouro-2.6b",
+    "dataset": "gsm8k",
+    "mode": "ar",
+    "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "de5254cfa5759dd28b695a1478923779624169b6983e6681373438ac053bde0d",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "ouro-2.6b",
+    "dataset": "gsm8k",
+    "mode": "loopspec-dual",
+    "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "6312f0861af30a0abbf3ac8afd47761a9153f221ba6477a68d75a9cf48f507d5",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "huginn-3.5b",
+    "dataset": "gsm8k",
+    "mode": "ar",
+    "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "7bb991a398a050874013eae832253772952cc5569e9cac1b61132ff7f050bf07",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "huginn-3.5b",
+    "dataset": "gsm8k",
+    "mode": "loopspec-dual",
+    "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "e178b16abf7866fa0554b668e6a899d957ce3ee3653c7872396f4548a8e8a75d",
+    "inputs_sha256": "0ca048dc3081531e58e5a594bffd10080ec620b4ec53656c54d19a227e4807c5"
+  },
+  {
+    "model": "ouro-1.4b",
+    "dataset": "math500",
+    "mode": "ar",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "2f43e6e39369af64370d2767aa2bb303f85296df9636b668e05d6dc2da49bf32",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  },
+  {
+    "model": "ouro-1.4b",
+    "dataset": "math500",
+    "mode": "loopspec-dual",
+    "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "72f6d4ffa8964033c11e65b3b44cddde7ca77d5082f5e067dfbd4f61701c5587",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  },
+  {
+    "model": "ouro-2.6b",
+    "dataset": "math500",
+    "mode": "ar",
+    "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "b645e7064e21d40c1be833a0d05ea9f156cdf763b45cf3801b8ddb592ba482c7",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  },
+  {
+    "model": "ouro-2.6b",
+    "dataset": "math500",
+    "mode": "loopspec-dual",
+    "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "3eceeeaaa5b836dd6fdf7189f38b7a86e5aec720355b4a1c97a960fda1029fef",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  },
+  {
+    "model": "huginn-3.5b",
+    "dataset": "math500",
+    "mode": "ar",
+    "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "5e931648819e34ea820db7321fd851ddaf2f6139be7e333d659a9c2aea912664",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  },
+  {
+    "model": "huginn-3.5b",
+    "dataset": "math500",
+    "mode": "loopspec-dual",
+    "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+    "gpu": "NVIDIA L20X",
+    "dtype": "bfloat16",
+    "requests_sha256": "51aaad68c3edbae3ce8dd345f8fcc07b203dad5c8d22402b936bfbb28a0ce47c",
+    "inputs_sha256": "e2f540f73346a63b30d143d5334e7c47702786118699b0e119a15f31b28ac413"
+  }
+]

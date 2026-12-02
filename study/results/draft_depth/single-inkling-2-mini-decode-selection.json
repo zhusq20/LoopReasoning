@@ -1,0 +1,1 @@
+{"model": "inkling-2-mini", "engine": "single", "selected": 1, "criterion": "post-prefill decode_s", "target": 3, "cal_sha256": "2dbcfe18d6fe19f395821b6565edcbca6b6bf88a484eb62cf27e49f5bd36e0ef"}

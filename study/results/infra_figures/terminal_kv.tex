@@ -1,0 +1,41 @@
+\documentclass[border=1pt]{standalone}
+\input{axes.tex}
+\usetikzlibrary{patterns,calc}
+\pgfplotstableread[col sep=comma]{kv_plot.csv}\kvdata
+\pgfplotsset{
+  kvpanel/.style={panel,height=76mm,width=55mm,xmin=0,xmax=102,
+    xtick={0,25,50,75,100},ymajorgrids=false,
+    xmajorgrids=true,x grid style={rowgray,line width=.3pt},
+    xlabel style={at={(axis description cs:0.5,-.108)}}},
+  kvfull/.style={bar,bar width=5.4pt,fill=white,draw=#1!80!black,line width=.7pt},
+  kvgen/.style={bar,bar width=5.4pt,fill=#1!92!black,draw=#1!90!black},
+  kvprompt/.style={bar,bar width=5.4pt,fill=#1!32!white,draw=#1!75!black},
+  kvboth/.style={bar,bar width=5.4pt,draw=#1!75!black,fill=#1!7!white,
+    postaction={pattern=north east lines,pattern color=#1!70!black}}
+}
+\newcommand{\LayoutBars}[1]{%
+  \Intervals{kvfull}{full_#1}{full_lane}{\kvdata}
+  \Intervals{kvgen}{generated_#1}{generated_lane}{\kvdata}
+  \Intervals{kvprompt}{prompt_#1}{prompt_lane}{\kvdata}
+  \Intervals{kvboth}{both_#1}{both_lane}{\kvdata}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[kvpanel,at={(0mm,0mm)},name=acc,
+  yticklabel={\RowLabel{name}{\kvdata}},yticklabel style={text width=36mm},
+  xlabel={GSM8K final-answer accuracy (\%)}]
+  \LayoutBars{acc}
+\end{axis}
+\begin{axis}[kvpanel,at={(66mm,0mm)},name=mem,
+  xlabel={Attention KV memory saved (\%)},
+  legend to name=layouts,legend columns=4,legend cell align=left,
+  legend style={draw=none,fill=none,font=\fontsize{12.5}{14}\selectfont,
+    text=ink,inner sep=0pt,column sep=4pt}]
+  \LayoutBars{mem}
+  \addlegendimage{area legend,kvfull=ink}\addlegendentry{Per-loop KV}
+  \addlegendimage{area legend,kvgen=ink}\addlegendentry{Share output only}
+  \addlegendimage{area legend,kvprompt=ink}\addlegendentry{Share prompt only}
+  \addlegendimage{area legend,kvboth=ink}\addlegendentry{Share both}
+\end{axis}
+\node[anchor=south,inner sep=0pt] at ([xshift=-16mm,yshift=2mm]$(acc.north west)!.5!(mem.north east)$) {\pgfplotslegendfromname{layouts}};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,172 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+997,full,6600,6000,boundary,338,103,aa7a3b1ff09d8f1b56bd99b1f2660689592766002b3b293126dcd4653a288549,8fb9d7d16be7318e56e640abf8e25e3f8b30bbbe06d437943e12a24398acdd55,0.05436743050813675,4.666540466248989,265814016,201326592,0,0," Walter's lawyer is going to donate three times as much as everyone else donates. Walter's neighbors donated $500 and the online fund donated $1500. So, the total amount donated by Walter's neighbors and the online fund is $500 + $1500 = $2000. Therefore, Walter's lawyer is going to donate 3 * $2000 = $6000. The answer is $6000.
+
+"
+997,shared,6600,6000,boundary,338,80,aa7a3b1ff09d8f1b56bd99b1f2660689592766002b3b293126dcd4653a288549,d0d7629523752d6f5d5fe1204ccf8e4f61bb877e156cbe58302a29272200067d,0.048384249210357666,3.517053250223398,265814016,50331648,0,0," Walter's lawyer is going to donate three times as much as everyone else donates. Walter's neighbors donated $500 and the online fund donated $1500. So, $500 + $1500 = $2000. Three times $2000 is $6000. The answer is $6000.
+
+"
+997,joint,6600,6000,boundary,338,80,aa7a3b1ff09d8f1b56bd99b1f2660689592766002b3b293126dcd4653a288549,d0d7629523752d6f5d5fe1204ccf8e4f61bb877e156cbe58302a29272200067d,0.048707880079746246,2.0981608144938946,265814016,50331648,77,79," Walter's lawyer is going to donate three times as much as everyone else donates. Walter's neighbors donated $500 and the online fund donated $1500. So, $500 + $1500 = $2000. Three times $2000 is $6000. The answer is $6000.
+
+"
+469,shared,4,4,boundary,319,68,c860aa3fef1dfcc4d615d5fc5da76e2b053088de55b540d0206918028f5448db,a22c6edeeebb2fd908e74e272c8a3f458c03a1b82b5864ca36467264021bf3e1,0.04748876765370369,2.9765446819365025,250871808,50331648,0,0," Mary has 6 jars of sprinkles. Each jar can decorate 8 cupcakes. So she has 6 * 8 = 48 cupcakes. Each pan holds 12 cupcakes. So she needs 48 / 12 = 4 pans. The answer is 4.
+
+"
+469,joint,4,4,boundary,319,68,c860aa3fef1dfcc4d615d5fc5da76e2b053088de55b540d0206918028f5448db,a22c6edeeebb2fd908e74e272c8a3f458c03a1b82b5864ca36467264021bf3e1,0.04713359475135803,1.7903266735374928,250871808,50331648,66,67," Mary has 6 jars of sprinkles. Each jar can decorate 8 cupcakes. So she has 6 * 8 = 48 cupcakes. Each pan holds 12 cupcakes. So she needs 48 / 12 = 4 pans. The answer is 4.
+
+"
+469,full,4,4,boundary,319,68,c860aa3fef1dfcc4d615d5fc5da76e2b053088de55b540d0206918028f5448db,a22c6edeeebb2fd908e74e272c8a3f458c03a1b82b5864ca36467264021bf3e1,0.047635335475206375,3.1682743430137634,250871808,201326592,0,0," Mary has 6 jars of sprinkles. Each jar can decorate 8 cupcakes. So she has 6 * 8 = 48 cupcakes. Each pan holds 12 cupcakes. So she needs 48 / 12 = 4 pans. The answer is 4.
+
+"
+1295,joint,2,2,boundary,324,109,24b126c74e02692c317bda83a3b9264281a6ebd809c727b6b84c55adc71d703b,4c5d363aa2e1dc436e2a56a39506080a802c3e6626cd3134c62da620412b08fd,0.0578826405107975,2.8275369368493557,254803968,50331648,106,108," Ryan’s allowance is $6 each week. He did his chores for 3 weeks, so he earned 3 * $6 = $18. He bought ice cream cones for himself and 3 friends, so he spent 4 * $1.25 = $5. He has $18 - $5 = $13 left. Each movie ticket costs $6.50, so he can buy $13 / $6.50 = 2 tickets. The answer is 2.
+
+"
+1295,full,2,2,boundary,324,126,24b126c74e02692c317bda83a3b9264281a6ebd809c727b6b84c55adc71d703b,f5538c02a6b76045efa1da918db70ade1eacbdb0b8efbc52b9334d90250897d4,0.047832705080509186,5.702661614865065,254803968,201326592,0,0," Ryan’s allowance is $6 each week. He did his chores for 3 weeks, so he earned 3 * $6 = $18. He bought ice cream cones for himself and 3 friends, which is 4 cones. Each cone costs $1.25, so the total cost is 4 * $1.25 = $5. Ryan has $18 - $5 = $13 left. Each movie ticket costs $6.50, so Ryan can buy $13 / $6.50 = 2 tickets. The answer is 2.
+
+"
+1295,shared,2,2,boundary,324,109,24b126c74e02692c317bda83a3b9264281a6ebd809c727b6b84c55adc71d703b,4c5d363aa2e1dc436e2a56a39506080a802c3e6626cd3134c62da620412b08fd,0.048194173723459244,4.820000469684601,254803968,50331648,0,0," Ryan’s allowance is $6 each week. He did his chores for 3 weeks, so he earned 3 * $6 = $18. He bought ice cream cones for himself and 3 friends, so he spent 4 * $1.25 = $5. He has $18 - $5 = $13 left. Each movie ticket costs $6.50, so he can buy $13 / $6.50 = 2 tickets. The answer is 2.
+
+"
+450,full,4,,boundary,336,11,c38436b97bd322dee13b120045531c97c142978f9027a4c51921440a510327ef,8a1fbc5cab3c2ee2c7edd29c9d66e55707109ae12197097cee5233797b05bfbc,0.05384313687682152,0.4720339775085449,264241152,201326592,0,0," The regular price of popcorn is $1.
+
+"
+450,shared,4,,boundary,336,20,c38436b97bd322dee13b120045531c97c142978f9027a4c51921440a510327ef,2cf742f759969cf173f98b9810890f827562788fde5523b00f0fa73ebba0d84c,0.047185018658638,0.864906545728445,264241152,50331648,0,0," The regular price of popcorn is $1. The regular price of popcorn is $1.
+
+"
+450,joint,4,,boundary,336,20,c38436b97bd322dee13b120045531c97c142978f9027a4c51921440a510327ef,2cf742f759969cf173f98b9810890f827562788fde5523b00f0fa73ebba0d84c,0.04823601245880127,0.5451664142310619,264241152,50331648,18,19," The regular price of popcorn is $1. The regular price of popcorn is $1.
+
+"
+557,shared,70,70,boundary,290,85,53a3cadcbf166e629fc45bdb6ff7f0a413a1997ada559a34a1995c80194b0286,919256b1d46c668b9d3f4fe5553387a581c2cb53d2aaf69449836a88ac0c1ae1,0.054999660700559616,3.7697587981820107,228065280,50331648,0,0," There are 21 buttons in the bag. Seven have two holes, so 7 * 2 = 14 holes. The rest have four holes, so 21 - 7 = 14 buttons. 14 * 4 = 56 holes. The total number of holes is 14 + 56 = 70. The answer is 70.
+
+"
+557,joint,70,70,boundary,290,85,53a3cadcbf166e629fc45bdb6ff7f0a413a1997ada559a34a1995c80194b0286,919256b1d46c668b9d3f4fe5553387a581c2cb53d2aaf69449836a88ac0c1ae1,0.04756864160299301,2.235037449747324,228065280,50331648,81,84," There are 21 buttons in the bag. Seven have two holes, so 7 * 2 = 14 holes. The rest have four holes, so 21 - 7 = 14 buttons. 14 * 4 = 56 holes. The total number of holes is 14 + 56 = 70. The answer is 70.
+
+"
+557,full,70,70,boundary,290,80,53a3cadcbf166e629fc45bdb6ff7f0a413a1997ada559a34a1995c80194b0286,4e5647cad875233334a1b89fd35801cd10546dde17e025fdd79b2375eef57504,0.048150524497032166,3.63218005374074,228065280,201326592,0,0," There are 21 buttons in the bag. 7 of them have two holes, so they have 7 * 2 = 14 holes. The rest have four holes, so they have 14 * 4 = 56 holes. The total number of holes is 14 + 56 = 70. The answer is 70.
+
+"
+243,joint,250,250,boundary,318,104,08a07b164c3464081c636e4737c3e2ab30f7c48cb84104d789d43fcf93ce64cb,04bc63a564e670e271346f4188bc355f6e27e99e15ac861bca76836a6a356fca,0.04987918213009834,2.7218484729528427,250085376,50331648,100,103," Jason has 1000 minutes per month. He has a 15-minute call every day for 30 days, which is 15 * 30 = 450 minutes. He also has 300 extra minutes. So he has used 450 + 300 = 750 minutes. He has 1000 - 750 = 250 minutes left. The answer is 250.
+
+"
+243,full,250,250,boundary,318,107,08a07b164c3464081c636e4737c3e2ab30f7c48cb84104d789d43fcf93ce64cb,83e40a8528c24b117f68235b0aa617125aecf17bc663044251ce29095f8a3304,0.047630056738853455,4.868424464017153,250085376,201326592,0,0," Jason has 1000 minutes per month. He has a 15-minute call with his boss every day, so he uses 15 * 30 = 450 minutes for his boss. He has 300 extra minutes for other people. So he uses 450 + 300 = 750 minutes. He has 1000 - 750 = 250 minutes left. The answer is 250.
+
+"
+243,shared,250,250,boundary,318,104,08a07b164c3464081c636e4737c3e2ab30f7c48cb84104d789d43fcf93ce64cb,04bc63a564e670e271346f4188bc355f6e27e99e15ac861bca76836a6a356fca,0.04736443981528282,4.589613825082779,250085376,50331648,0,0," Jason has 1000 minutes per month. He has a 15-minute call every day for 30 days, which is 15 * 30 = 450 minutes. He also has 300 extra minutes. So he has used 450 + 300 = 750 minutes. He has 1000 - 750 = 250 minutes left. The answer is 250.
+
+"
+1133,full,50,60,boundary,342,72,4a6736b4b550b9ba2e78aa2529ed6a7e45ec107a8847a70d87671b6e7aadb286,ae0c1bc540fe458ec0b4aa2eb169735a54a2aa0a154562025a60cd7faf96bc50,0.05155056715011597,3.271033376455307,268959744,201326592,0,0," Grandma walks 2 miles on the beach and 1 mile on the sidewalk. She walks 40 minutes on the beach. Since she walks twice as fast on the sidewalk, she walks 20 minutes on the sidewalk. The total time is 40 + 20 = 60 minutes. The answer is 60.
+
+"
+1133,shared,50,60,boundary,342,85,4a6736b4b550b9ba2e78aa2529ed6a7e45ec107a8847a70d87671b6e7aadb286,a75fbb3b4bf78a80b62d2dc2bd8f1021d799ea99754dfd1c9c7bd8a011f14cb4,0.04877661541104317,3.724550034850836,268959744,50331648,0,0," Grandma walks 2 miles on the beach and 1 mile on the sidewalk. She walks twice as fast on the sidewalk, so she spends half as much time walking on the sidewalk. If 40 minutes is spent on the beach, then 20 minutes is spent on the sidewalk. The total time is 40 + 20 = 60 minutes. The answer is 60.
+
+"
+1133,joint,50,60,boundary,342,85,4a6736b4b550b9ba2e78aa2529ed6a7e45ec107a8847a70d87671b6e7aadb286,a75fbb3b4bf78a80b62d2dc2bd8f1021d799ea99754dfd1c9c7bd8a011f14cb4,0.04767626151442528,2.201185427606106,268959744,50331648,82,84," Grandma walks 2 miles on the beach and 1 mile on the sidewalk. She walks twice as fast on the sidewalk, so she spends half as much time walking on the sidewalk. If 40 minutes is spent on the beach, then 20 minutes is spent on the sidewalk. The total time is 40 + 20 = 60 minutes. The answer is 60.
+
+"
+988,shared,6,0,boundary,315,81,de337fd11bdc1677da358cd8509fbe492bbbacd4822fc213eae151eb11b8d193,8798e9b0c70d510c331a9c79c6179c85455629bcb2b2c74a337d4e366b742f59,0.04933474585413933,3.531307004392147,247726080,50331648,0,0," Jessica sets aside 25% of her paycheck, which is 0.25 * $2,000 = $500. She can buy $500 / $1,000 = 0.5 pairs of shoes. Since she can't buy half a pair, she can buy 0 pairs of shoes. The answer is 0.
+
+"
+988,joint,6,0,boundary,315,81,de337fd11bdc1677da358cd8509fbe492bbbacd4822fc213eae151eb11b8d193,8798e9b0c70d510c331a9c79c6179c85455629bcb2b2c74a337d4e366b742f59,0.04727223142981529,2.164055123925209,247726080,50331648,75,80," Jessica sets aside 25% of her paycheck, which is 0.25 * $2,000 = $500. She can buy $500 / $1,000 = 0.5 pairs of shoes. Since she can't buy half a pair, she can buy 0 pairs of shoes. The answer is 0.
+
+"
+988,full,6,6,boundary,315,87,de337fd11bdc1677da358cd8509fbe492bbbacd4822fc213eae151eb11b8d193,c494dc574e149f1976ebbdcc95b6dfc516284836a214d96e86e92a41bdecf6b2,0.046813495457172394,3.947287019342184,247726080,201326592,0,0," Jessica sets aside 25% of her paycheck, which is 0.25 * $2,000 = $500. She can buy $500 / $1,000 = 0.5 pairs of shoes per month. In a year, she can buy 0.5 * 12 = 6 pairs of shoes. The answer is 6.
+
+"
+1091,joint,1000,1000,boundary,296,66,65e1df77a615d2bc09adcf78f28f96588da4ab5a9d18f849dbd568d2292bdeb6,8b0b5314ef4ae69449abbc1cb87044b439ccbe2600da248b516ff269892a5d37,0.05082300677895546,1.7002295851707458,232783872,50331648,65,65," The orchard sold 2000 apples. Each bag has 10 apples. So the orchard sold 2000 / 10 = 200 bags. The orchard earned 200 * $5 = $1000. The answer is $1000.
+
+"
+1091,full,1000,1000,boundary,296,66,65e1df77a615d2bc09adcf78f28f96588da4ab5a9d18f849dbd568d2292bdeb6,0ea520a5970447a9d145e6b23440b3945f507675ca4c9b30584c58c2e727df64,0.048666976392269135,3.0442738495767117,232783872,201326592,0,0," The orchard sold 2000 apples. Each bag contains 10 apples. So the orchard sold 2000 / 10 = 200 bags. The orchard earned 200 * $5 = $1000. The answer is $1000.
+
+"
+1091,shared,1000,1000,boundary,296,66,65e1df77a615d2bc09adcf78f28f96588da4ab5a9d18f849dbd568d2292bdeb6,8b0b5314ef4ae69449abbc1cb87044b439ccbe2600da248b516ff269892a5d37,0.04903067648410797,2.9452334456145763,232783872,50331648,0,0," The orchard sold 2000 apples. Each bag has 10 apples. So the orchard sold 2000 / 10 = 200 bags. The orchard earned 200 * $5 = $1000. The answer is $1000.
+
+"
+1034,full,66,66,boundary,291,84,9d9262476333b47f39df723fdfc5efc568d78869b559ea3745d3135e399ad8e1,11c05908d85f73750882cc54538246c41211f8e1bb6c554d10d80fb21a3efa36,0.05028845742344856,3.8014450259506702,228851712,201326592,0,0," Ted bought 3 books for 16 dollars each, so he spent 3 * 16 = 48 dollars on books. He also bought 3 pencils for 6 dollars each, so he spent 3 * 6 = 18 dollars on pencils. In total, he spent 48 + 18 = 66 dollars. The answer is 66.
+
+"
+1034,shared,66,66,boundary,291,84,9d9262476333b47f39df723fdfc5efc568d78869b559ea3745d3135e399ad8e1,11c05908d85f73750882cc54538246c41211f8e1bb6c554d10d80fb21a3efa36,0.047380462288856506,3.668405342847109,228851712,50331648,0,0," Ted bought 3 books for 16 dollars each, so he spent 3 * 16 = 48 dollars on books. He also bought 3 pencils for 6 dollars each, so he spent 3 * 6 = 18 dollars on pencils. In total, he spent 48 + 18 = 66 dollars. The answer is 66.
+
+"
+1034,joint,66,66,boundary,291,84,9d9262476333b47f39df723fdfc5efc568d78869b559ea3745d3135e399ad8e1,11c05908d85f73750882cc54538246c41211f8e1bb6c554d10d80fb21a3efa36,0.047404155135154724,2.1787483133375645,228851712,50331648,82,83," Ted bought 3 books for 16 dollars each, so he spent 3 * 16 = 48 dollars on books. He also bought 3 pencils for 6 dollars each, so he spent 3 * 6 = 18 dollars on pencils. In total, he spent 48 + 18 = 66 dollars. The answer is 66.
+
+"
+952,shared,360,1800,boundary,299,76,d3e6e7119e7b48ea14744a110f859a477019ff92e38369e0a4eb879b86b774e0,474c3492ef3f9f543419d4769e9601debe304152f8c5c0b4dc4e386276eed72f,0.05003073811531067,3.3850947618484497,235143168,50331648,0,0," Vince stapled 30 reports every 15 minutes. 11:00 PM - 8:00 AM = 15 hours. 15 hours * 4 = 60. So he stapled 30 * 60 = 1800 reports. The answer is 1800.
+
+"
+952,joint,360,1800,boundary,299,76,d3e6e7119e7b48ea14744a110f859a477019ff92e38369e0a4eb879b86b774e0,474c3492ef3f9f543419d4769e9601debe304152f8c5c0b4dc4e386276eed72f,0.04840146750211716,2.0294830799102783,235143168,50331648,71,75," Vince stapled 30 reports every 15 minutes. 11:00 PM - 8:00 AM = 15 hours. 15 hours * 4 = 60. So he stapled 30 * 60 = 1800 reports. The answer is 1800.
+
+"
+952,full,360,1800,boundary,299,87,d3e6e7119e7b48ea14744a110f859a477019ff92e38369e0a4eb879b86b774e0,08b59ca0bf09754f736d5b75f6303384c34b245b849ae0cc05cfd054c4a9a9be,0.04678334295749664,3.9141747429966927,235143168,201326592,0,0," Vince can staple 30 reports in 15 minutes. In 1 hour, he can staple 30 * 4 = 120 reports. From 8:00 AM to 11:00 PM is 15 hours. So he stapled 120 * 15 = 1800 reports. The answer is 1800.
+
+"
+287,joint,8,8,boundary,299,117,70a817bf6f6d98ecc84c48f7302b55c8f992cadb3f323fcdc073471a4053997b,80b1bf18e4925dbf469e0e450acf48cbb6958708053ed53a445fd20cd3c75451,0.04707299917936325,3.0243158973753452,235143168,50331648,114,116," There are 3 rows of 8 stars, so there are 3 * 8 = 24 stars. There are 2 rows of 6 stars, so there are 2 * 6 = 12 stars. There are 76 stars in total, so there are 76 - 24 - 12 = 40 stars left. These 40 stars are in 5-star rows, so there are 40 / 5 = 8 rows of 5 stars. The answer is 8.
+
+"
+287,full,8,8,boundary,299,137,70a817bf6f6d98ecc84c48f7302b55c8f992cadb3f323fcdc073471a4053997b,a9330b02d92ade5c7b2fcbe52293d6a3ef4e4588ccffac0f5cee99f04385161b,0.047877032309770584,6.185207352042198,235143168,201326592,0,0," There are 3 rows of 8 stars, so there are 3 * 8 = 24 stars in these rows. There are 2 rows of 6 stars, so there are 2 * 6 = 12 stars in these rows. There are 24 + 12 = 36 stars in these rows. There are 76 stars in total, so there are 76 - 36 = 40 stars left. These 40 stars are in rows of 5 stars, so there are 40 / 5 = 8 rows of 5 stars. The answer is 8.
+
+"
+287,shared,8,8,boundary,299,117,70a817bf6f6d98ecc84c48f7302b55c8f992cadb3f323fcdc073471a4053997b,80b1bf18e4925dbf469e0e450acf48cbb6958708053ed53a445fd20cd3c75451,0.04747562110424042,5.092133924365044,235143168,50331648,0,0," There are 3 rows of 8 stars, so there are 3 * 8 = 24 stars. There are 2 rows of 6 stars, so there are 2 * 6 = 12 stars. There are 76 stars in total, so there are 76 - 24 - 12 = 40 stars left. These 40 stars are in 5-star rows, so there are 40 / 5 = 8 rows of 5 stars. The answer is 8.
+
+"
+828,full,60,60,boundary,298,106,cb7df089c8877cec6778011bb59313690a7e51e2010f39c7b014c0f13c333a6e,19b0cab93189384cc06a1a590148ab721a5e4d7a868021011069cdf5e70493bd,0.04945603013038635,4.759297110140324,234356736,201326592,0,0," Mulan had $40 and her father gave her $100, so she had $40 + $100 = $140. She bought two pairs of jeans at $30 each, which is 2 * $30 = $60, and a bag for $20. So she spent $60 + $20 = $80. She had $140 - $80 = $60 left. The answer is $60.
+
+"
+828,shared,60,60,boundary,298,106,cb7df089c8877cec6778011bb59313690a7e51e2010f39c7b014c0f13c333a6e,6e9385b138742992c9e5b490689adce93ada3cfc724bc2f12d7b0ee0687707ff,0.04705031216144562,4.629784699529409,234356736,50331648,0,0," Mulan had $40. Her father gave her $100, so she had $40 + $100 = $140. She bought two pairs of jeans at $30 each, which is 2 * $30 = $60, and a bag for $20. So she spent $60 + $20 = $80. She had $140 - $80 = $60 left. The answer is $60.
+
+"
+828,joint,60,60,boundary,298,106,cb7df089c8877cec6778011bb59313690a7e51e2010f39c7b014c0f13c333a6e,6e9385b138742992c9e5b490689adce93ada3cfc724bc2f12d7b0ee0687707ff,0.04695434495806694,2.710097838193178,234356736,50331648,104,105," Mulan had $40. Her father gave her $100, so she had $40 + $100 = $140. She bought two pairs of jeans at $30 each, which is 2 * $30 = $60, and a bag for $20. So she spent $60 + $20 = $80. She had $140 - $80 = $60 left. The answer is $60.
+
+"
+342,shared,87,87,boundary,317,69,4d46ee2f8b611f8ebb383242bb2c5fd837cfae7bef13996232a1a65db93c9808,222cbf6f81b01e75f8ff61f38ae4a11cb3673a00be1336b313c5c71507fc7330,0.049279432743787766,2.994551245123148,249298944,50331648,0,0," Laurel received 24 baby outfits from her friend. Her friend gave her 2 * 24 = 48 baby outfits. Her mom gave her 15 baby outfits. So she has 24 + 48 + 15 = 87 baby outfits. The answer is 87.
+
+"
+342,joint,87,87,boundary,317,69,4d46ee2f8b611f8ebb383242bb2c5fd837cfae7bef13996232a1a65db93c9808,222cbf6f81b01e75f8ff61f38ae4a11cb3673a00be1336b313c5c71507fc7330,0.046949226409196854,1.833625189960003,249298944,50331648,64,68," Laurel received 24 baby outfits from her friend. Her friend gave her 2 * 24 = 48 baby outfits. Her mom gave her 15 baby outfits. So she has 24 + 48 + 15 = 87 baby outfits. The answer is 87.
+
+"
+342,full,87,87,boundary,317,71,4d46ee2f8b611f8ebb383242bb2c5fd837cfae7bef13996232a1a65db93c9808,6ba07c28856c53843d5f72fe5817459618e440eae61d35d62c1ea22eedfbca6f,0.0476689413189888,3.204515013843775,249298944,201326592,0,0," Laurel received 24 baby outfits from her friend. Her mom gave her 15 baby outfits. She received 24 * 2 = 48 baby outfits at her baby shower. So she has 24 + 48 + 15 = 87 baby outfits. The answer is 87.
+
+"
+184,joint,25,25,boundary,296,77,7a54d83ec666cceb5db7b7b308be944ebd408fecb16795f37c2d53795e060d0e,07d1438391b18d8f7dc7c77e83907b6abeda2d92ccf9ef4a0884db962168bb95,0.047043051570653915,1.9769745655357838,232783872,50331648,75,76," The probability of rolling a number greater than 3 is 3/6 = 0.5. The probability of rolling two even numbers in a row is 0.5 * 0.5 = 0.25. The difference is 0.5 - 0.25 = 0.25. The answer is 25%.
+
+"
+184,full,25,25,boundary,296,64,7a54d83ec666cceb5db7b7b308be944ebd408fecb16795f37c2d53795e060d0e,f96cf28fa9984c2ed2f6473dcbc90b7a20fb6d7a9d983b342ed6ef23f358ff31,0.047206323593854904,2.8829962238669395,232783872,201326592,0,0," The probability of rolling a number greater than 3 is 3/6 = 1/2. The probability of rolling two even numbers in a row is 1/4. The difference is 1/2 - 1/4 = 1/4. The answer is 25%.
+
+"
+184,shared,25,25,boundary,296,74,7a54d83ec666cceb5db7b7b308be944ebd408fecb16795f37c2d53795e060d0e,5affe21451a3011ec90cd557f9b35c18fae1b9f2ac374852a71d9247ab65a188,0.04762061685323715,3.220190327614546,232783872,50331648,0,0," The probability of rolling a number greater than 3 is 3/6 = 1/2. The probability of rolling two even numbers in a row is 1/2 * 1/2 = 1/4. The difference is 1/2 - 1/4 = 1/4. The answer is 25%.
+
+"
+182,full,23,16,boundary,290,212,f2ee6d75938ce40b9225dd3932bc2ffd275dc0a747d0c0524431a2a75635e6a4,bf2f0864d19a7dece054047ceaa42a017523d6d59fdcfc495a49dca88a4e0106,0.04721606522798538,9.579980667680502,228065280,201326592,0,0," Let's denote Mark's age as M and Jean's age as J. We know that J = M + 2. Two years ago, Mark's age was M - 2, and half of Jean's age was (J - 2)/2. We are given that M - 2 = 5 + (J - 2)/2. Substituting J = M + 2 into the equation, we get M - 2 = 5 + (M + 2 - 2)/2. Simplifying, we get M - 2 = 5 + M/2. Multiplying both sides by 2, we get 2M - 4 = 10 + M. Subtracting M from both sides, we get M - 4 = 10. Adding 4 to both sides, we get M = 14. Since J = M + 2, we have J = 14 + 2 = 16. The answer is 16.
+
+"
+182,shared,23,50,boundary,290,235,f2ee6d75938ce40b9225dd3932bc2ffd275dc0a747d0c0524431a2a75635e6a4,e255e5953c5c70a4089ef4b7a8a456dd65f47b7843f5bb7cdc83a284b6434d2a,0.047379765659570694,10.477653499692678,228065280,50331648,0,0," Let's use the information given to set up an equation. Let J be Jean's age and M be Mark's age. We know that J = M + 2. Two years ago, Mark was 5 years older than half of Jean's age. So, M - 2 = (J - 2) / 2 + 5. We also know that Jean is 30. So, J = 30. Now we can solve for M. 30 - 2 = (M - 2) / 2 + 5. 28 = (M - 2) / 2 + 5. 28 - 5 = (M - 2) / 2. 23 = (M - 2) / 2. 2 * 23 = M - 2. 46 = M - 2. 46 + 2 = M. 48 = M. Now we know that Mark is 48. So, Jean is 48 + 2 = 50. The answer is 50.
+
+"
+182,joint,23,50,boundary,290,235,f2ee6d75938ce40b9225dd3932bc2ffd275dc0a747d0c0524431a2a75635e6a4,e255e5953c5c70a4089ef4b7a8a456dd65f47b7843f5bb7cdc83a284b6434d2a,0.04693569988012314,6.082911770790815,228065280,50331648,228,234," Let's use the information given to set up an equation. Let J be Jean's age and M be Mark's age. We know that J = M + 2. Two years ago, Mark was 5 years older than half of Jean's age. So, M - 2 = (J - 2) / 2 + 5. We also know that Jean is 30. So, J = 30. Now we can solve for M. 30 - 2 = (M - 2) / 2 + 5. 28 = (M - 2) / 2 + 5. 28 - 5 = (M - 2) / 2. 23 = (M - 2) / 2. 2 * 23 = M - 2. 46 = M - 2. 46 + 2 = M. 48 = M. Now we know that Mark is 48. So, Jean is 48 + 2 = 50. The answer is 50.
+
+"
+514,shared,90000,90000,boundary,288,111,6fef778b16a107bdbf8655f74ac58374a179454079cb81e568854d1b0a1ea3fb,2e8e09731114c53c159c5d79c8fd8a761b2b667ec777c33e99af400cb4d52b5d,0.05641113594174385,4.8412680476903915,226492416,50331648,0,0," Let x be the cost of the lot. Then, the house cost 3x. The total cost is x + 3x = 120,000. Combining like terms, 4x = 120,000. Dividing both sides by 4, x = 30,000. The house cost 3x = 3 * 30,000 = 90,000. The answer is $90,000.
+
+"
+514,joint,90000,90000,boundary,288,111,6fef778b16a107bdbf8655f74ac58374a179454079cb81e568854d1b0a1ea3fb,2e8e09731114c53c159c5d79c8fd8a761b2b667ec777c33e99af400cb4d52b5d,0.046978749334812164,2.859372578561306,226492416,50331648,108,110," Let x be the cost of the lot. Then, the house cost 3x. The total cost is x + 3x = 120,000. Combining like terms, 4x = 120,000. Dividing both sides by 4, x = 30,000. The house cost 3x = 3 * 30,000 = 90,000. The answer is $90,000.
+
+"
+514,full,90000,90000,boundary,288,110,6fef778b16a107bdbf8655f74ac58374a179454079cb81e568854d1b0a1ea3fb,102b045971fae2b9bff4f7a5cfa5a9a227d1bc57e62e456f61de75ac0200d829,0.046888597309589386,4.946734845638275,226492416,201326592,0,0," Let x be the cost of the lot. Then the house cost 3x. The total cost is x + 3x = 120,000. Combining like terms, 4x = 120,000. Dividing both sides by 4, x = 30,000. The house cost 3x = 3 * 30,000 = 90,000. The answer is $90,000.
+
+"
+723,joint,160,160,boundary,304,79,a04c176803e5e6406430758a381903941e804ca684157958f1e938789ecaa495,a898c63139dc5f5861e6715a21d79ddb3d681df7882be9620067b5b2c37c1764,0.04976223036646843,2.0637044310569763,239075328,50331648,75,78," The restaurant has 170 + 23 = 193 chairs. 20 normal chairs and 13 baby chairs were sent for repair, so 20 + 13 = 33 chairs were sent. The restaurant has 193 - 33 = 160 chairs left. The answer is 160.
+
+"
+723,full,160,160,boundary,304,66,a04c176803e5e6406430758a381903941e804ca684157958f1e938789ecaa495,e0ad33dc85176b9dd47e5f6adcf39ad0e94d110a3d6e6791d11c38d81da745ac,0.046895258128643036,2.9570601917803288,239075328,201326592,0,0," The restaurant has 170 + 23 = 193 chairs. 20 + 13 = 33 chairs were sent to the carpenter. So the restaurant has 193 - 33 = 160 chairs left. The answer is 160.
+
+"
+723,shared,160,160,boundary,304,79,a04c176803e5e6406430758a381903941e804ca684157958f1e938789ecaa495,a898c63139dc5f5861e6715a21d79ddb3d681df7882be9620067b5b2c37c1764,0.047799330204725266,3.5072429701685905,239075328,50331648,0,0," The restaurant has 170 + 23 = 193 chairs. 20 normal chairs and 13 baby chairs were sent for repair, so 20 + 13 = 33 chairs were sent. The restaurant has 193 - 33 = 160 chairs left. The answer is 160.
+
+"
+195,full,12,12,boundary,294,47,c284c3f20a45884f543fbabb9ee9bb6e150fd65fa7625b427daf04c6fadb498f,69bdd0bc20579f978dceb5af3c49df472b93d31e9a50c53505a5f10879adef56,0.050638675689697266,2.1150220558047295,231211008,201326592,0,0," A pen costs $1.20 + $0.30 = $1.50. 8 pens cost 8 * $1.50 = $12. The answer is $12.
+
+"
+195,shared,12,12,boundary,294,47,c284c3f20a45884f543fbabb9ee9bb6e150fd65fa7625b427daf04c6fadb498f,69bdd0bc20579f978dceb5af3c49df472b93d31e9a50c53505a5f10879adef56,0.0470309779047966,2.0237093158066273,231211008,50331648,0,0," A pen costs $1.20 + $0.30 = $1.50. 8 pens cost 8 * $1.50 = $12. The answer is $12.
+
+"
+195,joint,12,12,boundary,294,47,c284c3f20a45884f543fbabb9ee9bb6e150fd65fa7625b427daf04c6fadb498f,69bdd0bc20579f978dceb5af3c49df472b93d31e9a50c53505a5f10879adef56,0.04711347818374634,1.1914238929748535,231211008,50331648,46,46," A pen costs $1.20 + $0.30 = $1.50. 8 pens cost 8 * $1.50 = $12. The answer is $12.
+
+"

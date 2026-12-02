@@ -1,0 +1,390 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+496,full,38,38,boundary,286,73,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,f87ce38a7a33df318ec0b76258351c6d8e522eeda70999696290ebfbe96cb125,0.055479995906353,3.2944429256021976,224919552,201326592,0,0," In four years, Brett will be 14 + 4 = 18 years old. Angela will be three times as old as he is now, which is 3 * 14 = 42 years old. So Angela is currently 42 - 4 = 38 years old. The answer is 38.
+
+"
+496,joint,38,38,boundary,286,46,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,a1df8aa3f2416e984380a0f8ec9f872dcf31e755d57e9afad9e061c13b9ca917,0.04766295105218887,1.2136389464139938,224919552,50331648,44,45," In four years, Angela will be 14 * 3 = 42 years old. So she is 42 - 4 = 38 years old now. The answer is 38.
+
+"
+369,joint,1198,1288,boundary,346,235,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,4ebd346422346e1863bd383214fb1c0e423f4bcad9e3b8067a7bb6725d40c891,0.055128682404756546,6.061088170856237,272105472,50331648,230,234," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame. 2 of the seniors will also receive pins that are $5. 1/4 of the seniors are officers and they will need to receive cords that are $12 each. 
+To find the total cost, we need to calculate the cost of each item and add them together. 
+The cost of the picture frames is 44 * $20 = $880. 
+The cost of etching the logos is 44 * $20 * 20% = $176. 
+The cost of the pins is 2 * $5 = $10. 
+The cost of the cords is 11 * $12 = $132. 
+The total cost is $880 + $176 + $10 + $132 = $1288. 
+The answer is $1288.
+
+"
+369,full,1198,1198,boundary,346,202,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,9292c0d40e19d2ce849730890a6e994cdac95c11122feb25b479c8a4b766a32e,0.04805595427751541,9.199969224631786,272105472,201326592,0,0," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  The cost of the picture frames is 44 * $20 = $880. The cost of etching the logos is 44 * $20 * 20% = $176. The cost of the pins is 2 * $5 = $10. The cost of the cords is 11 * $12 = $132. The total cost is $880 + $176 + $10 + $132 = $1198. The answer is $1198.
+
+"
+271,full,20,20,boundary,301,98,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,929a2de1448cbc5651772fee806b1be1fe2bf635aefb7129170d12e550b2ad53,0.05318394675850868,4.435481123626232,236716032,201326592,0,0," There are 2 houses with 3 bedrooms each. So there are 2 * 3 = 6 bedrooms. Each bedroom has 2 windows, so there are 6 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house, so there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+271,joint,20,20,boundary,301,90,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,224d5bd6f3c9aed24ab02f52dddf566a4a73f528df535cc89a4715ab1ce136dd,0.04764381796121597,2.3524449951946735,236716032,50331648,86,89," There are 2 houses. Each house has 3 bedrooms. Each bedroom has 2 windows. So there are 2 * 3 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house. So there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+9,joint,460,460,boundary,312,85,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8e7ae43d2779800541c4eda97e14900ccf1dab6c9dcb3adcf97a5bcb9432ac1b,0.05169544741511345,2.25121646001935,245366784,50331648,80,84," Eliza's rate per hour for the first 40 hours is $10. For the remaining 5 hours, her rate is $10 * 1.2 = $12. Her total earnings are (40 * $10) + (5 * $12) = $400 + $60 = $460. The answer is $460.
+
+"
+9,full,460,460,boundary,312,81,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8629180c000972f4bcc4a7888ea24257fe8dfe83760b4dbe1e0667e60eeb5fd7,0.04723433032631874,3.644753862172365,245366784,201326592,0,0," Eliza's earnings for the first 40 hours are 40 * $10 = $400. For the 5 hours of overtime, she earns 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+309,full,8,8,boundary,319,60,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,b0fc1d25098bc4c883b73d5a77175137ac6c400e245f1601818b1e3a71345159,0.04754667356610298,2.7017413936555386,250871808,201326592,0,0," After 15 days, the person will have grown 15 / 3 = 5 extra arms and 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,joint,8,8,boundary,319,71,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,733169459e2727f90124f3e8da855d18bd506a93092e1a6f610fac63433a389e,0.047385744750499725,1.8418186716735363,250871808,50331648,68,70," After 15 days, the person will have grown 15 / 3 = 5 extra arms. After 15 days, the person will have grown 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+62,joint,25000,25000,boundary,324,65,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,ea73ccfa2ab9d726427cbcc2cbfcf74b1db49d0efdaf49f7ce3a7f1cabcc0387,0.052422504872083664,1.7409677803516388,254803968,50331648,60,64," Marcy will get 5% of $50,000 for 10 years. So her pension will be $50,000 * 0.05 * 10 = $25,000. The answer is $25,000.
+
+"
+62,full,25000,52500,boundary,324,141,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,c0ce3d55617a75cf584fbf9aeba67f56fe4c61fe64752ab370737b2390072429,0.051761288195848465,6.421395592391491,254803968,201326592,0,0," Marcy will get $50,000/year for the first 20 years. After 20 years, she will get 5% of $50,000/year, which is $2,500/year. So, after 30 years, she will get $50,000/year for the first 20 years and $2,500/year for the next 10 years. The total annual pension will be $50,000 + $2,500 = $52,500. The answer is $52,500.
+
+"
+412,full,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.05093005672097206,4.050385687500238,256376832,201326592,0,0," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+412,joint,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.047538671642541885,2.3474082462489605,256376832,50331648,86,89," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+333,joint,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.050019826740026474,2.956277698278427,265027584,50331648,115,115," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,full,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.049347732216119766,5.429534539580345,265027584,201326592,0,0," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+222,full,140,140,boundary,283,70,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,64e11c7e075712f5bd1f6e69be57b5b692d3146a2ac267c24c02bae14ec780c5,0.05297224596142769,3.1381362415850163,222560256,201326592,0,0," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. In total, he plants 90 + 50 = 140 flowers. The answer is 140.
+
+"
+222,joint,140,140,boundary,283,68,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,06cb47ecf3dc1b62ac021b894b5dd5878b7b46ce26678bf64268287f9325a9a9,0.04720486328005791,1.7583300061523914,222560256,50331648,67,67," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums. So he plants 90 - 40 = 50 petunias. He plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+1285,joint,1218,1218,boundary,328,71,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,a0c4cc846d624852ce25f2817fd967d5a65c10ae027202c25e64b1964c6c7258,0.05422009527683258,1.8623593710362911,257949696,50331648,68,70," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left to distribute. The answer is 1,218.
+
+"
+1285,full,1218,1218,boundary,328,69,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,e8b3cd543d393b9f61f726acfd3b20737a112ac9f2c1438259344a099a3f42e8,0.04697497934103012,3.079982243478298,257949696,201326592,0,0," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+318,full,123,123,boundary,304,73,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,1d1cc1760177ed4d5905bc807d7bd2aad985cc940fa61e3777922f8b79ef211b,0.05048690736293793,3.281170792877674,239075328,201326592,0,0," If there are 30 boys, there are 3 * 30 = 90 girls. There are 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,joint,123,123,boundary,304,70,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,291cf7a67e354a139aa1919a679a3bf1edbcd8dc8d0e1ba413cae305d0d18603,0.05080287158489227,1.8438291773200035,239075328,50331648,66,69," If there are 30 boys, then there are 30 * 3 = 90 girls. There are 30 / 10 = 3 nongendered children. So there are 30 + 90 + 3 = 123 children. The answer is 123.
+
+"
+615,joint,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.049908772110939026,3.3037807941436768,267386880,50331648,130,130," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,full,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.04715142399072647,5.89808364212513,267386880,201326592,0,0," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+366,full,9,9,boundary,319,64,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,b949f65ed025f8e4248ec6605649cb9949740a224ebd9ab9d74cce73afed460a,0.04715137556195259,2.85090921074152,250871808,201326592,0,0," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score at least 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+366,joint,9,9,boundary,319,62,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,d42511f5de7008f696731e26c9df0aa29d88849e825266fcb1e8e96b43ffb81d,0.04795129969716072,1.5862821452319622,250871808,50331648,60,61," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+664,joint,32,32,boundary,307,93,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,a95f61481c78f63e3861ae74df988f1f1cf015255858952b9c5ae0e3c01272e4,0.0488494411110878,2.4063639864325523,241434624,50331648,89,92," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 24 * 2 = 48 hours in class. He learns a new recipe for every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+664,full,32,32,boundary,307,92,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,3b126813454ad330c1c98bba4bf11c1388fe18f7a1b6fe43dae8ca4109162dd4,0.04708978533744812,4.101933050900698,241434624,201326592,0,0," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 2 * 24 = 48 hours in class. He learns a new recipe every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+714,full,10,10,boundary,310,92,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,b2dab53155a602888741f904e98d659c28cefbc23bba073ad0b194f677443913,0.048769138753414154,4.1060718931257725,243793920,201326592,0,0," James spent $20 to go picking and $1.5 * 30 = $45 for the blueberries. He spent a total of $20 + $45 = $65. If he had bought the blueberries at the store, he would have spent $2.5 * 30 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+714,joint,10,10,boundary,310,96,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,1409f4c19f906637aa94f04a5811fe1747e504b9132da23d12089dd4f009eb76,0.04694245755672455,2.497247103601694,243793920,50331648,91,95," James spent $20 to go picking. He picked 30 pounds, so he spent 30 * $1.5 = $45. He spent a total of $20 + $45 = $65. If he bought at the store, he would have spent 30 * $2.5 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+778,joint,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,64e98924c9cc96ef34e38ce1eb84a39b7a8780a1b47fac5dfde22db270e391af,0.04995080456137657,4.072533879429102,261095424,50331648,157,159," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, he spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+778,full,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,7efb0428a6da4f485d6c87c930b4c1f80c9380395a145f3c35009b7475e67dbc,0.04726820066571236,7.179530218243599,261095424,201326592,0,0," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, Winston spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+1221,full,10,10,boundary,328,77,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6320c47ff20ffcd0bd9b100873d436ad1865d0677d3d5bf40483ad8972aee97b,0.04781833663582802,3.480425387620926,257949696,201326592,0,0," Aiden needs 80 meatballs. He gets 16 meatballs from each pound of meat. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 5 * 2 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,joint,10,10,boundary,328,80,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6314146a67457b041e996a0cd4775fabfdab182b505e87b842d20706e6225e8f,0.04702239856123924,2.090847622603178,257949696,50331648,76,79," Aiden makes 16 meatballs from 1 pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 2 * 5 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+875,joint,60,60,boundary,290,84,1f9032c32dad42855670d9a5b87f73047843cf2745c1b24f1c4d6703a22f2b7b,3683d01981e6b62457c15a91937f0d6a93e9e5fcc64894575fc5d912f1811202,0.05048671364784241,2.161259535700083,228065280,50331648,83,83," Paul originally had 52 marbles. His friend gave him 28, so he had 52 + 28 = 80 marbles. He lost 1/4 of his marbles, which is 1/4 * 80 = 20 marbles. So he had 80 - 20 = 60 marbles left. The answer is 60.
+
+"
+875,full,60,60,boundary,290,84,1f9032c32dad42855670d9a5b87f73047843cf2745c1b24f1c4d6703a22f2b7b,772164155614a0417ef83abc40ed1d4bbe58a5b12278ba530dd1e527f60e71ee,0.05078599974513054,3.955523692071438,228065280,201326592,0,0," Paul originally had 52 marbles. His friend gave him 28, so he had 52 + 28 = 80 marbles. He lost 1/4 of his marbles, which is 80 * 1/4 = 20 marbles. So he had 80 - 20 = 60 marbles left. The answer is 60.
+
+"
+192,full,91,91,boundary,310,111,8117b4926c20b7805f09d379eb410d05006214d7e601ee8a074c875836205d67,0225311956be92d63e36917020789b06e24ba6be92605fb2b2c5db3aec324b10,0.04698801413178444,4.950292591005564,243793920,201326592,0,0," Tom plants 10 trees a year and chops down 2 trees a year. So he gains 10 - 2 = 8 trees a year. After 10 years, he has 50 + 8 * 10 = 130 trees. 30% of the trees die, so 130 * 0.3 = 39 trees die. He has 130 - 39 = 91 trees left. The answer is 91.
+
+"
+192,joint,91,91,boundary,310,111,8117b4926c20b7805f09d379eb410d05006214d7e601ee8a074c875836205d67,0225311956be92d63e36917020789b06e24ba6be92605fb2b2c5db3aec324b10,0.047218553721904755,2.8262062184512615,243793920,50331648,108,110," Tom plants 10 trees a year and chops down 2 trees a year. So he gains 10 - 2 = 8 trees a year. After 10 years, he has 50 + 8 * 10 = 130 trees. 30% of the trees die, so 130 * 0.3 = 39 trees die. He has 130 - 39 = 91 trees left. The answer is 91.
+
+"
+897,joint,1,1,boundary,295,69,dd3dd990df686c5309ce8c028975bde4fac3cb8ed1c4162a6781cca7610518b6,ad81595e2345ae756c70805f9efb6461a4e13a3e11feb65ef02969daae4ef13b,0.049479421228170395,1.7584698721766472,231997440,50331648,67,68," Martha originally had 7 / 3 = 2 notebooks. She bought 5 more, so she now has 2 + 5 = 7 notebooks. Joseph had 3 * 2 = 6 notebooks. Martha now has 7 - 6 = 1 more notebook than Joseph. The answer is 1.
+
+"
+897,full,1,0,boundary,295,69,dd3dd990df686c5309ce8c028975bde4fac3cb8ed1c4162a6781cca7610518b6,53679ec599373bf15609cb33670ca5d47784ce451ce389f05b02f06f4daab2b1,0.046929582953453064,3.078117325901985,231997440,201326592,0,0," Martha originally had 7 / 3 = 2.33 notebooks. She bought 5 more, so she now has 7 notebooks. Joseph had 3 * 2.33 = 7 notebooks. Martha now has 7 - 7 = 0 more notebooks than Joseph. The answer is 0.
+
+"
+773,full,10,10,boundary,301,106,22d367daf4bb2fe6796fd6cfa7880ed52172b8cde624495ea71175e3d9c2a8c7,4616e5f73fcd9a3df61d76f43527d15de87a6302cca5679dc938b5bfce54ed15,0.04698687791824341,4.72393212467432,236716032,201326592,0,0," Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 50 * 1/2 = 25 pencils. He had 50 - 25 = 25 pencils left. He gave 3/5 of the remaining pencils to Charlie, which is 25 * 3/5 = 15 pencils. He had 25 - 15 = 10 pencils left. The answer is 10.
+
+"
+773,joint,10,10,boundary,301,106,22d367daf4bb2fe6796fd6cfa7880ed52172b8cde624495ea71175e3d9c2a8c7,4616e5f73fcd9a3df61d76f43527d15de87a6302cca5679dc938b5bfce54ed15,0.04696754366159439,2.662250619381666,236716032,50331648,105,105," Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 50 * 1/2 = 25 pencils. He had 50 - 25 = 25 pencils left. He gave 3/5 of the remaining pencils to Charlie, which is 25 * 3/5 = 15 pencils. He had 25 - 15 = 10 pencils left. The answer is 10.
+
+"
+901,joint,1,2,boundary,330,65,f8a2d0690938286a73df523af9074aadfa86cee17add9f6e4e3b2166ad9d1fc6,71d38d38ee96c45c5fd50f54834536cd7a6ca6d1c85232c3d02a983294e86ef3,0.049771010875701904,1.817433375865221,259522560,50331648,56,64," Calvin's family will eat 4 bowls of soup for dinner. The pot can fill 8 child's bowls, so there are 8 - 4 = 4 child's bowls left. Each child can have 4 / 2 = 2 bowls of soup for lunch. The answer is 2.
+
+"
+901,full,1,4,boundary,330,108,f8a2d0690938286a73df523af9074aadfa86cee17add9f6e4e3b2166ad9d1fc6,baaae1dcd852e4d5628611c7a4c906a0489e1a70878793b8e15ff4263c5e7984,0.04694032669067383,4.816952865570784,259522560,201326592,0,0," Calvin's family will eat 4 bowls of soup for dinner. The pot has enough soup to fill 4 adult's bowls or 8 child's bowls. So, the pot has enough soup to fill 4 + 8 = 12 bowls. After dinner, there will be 12 - 4 = 8 bowls of soup left. Since there are 2 children, each child will be able to have 8 / 2 = 4 bowls of soup for lunch. The answer is 4.
+
+"
+645,full,48,48,boundary,291,42,803260c8d570a1047bab2a31f12e91faa3e05abcc60b6b285c42d450c51b9d8e,29c57e81e2740de958b56d48eaa110c4931b087a08e6e3d0cee63d24b32b86f1,0.04965868592262268,1.8577368184924126,228851712,201326592,0,0," Each bag has 8 * 2 = 16 kilograms of flour. Three bags have 3 * 16 = 48 kilograms of flour. The answer is 48.
+
+"
+645,joint,48,48,boundary,291,42,803260c8d570a1047bab2a31f12e91faa3e05abcc60b6b285c42d450c51b9d8e,29c57e81e2740de958b56d48eaa110c4931b087a08e6e3d0cee63d24b32b86f1,0.04686751216650009,1.0720013119280338,228851712,50331648,41,41," Each bag has 8 * 2 = 16 kilograms of flour. Three bags have 3 * 16 = 48 kilograms of flour. The answer is 48.
+
+"
+328,joint,2,2,boundary,301,74,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,53793e8d21d77a8f661a20304da7bc19c6a1459b4cc2a593cc754f6ea00c54ea,0.0477469228208065,1.9518759921193123,236716032,50331648,69,73," The phone is at 60% charged. It needs to charge 100 - 60 = 40%. Since it charges 1% per 3 minutes, it will take 40 * 3 = 120 minutes to charge. 120 minutes is 2 hours. The answer is 2.
+
+"
+328,full,2,2,boundary,301,110,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c3f2297cd8165a30281d8b0f8b207bf05741e653cbc35635a9ca53a70d12e66a,0.04684866592288017,4.9283462427556515,236716032,201326592,0,0," The phone is at 60% charged. It needs to be charged to 100%. So it needs to be charged by 100 - 60 = 40 percentage-points. The phone charges at the rate of 1 percentage-point per 3 minutes. So it will take 40 * 3 = 120 minutes to fully charge. 120 minutes is equal to 120 / 60 = 2 hours. The answer is 2.
+
+"
+1277,full,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.047222357243299484,3.271202437579632,228851712,201326592,0,0," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1277,joint,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.04929214343428612,1.8780833221971989,228851712,50331648,70,72," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1111,joint,157,157,boundary,310,95,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,9a37cc1c3e805f9e7906a4d71f14f9e6cc820543c8baafaea840359fa566627a,0.04687377065420151,2.4416852109134197,243793920,50331648,92,94," The store has 3 red balls, 11 blue balls and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total cost of the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1111,full,157,157,boundary,310,97,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,4e7d07824688409bc66edd7be6fb6b530bf6a0738026252cd3b1c4718dff0550,0.04920234531164169,4.355797041207552,243793920,201326592,0,0," The store has 3 red balls, 11 blue balls, and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total revenue from selling the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+319,full,15,15,boundary,320,48,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,92381367d92255941fb85335080d72c371134db4972df35f533c14b492b742e8,0.05620664730668068,2.1599321849644184,251658240,201326592,0,0," The ratio of electric poles to electric wires is 1:3. If there are 45 electric wires, then there are 45 / 3 = 15 electric poles. The answer is 15.
+
+"
+319,joint,15,15,boundary,320,51,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,2e18b2a677ebdf26e9e4c4ad8cfe59d853987c8ba123c92a2c31c945b7e1092e,0.04730525612831116,1.2808566503226757,251658240,50331648,50,50," The ratio of electric poles and electric wires is 1:3. The number of electric wires is 45. So the number of electric poles is 45 / 3 = 15. The answer is 15.
+
+"
+41,joint,200,200,boundary,382,105,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,63237be4267be0718ec41f44233942553386be588e737a463c1d285229c34138,0.054094184190034866,2.741784680634737,300417024,50331648,100,104," Polly can throw the javelin 400 feet when not holding the gemstone. When holding the gemstone, she can throw it 3 times farther, which is 400 * 3 = 1200 feet. Since the dragon's flames reach 1000 feet, Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit it. The answer is 200.
+
+"
+41,full,200,200,boundary,382,96,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,a3ea06fc5a9e4c8f83323f232404f1a92af617cfb52493e50fcfc692e527a512,0.047793347388505936,4.3199293576180935,300417024,201326592,0,0," Polly can throw the javelin 400 feet without the gemstone. With the gemstone, she can throw it 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet, so Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit the dragon. The answer is 200.
+
+"
+1089,full,32,32,boundary,314,69,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,d93db259e1f7b0b11ea1f5e51b7666ab24bb590c4b591d8bb334bea3f49ea55e,0.049570050090551376,3.294444266706705,246939648,201326592,0,0," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes 72 * 2/3 = 48 feet. On the second bounce, it goes 48 * 2/3 = 32 feet. The answer is 32 feet.
+
+"
+1089,joint,32,32,boundary,314,73,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,7ebcdb0a01f62643eb0a690d13fd542bc88ba5b63fea304373a67c4fcadc9462,0.047067075967788696,1.8584044054150581,246939648,50331648,71,72," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes to 72 * (2/3) = 48 feet. On the second bounce, it goes to 48 * (2/3) = 32 feet. The answer is 32 feet.
+
+"
+881,joint,16,,limit,284,256,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,cdf18009593095e58d1cbc4313e1fe6b4fbef0167d70f228014d965e9d9bec23,0.05009923875331879,6.503655526787043,223346688,50331648,252,255," Melanie's present age is 18 - 10 = 8 years. In 8 years, her age will be 8 + 8 = 16 years. In 16 years, her age will be 16 + 8 = 24 years. In 24 years, her age will be 24 + 8 = 32 years. In 32 years, her age will be 32 + 8 = 40 years. In 40 years, her age will be 40 + 8 = 48 years. In 48 years, her age will be 48 + 8 = 56 years. In 56 years, her age will be 56 + 8 = 64 years. In 64 years, her age will be 64 + 8 = 72 years. In 72 years, her age will be 72 + 8 = 80 years. In 80 years, her age will be 80 + 8 = 88 years. In 88 years, her age will be 88 + 8 = 96"
+881,full,16,,boundary,284,142,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,65611688d6a84f14718723bb19d200b5ce97c56dd8106581bd698c0e4d13803a,0.04736846685409546,6.373725168406963,223346688,201326592,0,0," Melanie's present age is 18 - 10 = 8 years. In 10 years, her age will be 18. To find out how many years it will take for her age to be thrice her present age, we need to find the number of years it will take for her age to be 3 * 8 = 24. Since her age will be 18 in 10 years, it will take 24 - 18 = 6 years for her age to be 24. However, this is not the correct answer. The correct answer is 10 + 6 = 16 years.
+
+"
+336,full,72,72,boundary,304,97,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,61fc0e653ef9a8fadb9ccbf519781b0c89eac16a4a7b8463338988a32dc6000b,0.04745425283908844,4.367450792342424,239075328,201326592,0,0," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50%, so it became $8 * 1.5 = $12. Then it decreased 25%, so it became $12 * 0.75 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,joint,72,72,boundary,304,132,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,75d91d9b23a0f7228e5a676aab2cac7cba34847d5080207e563c074dcf591572,0.046968210488557816,3.375236213207245,239075328,50331648,128,131," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50% the first year, so the new price is $8 + ($8 * 0.5) = $8 + $4 = $12. The stock price decreased 25% the second year, so the final price is $12 - ($12 * 0.25) = $12 - $3 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+262,joint,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.04957302659749985,1.8075240887701511,227278848,50331648,69,70," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,full,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.047224998474121094,3.157543893903494,227278848,201326592,0,0," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+536,full,8,8,boundary,291,71,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,965debf9b34f292744b7141aef1c059daf3b2be455913e11f1c37886e2517420,0.04715524986386299,3.1589939184486866,228851712,201326592,0,0," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so Alyana is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so Anne is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,joint,8,8,boundary,291,69,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,bfa35a5f53e743928d518c376a6460cb8225634481bc13876582741e59f9cb57,0.047220002859830856,1.7301519699394703,228851712,50331648,68,68," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so she is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so she is 6 + 2 = 8 years old. The answer is 8.
+
+"
+1234,joint,12,12,boundary,289,100,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,9e6a7c0297e8777653c45a7b3775b03619c40a56c1ee7316df19de60af838d1e,0.047326989471912384,2.5577884167432785,227278848,50331648,97,99," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, 9 is 3/4 of the total. To find the total, we can set up the equation: 9 = (3/4) * x, where x is the total number of novels. Solving for x, we get x = 9 * (4/3) = 12. The answer is 12.
+
+"
+1234,full,12,12,boundary,289,59,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,219c5df9b839f32b8e394e5d60607d3c8fd0cbf59bd114a7c1a1447d6938c42e,0.047270335257053375,2.6202302128076553,227278848,201326592,0,0," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, the number of novels she has written this year is 9 * 4 / 3 = 12. The answer is 12.
+
+"
+905,full,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,6cb9d633488c33cae21b1308364c8caf80dd63808b6ef240183cd8faf6680137,0.04930403456091881,4.740310192108154,235929600,201326592,0,0," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so Harold has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+905,joint,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,22330189abb0adb10198d7aa90e59b34b361575f05c84783729537f3e8e0dd65,0.04726937785744667,2.6850269325077534,235929600,50331648,104,105," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so he has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+206,joint,860,860,boundary,333,100,1979318a6b5731c5e5825a88e00b35e3307f5ef146cafb9903ec02e9ea06744e,a30dc1a64b7190913ba2a5f6d5df6048b179d166b0d891f5a5908d6cc3323ed5,0.04985089972615242,2.5817763321101665,261881856,50331648,96,99," First, we calculate the total kilometers for the first 4 weeks: 5 rides/week * 25 km/ride * 4 weeks = 500 km. Then, for the next 3 weeks: 2 rides/week * 60 km/ride * 3 weeks = 360 km. The total is 500 km + 360 km = 860 km. The answer is 860.
+
+"
+206,full,860,860,boundary,333,106,1979318a6b5731c5e5825a88e00b35e3307f5ef146cafb9903ec02e9ea06744e,1ecbf909288ed56854653001a68e22cee9c93ea180805d23fae7a9ed0c9b7c26,0.047301389276981354,4.726663924753666,261881856,201326592,0,0," First, we calculate the total distance for the first 4 weeks: 5 rides/week * 25 km/ride * 4 weeks = 500 km. Then, we calculate the total distance for the next 3 weeks: 2 rides/week * 60 km/ride * 3 weeks = 360 km. The total distance is 500 km + 360 km = 860 km. The answer is 860.
+
+"
+1064,full,247,247,boundary,320,99,8e65dd3f4245c048c702121ed2ace581a2b7f3238b55c47e0241206d3e61385c,817dda95ec2bc95bb8d20b0f7f3d6d3703130092c32b7c42bfbd053820893d3d,0.046986695379018784,4.423910345882177,251658240,201326592,0,0," On Monday, 32 classes visited. On Tuesday, 2 * 32 = 64 classes visited. On Wednesday, 3 * 32 = 96 classes visited. On Thursday, 30 classes visited. On Friday, 25 classes visited. In total, 32 + 64 + 96 + 30 + 25 = 247 classes visited. The answer is 247.
+
+"
+1064,joint,247,247,boundary,320,105,8e65dd3f4245c048c702121ed2ace581a2b7f3238b55c47e0241206d3e61385c,cf43466e1f600eaee98cf7c25e550b612d86f795d24115c9cf1d5f4bde92a974,0.047062501311302185,2.692744769155979,251658240,50331648,102,104," On Monday, 32 classes visited. On Tuesday, 2 * 32 = 64 classes visited. On Wednesday, 3 * 32 = 96 classes visited. On Thursday, 30 classes visited, and on Friday, 25 classes visited. In total, 32 + 64 + 96 + 30 + 25 = 247 classes visited the Science Center last week. The answer is 247.
+
+"
+1316,joint,230,230,boundary,330,101,2652eeeaba2312580a603a3d22fef5fac99857ff215fce85f724d5b19ee4d2b2,11d9a6aa9d7fab3be30123de1167909ec664ad7571cf981afa938f51019c5512,0.04874667152762413,2.6779779233038425,259522560,50331648,96,100," The radiator costs $400. He gets it for 80% off, so he pays 20% of $400, which is 0.2 * $400 = $80. The mechanic charges $50 per hour for 3 hours, so the total cost is $80 + (3 * $50) = $80 + $150 = $230. The answer is $230.
+
+"
+1316,full,230,230,boundary,330,104,2652eeeaba2312580a603a3d22fef5fac99857ff215fce85f724d5b19ee4d2b2,af667235c3e9b918999231dd65bdf025949539c23920ae14b0593c7995e1cfd8,0.04718125984072685,4.690605256706476,259522560,201326592,0,0," The radiator costs $400. He gets it for 80% off, so he pays 20% of $400, which is $400 * 0.2 = $80. The mechanic takes 3 hours at $50 an hour, so the cost is 3 * $50 = $150. The total cost is $80 + $150 = $230. The answer is $230.
+
+"
+112,full,24,24,boundary,312,67,6bd606063ad7b2c0525485d8f6b47551ee0c26e13089fb7b82472d7b39c9afcf,f010aaa370d18240bfb92b0f193029abac3596890e7ce070256f5578f6669215,0.0473228357732296,3.0027989707887173,245366784,201326592,0,0," There are 4 teachers. Each teacher has 2 lessons per day. So there are 4 x 2 = 8 lessons per day. The whiteboard is cleaned 3 times per lesson. So the whiteboard is cleaned 8 x 3 = 24 times per day. The answer is 24.
+
+"
+112,joint,24,24,boundary,312,67,6bd606063ad7b2c0525485d8f6b47551ee0c26e13089fb7b82472d7b39c9afcf,f010aaa370d18240bfb92b0f193029abac3596890e7ce070256f5578f6669215,0.047093864530324936,1.7116791903972626,245366784,50331648,65,66," There are 4 teachers. Each teacher has 2 lessons per day. So there are 4 x 2 = 8 lessons per day. The whiteboard is cleaned 3 times per lesson. So the whiteboard is cleaned 8 x 3 = 24 times per day. The answer is 24.
+
+"
+283,joint,68,68,boundary,347,115,14578008d6c2fc566d29e87151f3a16917da1bd026919691e6e08a197edfc294,b6e7e4ac5ed8f3b7218f24f193c5f96f85623cc92a269bbc2a59ea6fb03a696b,0.050514571368694305,2.9705385453999043,272891904,50331648,112,114," Each topaz gemstone is 1 inch long. There are 8 topaz gemstones per necklace, so they take up 8 * 1 = 8 inches. The total length of the necklace is 25 inches, so the sterling silver beads take up 25 - 8 = 17 inches. Each sterling silver bead is 1/4 inch long, so the number of beads is 17 / (1/4) = 17 * 4 = 68. The answer is 68.
+
+"
+283,full,68,68,boundary,347,126,14578008d6c2fc566d29e87151f3a16917da1bd026919691e6e08a197edfc294,8133027889d37f0e670191a4026ab2cf2327d72aabd053ebd27b26835489a003,0.048722635954618454,5.693680819123983,272891904,201326592,0,0," Each topaz gemstone is 1 inch long. Each sterling silver bead is 1/4 inch long. Each necklace is 25 inches long. There are 8 topaz gemstones per necklace, so there are 8 * 1 = 8 inches of topaz. The remaining length is 25 - 8 = 17 inches. Since each sterling silver bead is 1/4 inch long, there are 17 / (1/4) = 17 * 4 = 68 sterling silver beads per necklace. The answer is 68.
+
+"
+966,full,48,48,boundary,363,137,03604965ef3afacd55fb375109e0c45e425043815fa616fd7c9edf4dbe5841d3,d6dbe9328f3e70266a79a4f83821235bfd2718648bf966520c0814fa2ea18c9f,0.05020266771316528,6.127925235778093,285474816,201326592,0,0," Greta made 1 dozen brownies. At her office, they sent her home with 1/2 dozen brownies. When she arrived home, her friends had 4 dozen brownies. So, in total, she had 1 + 1/2 + 4 = 5.5 dozen brownies. During the party, 1 1/2 dozen brownies were eaten. So, she had 5.5 - 1.5 = 4 dozen brownies left. Since 1 dozen = 12, she had 4 * 12 = 48 brownies left. The answer is 48.
+
+"
+966,joint,48,48,boundary,363,141,03604965ef3afacd55fb375109e0c45e425043815fa616fd7c9edf4dbe5841d3,5c87489be1902b1b0443102eaf5bc33e790daa5c051a92e61186bcb3d24f55f3,0.04740511253476143,3.6598646230995655,285474816,50331648,134,140," Greta made 1 dozen brownies. At her office, they sent her home with 1/2 dozen brownies. So she had 1 + 1/2 = 3/2 dozen brownies. Her friends had 4 dozen brownies. So in total, she had 3/2 + 4 = 11/2 dozen brownies. 1 1/2 dozen brownies were eaten. So she had 11/2 - 3/2 = 8/2 = 4 dozen brownies left. 4 dozen = 4 x 12 = 48 brownies. The answer is 48.
+
+"
+57,joint,83,83,boundary,331,85,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,8df6afb86a9dddd839a6afba450c4771a8c3bdd2e787453a74ba109b1ea7fd92,0.05011405050754547,2.1842323131859303,260308992,50331648,82,84," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. So the truck can carry 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. So the truck can carry 1245 / 15 = 83 boxes. The answer is 83.
+
+"
+57,full,83,83,boundary,331,86,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,f4fef173ab32b03e363cb39290a0148c450afb7a7186af175f90bfbca3753bfe,0.047238800674676895,3.835810925811529,260308992,201326592,0,0," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. The remaining weight capacity is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds, so the maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+914,full,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.047211892902851105,3.4295233003795147,236716032,201326592,0,0," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+914,joint,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.047523923218250275,1.9912693873047829,236716032,50331648,74,76," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+484,joint,240,240,boundary,316,64,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,7eadff31cba6c177ec3aac6004fbfe67b89bd268183e8e59d363f143bfdfb183,0.050241582095623016,1.6804504431784153,248512512,50331648,61,63," Stetson ate 2/5 of the oranges. 2/5 of 60 is 24. Stetson gave up $10 for each orange, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+484,full,240,240,boundary,316,81,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,29d7c56c306323520dbaa869597f85a102abbd6e8e70d930ab676d6737be89dd,0.04874959588050842,3.682211335748434,248512512,201326592,0,0," Stetson ate 2/5 of the oranges they picked. They picked 60 oranges, so Stetson ate 2/5 * 60 = 24 oranges. Stetson gave up $10 for each orange he ate, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+39,full,18,48,boundary,328,169,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,550a2bb14aeef2ba048071028f1d5c35d3e085ccf48f455b07eb4f144dfee0e2,0.048248402774333954,7.721262011677027,257949696,201326592,0,0," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half the speed of running, which is 12 / 2 = 6 miles per hour. In six hours, she spends one-third of the time running, which is 6 / 3 = 2 hours. She spends two-thirds of the time walking, which is 2 * 2 = 4 hours. The distance she runs is 2 * 12 = 24 miles. The distance she walks is 4 * 6 = 24 miles. The total distance she travels is 24 + 24 = 48 miles. The answer is 48.
+
+"
+39,joint,18,48,boundary,328,187,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,9013c6c0426e3ed615efd32b2571c7b66c4d695a867ce80dd5c75a18894a6551,0.04733804240822792,4.864090394228697,257949696,50331648,182,186," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half of that speed, which is 12 / 2 = 6 miles per hour. If she spends one-third of the time running, she will run for 6 * (1/3) = 2 hours. If she spends two-thirds of the time walking, she will walk for 6 * (2/3) = 4 hours. The distance she can run in 2 hours is 12 * 2 = 24 miles. The distance she can walk in 4 hours is 6 * 4 = 24 miles. The total distance she can travel is 24 + 24 = 48 miles. The answer is 48.
+
+"
+473,joint,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.05038119852542877,1.8843389712274075,230424576,50331648,68,71," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+473,full,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04846155270934105,3.333821587264538,230424576,201326592,0,0," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+237,full,90,90,boundary,298,53,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,ea5fe53f42cc496f653b0a6c96c378a15b6a7491713d035e7a2fde58d034860f,0.04960646107792854,2.3669499158859253,234356736,201326592,0,0," Johnny had $20 + $10 = $30. He invested this sum of money, which tripled in a year. So he had 3 * $30 = $90 after a year. The answer is $90.
+
+"
+237,joint,90,90,boundary,298,46,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,fa8e813645ac0e2fbbf9d68867ef77118683006a7b642f9a144f839d5b254736,0.04719110578298569,1.1580327227711678,234356736,50331648,45,45," Johnny had $20 + $10 = $30. This sum of money tripled in a year, so he had 3 * $30 = $90. The answer is $90.
+
+"
+323,joint,75,75,boundary,334,83,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,ba7dc703c3c87ece4121d9a15e7faf9cb8963b8d6ce15cd510ad7f2254739341,0.04997655004262924,2.234479956328869,262668288,50331648,76,82," The coffee is cooled by 65 degrees, which is 65 / 13 = 5 ice cubes. The coffee is 5 * 12 = 60 milliliters weaker. The cream adds 15 milliliters of weakness. The total weakness is 60 + 15 = 75 milliliters. The answer is 75.
+
+"
+323,full,75,75,boundary,334,112,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,4cdd47e0d1144120a1ae78ec230a2f90474bd31c67fc057f608ce39d4393ded7,0.04721672460436821,5.042869459837675,262668288,201326592,0,0," The coffee is cooled by 65 degrees. Each ice cube cools the coffee by 13 degrees. So 65 / 13 = 5 ice cubes are needed. The coffee is 12 milliliters weaker for each ice cube. So the coffee is 5 * 12 = 60 milliliters weaker. Shannon also adds 15 milliliters of cream. The coffee is 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+729,full,1000,1000,boundary,329,152,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,b2a59f84e5ad3f73b73ed955f98f1132e1b0ea2210cdbd952614f62a89efa8a6,0.04989558830857277,6.846281733363867,258736128,201326592,0,0," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people had not voted by 16:00. The answer is 1000.
+
+"
+729,joint,1000,1000,boundary,329,135,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,250056a88de2b0858d1d68ed275d2999217cfea64d3018b987031a928871f0f6,0.04726945608854294,3.448325030505657,258736128,50331648,132,134," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted. 2/5 of 5000 is 2000. So 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted. 2/3 of 3000 is 2000. So 3000 - 2000 = 1000 people remained. The answer is 1000.
+
+"
+330,joint,31,31,boundary,334,135,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,8e7ae26512db3765a58da11378a44d36b48b6b9bbf8842227a669608b0805bf8,0.047294389456510544,3.591738250106573,262668288,50331648,126,134," The customer spent $43. They used their rewards, which is $1 off for every $20 spent. Since they spent $80 before, they have $80 / $20 = 4 rewards. So they used 4 rewards, which is $4 off. The price after rewards is $43 - $4 = $39. They also applied a coupon that took twice the amount of rewards off. Since they used 4 rewards, the coupon took $4 * 2 = $8 off. The final price is $39 - $8 = $31. The answer is $31.
+
+"
+330,full,31,35,boundary,334,102,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,ffab9990c5c7d126a9d16efde92e56d46ecec5a2234ed116a187faf7634678af,0.04718467593193054,4.599903155118227,262668288,201326592,0,0," The customer spent $80 on their last shopping trip. They spent $43 on this shopping trip. They used their rewards, which is $1 off for every $20 spent. So, they used $80 / $20 = 4 rewards. The coupon took twice the amount of rewards off the price, which is 2 * $4 = $8. The customer paid $43 - $8 = $35. The answer is $35.
+
+"
+126,full,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.04796016216278076,3.037572644650936,239075328,201326592,0,0," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,joint,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.047602392733097076,1.710800889879465,239075328,50331648,67,67," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+767,joint,60,60,boundary,294,71,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,2ca450f6cc99053ff51cf89ad442aa593851b4df6fcf2710b6370f75b961d4fb,0.04940049722790718,1.812111534178257,231211008,50331648,69,70," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 5 * 4 = 20 kilograms of oranges. Each kilogram costs $3, so 20 kilograms cost 20 * 3 = $60. The answer is $60.
+
+"
+767,full,60,60,boundary,294,73,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,375d4290780f7ece2c45d1899bfe136d982df647cb0ae1599838dd326caa6e11,0.047258127480745316,3.2704735323786736,231211008,201326592,0,0," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms cost 20 * 3 = $60. The answer is $60.
+
+"
+356,full,21,21,boundary,319,89,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,e3989cbb35e8a484e834bb23421a8dfaeb042f9a3b98c911365e421bb55bec9a,0.04797657951712608,4.03788261115551,250871808,201326592,0,0," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 - $17 = $11 left. His mother gave him $10, so he now has $11 + $10 = $21. The answer is $21.
+
+"
+356,joint,21,21,boundary,319,100,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,ff438adce0c332d4151a3132ede6dd2cd170d9be259285d88664b20fc77ac10a,0.0479215607047081,2.6199332289397717,250871808,50331648,96,99," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 initially and then got $10 more, so he had $28 + $10 = $38. After spending $17, he has $38 - $17 = $21 left. The answer is $21.
+
+"
+436,joint,15,15,boundary,291,67,d1bbe6a0bab2909953e59440f9ce7ff53a728525e44333ac30bf46c75cf50512,593af2fb384a5f2ba965a7b6203c2f601855196bc417fab02373c2758167b69a,0.047503307461738586,1.7122694812715054,228851712,50331648,66,66," The cake weighs 20 ounces. Rory and her mom each have a piece, so they ate 20 / 8 = 2.5 ounces each. The remaining cake weighs 20 - 2.5 - 2.5 = 15 ounces. The answer is 15.
+
+"
+436,full,15,18,boundary,291,50,d1bbe6a0bab2909953e59440f9ce7ff53a728525e44333ac30bf46c75cf50512,b2c7d4e8665fa64d3067d1b931c2244c286c9cf50bbe3cc994b7b545bdb55cd9,0.049671635031700134,2.241509485989809,228851712,201326592,0,0," The cake weighs 20 ounces. Rory and her mom each have a piece, so they ate 2 pieces. The remaining cake weighs 20 - 2 = 18 ounces. The answer is 18.
+
+"
+1193,full,9,9,boundary,345,200,79624c8d1284c9802a7aada9bfd262dc988c5c53869bd0794fdd87d714ffacbf,9acd69f61ca12a284e351548e30eb43905f20f9ff7a54bbfeaebe9fb0e48437d,0.05088146775960922,9.103879313915968,271319040,201326592,0,0," Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 for taking the trash to the curb each week and $0.50 for emptying the dishwasher.  In a two week period, Jason emptied the dishwasher 6 times, so he earned 6 * $0.50 = $3.00 for emptying the dishwasher. He did his laundry once, so he earned $3.00 for doing his laundry. He took the trash out twice, so he earned 2 * $0.75 = $1.50 for taking the trash to the curb. He cleaned his room once, so he earned $1.50 for cleaning his room. In total, Jason earned $3.00 + $1.50 + $1.50 + $3.00 = $9.00. The answer is $9.00.
+
+"
+1193,joint,9,6.5,boundary,345,116,79624c8d1284c9802a7aada9bfd262dc988c5c53869bd0794fdd87d714ffacbf,7f910840a3e4d9885ba22bb4484e035026ed0ab0e62c3b1f8575ae09940c052b,0.048223283141851425,3.0381551198661327,271319040,50331648,112,115," Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 for taking the trash out twice, and $0.50 for emptying the dishwasher 6 times. So he earned $3.00 + $1.50 + $0.75 + $0.75 + $0.50 + $0.50 + $0.50 + $0.50 = $6.50. The answer is $6.50.
+
+"
+1086,joint,131250,131250,boundary,376,187,e763a3a17b3e10a79f1467901722b79a71220135781d1d0bd81af52d0e6af754,bc2497c1490e9d64b7e379a8f69b2ef29d6181d099f8f56767ff96427e3592ab,0.05204368010163307,4.794856823980808,295698432,50331648,184,186," Marcel sold 300 bikes in total. 50% of them were Trekking bikes, so he sold 300 * 0.5 = 150 Trekking bikes. 15% of them were BMX bikes, so he sold 300 * 0.15 = 45 BMX bikes. The rest were MTB bikes, so he sold 300 - 150 - 45 = 105 MTB bikes. The total earnings are 150 * $450 + 45 * $250 + 105 * $500 = $67,500 + $11,250 + $52,500 = $131,250. The answer is $131,250.
+
+"
+1086,full,131250,131250,boundary,376,189,e763a3a17b3e10a79f1467901722b79a71220135781d1d0bd81af52d0e6af754,599245c386cbb52565bc5a13f5c7cdfb13f714ad526c0c2e2dad77cfc3593e72,0.04754544422030449,8.53638619929552,295698432,201326592,0,0," Marcel sold 300 bikes in total. Half of them were Trekking bikes, so he sold 300 / 2 = 150 Trekking bikes. 15% of the bikes were BMX bikes, so he sold 300 * 0.15 = 45 BMX bikes. The rest of the bikes were MTB type, so he sold 300 - 150 - 45 = 105 MTB bikes. The total earnings from selling bikes is 150 * $450 + 45 * $250 + 105 * $500 = $67,500 + $11,250 + $52,500 = $131,250. The answer is $131,250.
+
+"
+808,full,12,12,boundary,307,154,ec53b846cc21f3e861aa13b4a5e93a35a3a68b113328278f31fc95f2a7a0696d,9f93f3301718f86c36a23212849162d6198e6bb7f613f1c73d29afa9ec3c31b5,0.047674622386693954,6.952663954347372,241434624,201326592,0,0," There are 10 quarts of tea left. Four students drank 1.5 quarts each, so they drank 4 * 1.5 = 6 quarts. Sixteen students drank 2 quarts each, so they drank 16 * 2 = 32 quarts. The total amount of tea consumed is 6 + 32 = 38 quarts. The total amount of tea at the beginning of the party is 10 + 38 = 48 quarts. Since there are 4 quarts in a gallon, the total amount of tea at the beginning of the party is 48 / 4 = 12 gallons. The answer is 12.
+
+"
+808,joint,12,12,boundary,307,154,ec53b846cc21f3e861aa13b4a5e93a35a3a68b113328278f31fc95f2a7a0696d,1f73b2af64242b4eeaadbf098062e51bc9ed3e876e36d4568e85c4e5a59752dc,0.047280456870794296,3.94350903108716,241434624,50331648,151,153," There are 10 quarts of tea left. 4 students drank 1.5 quarts each, so they drank 4 * 1.5 = 6 quarts. 16 students drank 2 quarts each, so they drank 16 * 2 = 32 quarts. The total amount of tea drunk is 6 + 32 = 38 quarts. The amount of tea at the beginning of the party is 38 + 10 = 48 quarts. Since there are 4 quarts in a gallon, the amount of tea at the beginning of the party is 48 / 4 = 12 gallons. The answer is 12.
+
+"
+924,joint,12,1,boundary,355,99,03969e27bcc1422905a057db358677c09412694532c2eef5a2554742a4c72bbc,7c2e274cdfcbeca37a34f9d00394f2c1611776e3fbeeab596e61a55ba0d61d5a,0.05220850184559822,2.5514867827296257,279183360,50331648,96,98," The sloth needs to collect 24 berries in 8 hours. So he needs to collect 24 / 8 = 3 berries per hour. Since it takes him 4 hours to make a trip, he needs to collect 3 / 4 = 0.75 berries per trip. However, since he can't pick up a fraction of a berry, he needs to pick up at least 1 berry per trip. The answer is 1.
+
+"
+924,full,12,12,boundary,355,76,03969e27bcc1422905a057db358677c09412694532c2eef5a2554742a4c72bbc,fa562c5052df7b61a007ca6d84eecd7748582c43104f59ae5996201f30bfd6f1,0.04763510450720787,3.4120631478726864,279183360,201326592,0,0," The sloth needs to collect 24 berries in 8 hours. Since it takes 4 hours to collect berries, it can make 8 / 4 = 2 trips. To collect 24 berries in 2 trips, it needs to pick 24 / 2 = 12 berries per trip. The answer is 12.
+
+"
+823,full,14,18,boundary,358,104,e07e595cbb368267cbae6e546303ed33aab6c362dfeee00d67d9c36cec0fad4d,4e07149a384ee085be338dab142c8414809938ca8e4c845fd3f02003f3cdec11,0.049738164991140366,4.669684160500765,281542656,201326592,0,0," In the first game, Sasha scored 14 points. Julie scored 4 fewer points than Sasha, so Julie scored 14 - 4 = 10 points. In the second game, Sasha scored 6 fewer points than Julie's score in the first game, so Sasha scored 10 - 6 = 4 points. Sasha scored a total of 14 + 4 = 18 points during both games. The answer is 18.
+
+"
+823,joint,14,18,boundary,358,104,e07e595cbb368267cbae6e546303ed33aab6c362dfeee00d67d9c36cec0fad4d,890f139375a8d8dfb14e6aa814f9b2ac2456f50b90657d7d5f8701411bed9319,0.04786395654082298,2.6321133822202682,281542656,50331648,103,103," In the first game, Sasha scored 14 points. Julie scored 4 fewer points than Sasha, so Julie scored 14 - 4 = 10 points. In the second game, Sasha scored 6 fewer points than Julie's score in the first game, so Sasha scored 10 - 6 = 4 points. The total points Sasha scored during both games is 14 + 4 = 18. The answer is 18.
+
+"
+482,joint,26,26,boundary,325,55,635aaf52a7b75418c43169a046def085fad4daae77217bd6153f1713face5e63,9282c44dfd56518af4b9c63107ba5e73b0a8468bc3e4349fcb02829e09bf4b6e,0.04997776821255684,1.4126872681081295,255590400,50331648,53,54," Keegan and Tasha had earned $83 + $91 = $174. They needed $200, so they needed $200 - $174 = $26 more. The answer is $26.
+
+"
+482,full,26,26,boundary,325,55,635aaf52a7b75418c43169a046def085fad4daae77217bd6153f1713face5e63,9282c44dfd56518af4b9c63107ba5e73b0a8468bc3e4349fcb02829e09bf4b6e,0.047290295362472534,2.455438643693924,255590400,201326592,0,0," Keegan and Tasha had earned $83 + $91 = $174. They needed $200, so they needed $200 - $174 = $26 more. The answer is $26.
+
+"
+286,full,90,90,boundary,286,97,d3c589a6dc143aa777e69bdd5c6d8bda2428dc8cb370e6433843a530d1accece,a82914531efb2c4ac85feeae86059133d73e3e131cf7b58b1bec8edd030ff5e8,0.047517988830804825,4.343989495187998,224919552,201326592,0,0," Kelly has 5 quarters and 2 dimes. 5 quarters = 5 * 25 = 125 cents. 2 dimes = 2 * 10 = 20 cents. Total = 125 + 20 = 145 cents. She buys a can of pop for 55 cents. 145 - 55 = 90 cents. The answer is 90.
+
+"
+286,joint,90,90,boundary,286,97,d3c589a6dc143aa777e69bdd5c6d8bda2428dc8cb370e6433843a530d1accece,a82914531efb2c4ac85feeae86059133d73e3e131cf7b58b1bec8edd030ff5e8,0.04723573848605156,2.4799336530268192,224919552,50331648,95,96," Kelly has 5 quarters and 2 dimes. 5 quarters = 5 * 25 = 125 cents. 2 dimes = 2 * 10 = 20 cents. Total = 125 + 20 = 145 cents. She buys a can of pop for 55 cents. 145 - 55 = 90 cents. The answer is 90.
+
+"
+72,joint,221,221,boundary,304,84,a191bebccbae034b38c5eac41494a5871607b2b20706e764bffe1075081de472,be0cc49bd6535beb39377f3784abc5c819f1b50c997a692790b580aebf88817e,0.04717264696955681,2.2049318850040436,239075328,50331648,79,83," Tommy sells 43 brownies for $3 each, so he makes 43 * 3 = $129. He also sells 23 cheesecakes for $4 each, so he makes 23 * 4 = $92. In total, Tommy raises $129 + $92 = $221. The answer is $221.
+
+"
+72,full,221,221,boundary,304,86,a191bebccbae034b38c5eac41494a5871607b2b20706e764bffe1075081de472,6a509d7e577a0c81e74e2b82ce835432261791001b01b6c3706b8ec5d01260af,0.047189705073833466,3.8417392522096634,239075328,201326592,0,0," Tommy sells 43 brownies at $3 each, so he makes 43 * 3 = $129. He also sells 23 slices of cheesecake at $4 each, so he makes 23 * 4 = $92. In total, Tommy raises $129 + $92 = $221. The answer is $221.
+
+"
+99,full,58,58,boundary,337,87,cd570cf91f2462e25f23ecb2af351154b2f846d3af26b5fafabbeecd00da8748,5b925a2aa41e35e1a65247e822a0a5edf3de19c22749b583691645231e86f472,0.04701566696166992,3.907064028084278,265027584,201326592,0,0," Mary has 40 ledges with 2 plants each, so she has 40 * 2 = 80 plants. She received 18 more, so she has 80 + 18 = 98 plants. She will give away 40 plants, so she will have 98 - 40 = 58 plants left. The answer is 58.
+
+"
+99,joint,58,58,boundary,337,79,cd570cf91f2462e25f23ecb2af351154b2f846d3af26b5fafabbeecd00da8748,d2237b15c304680faee199251cc793eb0ab26db7632574021a5cdaa31a9454fe,0.04730356112122536,2.077557250857353,265027584,50331648,74,78," Mary has 2 * 40 = 80 potted plants. She received 18 more. So she has 80 + 18 = 98 potted plants. She will give away 40 plants. So she will have 98 - 40 = 58 potted plants left. The answer is 58.
+
+"
+690,joint,5760,12000,boundary,307,91,c98fb68e52737410499745658f1bad19778aa74dbc04014f0c0baca5a9bc2d65,c960723cbc155951592af08981ef732654a11479d60c5e6e5397992fe06dd194,0.04703021049499512,2.2982815504074097,241434624,50331648,90,90," Rong saves 20 coins per month. Neil saves 2/5 * 20 = 80 coins per month. Together, they save 20 + 80 = 100 coins per month. In 10 years, they save 100 * 12 * 10 = 12,000 coins. The answer is 12,000.
+
+"
+690,full,5760,3360,boundary,307,83,c98fb68e52737410499745658f1bad19778aa74dbc04014f0c0baca5a9bc2d65,a7f212fb00d5207d2163774177ebb7226c53b848903994ffd728c55229252d2a,0.048829905688762665,3.7596945352852345,241434624,201326592,0,0," Rong saves 20 coins per month. Neil saves 2/5 * 20 = 8 coins per month. Together, they save 20 + 8 = 28 coins per month. In 10 years, they save 28 * 12 * 10 = 3360 coins. The answer is 3360.
+
+"

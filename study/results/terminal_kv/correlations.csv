@@ -1,0 +1,4 @@
+measure,rho,exact_p,family_rho,family_exact_p
+delta_correct,0.78811041,0.057142857,0.78262379,0.2
+rate_ratio,0.78571429,0.048015873,0.6,0.35
+kv_ratio,-0.054056248,0.91666667,-0.1,0.95

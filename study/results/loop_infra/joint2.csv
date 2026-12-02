@@ -1,0 +1,163 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+3,full,540,540,boundary,289,64,b0449c294d34683f643a83376820db637a1079b38824fd03731fb5a158880de5,b36e43b3c52aff39651980b32b7e2ab95c85af85be5c576a6510af10a6cfc1d6,0.05326985940337181,2.8887491784989834,227278848,201326592,0,0," James runs 3 sprints 3 times a week. So he runs 3 * 3 = 9 sprints a week. Each sprint is 60 meters. So he runs 9 * 60 = 540 meters a week. The answer is 540.
+
+"
+3,shared,540,540,boundary,289,64,b0449c294d34683f643a83376820db637a1079b38824fd03731fb5a158880de5,088e45acd30e5cfa2a06d5104cb3a8f3c3022677c1d7507176f4c5fde02726e9,0.048292338848114014,2.7997297197580338,227278848,50331648,0,0," James runs 3 sprints 3 times a week. So he runs 3 * 3 = 9 sprints a week. Each sprint is 60 meters, so he runs 9 * 60 = 540 meters a week. The answer is 540.
+
+"
+3,joint,540,540,boundary,289,64,b0449c294d34683f643a83376820db637a1079b38824fd03731fb5a158880de5,088e45acd30e5cfa2a06d5104cb3a8f3c3022677c1d7507176f4c5fde02726e9,0.04747188463807106,1.6369631886482239,227278848,50331648,63,63," James runs 3 sprints 3 times a week. So he runs 3 * 3 = 9 sprints a week. Each sprint is 60 meters, so he runs 9 * 60 = 540 meters a week. The answer is 540.
+
+"
+1313,shared,2,2,boundary,289,70,761a25c38e636f9561b461b8ac100015c5624241902fef783a76efddf81a6b58,99e3b5dec24616b7da2d3c3dc12d4b4cc67dbcc79174ade90c239147762674a3,0.047285016626119614,3.058538530021906,227278848,50331648,0,0," The vendor bought 50 watermelons for $80. He sold them at a profit of 25%. So he sold them for $80 * 1.25 = $100. Each watermelon was sold for $100 / 50 = $2. The answer is $2.
+
+"
+1313,joint,2,2,boundary,289,82,761a25c38e636f9561b461b8ac100015c5624241902fef783a76efddf81a6b58,bffbe3f08175ab3dbb198ef3550629fb9a8d2600b5e46dadc24e391d9f6147fa,0.04822344705462456,2.087881401181221,227278848,50331648,80,81," The vendor bought 50 watermelons for $80. He sold them at a profit of 25%. So he sold them for $80 + (25% of $80) = $80 + $20 = $100. Each watermelon was sold for $100 / 50 = $2. The answer is $2.
+
+"
+1313,full,2,2,boundary,289,82,761a25c38e636f9561b461b8ac100015c5624241902fef783a76efddf81a6b58,bffbe3f08175ab3dbb198ef3550629fb9a8d2600b5e46dadc24e391d9f6147fa,0.047297053039073944,3.6954965218901634,227278848,201326592,0,0," The vendor bought 50 watermelons for $80. He sold them at a profit of 25%. So he sold them for $80 + (25% of $80) = $80 + $20 = $100. Each watermelon was sold for $100 / 50 = $2. The answer is $2.
+
+"
+939,joint,650,650,boundary,335,111,d2e688d361d164e366654924b0e92769d8f5f30a8669d22f3aa21ab06252e8f6,6f81b6a646d14340bcaf3b74ba4dee708d9a6bc75726c765a2997a64c427d017,0.053402964025735855,2.8834337666630745,263454720,50331648,107,110," Craig has spelled out 20 words with 15 letters each, so he has spelled out 20 * 15 = 300 letters. Craig's brother has spelled words with a total count of letters 50 more than Craig, so he has spelled out 300 + 50 = 350 letters. The total number of letters they've spelled after the ten rounds is 300 + 350 = 650. The answer is 650.
+
+"
+939,full,650,650,boundary,335,111,d2e688d361d164e366654924b0e92769d8f5f30a8669d22f3aa21ab06252e8f6,6f81b6a646d14340bcaf3b74ba4dee708d9a6bc75726c765a2997a64c427d017,0.04894092679023743,5.014398280531168,263454720,201326592,0,0," Craig has spelled out 20 words with 15 letters each, so he has spelled out 20 * 15 = 300 letters. Craig's brother has spelled words with a total count of letters 50 more than Craig, so he has spelled out 300 + 50 = 350 letters. The total number of letters they've spelled after the ten rounds is 300 + 350 = 650. The answer is 650.
+
+"
+939,shared,650,650,boundary,335,107,d2e688d361d164e366654924b0e92769d8f5f30a8669d22f3aa21ab06252e8f6,6b466b56b4293cd881ed424372763f3538a5bbcfd3f5af7a0916e34d0395107f,0.04856451600790024,4.756968107074499,263454720,50331648,0,0," Craig has spelled out 20 words with 15 letters each, so he has spelled out 20 * 15 = 300 letters. Craig's brother has spelled words with a total count of letters 50 more than Craig, so he has spelled out 300 + 50 = 350 letters. The total number of letters they've spelled is 300 + 350 = 650. The answer is 650.
+
+"
+233,full,12,12,boundary,306,100,714f60a8cb841da88b6ffb38fca79a3d66c95cab94079805d19e5ff87dc40776,0fa86e0cfa0937cdc9b5d471fcea84f05c415047821e678f5c9c8c1607fd7d3b,0.049100879579782486,4.552245520055294,240648192,201326592,0,0," There are 36 penguins. One-third of them is 36 / 3 = 12. So 12 penguins jump in and swim in the ocean. Another one-third is 36 / 3 = 12. So 12 penguins go inside the cave to eat their dinner. Now there are 36 - 12 - 12 = 12 penguins left sunbathing. The answer is 12.
+
+"
+233,shared,12,12,boundary,306,73,714f60a8cb841da88b6ffb38fca79a3d66c95cab94079805d19e5ff87dc40776,165661580ec8d891c2b4aa9e96018f43c439f4b3241d61923e04ed9c62237e0b,0.048139430582523346,3.20839337259531,240648192,50331648,0,0," There are 36 penguins. One-third of them is 36 / 3 = 12. So 12 penguins jump in and swim. Another 12 go inside the cave. Now there are 36 - 12 - 12 = 12 penguins left. The answer is 12.
+
+"
+233,joint,12,12,boundary,306,73,714f60a8cb841da88b6ffb38fca79a3d66c95cab94079805d19e5ff87dc40776,165661580ec8d891c2b4aa9e96018f43c439f4b3241d61923e04ed9c62237e0b,0.04780353233218193,1.9237778633832932,240648192,50331648,69,72," There are 36 penguins. One-third of them is 36 / 3 = 12. So 12 penguins jump in and swim. Another 12 go inside the cave. Now there are 36 - 12 - 12 = 12 penguins left. The answer is 12.
+
+"
+790,shared,108,12,boundary,331,86,d986f0a12a73a83879e05042c5778565599b71deafd6c9bd63f40dee87f35535,ed78d567ab4fdddc7d99c100ff099dff2ab9edfa41534a069b26456032ecd650,0.05072344094514847,3.7447891160845757,260308992,50331648,0,0," There were 90 people. They were split into groups of 9. So there were 90 / 9 = 10 groups. 3/5 of the groups had members bring back 2 seashells each. So 3/5 * 10 = 6 groups. 6 groups * 2 seashells = 12 seashells. The answer is 12.
+
+"
+790,joint,108,12,boundary,331,86,d986f0a12a73a83879e05042c5778565599b71deafd6c9bd63f40dee87f35535,ed78d567ab4fdddc7d99c100ff099dff2ab9edfa41534a069b26456032ecd650,0.047073572874069214,2.2025942504405975,260308992,50331648,84,85," There were 90 people. They were split into groups of 9. So there were 90 / 9 = 10 groups. 3/5 of the groups had members bring back 2 seashells each. So 3/5 * 10 = 6 groups. 6 groups * 2 seashells = 12 seashells. The answer is 12.
+
+"
+790,full,108,12,boundary,331,96,d986f0a12a73a83879e05042c5778565599b71deafd6c9bd63f40dee87f35535,3b30b7d80398667931e8c119b880dc4b113688252fce4fd166db2cb4619daced,0.04734453558921814,4.331039238721132,260308992,201326592,0,0," There were 90 people. They were split into 9-person groups. So there were 90 / 9 = 10 groups. 3/5 of the groups had members bring back 2 seashells each. So 3/5 * 10 = 6 groups had members bring back 2 seashells each. 6 groups * 2 seashells = 12 seashells. The answer is 12.
+
+"
+775,joint,276,276,boundary,317,125,cb6b079821e4372af66bce3d41b202aa6b695ad5b138a6f37057f423204874e8,1a42387f94b521e3804d9e0e1fd49054e451f177a633776c288d9ce579159342,0.050992559641599655,3.1935593485832214,249298944,50331648,123,124," Henry needs 57 cars and 73 motorcycles. Each car needs 4 wheels, so 57 cars need 57 * 4 = 228 wheels. Each motorcycle needs 2 wheels, so 73 motorcycles need 73 * 2 = 146 wheels. In total, Henry needs 228 + 146 = 374 wheels. If he has 650 wheels, then he will have 650 - 374 = 276 wheels left. The answer is 276.
+
+"
+775,full,276,276,boundary,317,93,cb6b079821e4372af66bce3d41b202aa6b695ad5b138a6f37057f423204874e8,1c9127e4dc85d941471112803d2a221927c12628232ac698538064897a81c083,0.0471893809735775,4.187881000339985,249298944,201326592,0,0," Henry needs 57 * 4 = 228 wheels for the cars and 73 * 2 = 146 wheels for the motorcycles. He needs 228 + 146 = 374 wheels in total. If he has 650 wheels, he will have 650 - 374 = 276 wheels left. The answer is 276.
+
+"
+775,shared,276,276,boundary,317,124,cb6b079821e4372af66bce3d41b202aa6b695ad5b138a6f37057f423204874e8,58b90c8deb500c899041b7af80d3cac211a34a824daf8bc4d3ebd6d077537f62,0.0473550520837307,5.514931757003069,249298944,50331648,0,0," Henry needs 57 cars and 73 motorcycles. Each car needs 4 wheels, so 57 cars need 57 * 4 = 228 wheels. Each motorcycle needs 2 wheels, so 73 motorcycles need 73 * 2 = 146 wheels. In total, Henry needs 228 + 146 = 374 wheels. If he has 650 wheels, then 650 - 374 = 276 wheels will be left. The answer is 276.
+
+"
+123,full,50,50,boundary,291,83,cbcc8f630a971f9932730e337ac942c0cf33b356f338b0274e9b129fc557087a,da0018df488bb17b6845c6d2cdfedfb8e4576b286bc43dc92643da118abfa193,0.05098826438188553,3.76114809140563,228851712,201326592,0,0," Rosie runs 10 miles per hour for 3 hours, so she runs 10 * 3 = 30 miles. Then she runs 5 miles per hour for 4 hours, so she runs 5 * 4 = 20 miles. In total, she runs 30 + 20 = 50 miles. The answer is 50.
+
+"
+123,shared,50,50,boundary,291,83,cbcc8f630a971f9932730e337ac942c0cf33b356f338b0274e9b129fc557087a,da0018df488bb17b6845c6d2cdfedfb8e4576b286bc43dc92643da118abfa193,0.049704842269420624,3.631151720881462,228851712,50331648,0,0," Rosie runs 10 miles per hour for 3 hours, so she runs 10 * 3 = 30 miles. Then she runs 5 miles per hour for 4 hours, so she runs 5 * 4 = 20 miles. In total, she runs 30 + 20 = 50 miles. The answer is 50.
+
+"
+123,joint,50,50,boundary,291,83,cbcc8f630a971f9932730e337ac942c0cf33b356f338b0274e9b129fc557087a,da0018df488bb17b6845c6d2cdfedfb8e4576b286bc43dc92643da118abfa193,0.04771871864795685,2.1411300860345364,228851712,50331648,81,82," Rosie runs 10 miles per hour for 3 hours, so she runs 10 * 3 = 30 miles. Then she runs 5 miles per hour for 4 hours, so she runs 5 * 4 = 20 miles. In total, she runs 30 + 20 = 50 miles. The answer is 50.
+
+"
+80,shared,10,10,boundary,289,105,0fdd22df86bd94c0c223fe09a560f5da8cd9785f62396f8572837125ae9c15e4,292460492be698cab2a78e17337446e572a6ae1bdfe20736261a39caf047f85b,0.04783610627055168,4.582299720495939,227278848,50331648,0,0," Two girls each got 1/6 of the 24 liters of water. So they got 24 / 6 = 4 liters each. The total amount of water they got is 4 + 4 = 8 liters. The boy got 6 liters. So the total amount of water they got is 8 + 6 = 14 liters. The amount of water left is 24 - 14 = 10 liters. The answer is 10.
+
+"
+80,joint,10,10,boundary,289,105,0fdd22df86bd94c0c223fe09a560f5da8cd9785f62396f8572837125ae9c15e4,292460492be698cab2a78e17337446e572a6ae1bdfe20736261a39caf047f85b,0.04698912054300308,2.660614863038063,227278848,50331648,103,104," Two girls each got 1/6 of the 24 liters of water. So they got 24 / 6 = 4 liters each. The total amount of water they got is 4 + 4 = 8 liters. The boy got 6 liters. So the total amount of water they got is 8 + 6 = 14 liters. The amount of water left is 24 - 14 = 10 liters. The answer is 10.
+
+"
+80,full,10,10,boundary,289,109,0fdd22df86bd94c0c223fe09a560f5da8cd9785f62396f8572837125ae9c15e4,925359e1f518170633a5c8568673f33608d0ddd40df17c32c7604b44a340e2d3,0.047077931463718414,4.8723224401474,227278848,201326592,0,0," Two girls each got 1/6 of the 24 liters of water. So they got 24 * 1/6 = 4 liters each. The total amount of water they got is 4 + 4 = 8 liters. A boy got 6 liters of water. So the total amount of water they got is 8 + 6 = 14 liters. The amount of water left is 24 - 14 = 10 liters. The answer is 10.
+
+"
+751,joint,43,43,boundary,364,111,f21441a8408b1e84670427002513a39a3c4c307de42646b6c4e19909d4351c9a,a8b756f97db1161047e64666b7b23158eaa53978f70c3b2f9cfd78f9004615e6,0.05515496805310249,2.8696698509156704,286261248,50331648,107,110," Gunther had 48 bananas. Arnold stole half of them, so he had 48 / 2 = 24 bananas left. Then Gunther added 25 bananas, so he had 24 + 25 = 49 bananas. Arnold stole 12, so he had 49 - 12 = 37 bananas. Then Gunther added 6, so he had 37 + 6 = 43 bananas. The answer is 43.
+
+"
+751,full,43,43,boundary,364,116,f21441a8408b1e84670427002513a39a3c4c307de42646b6c4e19909d4351c9a,9e4d685ecb9c1c33f185e37e0fc018b2fc6c82c0b49ecd3ee636078ca35913b0,0.04826829209923744,5.2054083198308945,286261248,201326592,0,0," Gunther had 48 bananas. Arnold stole half of them, so Gunther had 48 / 2 = 24 bananas left. Gunther added 25 bananas, so he had 24 + 25 = 49 bananas. Arnold stole 12 bananas, so Gunther had 49 - 12 = 37 bananas left. Gunther added 6 bananas, so he had 37 + 6 = 43 bananas. The answer is 43.
+
+"
+751,shared,43,43,boundary,364,111,f21441a8408b1e84670427002513a39a3c4c307de42646b6c4e19909d4351c9a,a8b756f97db1161047e64666b7b23158eaa53978f70c3b2f9cfd78f9004615e6,0.04890776798129082,4.91674854978919,286261248,50331648,0,0," Gunther had 48 bananas. Arnold stole half of them, so he had 48 / 2 = 24 bananas left. Then Gunther added 25 bananas, so he had 24 + 25 = 49 bananas. Arnold stole 12, so he had 49 - 12 = 37 bananas. Then Gunther added 6, so he had 37 + 6 = 43 bananas. The answer is 43.
+
+"
+1300,full,120,120,boundary,301,85,0a844593d595336367088d1e0551c81e8779dddce4b40f1716bf0985053314b8,d33138a38b094d0a47b89a478754108ef609457d454193ce85cd43afb83d3d80,0.05020644888281822,3.826517466455698,236716032,201326592,0,0," Josh services 3 cars a day. He is open 5 days a week, so he services 3 * 5 = 15 cars a week. In 2 weeks, he services 15 * 2 = 30 cars. He gets paid $4 per car, so he makes 30 * 4 = $120. The answer is $120.
+
+"
+1300,shared,120,120,boundary,301,85,0a844593d595336367088d1e0551c81e8779dddce4b40f1716bf0985053314b8,d33138a38b094d0a47b89a478754108ef609457d454193ce85cd43afb83d3d80,0.04689641296863556,3.6799712628126144,236716032,50331648,0,0," Josh services 3 cars a day. He is open 5 days a week, so he services 3 * 5 = 15 cars a week. In 2 weeks, he services 15 * 2 = 30 cars. He gets paid $4 per car, so he makes 30 * 4 = $120. The answer is $120.
+
+"
+1300,joint,120,120,boundary,301,85,0a844593d595336367088d1e0551c81e8779dddce4b40f1716bf0985053314b8,d33138a38b094d0a47b89a478754108ef609457d454193ce85cd43afb83d3d80,0.04714133217930794,2.181080751121044,236716032,50331648,83,84," Josh services 3 cars a day. He is open 5 days a week, so he services 3 * 5 = 15 cars a week. In 2 weeks, he services 15 * 2 = 30 cars. He gets paid $4 per car, so he makes 30 * 4 = $120. The answer is $120.
+
+"
+116,shared,42,42,boundary,306,62,54ba6e906cd322b634f6a4b72d50563da5d9f668c4fedc3a4b13d8b54297b960,b8defcb1094e9c5123f93ac19698866df21eb08e877dafd7cc2caa6f785f2995,0.047087766230106354,2.7049604058265686,240648192,50331648,0,0," The ratio of sugar to water is 7:13. The total parts are 7 + 13 = 20. The number of teaspoonfuls of sugar is (7/20) * 120 = 42. The answer is 42.
+
+"
+116,joint,42,42,boundary,306,62,54ba6e906cd322b634f6a4b72d50563da5d9f668c4fedc3a4b13d8b54297b960,b8defcb1094e9c5123f93ac19698866df21eb08e877dafd7cc2caa6f785f2995,0.04761902987957001,1.5916450023651123,240648192,50331648,60,61," The ratio of sugar to water is 7:13. The total parts are 7 + 13 = 20. The number of teaspoonfuls of sugar is (7/20) * 120 = 42. The answer is 42.
+
+"
+116,full,42,42,boundary,306,64,54ba6e906cd322b634f6a4b72d50563da5d9f668c4fedc3a4b13d8b54297b960,80d1416bb73594f0ef52352785bbe74b6f52a943fd7157e30377c9ab2a7acfb8,0.048555098474025726,2.877541918307543,240648192,201326592,0,0," The ratio of sugar to water is 7:13. The total number of parts is 7 + 13 = 20. The number of teaspoonfuls of sugar is (7/20) * 120 = 42. The answer is 42.
+
+"
+1317,joint,5,10,boundary,292,82,7aaa52541490c8f4b2bae42462bb6b9d760620e7f7026e60322a9280859af5a3,39495597de3d7f89fda19b490cbac884c1d95197d826f1b19af2cdf400015f1f,0.04954860359430313,2.117749474942684,229638144,50331648,79,81," Let's say there are x chickens and (20 - x) cows. Since chickens have 2 legs and cows have 4 legs, we can set up the equation: 2x + 4(20 - x) = 70. Solving for x, we get x = 10. So there are 10 chickens. The answer is 10.
+
+"
+1317,full,5,,boundary,292,61,7aaa52541490c8f4b2bae42462bb6b9d760620e7f7026e60322a9280859af5a3,61d913f5cab2e4529b58475af8c898c921ff50eb3b90609d6d6e6d5dfe73f110,0.048205699771642685,2.7428665198385715,229638144,201326592,0,0," Let's use the equation: 2x + 4y = 70, where x is the number of chickens and y is the number of cows. We also know that x + y = 20. We can solve this system of equations to find the number of chickens.
+
+"
+1317,shared,5,10,boundary,292,82,7aaa52541490c8f4b2bae42462bb6b9d760620e7f7026e60322a9280859af5a3,39495597de3d7f89fda19b490cbac884c1d95197d826f1b19af2cdf400015f1f,0.047474171966314316,3.5776554569602013,229638144,50331648,0,0," Let's say there are x chickens and (20 - x) cows. Since chickens have 2 legs and cows have 4 legs, we can set up the equation: 2x + 4(20 - x) = 70. Solving for x, we get x = 10. So there are 10 chickens. The answer is 10.
+
+"
+231,full,50,50,boundary,318,75,15e6ea4bc3f88a8c09a873703ba5710dd82dfebcf653d66ffebc9b67e87d9265,3e68071a436c78e42c6a38df94349910244f12bea9cf394a1734e3a7de67f294,0.04967179149389267,3.368925854563713,250085376,201326592,0,0," Robert collected 20 shells on Monday. Kylie collected 5 more than Robert, so she collected 20 + 5 = 25 shells. On Tuesday, Kylie collected 2 times more than she did on Monday, so she collected 2 * 25 = 50 shells. The answer is 50.
+
+"
+231,shared,50,50,boundary,318,69,15e6ea4bc3f88a8c09a873703ba5710dd82dfebcf653d66ffebc9b67e87d9265,07c8920f9d3bc58a612f3c15fe25fbabbc0ffaaf55d74bd626df20939d76626b,0.046851374208927155,2.9925754442811012,250085376,50331648,0,0," Robert collected 20 shells on Monday. Kylie collected 5 more, so she collected 20 + 5 = 25 shells. On Tuesday, she collected 2 times more than on Monday, so she collected 2 * 25 = 50 shells. The answer is 50.
+
+"
+231,joint,50,50,boundary,318,69,15e6ea4bc3f88a8c09a873703ba5710dd82dfebcf653d66ffebc9b67e87d9265,07c8920f9d3bc58a612f3c15fe25fbabbc0ffaaf55d74bd626df20939d76626b,0.04676511138677597,1.7668054215610027,250085376,50331648,67,68," Robert collected 20 shells on Monday. Kylie collected 5 more, so she collected 20 + 5 = 25 shells. On Tuesday, she collected 2 times more than on Monday, so she collected 2 * 25 = 50 shells. The answer is 50.
+
+"
+965,shared,374,446,boundary,388,125,8332ddd0cfda70e1893a262d4684e8d232a5490ce42f1467297b3053c79937c9,ed9c347cf416d4e5270c62b594413b67d5da9407c3b1fb137eb329a98ed343ef,0.05573870614171028,5.469676680862904,305135616,50331648,0,0," The bird flies 10 hours at 30 miles per hour, so she flies 10 * 30 = 300 miles. Then she flies 2 hours at 18 miles per hour, so she flies 2 * 18 = 36 miles. Then she flies 5 hours at 22 miles per hour, so she flies 5 * 22 = 110 miles. The total distance is 300 + 36 + 110 = 446 miles. The answer is 446.
+
+"
+965,joint,374,446,boundary,388,125,8332ddd0cfda70e1893a262d4684e8d232a5490ce42f1467297b3053c79937c9,ed9c347cf416d4e5270c62b594413b67d5da9407c3b1fb137eb329a98ed343ef,0.04680154472589493,3.1856514364480972,305135616,50331648,124,124," The bird flies 10 hours at 30 miles per hour, so she flies 10 * 30 = 300 miles. Then she flies 2 hours at 18 miles per hour, so she flies 2 * 18 = 36 miles. Then she flies 5 hours at 22 miles per hour, so she flies 5 * 22 = 110 miles. The total distance is 300 + 36 + 110 = 446 miles. The answer is 446.
+
+"
+965,full,374,446,boundary,388,126,8332ddd0cfda70e1893a262d4684e8d232a5490ce42f1467297b3053c79937c9,2c77d10d39e7d5ac2b0ae5480d8c61bfb6058c82a3943d7028bc8df6daccfaf0,0.04727684706449509,5.679240141063929,305135616,201326592,0,0," The bird flies 10 hours at 30 miles per hour, so she flies 10 * 30 = 300 miles. Then she flies 2 hours at 18 miles per hour, so she flies 2 * 18 = 36 miles. Finally, she flies 5 hours at 22 miles per hour, so she flies 5 * 22 = 110 miles. The total distance is 300 + 36 + 110 = 446 miles. The answer is 446.
+
+"
+256,joint,45,45,boundary,308,98,eaea6418cb46653c7c8cc8a8dfc43facf7c8185b3d29213410a7044323cc74da,29fc346eea99d4926fc8678c0c57e6a5256cd1326d9e0aa7bcc6728a5c805e78,0.04857581853866577,2.478521529585123,242221056,50331648,97,97," 100 pennies = 100 cents = 1 dollar. 40 nickels = 40 * 5 = 200 cents = 2 dollars. 20 dimes = 20 * 10 = 200 cents = 2 dollars. 40 dollars. Total = 1 + 2 + 2 + 40 = 45 dollars. The answer is 45.
+
+"
+256,full,45,45,boundary,308,107,eaea6418cb46653c7c8cc8a8dfc43facf7c8185b3d29213410a7044323cc74da,a2a59cc09e9fa56819b918220ebd9d73283d1090eb99f632e6a02250de3e8136,0.047681160271167755,4.826842535287142,242221056,201326592,0,0," 100 pennies = 100/100 = 1 dollar. 40 nickels = 40 * 5 = 200 cents = 2 dollars. 20 dimes = 20 * 10 = 200 cents = 2 dollars. 40 dollar bills = 40 dollars. Total = 1 + 2 + 2 + 40 = 45 dollars. The answer is 45.
+
+"
+256,shared,45,45,boundary,308,98,eaea6418cb46653c7c8cc8a8dfc43facf7c8185b3d29213410a7044323cc74da,29fc346eea99d4926fc8678c0c57e6a5256cd1326d9e0aa7bcc6728a5c805e78,0.04739784821867943,4.29125128313899,242221056,50331648,0,0," 100 pennies = 100 cents = 1 dollar. 40 nickels = 40 * 5 = 200 cents = 2 dollars. 20 dimes = 20 * 10 = 200 cents = 2 dollars. 40 dollars. Total = 1 + 2 + 2 + 40 = 45 dollars. The answer is 45.
+
+"
+1049,full,20,20,boundary,295,99,2817ae404cc0a63f35a40d178b28349d843853ed65719c04c9db5f1f9a425719,ea3519149f3d57b8a2954a28de8bcba7d3015ca980f7b1a22cd07dd0333c3e2d,0.05038094520568848,4.477820601314306,231997440,201326592,0,0," There are 50 books in the library. Half of them are written in English, so there are 50 / 2 = 25 English books. 10% of the books are written in German, so there are 50 * 0.1 = 5 German books. The rest are written in Spanish, so there are 50 - 25 - 5 = 20 Spanish books. The answer is 20.
+
+"
+1049,shared,20,20,boundary,295,99,2817ae404cc0a63f35a40d178b28349d843853ed65719c04c9db5f1f9a425719,ea3519149f3d57b8a2954a28de8bcba7d3015ca980f7b1a22cd07dd0333c3e2d,0.04720168560743332,4.319423571228981,231997440,50331648,0,0," There are 50 books in the library. Half of them are written in English, so there are 50 / 2 = 25 English books. 10% of the books are written in German, so there are 50 * 0.1 = 5 German books. The rest are written in Spanish, so there are 50 - 25 - 5 = 20 Spanish books. The answer is 20.
+
+"
+1049,joint,20,20,boundary,295,99,2817ae404cc0a63f35a40d178b28349d843853ed65719c04c9db5f1f9a425719,ea3519149f3d57b8a2954a28de8bcba7d3015ca980f7b1a22cd07dd0333c3e2d,0.046927377581596375,2.4916540794074535,231997440,50331648,98,98," There are 50 books in the library. Half of them are written in English, so there are 50 / 2 = 25 English books. 10% of the books are written in German, so there are 50 * 0.1 = 5 German books. The rest are written in Spanish, so there are 50 - 25 - 5 = 20 Spanish books. The answer is 20.
+
+"
+326,shared,14,14,boundary,323,83,de95d57eb1baec2d3147bda50ede3993e27e39327fc58a71692afa84d3cee620,6bdc0b6e027714a964412929bfbe4e94964783e3c4a5c88e1ac3ca635eae54f5,0.049791622906923294,3.6052245497703552,254017536,50331648,0,0," There were 20 people at the third stop. 7 got off and 8 got on at the second stop. So before the second stop, there were 20 + 7 - 8 = 19 people. 5 got on at the terminal, so there were 19 - 5 = 14 people at the terminal. The answer is 14.
+
+"
+326,joint,14,16,boundary,323,87,de95d57eb1baec2d3147bda50ede3993e27e39327fc58a71692afa84d3cee620,a4221a5a89b802f77f71f8c5e09d7b873e7792048f70c10019f427aef2a35c69,0.04709059000015259,2.2899512760341167,254017536,50331648,82,86," There were 20 people at the third stop. 7 got off and 8 got on at the second stop. So 20 - 7 + 8 = 21 people were on the bus at the second stop. 5 more got on at the terminal, so 21 - 5 = 16 people got on the bus at the terminal. The answer is 16.
+
+"
+326,full,14,14,boundary,323,104,de95d57eb1baec2d3147bda50ede3993e27e39327fc58a71692afa84d3cee620,a849ae9f16fc082d85a3217e748be6fa2cbdc0e2679c986cfeba3c483be1457c,0.047130756080150604,4.642862766981125,254017536,201326592,0,0," There were 20 people heading to the third stop. 7 got off at the second stop, so there were 20 + 7 = 27 people at the second stop. 8 got on at the second stop, so there were 27 - 8 = 19 people at the first stop. 5 got on at the first stop, so there were 19 - 5 = 14 people at the terminal. The answer is 14.
+
+"
+413,joint,25,0,boundary,316,167,559274bcfca5a3014b49acb9e976899757947bfaa6b3a982555a2c219d0da5ad,770adddd67fce400329bc9431e02761eda5af40f64b04cbce4be7a227dc60fb5,0.049330804497003555,4.298822559416294,248512512,50331648,161,166," 5% of the candles have a defect that makes them smell like wet dog. 5% of 50000 is 0.05 * 50000 = 2500. So 2500 candles smell like wet dog. 99% of the candles are guaranteed not to explode, so 1% are not. 1% of 50000 is 0.01 * 50000 = 500. So 500 candles explode. Since 2500 smell like wet dog and 500 explode, the answer is 0, as the question asks for the number of candles that both smell like wet dog and explode, which is not possible given the information.
+
+"
+413,full,25,500,boundary,316,167,559274bcfca5a3014b49acb9e976899757947bfaa6b3a982555a2c219d0da5ad,a80fe6fbae7d548dc67ace0269b4430d2b13731ad691a88462b246a64c41f72d,0.04695530980825424,7.474023636430502,248512512,201326592,0,0," 5% of the candles have a defect that makes them smell like wet dog. 5% of 50000 is 0.05 * 50000 = 2500. So 2500 candles smell like wet dog. Since 99% of the candles are guaranteed not to explode, 1% of the candles will explode. 1% of 50000 is 0.01 * 50000 = 500. So 500 candles will explode. Since 2500 candles smell like wet dog and 500 candles explode, the number of candles that both smell like wet dog and explode is 500. The answer is 500.
+
+"
+413,shared,25,0,boundary,316,167,559274bcfca5a3014b49acb9e976899757947bfaa6b3a982555a2c219d0da5ad,770adddd67fce400329bc9431e02761eda5af40f64b04cbce4be7a227dc60fb5,0.04770258441567421,7.276067897677422,248512512,50331648,0,0," 5% of the candles have a defect that makes them smell like wet dog. 5% of 50000 is 0.05 * 50000 = 2500. So 2500 candles smell like wet dog. 99% of the candles are guaranteed not to explode, so 1% are not. 1% of 50000 is 0.01 * 50000 = 500. So 500 candles explode. Since 2500 smell like wet dog and 500 explode, the answer is 0, as the question asks for the number of candles that both smell like wet dog and explode, which is not possible given the information.
+
+"

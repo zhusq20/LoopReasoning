@@ -1,0 +1,5 @@
+model,layout,n,correct,explicit_wrong,missing,stop_blank,stop_question,eos,at_cap,suppressed_numeric_at_cap,last_number_matches,gold_number_anywhere,any_number,repeat_4gram_half,median_common_prefix,diverge_by_token_8
+ouro-1.4b,full,128,96,30,2,127,0,0,1,0,96,99,128,0,3.0,119
+ouro-1.4b,terminal,128,0,0,128,23,3,0,102,0,1,1,22,109,3.0,119
+parcae-770m,full,128,0,71,57,0,91,0,37,0,2,11,126,38,1.0,128
+parcae-770m,terminal,128,0,0,128,0,0,0,128,0,0,1,23,127,1.0,128

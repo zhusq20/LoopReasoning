@@ -1,0 +1,19 @@
+{
+  "sample": "32 GSM8K test questions, random.Random(12032026).sample from the complement of the 128 previous KV prompts. Same three examples and natural solution prompt for all seven checkpoints. One out-of-sample warmup per method.",
+  "target_depth": {
+    "ouro-1.4b": 4,
+    "ouro-2.6b": 4,
+    "huginn-0125": 32,
+    "parcae-770m": 8,
+    "dory1.0-4b-bf16": 2,
+    "inkling-2-mini": 3,
+    "tml-d24-varloop-research": 5
+  },
+  "draft": "max(1,floor(R/2)). Independent shallow KV, same weights. One greedy proposal, full target verifies two input positions at once. Synchronized B=1 wall time, alternating paired order, baseline greedy vs speculative, includes both prefills. Primary decode workload 24 output tokens including first token. Fixed work, continue to budget even at EOS; record EOS. Report both complete workload and decode-only elapsed times. This is vanilla cached self-speculation with a one-token proposal, not pipelined dual-proposal LoopSpec.",
+  "sharing": "Replay each full greedy output at fixed prefixes. Compare full per-round generated KV with first, floor(R/2), and last-round sharing as separate policies. Prompt KV remains per round, non-core layers and convolution state are separate. First generated token is known from prompt, excluded from agreement. Compute per-question top1 agreement. Also score archived complete GSM8K solutions by condition, where available.",
+  "predictor": "Rank stronger convergence as smaller full-prompt FP32 relative step 64->65 on 16 separate ARC and GSM8K prompts. Sensitivity: step at native R and at the draft boundary. Seven checkpoint ranks descriptive, tied ranks, exact two-sided permutation p for primary rank associations, drop each family for sensitivity. Timing units are questions, not tokens treated as independent observations.",
+  "common_depth_control": "As a diagnostic of target-depth confounding, repeat at R=2, draft=1 for every checkpoint on the first 16 of the same 32 questions. Reuse identical Dory observations. Freeze the size and common setting before running this control. For checkpoints trained at a different depth this is a changed model, not native serving performance.",
+  "geometry": "On the full-cache continuations, compare the relative K/V distance from the draft/first pass to the target pass at generated positions. Full-prefix BF16 replay, with per-position mutable state displacement and prefix-matched shallow/full top1. Diagnostics on the same sample, not independent replications.",
+  "long_confirmation": "After running the short-window design: 16 new GSM8K IDs sampled with seed 12042026 from the complement of both the 128 complete-KV questions and the 32 short-window questions. All seven checkpoints, identical three examples, same shallow/target depths and cache implementation. Run through the natural project stop (cap 256 new tokens), score explicit answers, report elapsed time, output tokens, acceptance, accuracy and per-question paired speed intervals. These 16 are a latency/length sensitivity, with limited power on accuracy.",
+  "physical_kv": "Compare resident attention-KV bytes and synchronized time on the same native 32-question full-target greedy paths. Allocate one generated bank per recurrent physical layer, keeping every prompt copy, outside-loop attention and per-round convolution state. Reread the 23 generated inputs, under full vs compact midpoint storage. Use exactly 23 generated cache positions; alternate arm order after warmup. Compare the compact reader with the separately measured shared-policy top1 agreement at all positions."
+}

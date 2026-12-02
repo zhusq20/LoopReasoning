@@ -1,0 +1,64 @@
+% Shared, editable figure style. Compile either standalone figure in this directory.
+\usepackage{pgfplots,pgfplotstable}
+\usepackage{lmodern,sansmath}
+\pgfplotsset{compat=1.18}
+\renewcommand{\familydefault}{\sfdefault}
+\AtBeginDocument{\sansmath}
+\definecolor{ink}{HTML}{293E53}
+\definecolor{parcae}{HTML}{17734F}
+\definecolor{dory}{HTML}{B54F10}
+\definecolor{huginn}{HTML}{226BA1}
+\definecolor{varink}{HTML}{80519C}
+\definecolor{ourolarge}{HTML}{07838B}
+\definecolor{ourosmall}{HTML}{A47807}
+\definecolor{fixedink}{HTML}{A63D62}
+\definecolor{rulegray}{HTML}{C4CCD2}
+\definecolor{rowgray}{HTML}{E4E8EB}
+\pgfplotsset{
+  panel/.style={
+    scale only axis, width=29mm, height=63mm, anchor=south west,
+    ymin=-.53, ymax=6.53, ytick={0,...,6}, yticklabels=\empty,
+    axis x line*=bottom, axis y line*=left, y axis line style={draw=none},
+    x axis line style={draw=rulegray}, tick align=outside,
+    tick label style={font=\fontsize{12.6}{13.6}\selectfont,text=ink},
+    yticklabel style={xshift=-1pt,align=right}, ytick style={draw=none},
+    xtick style={draw=rulegray}, major tick length=2pt,
+    ymajorgrids=true, y grid style={rowgray,line width=.3pt},
+    xlabel style={font=\fontsize{12.7}{14}\selectfont,text=ink,align=center,
+                  at={(axis description cs:0.5,-.126)},anchor=north,inner sep=0pt},
+    scaled ticks=false, minor tick num=0, /pgf/number format/1000 sep={},
+    label style={text=ink}, clip mode=individual
+  },
+  bar/.style={xbar,bar shift=0pt,bar width=5.0pt,mark=none,line width=.44pt},
+  upper/.style={bar,fill=#1!92!white,draw=#1!75!black},
+  lower/.style={bar,fill=#1!20!white,draw=#1!85!black},
+  single/.style={upper=#1,bar width=6.1pt},
+  intervals/.style={error bars/.cd,x dir=both,x explicit,
+    error bar style={draw=ink,line width=.65pt},
+    error mark options={draw=ink,mark size=1.3pt,line width=.6pt},/pgfplots/.cd},
+  key/.style={legend columns=2,legend cell align=left,
+    legend style={at={(1,1.015)},anchor=south east,draw=none,fill=none,
+    font=\fontsize{12.5}{13.5}\selectfont,text=ink,inner sep=0pt,column sep=4pt}}
+}
+\newcommand{\RowLabel}[2]{%
+  \pgfmathtruncatemacro{\rownumber}{6-\tick}%
+  \pgfplotstablegetelem{\rownumber}{#1}\of{#2}\pgfplotsretval}
+% Each addplot draws one row. The hue follows the checkpoint even when rows reorder.
+\newcommand{\OneBar}[6]{%
+  \addplot[#1={#2},forget plot,unbounded coords=discard,filter discard warning=false,
+    y filter/.expression={\coordindex==#3 ? y : nan}]
+    table[x=#4,y=#5]{#6};}
+\newcommand{\OneInterval}[6]{%
+  \addplot[#1={#2},forget plot,intervals,unbounded coords=discard,filter discard warning=false,
+    y filter/.expression={\coordindex==#3 ? y : nan}]
+    table[x=#4,y=#5,x error minus=#4_minus,x error plus=#4_plus]{#6};}
+\newcommand{\ModelBars}[5]{%
+  \pgfplotsinvokeforeach{0,...,6}{%
+    \pgfplotstablegetelem{##1}{color}\of{#5}%
+    \edef\renderrow{\noexpand#1{#2}{\pgfplotsretval}{##1}{#3}{#4}{\noexpand#5}}%
+    \renderrow}}
+\newcommand{\Bars}{\ModelBars\OneBar}
+\newcommand{\Intervals}{\ModelBars\OneInterval}
+\newcommand{\PairLegend}[2]{%
+  \addlegendimage{area legend,fill=ink!88!white,draw=ink}\addlegendentry{#1}
+  \addlegendimage{area legend,fill=ink!18!white,draw=ink}\addlegendentry{#2}}

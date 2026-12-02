@@ -1,0 +1,172 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+624,full,85,85,boundary,303,55,96d3e9ddbc572c5a1a9506400e3ef7cc2a330ff1e1c8bf3c28cd18c3778f5aeb,60c057bda9b3dce8b05f8ec82e669945fbed0971635ab81b3e5bddc99db598cf,0.05299314111471176,2.485414255410433,238288896,201326592,0,0," The baseball coach spent 9 * $3 = $27. The basketball coach spent 8 * $14 = $112. The difference is $112 - $27 = $85. The answer is $85.
+
+"
+624,shared,85,85,boundary,303,55,96d3e9ddbc572c5a1a9506400e3ef7cc2a330ff1e1c8bf3c28cd18c3778f5aeb,60c057bda9b3dce8b05f8ec82e669945fbed0971635ab81b3e5bddc99db598cf,0.04779108241200447,2.3914859145879745,238288896,50331648,0,0," The baseball coach spent 9 * $3 = $27. The basketball coach spent 8 * $14 = $112. The difference is $112 - $27 = $85. The answer is $85.
+
+"
+624,joint,85,85,boundary,303,55,96d3e9ddbc572c5a1a9506400e3ef7cc2a330ff1e1c8bf3c28cd18c3778f5aeb,60c057bda9b3dce8b05f8ec82e669945fbed0971635ab81b3e5bddc99db598cf,0.0473099909722805,1.4032978415489197,238288896,50331648,54,54," The baseball coach spent 9 * $3 = $27. The basketball coach spent 8 * $14 = $112. The difference is $112 - $27 = $85. The answer is $85.
+
+"
+113,shared,25,25,boundary,284,59,a85262cc4cd41f2fd59e3362c1164af6b7605d31f4b056bc6fccb049d2a744d7,240adf78badcedaa89b7084dfe81be51ecb05a6d1c86baf119adf25048789191,0.05515012890100479,2.588344395160675,223346688,50331648,0,0," Ryan plants 2 flowers a day. After 15 days, he has planted 2 * 15 = 30 flowers. 5 did not grow, so he has 30 - 5 = 25 flowers. The answer is 25.
+
+"
+113,joint,25,25,boundary,284,59,a85262cc4cd41f2fd59e3362c1164af6b7605d31f4b056bc6fccb049d2a744d7,240adf78badcedaa89b7084dfe81be51ecb05a6d1c86baf119adf25048789191,0.04738106206059456,1.5025644749403,223346688,50331648,58,58," Ryan plants 2 flowers a day. After 15 days, he has planted 2 * 15 = 30 flowers. 5 did not grow, so he has 30 - 5 = 25 flowers. The answer is 25.
+
+"
+113,full,25,25,boundary,284,59,a85262cc4cd41f2fd59e3362c1164af6b7605d31f4b056bc6fccb049d2a744d7,240adf78badcedaa89b7084dfe81be51ecb05a6d1c86baf119adf25048789191,0.04775204882025719,2.6475076228380203,223346688,201326592,0,0," Ryan plants 2 flowers a day. After 15 days, he has planted 2 * 15 = 30 flowers. 5 did not grow, so he has 30 - 5 = 25 flowers. The answer is 25.
+
+"
+335,joint,310,310,boundary,306,70,e6e9677f49d4e921d18d9f8c63ce82eba859add6ca9169fad1a918a72fa6fa45,24dff24261f55d263550f6fd4bae143169385046271e10b9415df6c21615e045,0.04883893206715584,1.7834922187030315,240648192,50331648,69,69," Mason needs 30 * 8 = 240 ounces of sugar for 8 batches of suckers. He needs 70 ounces of sugar for 1 batch of fudge. So he needs 240 + 70 = 310 ounces of sugar. The answer is 310.
+
+"
+335,full,310,310,boundary,306,70,e6e9677f49d4e921d18d9f8c63ce82eba859add6ca9169fad1a918a72fa6fa45,24dff24261f55d263550f6fd4bae143169385046271e10b9415df6c21615e045,0.048399168998003006,3.1519635915756226,240648192,201326592,0,0," Mason needs 30 * 8 = 240 ounces of sugar for 8 batches of suckers. He needs 70 ounces of sugar for 1 batch of fudge. So he needs 240 + 70 = 310 ounces of sugar. The answer is 310.
+
+"
+335,shared,310,310,boundary,306,70,e6e9677f49d4e921d18d9f8c63ce82eba859add6ca9169fad1a918a72fa6fa45,24dff24261f55d263550f6fd4bae143169385046271e10b9415df6c21615e045,0.04737994074821472,3.057692337781191,240648192,50331648,0,0," Mason needs 30 * 8 = 240 ounces of sugar for 8 batches of suckers. He needs 70 ounces of sugar for 1 batch of fudge. So he needs 240 + 70 = 310 ounces of sugar. The answer is 310.
+
+"
+439,full,17,12,boundary,367,69,0873c2d35e2819930a6372dbc9977a5017ca6bfa4f0d5a6d80b876415b9adf61,6ccfd85a63e0cf2a5e4aa4b48f775ec2afd94d505305461f989039f418635832,0.05504602566361427,3.087310340255499,288620544,201326592,0,0," It takes Wayne 4 minutes to get to the theater. It takes Bernadette 4 * 4 = 16 minutes to get to the theater. Bernadette needs to leave 16 - 4 = 12 minutes earlier than Wayne to get to the theater first. The answer is 12.
+
+"
+439,shared,17,12,boundary,367,62,0873c2d35e2819930a6372dbc9977a5017ca6bfa4f0d5a6d80b876415b9adf61,544aea9c535df66c2ddcaa2f9e8aaca3cf543943c9753381812483d5ee5c4fa7,0.04784049838781357,2.678436405956745,288620544,50331648,0,0," It takes Wayne 4 minutes to get to the theater. It takes Bernadette 4 * 4 = 16 minutes to get to the theater. Bernadette should leave 16 - 4 = 12 minutes earlier than Wayne. The answer is 12.
+
+"
+439,joint,17,12,boundary,367,62,0873c2d35e2819930a6372dbc9977a5017ca6bfa4f0d5a6d80b876415b9adf61,544aea9c535df66c2ddcaa2f9e8aaca3cf543943c9753381812483d5ee5c4fa7,0.04782962426543236,1.6280290707945824,288620544,50331648,59,61," It takes Wayne 4 minutes to get to the theater. It takes Bernadette 4 * 4 = 16 minutes to get to the theater. Bernadette should leave 16 - 4 = 12 minutes earlier than Wayne. The answer is 12.
+
+"
+160,shared,16,16,boundary,310,57,722ba8fdcd8155a915b77242f5494fd97994a7c1f9567a2700188c61972a7101,ce6bccf679ee9d740b911f50431df253a060be39727b3b36337d41258b7a8e05,0.05008663982152939,2.5271555110812187,243793920,50331648,0,0," The tank had 17 feet of water on Monday. On Tuesday, it had 17 + 7 = 24 feet. On Wednesday, it had 2/3 * 24 = 16 feet. The answer is 16.
+
+"
+160,joint,16,16,boundary,310,57,722ba8fdcd8155a915b77242f5494fd97994a7c1f9567a2700188c61972a7101,ce6bccf679ee9d740b911f50431df253a060be39727b3b36337d41258b7a8e05,0.049961138516664505,1.506982535123825,243793920,50331648,56,56," The tank had 17 feet of water on Monday. On Tuesday, it had 17 + 7 = 24 feet. On Wednesday, it had 2/3 * 24 = 16 feet. The answer is 16.
+
+"
+160,full,16,16,boundary,310,61,722ba8fdcd8155a915b77242f5494fd97994a7c1f9567a2700188c61972a7101,a60dad32e8e72defb000f8a012c26fb089a30413e050bd20b3ba24d320dcffe4,0.0497242771089077,2.7788660787045956,243793920,201326592,0,0," The tank had 17 feet of water on Monday. On Tuesday, it had 17 + 7 = 24 feet of water. On Wednesday, it had 2/3 * 24 = 16 feet of water. The answer is 16.
+
+"
+135,joint,40,40,boundary,300,42,0966ff6271393a7cb557d7b327875d6af39dc5fbd4d9661aabb44367099a3071,47bcdf443667ec0fccddc2daf8f4b1eb24b291aea3dcbc125cac372ac8611e5d,0.05031947046518326,1.0868129543960094,235929600,50331648,40,41," Brian has 20 - 5 = 15 video games. Bobby has 3 * 15 - 5 = 40 video games. The answer is 40.
+
+"
+135,full,40,55,boundary,300,53,0966ff6271393a7cb557d7b327875d6af39dc5fbd4d9661aabb44367099a3071,2397ee9ebeaa3df54350abd765a8a935d3d52d13c03525b53d4d0c6dfba8396d,0.047211676836013794,2.3683038763701916,235929600,201326592,0,0," Brian has 20 video games. Bobby has 5 fewer than 3 times as many video games as Brian does. So Bobby has 3 * 20 - 5 = 55 video games. The answer is 55.
+
+"
+135,shared,40,40,boundary,300,42,0966ff6271393a7cb557d7b327875d6af39dc5fbd4d9661aabb44367099a3071,47bcdf443667ec0fccddc2daf8f4b1eb24b291aea3dcbc125cac372ac8611e5d,0.04744026064872742,1.8073465824127197,235929600,50331648,0,0," Brian has 20 - 5 = 15 video games. Bobby has 3 * 15 - 5 = 40 video games. The answer is 40.
+
+"
+1198,full,140,80,boundary,338,135,28b0c133cc7c7ebe8337a529ea810ed623ae063898836f442b5a384c1feee238,766b8e5f5f92ad6b9765ea378eaacd1911f19e2785df4807468f8316242a2833,0.05456528440117836,6.12199942022562,265814016,201326592,0,0," On the first day, Mr. Julius planted 20 White Oak trees and 2 * 20 = 40 Lodgepole Pine trees. So he planted 20 + 40 = 60 trees on the first day. On the second day, he planted 10 more White Oak trees and 1/4 * 40 = 10 more Lodgepole Pine trees. So he planted 10 + 10 = 20 trees on the second day. In total, he planted 60 + 20 = 80 trees in the two days. The answer is 80.
+
+"
+1198,shared,140,140,boundary,338,195,28b0c133cc7c7ebe8337a529ea810ed623ae063898836f442b5a384c1feee238,971f8fa5ebaa5d3afa00c3f23f8994b0a84f07383f3986d3e6f8cdaec5165802,0.047349877655506134,8.639331046491861,265814016,50331648,0,0," On the first day, Mr. Julius planted 20 White Oak trees and 2 * 20 = 40 Lodgepole Pine trees. So, he planted 20 + 40 = 60 trees on the first day.
+On the second day, he planted 10 more White Oak trees, which is 20 + 10 = 30 White Oak trees. He also planted 1/4 more Lodgepole Pine trees than on the first day, which is 40 + (1/4 * 40) = 40 + 10 = 50 Lodgepole Pine trees. So, he planted 30 + 50 = 80 trees on the second day.
+The total number of trees planted by Mr. Julius in the two days is 60 + 80 = 140. The answer is 140.
+
+"
+1198,joint,140,140,boundary,338,195,28b0c133cc7c7ebe8337a529ea810ed623ae063898836f442b5a384c1feee238,971f8fa5ebaa5d3afa00c3f23f8994b0a84f07383f3986d3e6f8cdaec5165802,0.048629991710186005,5.104939553886652,265814016,50331648,191,194," On the first day, Mr. Julius planted 20 White Oak trees and 2 * 20 = 40 Lodgepole Pine trees. So, he planted 20 + 40 = 60 trees on the first day.
+On the second day, he planted 10 more White Oak trees, which is 20 + 10 = 30 White Oak trees. He also planted 1/4 more Lodgepole Pine trees than on the first day, which is 40 + (1/4 * 40) = 40 + 10 = 50 Lodgepole Pine trees. So, he planted 30 + 50 = 80 trees on the second day.
+The total number of trees planted by Mr. Julius in the two days is 60 + 80 = 140. The answer is 140.
+
+"
+1038,shared,4,,limit,336,256,6bc7cc1e0ea520da30cf0024360946ae7ef05cdaf9ac0095da96ccb7c1ac7d09,70542b061b280b4e00ca5bf4b9fb21fd87d3639dc45ef8f2f996b9c194d5617e,0.056531570851802826,11.414814442396164,264241152,50331648,0,0," Jim's job before college paid $25,000 per year. His college degree tripled his income, so he made 3 * $25,000 = $75,000 per year. It took him 4 years to finish college, so he made 4 * $75,000 = $300,000 during college. He also had 4 years of $50,000 loans, so he had 4 * $50,000 = $200,000 in loans. The total amount he earned or had in loans is $300,000 + $200,000 = $500,000. He worked for 4 years before college, so he made 4 * $25,000 = $100,000. The total amount he earned from working is $100,000 + $300,000 = $400,000. The difference between the total amount he earned or had in loans and the total amount he earned from working is $500,000"
+1038,joint,4,,limit,336,256,6bc7cc1e0ea520da30cf0024360946ae7ef05cdaf9ac0095da96ccb7c1ac7d09,70542b061b280b4e00ca5bf4b9fb21fd87d3639dc45ef8f2f996b9c194d5617e,0.04778819531202316,6.879619762301445,264241152,50331648,240,255," Jim's job before college paid $25,000 per year. His college degree tripled his income, so he made 3 * $25,000 = $75,000 per year. It took him 4 years to finish college, so he made 4 * $75,000 = $300,000 during college. He also had 4 years of $50,000 loans, so he had 4 * $50,000 = $200,000 in loans. The total amount he earned or had in loans is $300,000 + $200,000 = $500,000. He worked for 4 years before college, so he made 4 * $25,000 = $100,000. The total amount he earned from working is $100,000 + $300,000 = $400,000. The difference between the total amount he earned or had in loans and the total amount he earned from working is $500,000"
+1038,full,4,4,boundary,336,196,6bc7cc1e0ea520da30cf0024360946ae7ef05cdaf9ac0095da96ccb7c1ac7d09,e2ff29f510b550ddb7b355f89d32c0ae18014c6a62c3dfc14169b2be60dce1e1,0.047435346990823746,8.950636338442564,264241152,201326592,0,0," Jim's income before college was $25,000 per year. After college, his income tripled, so it became 3 * $25,000 = $75,000 per year. The total cost of college is 4 * $50,000 = $200,000. The total amount of money lost from not working while in school is 4 * $25,000 = $100,000. The total amount of money Jim needs to earn is $200,000 + $100,000 = $300,000. To find out how long it would take to earn this amount, we divide the total amount by his new income: $300,000 / $75,000 = 4 years. The answer is 4 years.
+
+"
+819,joint,6250,6250,boundary,311,98,82e9534ac77731af6029133b2fde38d760fd3718510b6d8d230a6259b62a500c,c0127cf913f19bcc760168de27a3447a322d777490dae8c4e32c50434b5ee51f,0.0498342290520668,2.5274578407406807,244580352,50331648,96,97," The charity raised $175,000 in total. $50,000 came from organizations. So the students raised $175,000 - $50,000 = $125,000. There are 20 students, so each student raised $125,000 / 20 = $6,250. The answer is $6,250.
+
+"
+819,full,6250,6250,boundary,311,103,82e9534ac77731af6029133b2fde38d760fd3718510b6d8d230a6259b62a500c,3f1e4bb1da6be853df7cd76622fa9594b3a6bc0e39d597b2f479e18e8737940f,0.048404186964035034,4.7098743580281734,244580352,201326592,0,0," The charity raised $175,000. $50,000 came from organizations. The rest came from the students. So the students raised $175,000 - $50,000 = $125,000. There are 20 students. So each student raised $125,000 / 20 = $6,250. The answer is $6,250.
+
+"
+819,shared,6250,6250,boundary,311,98,82e9534ac77731af6029133b2fde38d760fd3718510b6d8d230a6259b62a500c,c0127cf913f19bcc760168de27a3447a322d777490dae8c4e32c50434b5ee51f,0.04838023707270622,4.313069980591536,244580352,50331648,0,0," The charity raised $175,000 in total. $50,000 came from organizations. So the students raised $175,000 - $50,000 = $125,000. There are 20 students, so each student raised $125,000 / 20 = $6,250. The answer is $6,250.
+
+"
+569,full,21,21,boundary,322,47,932db63d08e0fdf5faa62469462bd7eecc83ceab708d86a251b29adc5ad0ac51,70eb6319dc7a9527a187c1e95993921f8a80807d8a9a3902d6e74e5b71ead3d8,0.050726551562547684,2.113695587962866,253231104,201326592,0,0," Liam made $63. Mitchell made 21 * $4 = $84. Mitchell made $84 - $63 = $21 more than Liam. The answer is $21.
+
+"
+569,shared,21,21,boundary,322,48,932db63d08e0fdf5faa62469462bd7eecc83ceab708d86a251b29adc5ad0ac51,a69a2447e1e7a757ee20e53a2548a9a693175606bca961eec9e0f0834aaf6db5,0.04743096977472305,2.0944220572710037,253231104,50331648,0,0," Liam made $63. Mitchell made 21 * $4 = $84. So Mitchell made $84 - $63 = $21 more than Liam. The answer is $21.
+
+"
+569,joint,21,21,boundary,322,48,932db63d08e0fdf5faa62469462bd7eecc83ceab708d86a251b29adc5ad0ac51,a69a2447e1e7a757ee20e53a2548a9a693175606bca961eec9e0f0834aaf6db5,0.047810204327106476,1.2668315581977367,253231104,50331648,45,47," Liam made $63. Mitchell made 21 * $4 = $84. So Mitchell made $84 - $63 = $21 more than Liam. The answer is $21.
+
+"
+1194,shared,1200,1200,boundary,308,60,b4458965f6c484207129b306cfd43eb5e0733697164e9634e32c426848524e48,4bc136c81317d08e1c4d89bc96ceee7fbad9d56e41dc1248dad18671225a1edf,0.048918839544057846,2.6185423210263252,242221056,50331648,0,0," Each whale has 40 gallons of blood. A shark has 3 * 40 = 120 gallons of blood. Ten sharks have 10 * 120 = 1200 gallons of blood. The answer is 1200.
+
+"
+1194,joint,1200,1200,boundary,308,60,b4458965f6c484207129b306cfd43eb5e0733697164e9634e32c426848524e48,4bc136c81317d08e1c4d89bc96ceee7fbad9d56e41dc1248dad18671225a1edf,0.04735493287444115,1.5219586789608002,242221056,50331648,59,59," Each whale has 40 gallons of blood. A shark has 3 * 40 = 120 gallons of blood. Ten sharks have 10 * 120 = 1200 gallons of blood. The answer is 1200.
+
+"
+1194,full,1200,1200,boundary,308,74,b4458965f6c484207129b306cfd43eb5e0733697164e9634e32c426848524e48,a45666d5362430aa28d80438b6279ec9a97fc9650dac015492ac1d770606f911,0.04706180468201637,3.316663794219494,242221056,201326592,0,0," Each whale has 40 gallons of blood. A shark has 3 times as much blood as a whale, so a shark has 3 * 40 = 120 gallons of blood. Ten sharks have 10 * 120 = 1200 gallons of blood. The answer is 1200.
+
+"
+862,joint,40,40,boundary,338,96,d5e5fde7162da73618d3ac1abf95fc80e9819c6ac6698254d179aa916274ccb6,4c58f9666b2d260e78ac9497b7ee6ad0b60135efb7e92090938d7b27d2f9b392,0.0471385158598423,2.4399395510554314,265814016,50331648,95,95," Paige bakes 2 loaves per hour. She bakes for 5 hours. So she bakes 2 * 5 = 10 loaves. Each loaf is cut into 8 slices. So she has 10 * 8 = 80 slices. Each slice is sold for 50 cents. So she has 80 * 0.50 = 40 dollars. The answer is 40.
+
+"
+862,full,40,40,boundary,338,89,d5e5fde7162da73618d3ac1abf95fc80e9819c6ac6698254d179aa916274ccb6,87d10661f87ad9fc56e59d6d1a940d3bd821bcb0ed5372cab6857c87f21d3e53,0.0475359745323658,4.011245351284742,265814016,201326592,0,0," Paige baked 2 loaves per hour for 5 hours, so she baked 2 * 5 = 10 loaves. Each loaf is cut into 8 slices, so she had 10 * 8 = 80 slices. Each slice is sold for 50 cents, so she raised 80 * 0.50 = $40. The answer is $40.
+
+"
+862,shared,40,40,boundary,338,96,d5e5fde7162da73618d3ac1abf95fc80e9819c6ac6698254d179aa916274ccb6,4c58f9666b2d260e78ac9497b7ee6ad0b60135efb7e92090938d7b27d2f9b392,0.04713436961174011,4.227643366903067,265814016,50331648,0,0," Paige bakes 2 loaves per hour. She bakes for 5 hours. So she bakes 2 * 5 = 10 loaves. Each loaf is cut into 8 slices. So she has 10 * 8 = 80 slices. Each slice is sold for 50 cents. So she has 80 * 0.50 = 40 dollars. The answer is 40.
+
+"
+572,full,100,100,boundary,326,175,c518dd436751b58f0f9ddbdb66fab1d69ff4f06e23d067f6fb2af01e37b4e163,b98b8814da6cdfbcc0c6ab0652ff6786c818b77cf23319d04df07ec068b2678d,0.05018555372953415,7.973726138472557,256376832,201326592,0,0," Ford grows 40 roses every week. The first flower shop orders 20 roses, the second flower shop orders 15 roses, and the third flower shop orders 30 roses per week. So, the total number of roses ordered by the flower shops is 20 + 15 + 30 = 65 roses. Since there are 4 weeks in a month, the total number of roses ordered by the flower shops in a month is 65 * 4 = 260 roses. Ford grows 40 roses every week, so in a month he grows 40 * 4 = 160 roses. Therefore, Ford lacks 260 - 160 = 100 roses to supply all the flower shops every month. The answer is 100.
+
+"
+572,shared,100,25,boundary,326,98,c518dd436751b58f0f9ddbdb66fab1d69ff4f06e23d067f6fb2af01e37b4e163,32e7183f9ec9fe2e0373aedb9aa0515e29e09d4608b19c33175f29d9b4accffa,0.04823344945907593,4.297007951885462,256376832,50331648,0,0," Ford grows 40 roses every week. The first flower shop orders 20 roses, the second flower shop orders 15 roses, and the third flower shop orders 30 roses. So, the total number of roses ordered is 20 + 15 + 30 = 65 roses. Ford grows 40 roses, so he lacks 65 - 40 = 25 roses. The answer is 25.
+
+"
+572,joint,100,25,boundary,326,98,c518dd436751b58f0f9ddbdb66fab1d69ff4f06e23d067f6fb2af01e37b4e163,32e7183f9ec9fe2e0373aedb9aa0515e29e09d4608b19c33175f29d9b4accffa,0.04759957641363144,2.572018578648567,256376832,50331648,94,97," Ford grows 40 roses every week. The first flower shop orders 20 roses, the second flower shop orders 15 roses, and the third flower shop orders 30 roses. So, the total number of roses ordered is 20 + 15 + 30 = 65 roses. Ford grows 40 roses, so he lacks 65 - 40 = 25 roses. The answer is 25.
+
+"
+817,shared,15,15,boundary,300,54,0773a70afad34fe4d1878006dbbfa30fa0fde9d00187dc45f42ac7e4d4461669,8cdf6d910268239a26dd6df1b35bdb9279778b0cca041a9b40eb3d85a5501760,0.04735403135418892,2.3473026417195797,235929600,50331648,0,0," Paul needs 63 cupcakes. He already has 8 + 40 = 48 cupcakes. So he needs 63 - 48 = 15 more cupcakes. The answer is 15.
+
+"
+817,joint,15,15,boundary,300,54,0773a70afad34fe4d1878006dbbfa30fa0fde9d00187dc45f42ac7e4d4461669,8cdf6d910268239a26dd6df1b35bdb9279778b0cca041a9b40eb3d85a5501760,0.047206077724695206,1.3926144763827324,235929600,50331648,52,53," Paul needs 63 cupcakes. He already has 8 + 40 = 48 cupcakes. So he needs 63 - 48 = 15 more cupcakes. The answer is 15.
+
+"
+817,full,15,15,boundary,300,54,0773a70afad34fe4d1878006dbbfa30fa0fde9d00187dc45f42ac7e4d4461669,8cdf6d910268239a26dd6df1b35bdb9279778b0cca041a9b40eb3d85a5501760,0.04694638028740883,2.4155353307724,235929600,201326592,0,0," Paul needs 63 cupcakes. He already has 8 + 40 = 48 cupcakes. So he needs 63 - 48 = 15 more cupcakes. The answer is 15.
+
+"
+120,joint,240,240,boundary,293,82,6fe695a1b8b29180e4c7f681bd857e02c13ea77ffbf922843688f467a009f8c7,d93f4f0c2d8528db070b8d152fc4692a755b06dd76261f5265c776e45324d0a3,0.049896057695150375,2.07271172106266,230424576,50331648,81,81," Miguel uses 2 pads of paper a week. There are 30 sheets of paper on a pad of paper. So he uses 2 * 30 = 60 sheets of paper a week. There are 4 weeks in a month, so he uses 60 * 4 = 240 sheets of paper a month. The answer is 240.
+
+"
+120,full,240,240,boundary,293,82,6fe695a1b8b29180e4c7f681bd857e02c13ea77ffbf922843688f467a009f8c7,a079c058f1f85209d4dd7f31aeb28e04398fe34f5597da18ea304445eb2752ee,0.04725949838757515,3.705991592258215,230424576,201326592,0,0," Miguel uses 2 pads of paper a week. There are 30 sheets of paper on a pad of paper. So Miguel uses 2 * 30 = 60 sheets of paper a week. There are 4 weeks in a month, so Miguel uses 60 * 4 = 240 sheets of paper a month. The answer is 240.
+
+"
+120,shared,240,240,boundary,293,82,6fe695a1b8b29180e4c7f681bd857e02c13ea77ffbf922843688f467a009f8c7,d93f4f0c2d8528db070b8d152fc4692a755b06dd76261f5265c776e45324d0a3,0.047356750816106796,3.5797186344861984,230424576,50331648,0,0," Miguel uses 2 pads of paper a week. There are 30 sheets of paper on a pad of paper. So he uses 2 * 30 = 60 sheets of paper a week. There are 4 weeks in a month, so he uses 60 * 4 = 240 sheets of paper a month. The answer is 240.
+
+"
+1273,full,27,31,boundary,305,45,2fef61e8f65b349ab5f7bd4dc5c28e6e715a3d24c00ced99dcd2b314e9a406d3,8d25144277c3bac67669e9aae0573bd5554c91e19e14177676a25b9e07fda385,0.048920001834630966,2.058216165751219,239861760,201326592,0,0," Mazie gave 52 marbles to the twins. Dallas has 21 marbles. So Darla has 52 - 21 = 31 marbles. The answer is 31.
+
+"
+1273,shared,27,31,boundary,305,47,2fef61e8f65b349ab5f7bd4dc5c28e6e715a3d24c00ced99dcd2b314e9a406d3,d835187eda52ba42b41514bca28e0347d989fedda9c119513cc6b09f30c00d04,0.04913860931992531,2.1746684722602367,239861760,50331648,0,0," Mazie gave 52 marbles to the twins. Dallas has 21 marbles. So Mazie gave Darla 52 - 21 = 31 marbles. The answer is 31.
+
+"
+1273,joint,27,31,boundary,305,47,2fef61e8f65b349ab5f7bd4dc5c28e6e715a3d24c00ced99dcd2b314e9a406d3,d835187eda52ba42b41514bca28e0347d989fedda9c119513cc6b09f30c00d04,0.047310229390859604,1.3021642081439495,239861760,50331648,41,46," Mazie gave 52 marbles to the twins. Dallas has 21 marbles. So Mazie gave Darla 52 - 21 = 31 marbles. The answer is 31.
+
+"
+1057,shared,24,24,boundary,294,65,63efd12375b1382c779d06649f6a1ee94b65b93cd2951560bf13be54b44e0c54,a5a935145511617b4f5e00ceca2f5313198ef8bca03cd8d5c5e2b51d1585475d,0.0496441051363945,2.831645891070366,231211008,50331648,0,0," Jill and her friends watch 4 movies on Saturday and 4 / 2 = 2 movies on Sunday. So they watch 4 + 2 = 6 movies every weekend. In 4 weeks, they watch 6 * 4 = 24 movies. The answer is 24.
+
+"
+1057,joint,24,24,boundary,294,66,63efd12375b1382c779d06649f6a1ee94b65b93cd2951560bf13be54b44e0c54,0e269f7f90a12e01498e3f5c2a1d315e2c0cac50b0a845ac5c123aab2f167150,0.04718367010354996,1.7125434428453445,231211008,50331648,63,65," Jill and her friends watch 4 movies on Saturday and 4 / 2 = 2 movies on Sunday. So they watch 4 + 2 = 6 movies every weekend. In 4 weeks, they can watch 6 * 4 = 24 movies. The answer is 24.
+
+"
+1057,full,24,24,boundary,294,65,63efd12375b1382c779d06649f6a1ee94b65b93cd2951560bf13be54b44e0c54,a5a935145511617b4f5e00ceca2f5313198ef8bca03cd8d5c5e2b51d1585475d,0.04698526859283447,2.9095015302300453,231211008,201326592,0,0," Jill and her friends watch 4 movies on Saturday and 4 / 2 = 2 movies on Sunday. So they watch 4 + 2 = 6 movies every weekend. In 4 weeks, they watch 6 * 4 = 24 movies. The answer is 24.
+
+"
+1195,joint,320,320,boundary,376,160,6b268fc3a2900262b2756f5628aa042c57d67fa54a3187163278c92652840a89,ee9aff5349f701952eff836a77bd51a36dc1371ed1eb1eb6266aaabf2d7fedc2,0.0551811121404171,4.106938894838095,295698432,50331648,157,159," 50 people entered the restaurant in the morning. At 10:00, 40 more people entered. So far, 50 + 40 = 90 people entered. Then, twice the number of people who entered at 10:00 came in, which is 2 * 40 = 80 people. So far, 90 + 80 = 170 people entered. By evening, an additional 3 times as many people as the number that came in first had entered, which is 3 * 50 = 150 people. So far, 170 + 150 = 320 people entered. The answer is 320.
+
+"
+1195,full,320,320,boundary,376,163,6b268fc3a2900262b2756f5628aa042c57d67fa54a3187163278c92652840a89,ea5169f460a433b82d1c73d0baecf67b97022e7c4b46ef90ff9a3b08a27edba0,0.04788507521152496,7.479834213852882,295698432,201326592,0,0," 50 people entered the restaurant in the morning. At 10:00, 40 more people entered. So far, 50 + 40 = 90 people have entered. Then, twice the number of people who entered at 10:00 came in, which is 2 * 40 = 80 people. So far, 90 + 80 = 170 people have entered. By evening, an additional 3 times as many people as the number that came in first had entered, which is 3 * 50 = 150 people. So far, 170 + 150 = 320 people have entered. The answer is 320.
+
+"
+1195,shared,320,320,boundary,376,160,6b268fc3a2900262b2756f5628aa042c57d67fa54a3187163278c92652840a89,ee9aff5349f701952eff836a77bd51a36dc1371ed1eb1eb6266aaabf2d7fedc2,0.0490705631673336,7.298027839511633,295698432,50331648,0,0," 50 people entered the restaurant in the morning. At 10:00, 40 more people entered. So far, 50 + 40 = 90 people entered. Then, twice the number of people who entered at 10:00 came in, which is 2 * 40 = 80 people. So far, 90 + 80 = 170 people entered. By evening, an additional 3 times as many people as the number that came in first had entered, which is 3 * 50 = 150 people. So far, 170 + 150 = 320 people entered. The answer is 320.
+
+"
+960,full,11,11,boundary,371,98,4e45abf27779f2ba756cc7d7d1c2e4c94fb94dfa01974f5bbb37542008aec521,b80b9503d30949f508a2cd507f2234a0cdfba3ab2249d018b80e706abfe8cf96,0.0527440570294857,4.437730684876442,291766272,201326592,0,0," The pirates dug 10 + 13 + 8 = 31 holes on the first three days. They filled in 2 holes, so they dug 31 - 2 = 29 holes. The island had 4 * 10 = 40 holes by the end of the fourth day. So the pirates dug 40 - 29 = 11 holes on the fourth day. The answer is 11.
+
+"
+960,shared,11,11,boundary,371,114,4e45abf27779f2ba756cc7d7d1c2e4c94fb94dfa01974f5bbb37542008aec521,77af4502d9d6d5645295d10cfc06562d7611ee12e661b60455a70d0a2842cc61,0.048117153346538544,4.994604919105768,291766272,50331648,0,0," The pirates dug 10 + 13 + 8 = 31 holes the first three days. They filled in 2 holes, so they dug 31 - 2 = 29 holes. The island had four times as many holes as it did at the end of the first day, which was 10 holes. So, 4 * 10 = 40 holes. The pirates dug 40 - 29 = 11 holes on the fourth day. The answer is 11.
+
+"
+960,joint,11,11,boundary,371,114,4e45abf27779f2ba756cc7d7d1c2e4c94fb94dfa01974f5bbb37542008aec521,77af4502d9d6d5645295d10cfc06562d7611ee12e661b60455a70d0a2842cc61,0.04798822104930878,2.8975740745663643,291766272,50331648,113,113," The pirates dug 10 + 13 + 8 = 31 holes the first three days. They filled in 2 holes, so they dug 31 - 2 = 29 holes. The island had four times as many holes as it did at the end of the first day, which was 10 holes. So, 4 * 10 = 40 holes. The pirates dug 40 - 29 = 11 holes on the fourth day. The answer is 11.
+
+"

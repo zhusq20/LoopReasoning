@@ -1,0 +1,10 @@
+model,condition,n,correct,parsed,caps,fix_vs_full,harm_vs_full
+ouro-1.4b,full,128,96,126,1,0,0
+ouro-1.4b,terminal,128,0,0,102,0,96
+ouro-1.4b,prompt_only,128,6,16,81,0,90
+ouro-1.4b,generated_only,128,95,126,1,8,9
+ouro-1.4b,allow_blank_cap512,128,0,2,118,0,96
+parcae-770m,full,128,0,71,37,0,0
+parcae-770m,terminal,128,0,0,128,0,0
+parcae-770m,official_free,16,0,9,5,0,0
+parcae-770m,allow_blank_cap512,128,0,71,37,0,0

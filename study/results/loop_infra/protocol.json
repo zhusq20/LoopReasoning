@@ -1,0 +1,17 @@
+{
+  "checkpoint": "ByteDance/Ouro-1.4B",
+  "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "flashloop_repo": "https://github.com/Superone77/FlashLoop",
+  "flashloop_commit": "aeaadee10d75b7aa8c4a42a809f15c75d6d3bdc6",
+  "loopspec_repo": "https://github.com/kaist-flexml-lab/loopspec",
+  "loopspec_upstream_commit": "41aa710ed7c9ce908cffa03597be5d1df19d7b56",
+  "fresh_flashloop": "512 four-choice ARC test items, seed 1202, four disjoint format demonstrations. Paired baseline and official default FlashLoop on each GPU, B=1. One-letter scored from four leading-space candidates.",
+  "fresh_profile": "B=1, 256/1024/4096 input tokens, 16 greedy output tokens ignoring EOS for fixed work. Four paired repeats per length, each warmed up. CUDA synchronization. KV byte count at last forward, peak extra PyTorch memory over idle loaded models.",
+  "quality_margin_pp": 2,
+  "quality_rule": "Report paired two-sided 95% intervals. Noninferiority requires lower bound above -2 percentage points for the named task and scorer. No pooling across tasks.",
+  "fresh_spec": "Fixed arithmetic prompts, four-pass target, baseline AR and LoopSpec with proposals at rounds 1 and 2; greedy. Use same input and score complete answer.",
+  "archived_spec": "Audit full matched GSM8K (300) and MATH-500 (500) requests per released model for AR and LoopSpec. B=1, 512 output token limit. Report accuracy, full-sequence identity, end-to-end GPU inference time including prefill, and truncation.",
+  "joint": "Ouro-1.4B four passes, B1, same 128 GSM8K IDs and three demonstrations as the archived KV study. Full per-pass KV vs pass-2 KV for generated history vs the exact same shared-history target with a one-token depth-2 proposal. Do not share prompt KV. Greedy up to 256 tokens, project stopping and scoring, same GPU for all three conditions per item, rotate order. Baselines and joint use the same decode kernels. Retain full/paired results. This is a new single-proposal schedule inspired by LoopSpec, not the upstream dual-proposal algorithm.",
+  "independent_short_confirmation": "After observing the initial 128 short-answer prompts: freeze next 384 disjoint shuffled test IDs with identical three demonstrations and protocol. Report separately; alpha .05, -2 pp margin, conservative paired simultaneous binomial limits for improved and harmed probabilities.",
+  "joint_confirmation": "After the initial 128 complete solutions, independently draw 512 additional GSM8K test IDs from the complement with seed 1202. Same model, prompt, scorer, 256-token cap and GPU kernels. Paired full-cache serial vs shared pass-2 KV with shallow drafting; rotate arm order within each GPU. All 512 are to be reported irrespective of sign. Same 2 pp quality margin and paired intervals."
+}

@@ -1,0 +1,163 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1245,full,96,96,boundary,316,136,324913eb69c0b8f0325ef342e92146dc7fedafec3df4645bc7fa93a3cb83e567,9c9705890febae41c570cd5b29c77d20d3643ff59672448d72c2142f46dd7a33,0.050792623311281204,6.1950022876262665,248512512,201326592,0,0," Let's denote the number of strawberry cubes as S. Then the number of blueberry cubes is 5S - 4. The total number of ice cubes is S + (5S - 4) = 116. Combining like terms, we get 6S - 4 = 116. Adding 4 to both sides gives 6S = 120. Dividing both sides by 6 gives S = 20. So, the number of blueberry cubes is 5 * 20 - 4 = 100 - 4 = 96. The answer is 96.
+
+"
+1245,shared,96,96,boundary,316,131,324913eb69c0b8f0325ef342e92146dc7fedafec3df4645bc7fa93a3cb83e567,a7eb0a825efd9518c65c24c0188ea986544167a40726e8681941847450d7f889,0.04807313159108162,5.723348706960678,248512512,50331648,0,0," Let's say Mary makes x strawberry cubes. Then she makes 5x - 4 blueberry cubes. The total number of ice cubes is x + (5x - 4) = 116. Combining like terms, we get 6x - 4 = 116. Adding 4 to both sides, we get 6x = 120. Dividing both sides by 6, we get x = 20. So Mary makes 20 strawberry cubes and 5(20) - 4 = 96 blueberry cubes. The answer is 96.
+
+"
+1245,joint,96,96,boundary,316,131,324913eb69c0b8f0325ef342e92146dc7fedafec3df4645bc7fa93a3cb83e567,a7eb0a825efd9518c65c24c0188ea986544167a40726e8681941847450d7f889,0.04795027896761894,3.3503140546381474,248512512,50331648,129,130," Let's say Mary makes x strawberry cubes. Then she makes 5x - 4 blueberry cubes. The total number of ice cubes is x + (5x - 4) = 116. Combining like terms, we get 6x - 4 = 116. Adding 4 to both sides, we get 6x = 120. Dividing both sides by 6, we get x = 20. So Mary makes 20 strawberry cubes and 5(20) - 4 = 96 blueberry cubes. The answer is 96.
+
+"
+921,shared,4,4,boundary,292,70,7cc8756b16e3bd77359883e43f1d244f19cfef78e365c9e3c34efd03440fd4cd,45eeef7050fca8dd6a9cd59cea8dc8ed3b33041c851c9fcd864ef8533b039a4f,0.05320928618311882,3.0722087882459164,229638144,50331648,0,0," Abby eats 2 slices a day. Josh eats 2 * 2 = 4 slices a day. Together, they eat 2 + 4 = 6 slices a day. The loaf has 24 slices, so it will last 24 / 6 = 4 days. The answer is 4.
+
+"
+921,joint,4,4,boundary,292,70,7cc8756b16e3bd77359883e43f1d244f19cfef78e365c9e3c34efd03440fd4cd,45eeef7050fca8dd6a9cd59cea8dc8ed3b33041c851c9fcd864ef8533b039a4f,0.04749824106693268,1.7990834824740887,229638144,50331648,68,69," Abby eats 2 slices a day. Josh eats 2 * 2 = 4 slices a day. Together, they eat 2 + 4 = 6 slices a day. The loaf has 24 slices, so it will last 24 / 6 = 4 days. The answer is 4.
+
+"
+921,full,4,4,boundary,292,64,7cc8756b16e3bd77359883e43f1d244f19cfef78e365c9e3c34efd03440fd4cd,3005685dfba23b71a6083d1b7d8cf88932d6133fd009b5e9ecc3de17904df30e,0.047224532812833786,2.8565261252224445,229638144,201326592,0,0," Abby eats 2 slices a day. Josh eats 2 * 2 = 4 slices a day. Together, they eat 2 + 4 = 6 slices a day. The loaf of bread will last 24 / 6 = 4 days. The answer is 4.
+
+"
+344,joint,2,2,boundary,304,93,d0c33697e7b74b890c2dcd1112914638c9af81bd26a3c3e28eff442cef540666,43beec50739ac7b7f3f215b7079e5075901992b7f33df6c871582b9e191de805,0.051917485892772675,2.3793800361454487,239075328,50331648,91,92," Juice Box A is 4 dollars. Juice Box B is 5 dollars more than Juice Box A, so Juice Box B is 4 + 5 = 9 dollars. Juice Box C is 7 dollars more than Juice Box A, so Juice Box C is 4 + 7 = 11 dollars. Juice Box C is 11 - 9 = 2 dollars more than Juice Box B. The answer is 2.
+
+"
+344,full,2,2,boundary,304,93,d0c33697e7b74b890c2dcd1112914638c9af81bd26a3c3e28eff442cef540666,43beec50739ac7b7f3f215b7079e5075901992b7f33df6c871582b9e191de805,0.04752090573310852,4.189688518643379,239075328,201326592,0,0," Juice Box A is 4 dollars. Juice Box B is 5 dollars more than Juice Box A, so Juice Box B is 4 + 5 = 9 dollars. Juice Box C is 7 dollars more than Juice Box A, so Juice Box C is 4 + 7 = 11 dollars. Juice Box C is 11 - 9 = 2 dollars more than Juice Box B. The answer is 2.
+
+"
+344,shared,2,2,boundary,304,93,d0c33697e7b74b890c2dcd1112914638c9af81bd26a3c3e28eff442cef540666,43beec50739ac7b7f3f215b7079e5075901992b7f33df6c871582b9e191de805,0.04705238714814186,4.226808600127697,239075328,50331648,0,0," Juice Box A is 4 dollars. Juice Box B is 5 dollars more than Juice Box A, so Juice Box B is 4 + 5 = 9 dollars. Juice Box C is 7 dollars more than Juice Box A, so Juice Box C is 4 + 7 = 11 dollars. Juice Box C is 11 - 9 = 2 dollars more than Juice Box B. The answer is 2.
+
+"
+647,full,10,10,boundary,312,93,f22761f9ff0c7eaa6d19fc33c05443331623f694cdb5b4aa028a0bef5fa28683,ce17c2e09bdef20ac279b73d36687cfb4c41463bd44245d0500c7fd7d6f80818,0.04968971386551857,4.220157120376825,245366784,201326592,0,0," Bill can dig 4 feet/hour through soil and 2 feet/hour through clay. He has to dig 24 feet of soil and 8 feet of clay. So he will take 24 / 4 = 6 hours to dig the soil and 8 / 2 = 4 hours to dig the clay. The total time is 6 + 4 = 10 hours. The answer is 10.
+
+"
+647,shared,10,10,boundary,312,98,f22761f9ff0c7eaa6d19fc33c05443331623f694cdb5b4aa028a0bef5fa28683,d2cbcddb1ff1980ddc6e337e4a726078f1205504b373c14cebd66b6801ef5f09,0.0474361814558506,4.300071746110916,245366784,50331648,0,0," Bill can dig 4 feet/hour through soil and 2 feet/hour through clay. He has to dig 24 feet of soil and 8 feet of clay. So he will dig 24 feet of soil in 24 / 4 = 6 hours and 8 feet of clay in 8 / 2 = 4 hours. The total time is 6 + 4 = 10 hours. The answer is 10.
+
+"
+647,joint,10,10,boundary,312,98,f22761f9ff0c7eaa6d19fc33c05443331623f694cdb5b4aa028a0bef5fa28683,d2cbcddb1ff1980ddc6e337e4a726078f1205504b373c14cebd66b6801ef5f09,0.04710675776004791,2.534350611269474,245366784,50331648,95,97," Bill can dig 4 feet/hour through soil and 2 feet/hour through clay. He has to dig 24 feet of soil and 8 feet of clay. So he will dig 24 feet of soil in 24 / 4 = 6 hours and 8 feet of clay in 8 / 2 = 4 hours. The total time is 6 + 4 = 10 hours. The answer is 10.
+
+"
+873,shared,12,12,boundary,300,74,6ad0f5a3993ff3b2d6465376073698c183ee581aa4be6ffdfe778c1452b99b16,31b3611a3e4f299949b7083f6018ec70c4dd99a3500fc7d73d1e49cb1b591402,0.04944707453250885,3.245618060231209,235929600,50331648,0,0," David has $12.48. Each bolt costs $0.03. 16 bolts cost 16 * $0.03 = $0.48. David has $12.48 - $0.48 = $12.00 left. The answer is $12.00.
+
+"
+873,joint,12,12,boundary,300,74,6ad0f5a3993ff3b2d6465376073698c183ee581aa4be6ffdfe778c1452b99b16,31b3611a3e4f299949b7083f6018ec70c4dd99a3500fc7d73d1e49cb1b591402,0.04805561527609825,1.907054491341114,235929600,50331648,72,73," David has $12.48. Each bolt costs $0.03. 16 bolts cost 16 * $0.03 = $0.48. David has $12.48 - $0.48 = $12.00 left. The answer is $12.00.
+
+"
+873,full,12,12,boundary,300,74,6ad0f5a3993ff3b2d6465376073698c183ee581aa4be6ffdfe778c1452b99b16,31b3611a3e4f299949b7083f6018ec70c4dd99a3500fc7d73d1e49cb1b591402,0.047357093542814255,3.3341346345841885,235929600,201326592,0,0," David has $12.48. Each bolt costs $0.03. 16 bolts cost 16 * $0.03 = $0.48. David has $12.48 - $0.48 = $12.00 left. The answer is $12.00.
+
+"
+1171,joint,3160,3160,boundary,319,112,8ef21815b0154494e378210e695c77d3ed7c8acb4f2fec5d561e992c05b50562,0bac0c8684166e94f7d884b65065d886e88e8e6e1b72c3288f8c1017c1e8ac67,0.04683414474129677,2.8591639697551727,250871808,50331648,110,111," The bedrooms are 20 * 12 = 240 square feet each. 4 bedrooms are 4 * 240 = 960 square feet. The living room is 5 * 240 = 1200 square feet. The rest of the house is 1000 square feet. The total area is 960 + 1200 + 1000 = 3160 square feet. The answer is 3160.
+
+"
+1171,full,3160,3160,boundary,319,129,8ef21815b0154494e378210e695c77d3ed7c8acb4f2fec5d561e992c05b50562,fdfd6b175cd4a939e54554170358ba6eb6aa44b6e7853c5a542732675229883c,0.0473141148686409,5.874751504510641,250871808,201326592,0,0," The bedrooms are 20 x 12 = 240 square feet each. There are 4 bedrooms, so the bedrooms are 4 x 240 = 960 square feet. The living room is 5 times bigger than one bedroom, so it is 5 x 240 = 1200 square feet. The rest of the house is 1000 square feet. The total area is 960 + 1200 + 1000 = 3160 square feet. The answer is 3160.
+
+"
+1171,shared,3160,3160,boundary,319,118,8ef21815b0154494e378210e695c77d3ed7c8acb4f2fec5d561e992c05b50562,9c1f958bc68e822986a3e21485c9ba986139455fe33eac1c08c86d9c7a259cfc,0.04807303845882416,5.18224386498332,250871808,50331648,0,0," The bedrooms are 20 * 12 = 240 square feet each. There are 4 bedrooms, so they are 4 * 240 = 960 square feet. The living room is 5 * 240 = 1200 square feet. The rest of the house is 1000 square feet. So the total area is 960 + 1200 + 1000 = 3160 square feet. The answer is 3160.
+
+"
+363,full,6,6,boundary,331,109,1c2302d41037b00962f159d89c0927287940e9701d37a55c0881629cb193d360,21e1f612d0817154484af1f9b0d471afc6d9a918cf6393ebd46aa927201db706,0.05227907374501228,4.937608014792204,260308992,201326592,0,0," John drove 200 + 10 = 210 miles to his friend's house. He drove at a speed of 70 mph, so it took him 210 / 70 = 3 hours. He drove 240 miles home at a speed of 80 mph, so it took him 240 / 80 = 3 hours. The total time for the trip was 3 + 3 = 6 hours. The answer is 6.
+
+"
+363,shared,6,6,boundary,331,98,1c2302d41037b00962f159d89c0927287940e9701d37a55c0881629cb193d360,22d7e88581524da6b8f2a41d1a227eb9e93af4263b30b1c9a92818b87e33bd98,0.04700615257024765,4.2856641337275505,260308992,50331648,0,0," John drove 200 + 10 = 210 miles to his friend's house. He drove at 70 mph, so it took 210 / 70 = 3 hours. He drove 240 miles home at 80 mph, so it took 240 / 80 = 3 hours. The total trip took 3 + 3 = 6 hours. The answer is 6.
+
+"
+363,joint,6,6,boundary,331,98,1c2302d41037b00962f159d89c0927287940e9701d37a55c0881629cb193d360,22d7e88581524da6b8f2a41d1a227eb9e93af4263b30b1c9a92818b87e33bd98,0.04712209105491638,2.5241994597017765,260308992,50331648,95,97," John drove 200 + 10 = 210 miles to his friend's house. He drove at 70 mph, so it took 210 / 70 = 3 hours. He drove 240 miles home at 80 mph, so it took 240 / 80 = 3 hours. The total trip took 3 + 3 = 6 hours. The answer is 6.
+
+"
+983,shared,15,15,boundary,286,49,345e71a8e4ab3a95381d50b1a1ba144f53d1dfd5e74ec19f0c07ea5ab2e28ee4,8ba286a5d641d06de30180cec05948dc5819b76b570c4d29e45841bc951be7ed,0.054222822189331055,2.1225908920168877,224919552,50331648,0,0," Sophie's boots are size five. Charlie's boots are 5 * 5 = 25. The average size is (5 + 25) / 2 = 15. The answer is 15.
+
+"
+983,joint,15,15,boundary,286,49,345e71a8e4ab3a95381d50b1a1ba144f53d1dfd5e74ec19f0c07ea5ab2e28ee4,8ba286a5d641d06de30180cec05948dc5819b76b570c4d29e45841bc951be7ed,0.04756219685077667,1.2646755054593086,224919552,50331648,47,48," Sophie's boots are size five. Charlie's boots are 5 * 5 = 25. The average size is (5 + 25) / 2 = 15. The answer is 15.
+
+"
+983,full,15,15,boundary,286,57,345e71a8e4ab3a95381d50b1a1ba144f53d1dfd5e74ec19f0c07ea5ab2e28ee4,1d77c14919a403d15e5fdc4f079d7afa586b2a5bff6a1b00af718f65f82f404d,0.046681977808475494,2.5608726292848587,224919552,201326592,0,0," Sophie's boots are size five. Charlie's boots are five times that, so they are size 5 * 5 = 25. The average size is (5 + 25) / 2 = 15. The answer is 15.
+
+"
+165,joint,77,1423,boundary,371,74,cd316b2f0b69917ddaebcda9d2f852711ef09a9ace6cef0ddb73be2aad95ea94,7e99c5b0a623a292b0d6801939981f3edeb924fe02b8757a7fb228ae5a27c332,0.053795840591192245,1.9279511272907257,291766272,50331648,71,73," The computer costs €1090. The scanner costs €157. The CD burner costs €74. The printer costs €102. The total cost is 1090 + 157 + 74 + 102 = 1423. The answer is 1423.
+
+"
+165,full,77,1500,boundary,371,84,cd316b2f0b69917ddaebcda9d2f852711ef09a9ace6cef0ddb73be2aad95ea94,e06270a10822e0979b8140ecb6a5c484f599c2387f62130a19487d6efc162f0f,0.04751206934452057,3.769073937088251,291766272,201326592,0,0," The computer costs €1090. The scanner costs €157. The CD burner costs €74. The printer costs €102. The total cost is 1090 + 157 + 74 + 102 = 1423. The answer is 1500 - 1423 = 77.
+
+"
+165,shared,77,1423,boundary,371,74,cd316b2f0b69917ddaebcda9d2f852711ef09a9ace6cef0ddb73be2aad95ea94,7e99c5b0a623a292b0d6801939981f3edeb924fe02b8757a7fb228ae5a27c332,0.047399360686540604,3.2231569811701775,291766272,50331648,0,0," The computer costs €1090. The scanner costs €157. The CD burner costs €74. The printer costs €102. The total cost is 1090 + 157 + 74 + 102 = 1423. The answer is 1423.
+
+"
+418,full,40,40,boundary,309,80,f16a9e8b6362d6969330097ea94ce97fade38bf1eb04a5152a8173d26b7bd727,d828ef022a7611216ab79aac15fb174e8d13efc1b7acb2c3a9c7d553ccf54537,0.04890087991952896,3.595313623547554,243007488,201326592,0,0," Peter's locker is 1/4 as big as Zack's locker. So Zack's locker is 4 * 5 = 20 cubic inches. Zack's locker is half as big as Timothy's locker. So Timothy's locker is 2 * 20 = 40 cubic inches. The answer is 40.
+
+"
+418,shared,40,40,boundary,309,76,f16a9e8b6362d6969330097ea94ce97fade38bf1eb04a5152a8173d26b7bd727,9206b559cd1e15286d6cd897df7569afbb1577446f2520f659be7ea0b7c8c6cb,0.04664449766278267,3.294990476220846,243007488,50331648,0,0," Peter's locker is 1/4 as big as Zack's. So Zack's locker is 4 * 5 = 20 cubic inches. Zack's locker is half as big as Timothy's. So Timothy's locker is 2 * 20 = 40 cubic inches. The answer is 40.
+
+"
+418,joint,40,40,boundary,309,76,f16a9e8b6362d6969330097ea94ce97fade38bf1eb04a5152a8173d26b7bd727,9206b559cd1e15286d6cd897df7569afbb1577446f2520f659be7ea0b7c8c6cb,0.04665850102901459,1.9894958771765232,243007488,50331648,72,75," Peter's locker is 1/4 as big as Zack's. So Zack's locker is 4 * 5 = 20 cubic inches. Zack's locker is half as big as Timothy's. So Timothy's locker is 2 * 20 = 40 cubic inches. The answer is 40.
+
+"
+421,shared,12,12,boundary,303,108,1b71bb036a5caab263d62937f7a6168d73671c6f818e5a0343eb34001c9a7d14,f9d828a8170c23874c532733a64e2725cf64fbff6fd9ee7704d939f2c735aa9d,0.04924670606851578,4.741069745272398,238288896,50331648,0,0," There were 50 cats on the rock. Four boats came and carried away 5 * 4 = 20 cats. So there were 50 - 20 = 30 cats left. Then 3/5 of the remaining cats ran after a mouse. 3/5 of 30 is 30 * 3/5 = 18. So 30 - 18 = 12 cats were left on the rock. The answer is 12.
+
+"
+421,joint,12,12,boundary,303,108,1b71bb036a5caab263d62937f7a6168d73671c6f818e5a0343eb34001c9a7d14,f9d828a8170c23874c532733a64e2725cf64fbff6fd9ee7704d939f2c735aa9d,0.04760767146945,2.8728926070034504,238288896,50331648,102,107," There were 50 cats on the rock. Four boats came and carried away 5 * 4 = 20 cats. So there were 50 - 20 = 30 cats left. Then 3/5 of the remaining cats ran after a mouse. 3/5 of 30 is 30 * 3/5 = 18. So 30 - 18 = 12 cats were left on the rock. The answer is 12.
+
+"
+421,full,12,12,boundary,303,112,1b71bb036a5caab263d62937f7a6168d73671c6f818e5a0343eb34001c9a7d14,0e0e096ce31b2e96fda9418987212e79d1621826c38acf2520d173725bbd2187,0.04681563004851341,5.047497484833002,238288896,201326592,0,0," There were 50 cats on the rock. Four boats came and carried away 5 cats each, so 4 * 5 = 20 cats were carried away. Now there are 50 - 20 = 30 cats left. 3/5 of the remaining cats ran after a mouse, so 3/5 * 30 = 18 cats ran away. Now there are 30 - 18 = 12 cats left on the rock. The answer is 12.
+
+"
+976,joint,540,594,boundary,344,170,9cef516adbc0c4568e60691481e76c40515c752280e94f918979a2b3d118a5c9,b107c396a6bfb03609f11adfdced1644142e1fd391e8544512c0a3f45ed0cf28,0.054880473762750626,4.341721013188362,270532608,50331648,167,169," On Saturday, Sunny sold 10 boxes of gingerbread and 4 fewer boxes of apple pie, than on Sunday. So he sold 10 + 4 = 14 boxes of apple pie. On Sunday, he sold 5 more boxes of gingerbread than on Saturday, so he sold 10 + 5 = 15 boxes of gingerbread. And he sold 15 boxes of apple pie. So he sold 10 + 14 = 24 boxes of gingerbread and 15 + 15 = 30 boxes of apple pie. The total earnings are (24 * $6) + (30 * $15) = $144 + $450 = $594. The answer is $594.
+
+"
+976,full,540,465,boundary,344,190,9cef516adbc0c4568e60691481e76c40515c752280e94f918979a2b3d118a5c9,8167a7cbb2d1110cc8a921cfb58a47d60617259c05137c2440f742aa17179cd3,0.04737174138426781,8.595213860273361,270532608,201326592,0,0," On Saturday, Sunny sold 10 boxes of gingerbread and 4 fewer boxes of apple pie than on Sunday. So he sold 10 - 4 = 6 boxes of apple pie on Saturday. On Sunday, he sold 5 more boxes of gingerbread than on Saturday, so he sold 10 + 5 = 15 boxes of gingerbread. He sold 15 boxes of apple pie on Sunday. The total earnings on Saturday are 10 * $6 + 6 * $15 = $60 + $90 = $150. The total earnings on Sunday are 15 * $6 + 15 * $15 = $90 + $225 = $315. The total earnings for two days are $150 + $315 = $465. The answer is $465.
+
+"
+976,shared,540,594,boundary,344,170,9cef516adbc0c4568e60691481e76c40515c752280e94f918979a2b3d118a5c9,b107c396a6bfb03609f11adfdced1644142e1fd391e8544512c0a3f45ed0cf28,0.04746612161397934,7.499547332525253,270532608,50331648,0,0," On Saturday, Sunny sold 10 boxes of gingerbread and 4 fewer boxes of apple pie, than on Sunday. So he sold 10 + 4 = 14 boxes of apple pie. On Sunday, he sold 5 more boxes of gingerbread than on Saturday, so he sold 10 + 5 = 15 boxes of gingerbread. And he sold 15 boxes of apple pie. So he sold 10 + 14 = 24 boxes of gingerbread and 15 + 15 = 30 boxes of apple pie. The total earnings are (24 * $6) + (30 * $15) = $144 + $450 = $594. The answer is $594.
+
+"
+938,full,4,4,boundary,318,144,fb5c3caa4aab201a827775a882016b5fe200ae1b2a6a4701e78b10cc6943e0f7,0d9b1e8f267018f0a534867f676bd5cf56f6cb244cf72a4265f23b49c0bd58d5,0.04907399043440819,6.601861845701933,250085376,201326592,0,0," John earned 50 * 6 = 300 dollars. He spent 50 dollars on gas, so he had 300 - 50 = 250 dollars left. He deposited 100 dollars in the bank, so he had 250 - 100 = 150 dollars left. He bought 5 pencils that cost 10 dollars each, so he spent 5 * 10 = 50 dollars. He had 150 - 50 = 100 dollars left. He can buy 100 / 25 = 4 pens. The answer is 4.
+
+"
+938,shared,4,4,boundary,318,144,fb5c3caa4aab201a827775a882016b5fe200ae1b2a6a4701e78b10cc6943e0f7,0d9b1e8f267018f0a534867f676bd5cf56f6cb244cf72a4265f23b49c0bd58d5,0.05084893852472305,6.315832890570164,250085376,50331648,0,0," John earned 50 * 6 = 300 dollars. He spent 50 dollars on gas, so he had 300 - 50 = 250 dollars left. He deposited 100 dollars in the bank, so he had 250 - 100 = 150 dollars left. He bought 5 pencils that cost 10 dollars each, so he spent 5 * 10 = 50 dollars. He had 150 - 50 = 100 dollars left. He can buy 100 / 25 = 4 pens. The answer is 4.
+
+"
+938,joint,4,4,boundary,318,144,fb5c3caa4aab201a827775a882016b5fe200ae1b2a6a4701e78b10cc6943e0f7,0d9b1e8f267018f0a534867f676bd5cf56f6cb244cf72a4265f23b49c0bd58d5,0.04700390249490738,3.678760949522257,250085376,50331648,142,143," John earned 50 * 6 = 300 dollars. He spent 50 dollars on gas, so he had 300 - 50 = 250 dollars left. He deposited 100 dollars in the bank, so he had 250 - 100 = 150 dollars left. He bought 5 pencils that cost 10 dollars each, so he spent 5 * 10 = 50 dollars. He had 150 - 50 = 100 dollars left. He can buy 100 / 25 = 4 pens. The answer is 4.
+
+"
+1015,shared,78,78,boundary,304,124,be63cceac213026b285e2ce550048449fc9b6063f2e835e91a74fe8a46e20e40,7b72f331cf125d142dce6ae106108a75b8809a7507b80cfcb2de8f73b3d0ec83,0.046699702739715576,5.472334247082472,239075328,50331648,0,0," The box contains 15 packs, and each pack has 60 pieces. So the box contains 15 * 60 = 900 pieces. Anne kept 2 packs, which is 2 * 60 = 120 pieces. She gave the rest to her friends, which is 900 - 120 = 780 pieces. She gave these 780 pieces to 10 friends equally, so each friend received 780 / 10 = 78 pieces. The answer is 78.
+
+"
+1015,joint,78,78,boundary,304,124,be63cceac213026b285e2ce550048449fc9b6063f2e835e91a74fe8a46e20e40,7b72f331cf125d142dce6ae106108a75b8809a7507b80cfcb2de8f73b3d0ec83,0.04710908234119415,3.192388854920864,239075328,50331648,121,123," The box contains 15 packs, and each pack has 60 pieces. So the box contains 15 * 60 = 900 pieces. Anne kept 2 packs, which is 2 * 60 = 120 pieces. She gave the rest to her friends, which is 900 - 120 = 780 pieces. She gave these 780 pieces to 10 friends equally, so each friend received 780 / 10 = 78 pieces. The answer is 78.
+
+"
+1015,full,78,78,boundary,304,111,be63cceac213026b285e2ce550048449fc9b6063f2e835e91a74fe8a46e20e40,4cb637180a5fa52dcfb33ed728b0514284eb30a92a92d413389cc8b399d04083,0.04710085690021515,5.023540690541267,239075328,201326592,0,0," The box contains 15 packs, and each pack has 60 pieces. So the box contains 15 * 60 = 900 pieces. Anne kept 2 packs, which is 2 * 60 = 120 pieces. She gave the rest to her 10 friends, which is 900 - 120 = 780 pieces. Each friend received 780 / 10 = 78 pieces. The answer is 78.
+
+"
+857,joint,14000,14000,boundary,335,143,41f60727753ff3f104d3680671c13f21fffd4112113ac64e52cb477c4a55e793,862ffd86f92637553822512ba07bb5ab6ac3e604bafa7b0a49589a6ea5d79df1,0.049886565655469894,3.677041929215193,263454720,50331648,140,142," The amount of water passing through the river at one point in time is 4000 gallons. After a day of heavy rain, the amount of water passing through the river doubles at the same point. So, the amount of water passing through the river at that point is 4000 * 2 = 8000 gallons. On the third day, the volume of water passing through the river at that point increases by 6000 gallons. So, the amount of water passing through the river at that point is 8000 + 6000 = 14000 gallons. The answer is 14000.
+
+"
+857,full,14000,14000,boundary,335,141,41f60727753ff3f104d3680671c13f21fffd4112113ac64e52cb477c4a55e793,d91c7c775fd99d69d705c089a577f88fa844c0b870a17c0a7237fa6873b6bb3d,0.04700540378689766,6.377838894724846,263454720,201326592,0,0," The amount of water passing through the river at one point in time is 4000 gallons. After a day of heavy rain, the amount of water passing through the river doubles at the same point. So, the amount of water passing through the river is 4000 * 2 = 8000 gallons. On the third day, the volume of water passing through the river at that point increases by 6000 gallons. So, the total amount of water passing through the river at that point is 8000 + 6000 = 14000 gallons. The answer is 14000.
+
+"
+857,shared,14000,14000,boundary,335,143,41f60727753ff3f104d3680671c13f21fffd4112113ac64e52cb477c4a55e793,862ffd86f92637553822512ba07bb5ab6ac3e604bafa7b0a49589a6ea5d79df1,0.046851422637701035,6.246781449764967,263454720,50331648,0,0," The amount of water passing through the river at one point in time is 4000 gallons. After a day of heavy rain, the amount of water passing through the river doubles at the same point. So, the amount of water passing through the river at that point is 4000 * 2 = 8000 gallons. On the third day, the volume of water passing through the river at that point increases by 6000 gallons. So, the amount of water passing through the river at that point is 8000 + 6000 = 14000 gallons. The answer is 14000.
+
+"
+955,full,100,100,boundary,307,134,d8afe2db40faf53c8e45933e06db7fbbc1797a7928030a2921c9a5221aeeb294,1f4fc76673f575744d201ad45d675b5bf888f66342e77e43722bbac03878d47a,0.04905837029218674,6.018720213323832,241434624,201326592,0,0," The hospital has 1000 beds. 1/5 of the beds are occupied, so 1/5 * 1000 = 200 beds are occupied. The number of unoccupied beds is 1000 - 200 = 800. 50 patients are admitted each day, so in 2 weeks (14 days), 50 * 14 = 700 patients are admitted. The number of unoccupied beds after 2 weeks is 800 - 700 = 100. The answer is 100.
+
+"
+955,shared,100,100,boundary,307,129,d8afe2db40faf53c8e45933e06db7fbbc1797a7928030a2921c9a5221aeeb294,457b0c7890758c2d3134ace1a86e18175a5e388e4a52cb3825c1509a85eb9116,0.046903517097234726,5.645458348095417,241434624,50331648,0,0," The hospital has 1000 beds. 1/5 of the beds are occupied, so 1/5 * 1000 = 200 beds are occupied. 1000 - 200 = 800 beds are unoccupied. 50 patients are admitted each day, so 50 beds are occupied each day. In 2 weeks, 50 * 14 = 700 beds are occupied. 800 - 700 = 100 beds are unoccupied. The answer is 100.
+
+"
+955,joint,100,100,boundary,307,129,d8afe2db40faf53c8e45933e06db7fbbc1797a7928030a2921c9a5221aeeb294,457b0c7890758c2d3134ace1a86e18175a5e388e4a52cb3825c1509a85eb9116,0.04692567512392998,3.3194889947772026,241434624,50331648,125,128," The hospital has 1000 beds. 1/5 of the beds are occupied, so 1/5 * 1000 = 200 beds are occupied. 1000 - 200 = 800 beds are unoccupied. 50 patients are admitted each day, so 50 beds are occupied each day. In 2 weeks, 50 * 14 = 700 beds are occupied. 800 - 700 = 100 beds are unoccupied. The answer is 100.
+
+"
+878,shared,5,5,boundary,300,72,1fcf71d4b86388c869b458a5f3433285df05ede63b89dd427e2d58e243fadac3,fae671c65130fa32846803349e971248d55bb45b5937657d130e3b75595f34ef,0.046969618648290634,3.1450469978153706,235929600,50331648,0,0," Julie sold 14 glasses. The boys sold 32 - 14 = 18 glasses. Since the boys sold an equal number of glasses, each boy sold 18 / 2 = 9 glasses. Julie sold 14 - 9 = 5 more glasses than Micah. The answer is 5.
+
+"
+878,joint,5,5,boundary,300,72,1fcf71d4b86388c869b458a5f3433285df05ede63b89dd427e2d58e243fadac3,fae671c65130fa32846803349e971248d55bb45b5937657d130e3b75595f34ef,0.04692806676030159,1.8747113160789013,235929600,50331648,68,71," Julie sold 14 glasses. The boys sold 32 - 14 = 18 glasses. Since the boys sold an equal number of glasses, each boy sold 18 / 2 = 9 glasses. Julie sold 14 - 9 = 5 more glasses than Micah. The answer is 5.
+
+"
+878,full,5,5,boundary,300,72,1fcf71d4b86388c869b458a5f3433285df05ede63b89dd427e2d58e243fadac3,fae671c65130fa32846803349e971248d55bb45b5937657d130e3b75595f34ef,0.046602148562669754,3.2111089192330837,235929600,201326592,0,0," Julie sold 14 glasses. The boys sold 32 - 14 = 18 glasses. Since the boys sold an equal number of glasses, each boy sold 18 / 2 = 9 glasses. Julie sold 14 - 9 = 5 more glasses than Micah. The answer is 5.
+
+"
+763,joint,100,100,boundary,320,124,f1de4b44f9ec812ba47d0ec772ca3b521f187de7ba079f4d8e962ba0bb33b5fc,a9624817c44995895df6994473e854a4bd04d48db6cefc5969001bf2d072abde,0.0535937063395977,3.2292165979743004,251658240,50331648,119,123," Let's denote the number of cases needed for the first house as x. Then the second house needs 2x, and the third house needs 2x. The total number of cases is x + 2x + 2x = 250. Combining like terms, we get 5x = 250. Dividing both sides by 5, we get x = 50. So the first house needs 50 cases, the second needs 100 cases, and the third needs 100 cases. The answer is 100.
+
+"
+763,full,100,100,boundary,320,135,f1de4b44f9ec812ba47d0ec772ca3b521f187de7ba079f4d8e962ba0bb33b5fc,234cb8c817b953b4bc59519a7a08aa9e92dfeff0e7722c446e497bbc8ca94bd4,0.04688246548175812,6.091924674808979,251658240,201326592,0,0," Let's denote the number of cases needed for the first house as x. Then, the second house needs 2x, and the third house needs 2x. The total number of cases is x + 2x + 2x = 5x. We know that 5x = 250, so x = 250 / 5 = 50. The first house needs 50 cases, the second house needs 2 * 50 = 100 cases, and the third house needs 2 * 50 = 100 cases. The answer is 100.
+
+"
+763,shared,100,100,boundary,320,124,f1de4b44f9ec812ba47d0ec772ca3b521f187de7ba079f4d8e962ba0bb33b5fc,a9624817c44995895df6994473e854a4bd04d48db6cefc5969001bf2d072abde,0.04681191220879555,5.423752889037132,251658240,50331648,0,0," Let's denote the number of cases needed for the first house as x. Then the second house needs 2x, and the third house needs 2x. The total number of cases is x + 2x + 2x = 250. Combining like terms, we get 5x = 250. Dividing both sides by 5, we get x = 50. So the first house needs 50 cases, the second needs 100 cases, and the third needs 100 cases. The answer is 100.
+
+"

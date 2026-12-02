@@ -1,0 +1,1 @@
+{"model": "ouro-1.4b", "engine": "pipeline", "selected": "1:2", "criterion": "post-prefill decode_s", "target": 4, "cal_sha256": "be760a4ef57e5f671ac34b9a45c257bc14511522272a700c7801c905978ae009"}
