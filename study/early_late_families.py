@@ -149,6 +149,8 @@ class PromptAttention:
             mask &= p[:, None] - p[None, :] < window
         scores = (q @ k.transpose(-1, -2)).float() / math.sqrt(q.shape[-1])
         prob = scores.masked_fill_(~mask, -torch.inf).softmax(-1)
+        if getattr(self, "observer", None) is not None:
+            self.observer(prob, window)
         if self.ent is not None:
             self.ent.append(entropy_row(prob, window))
         return (prob.to(v.dtype) @ v)[0].transpose(0, 1)

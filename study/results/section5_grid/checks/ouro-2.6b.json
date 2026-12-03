@@ -1,0 +1,6 @@
+{
+  "model": "ouro-2.6b",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 192
+}

@@ -1,0 +1,13 @@
+model,dataset,scope,texts,measure,component,old,new
+inkling-2-mini,2Wiki,all loops,4096,attention entropy,layer,0.8533,0.8510559599612262
+inkling-2-mini,2Wiki,all loops,4096,attention entropy,loop,0.0542,0.055605917199667815
+inkling-2-mini,2Wiki,all loops,4096,attention entropy,interaction,0.0926,0.09333812283910597
+inkling-2-mini,2Wiki,without loop 1,4096,attention entropy,layer,0.9827,0.9819034586115484
+inkling-2-mini,2Wiki,without loop 1,4096,attention entropy,loop,0.0088,0.009397255456293531
+inkling-2-mini,2Wiki,without loop 1,4096,attention entropy,interaction,0.0085,0.008699285932158103
+inkling-2-mini,MuSiQue,all loops,4096,attention entropy,layer,0.7839,0.7679345291276926
+inkling-2-mini,MuSiQue,all loops,4096,attention entropy,loop,0.0984,0.10933982920719759
+inkling-2-mini,MuSiQue,all loops,4096,attention entropy,interaction,0.1177,0.12272564166510987
+inkling-2-mini,MuSiQue,without loop 1,4096,attention entropy,layer,0.976,0.9751001902813171
+inkling-2-mini,MuSiQue,without loop 1,4096,attention entropy,loop,0.0133,0.014069766148756194
+inkling-2-mini,MuSiQue,without loop 1,4096,attention entropy,interaction,0.0107,0.01083004356992674

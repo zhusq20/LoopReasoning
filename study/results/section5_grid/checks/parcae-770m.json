@@ -1,0 +1,6 @@
+{
+  "model": "parcae-770m",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 60
+}

@@ -1,0 +1,13 @@
+model,dataset,scope,texts,measure,component,old,new
+tml-d24-varloop-research,2Wiki,all loops,4096,attention entropy,layer,0.8455,0.8448936492506693
+tml-d24-varloop-research,2Wiki,all loops,4096,attention entropy,loop,0.0876,0.08806783111681156
+tml-d24-varloop-research,2Wiki,all loops,4096,attention entropy,interaction,0.0669,0.0670385196325191
+tml-d24-varloop-research,2Wiki,without loop 1,4096,attention entropy,layer,0.996,0.9959137614517397
+tml-d24-varloop-research,2Wiki,without loop 1,4096,attention entropy,loop,0.0014,0.0014441908359575416
+tml-d24-varloop-research,2Wiki,without loop 1,4096,attention entropy,interaction,0.0026,0.0026420477123027812
+tml-d24-varloop-research,MuSiQue,all loops,4096,attention entropy,layer,0.7969,0.7905593236557172
+tml-d24-varloop-research,MuSiQue,all loops,4096,attention entropy,loop,0.1184,0.12154206376759474
+tml-d24-varloop-research,MuSiQue,all loops,4096,attention entropy,interaction,0.0847,0.08789861257668805
+tml-d24-varloop-research,MuSiQue,without loop 1,4096,attention entropy,layer,0.9951,0.995001893651317
+tml-d24-varloop-research,MuSiQue,without loop 1,4096,attention entropy,loop,0.0021,0.002115757256960176
+tml-d24-varloop-research,MuSiQue,without loop 1,4096,attention entropy,interaction,0.0028,0.0028823490917229025

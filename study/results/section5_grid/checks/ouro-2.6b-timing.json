@@ -1,0 +1,8 @@
+{
+  "model": "ouro-2.6b",
+  "pilot_texts": 32,
+  "full_design_gpu_hours": 60.98873300912644,
+  "skip_fraction": 0.5,
+  "split_fraction": 0.25,
+  "selected_skip_gpu_hours": 24.146630700501532
+}

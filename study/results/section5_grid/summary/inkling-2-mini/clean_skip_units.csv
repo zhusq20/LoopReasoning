@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+inkling-2-mini,2Wiki,answer,1969,1969
+inkling-2-mini,2Wiki,other,524905,526287
+inkling-2-mini,GSM8K,final,2048,2048
+inkling-2-mini,GSM8K,ordinary,73499,73499
+inkling-2-mini,GSM8K,other,146726,148784
+inkling-2-mini,GSM8K,copy,13855,13855
+inkling-2-mini,GSM8K,computed,5535,5535
+inkling-2-mini,GSM8K,repeated_result,956,956
+inkling-2-mini,MuSiQue,answer,2685,2753
+inkling-2-mini,MuSiQue,other,431783,437389
+inkling-2-mini,WikiText,ordinary,364459,366465
+inkling-2-mini,WikiText,copy,23779,23779
+inkling-2-mini,WikiText,other,91219,91765

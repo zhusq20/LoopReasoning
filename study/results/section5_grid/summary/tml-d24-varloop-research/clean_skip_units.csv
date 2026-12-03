@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+tml-d24-varloop-research,2Wiki,answer,1969,1969
+tml-d24-varloop-research,2Wiki,other,524905,526287
+tml-d24-varloop-research,GSM8K,computed,5535,5535
+tml-d24-varloop-research,GSM8K,final,2048,2048
+tml-d24-varloop-research,GSM8K,copy,13855,13855
+tml-d24-varloop-research,GSM8K,other,146726,148784
+tml-d24-varloop-research,GSM8K,ordinary,73499,73499
+tml-d24-varloop-research,GSM8K,repeated_result,956,956
+tml-d24-varloop-research,MuSiQue,answer,2685,2753
+tml-d24-varloop-research,MuSiQue,other,431783,437389
+tml-d24-varloop-research,WikiText,copy,23779,23779
+tml-d24-varloop-research,WikiText,other,91219,91765
+tml-d24-varloop-research,WikiText,ordinary,364459,366465

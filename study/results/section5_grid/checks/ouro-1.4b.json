@@ -1,0 +1,8 @@
+{
+  "model": "ouro-1.4b",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 96,
+  "original_2wiki_texts": 64,
+  "max_entropy_difference": 4.76837158203125e-07
+}

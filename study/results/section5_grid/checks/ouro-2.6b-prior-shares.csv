@@ -1,0 +1,13 @@
+model,dataset,scope,texts,measure,component,old,new
+ouro-2.6b,2Wiki,all loops,4096,attention entropy,layer,0.768,0.7672644105252253
+ouro-2.6b,2Wiki,all loops,4096,attention entropy,loop,0.0856,0.08599957270291432
+ouro-2.6b,2Wiki,all loops,4096,attention entropy,interaction,0.1464,0.14673601677186035
+ouro-2.6b,2Wiki,without loop 1,4096,attention entropy,layer,0.9941,0.9940155118287138
+ouro-2.6b,2Wiki,without loop 1,4096,attention entropy,loop,0.0011,0.0011458472106857449
+ouro-2.6b,2Wiki,without loop 1,4096,attention entropy,interaction,0.0048,0.004838640960600362
+ouro-2.6b,MuSiQue,all loops,4096,attention entropy,layer,0.7475,0.7479823673376655
+ouro-2.6b,MuSiQue,all loops,4096,attention entropy,loop,0.0988,0.09870936340248579
+ouro-2.6b,MuSiQue,all loops,4096,attention entropy,interaction,0.1537,0.1533082692598487
+ouro-2.6b,MuSiQue,without loop 1,4096,attention entropy,layer,0.9936,0.9935570705850327
+ouro-2.6b,MuSiQue,without loop 1,4096,attention entropy,loop,0.0007,0.0008233015658272565
+ouro-2.6b,MuSiQue,without loop 1,4096,attention entropy,interaction,0.0057,0.005619627849140044

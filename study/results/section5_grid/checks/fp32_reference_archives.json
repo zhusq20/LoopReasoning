@@ -1,0 +1,32 @@
+{
+  "Qwen3-1.7B-Base": {
+    "sha256": "c8f61d0ea6041a9eeb169f8610b15b18870e6309a7ccb1d877dbf9c09a4eb5e0",
+    "archive_integrity": "ok",
+    "paired_texts": 64,
+    "mean_absolute_difference_nat": {
+      "all": 0.07252741768024862,
+      "front": 0.05602054271730594,
+      "back": 0.04745816928334534
+    }
+  },
+  "SmolLM2-1.7B": {
+    "sha256": "00ec703a8b5e91df25e2ad99d408cbea3a7d546a5bbd00c6939027863328fa3e",
+    "archive_integrity": "ok",
+    "paired_texts": 64,
+    "mean_absolute_difference_nat": {
+      "all": 0.08921105228364468,
+      "front": 0.06928559090010822,
+      "back": 0.03586733764677774
+    }
+  },
+  "Qwen3-4B-Base": {
+    "sha256": "d8cc73373535fdacbef766b740917be10f019fa5cdcd2d963a72b0a5e624fd2e",
+    "archive_integrity": "ok",
+    "paired_texts": 64,
+    "mean_absolute_difference_nat": {
+      "all": 0.05265619183774106,
+      "front": 0.04651695357460994,
+      "back": 0.039373716892441735
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model": "tml-d24-varloop-research",
+  "pilot_texts": 32,
+  "full_design_gpu_hours": 41.28230489883038,
+  "skip_fraction": 0.5,
+  "split_fraction": 0.25,
+  "selected_skip_gpu_hours": 16.032707749299327
+}

@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+ifm-ouro,2Wiki,other,40120,43200
+ifm-ouro,2Wiki,answer,151,159
+ifm-ouro,GSM8K,final,171,171
+ifm-ouro,GSM8K,ordinary,6115,6483
+ifm-ouro,GSM8K,computed,463,463
+ifm-ouro,GSM8K,copy,1153,1161
+ifm-ouro,GSM8K,other,11403,12597
+ifm-ouro,GSM8K,repeated_result,81,81
+ifm-ouro,MuSiQue,other,32097,34809
+ifm-ouro,MuSiQue,answer,221,227
+ifm-ouro,WikiText,copy,2025,2026
+ifm-ouro,WikiText,other,7147,7379
+ifm-ouro,WikiText,ordinary,30699,30720

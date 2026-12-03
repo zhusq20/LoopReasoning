@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+Qwen3-1.7B-Base,2Wiki,other,486610,526287
+Qwen3-1.7B-Base,2Wiki,answer,1919,1969
+Qwen3-1.7B-Base,GSM8K,computed,5534,5535
+Qwen3-1.7B-Base,GSM8K,copy,13790,13855
+Qwen3-1.7B-Base,GSM8K,other,132404,148784
+Qwen3-1.7B-Base,GSM8K,final,2048,2048
+Qwen3-1.7B-Base,GSM8K,ordinary,69396,73499
+Qwen3-1.7B-Base,GSM8K,repeated_result,956,956
+Qwen3-1.7B-Base,MuSiQue,other,403721,437389
+Qwen3-1.7B-Base,MuSiQue,answer,2596,2753
+Qwen3-1.7B-Base,WikiText,other,87987,91765
+Qwen3-1.7B-Base,WikiText,ordinary,364178,366465
+Qwen3-1.7B-Base,WikiText,copy,23768,23779

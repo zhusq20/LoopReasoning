@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+SmolLM2-1.7B,2Wiki,answer,1955,1969
+SmolLM2-1.7B,2Wiki,other,505933,526287
+SmolLM2-1.7B,GSM8K,final,2048,2048
+SmolLM2-1.7B,GSM8K,copy,13852,13855
+SmolLM2-1.7B,GSM8K,ordinary,73040,73499
+SmolLM2-1.7B,GSM8K,other,144591,148784
+SmolLM2-1.7B,GSM8K,computed,5535,5535
+SmolLM2-1.7B,GSM8K,repeated_result,956,956
+SmolLM2-1.7B,MuSiQue,answer,2669,2753
+SmolLM2-1.7B,MuSiQue,other,420907,437389
+SmolLM2-1.7B,WikiText,copy,23779,23779
+SmolLM2-1.7B,WikiText,ordinary,364457,366465
+SmolLM2-1.7B,WikiText,other,91215,91765

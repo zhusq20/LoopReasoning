@@ -1,0 +1,8 @@
+{
+  "model": "inkling-2-mini",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 48,
+  "original_2wiki_texts": 64,
+  "max_entropy_difference": 4.76837158203125e-07
+}

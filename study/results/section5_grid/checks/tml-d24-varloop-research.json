@@ -1,0 +1,6 @@
+{
+  "model": "tml-d24-varloop-research",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 72
+}

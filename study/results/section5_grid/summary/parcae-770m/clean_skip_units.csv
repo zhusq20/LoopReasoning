@@ -1,0 +1,14 @@
+model,dataset,category,clean,units
+parcae-770m,2Wiki,answer,1917,1969
+parcae-770m,2Wiki,other,488966,526287
+parcae-770m,GSM8K,copy,13790,13855
+parcae-770m,GSM8K,ordinary,69571,73499
+parcae-770m,GSM8K,other,136048,148784
+parcae-770m,GSM8K,computed,5534,5535
+parcae-770m,GSM8K,final,2048,2048
+parcae-770m,GSM8K,repeated_result,956,956
+parcae-770m,MuSiQue,answer,2597,2753
+parcae-770m,MuSiQue,other,406490,437389
+parcae-770m,WikiText,copy,23769,23779
+parcae-770m,WikiText,ordinary,366192,366465
+parcae-770m,WikiText,other,90976,91765

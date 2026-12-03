@@ -1,0 +1,7 @@
+model,dataset,scope,texts,measure,component,old,new
+dory1.0-4b-bf16,2Wiki,all loops,4096,attention entropy,layer,0.9899,0.9899121945244499
+dory1.0-4b-bf16,2Wiki,all loops,4096,attention entropy,loop,0.0008,0.000740910455747705
+dory1.0-4b-bf16,2Wiki,all loops,4096,attention entropy,interaction,0.0094,0.009346895019802392
+dory1.0-4b-bf16,MuSiQue,all loops,4096,attention entropy,layer,0.986,0.9861166231229983
+dory1.0-4b-bf16,MuSiQue,all loops,4096,attention entropy,loop,0.0013,0.0012170309569579363
+dory1.0-4b-bf16,MuSiQue,all loops,4096,attention entropy,interaction,0.0127,0.012666345920043781

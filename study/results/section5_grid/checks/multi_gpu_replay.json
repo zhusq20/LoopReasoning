@@ -1,0 +1,24 @@
+{
+  "model": "ouro-2.6b",
+  "reference_gpu": 6,
+  "replica_gpu": 7,
+  "match": "bitwise",
+  "records": {
+    "WikiText": [
+      10,
+      11,
+      [
+        240,
+        245
+      ]
+    ],
+    "GSM8K": [
+      10,
+      11,
+      [
+        240,
+        68
+      ]
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+model,dataset,scope,texts,measure,component,old,new
+huginn-0125,2Wiki,all loops,4096,attention entropy,layer,0.8594,0.8591514762588105
+huginn-0125,2Wiki,all loops,4096,attention entropy,loop,0.0919,0.09166833179222539
+huginn-0125,2Wiki,all loops,4096,attention entropy,interaction,0.0487,0.04918019194896412
+huginn-0125,2Wiki,without loop 1,4096,attention entropy,layer,0.9388,0.9377190775036887
+huginn-0125,2Wiki,without loop 1,4096,attention entropy,loop,0.0225,0.02315359525547272
+huginn-0125,2Wiki,without loop 1,4096,attention entropy,interaction,0.0387,0.03912732724083866
+huginn-0125,MuSiQue,all loops,4096,attention entropy,layer,0.8596,0.8614820369575636
+huginn-0125,MuSiQue,all loops,4096,attention entropy,loop,0.0883,0.0869815115169214
+huginn-0125,MuSiQue,all loops,4096,attention entropy,interaction,0.0521,0.051536451525515
+huginn-0125,MuSiQue,without loop 1,4096,attention entropy,layer,0.9279,0.9275965349711204
+huginn-0125,MuSiQue,without loop 1,4096,attention entropy,loop,0.0317,0.032573317792733175
+huginn-0125,MuSiQue,without loop 1,4096,attention entropy,interaction,0.0404,0.039830147236146425

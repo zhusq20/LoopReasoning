@@ -1,0 +1,8 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "pilot_texts": 32,
+  "full_design_gpu_hours": 23.318427355795194,
+  "skip_fraction": 1.0,
+  "split_fraction": 0.5,
+  "selected_skip_gpu_hours": 23.318427355795194
+}

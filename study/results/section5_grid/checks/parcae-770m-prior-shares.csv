@@ -1,0 +1,13 @@
+model,dataset,scope,texts,measure,component,old,new
+parcae-770m,2Wiki,all loops,4096,attention entropy,layer,0.8694,0.8696897798892713
+parcae-770m,2Wiki,all loops,4096,attention entropy,loop,0.1076,0.10759869784565987
+parcae-770m,2Wiki,all loops,4096,attention entropy,interaction,0.023,0.022711522265068822
+parcae-770m,2Wiki,without loop 1,4096,attention entropy,layer,0.9959,0.9959906868233825
+parcae-770m,2Wiki,without loop 1,4096,attention entropy,loop,0.0023,0.0022501590520800523
+parcae-770m,2Wiki,without loop 1,4096,attention entropy,interaction,0.0018,0.0017591541245374363
+parcae-770m,MuSiQue,all loops,4096,attention entropy,layer,0.8665,0.8655872962829548
+parcae-770m,MuSiQue,all loops,4096,attention entropy,loop,0.1114,0.11220535096113123
+parcae-770m,MuSiQue,all loops,4096,attention entropy,interaction,0.0221,0.022207352755913963
+parcae-770m,MuSiQue,without loop 1,4096,attention entropy,layer,0.9961,0.9960910084844594
+parcae-770m,MuSiQue,without loop 1,4096,attention entropy,loop,0.0023,0.00230415815316669
+parcae-770m,MuSiQue,without loop 1,4096,attention entropy,interaction,0.0017,0.001604833362373905

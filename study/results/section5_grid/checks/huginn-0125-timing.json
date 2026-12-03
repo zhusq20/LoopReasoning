@@ -1,0 +1,8 @@
+{
+  "model": "huginn-0125",
+  "pilot_texts": 32,
+  "full_design_gpu_hours": 37.95299132060041,
+  "skip_fraction": 0.5,
+  "split_fraction": 0.25,
+  "selected_skip_gpu_hours": 14.36076876420204
+}

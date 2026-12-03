@@ -1,0 +1,8 @@
+{
+  "model": "Qwen3-4B-Base",
+  "pilot_texts": 32,
+  "full_design_gpu_hours": 6.916165911260277,
+  "skip_fraction": 1.0,
+  "split_fraction": 0.5,
+  "selected_skip_gpu_hours": 6.916165911260277
+}

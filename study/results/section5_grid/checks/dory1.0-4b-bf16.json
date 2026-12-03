@@ -1,0 +1,6 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "noop_logits_exact": true,
+  "prefix_states_exact": true,
+  "checked_cells": 112
+}

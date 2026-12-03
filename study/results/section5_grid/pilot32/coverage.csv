@@ -1,0 +1,11 @@
+model,texts,cells,computed_units,computed_clean,forward_seconds_per_text
+Qwen3-1.7B-Base,32,28,32,32,0.06203793
+Qwen3-4B-Base,32,36,32,32,0.1038414
+SmolLM2-1.7B,32,24,32,32,0.05796336
+dory1.0-4b-bf16,32,112,32,32,0.1865967
+huginn-0125,32,132,32,32,0.7216103
+inkling-2-mini,32,48,32,32,0.2654095
+ouro-1.4b,32,96,32,32,0.1596544
+ouro-2.6b,32,192,32,32,0.3215105
+parcae-770m,32,60,32,32,0.2526643
+tml-d24-varloop-research,32,72,32,32,0.4071272
