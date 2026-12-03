@@ -151,9 +151,17 @@ Dory、Parcae 和多数 Huginn 题目在有限轮次内数值趋稳，两份 Our
 
 第二张图用入口侧、中部、出口侧各一层，纵轴是训练读出器的轮次，横轴是固定它以后读取的轮次。沿一行对照本轮、相邻轮与相隔多轮，沿一列对照不同读出器读取完全相同的状态。D112 用实际深度相同的独立层。解释时并列原轮的准确率、目标轮本地训练的准确率、材料倒序及去问题对照。正文用同一列区分证据变得难以辨认与旧读法难以沿用。[跨轮读出图](study/results/early_late_loop/summary/layer_roles/2Wiki_transfer.pdf) · [换题库复核](study/results/early_late_loop/summary/layer_roles/MuSiQue_transfer.pdf)
 
-### 5.3 在真实回答中验证有文字含义的分工
+### 5.3 单向合成与分支回溯发生在草稿的哪些位置？
 
-用水球题的算式与单位展示同一回答内的两种变化。七份发布权重的事实题图册已完成；在自然续写上把候选分差、轮末选词和少量局部干预对齐，仍待测量。J-Lens 用来观察候选何时可表达，同位置的轮末原生预测核对选词。只有早晚轮对不同内容的选择性改变在留出题与干预续写中都再现时，才给这层命名具体功能。扩散类比放在本节结尾，用数字总概率与数字内部的正确结果概率把“由粗到细”写成可检验的预期。[七模型图册](study/results/early_late_loop/summary/layer_roles/2Wiki_released_models.pdf) · [自然回答与测量计划](study/EARLY_LATE_LOOP_ROLES_PLAN_zh.md)
+先用毛衣题展示后一步怎样使用已经写出的中间结果，再用募捐题标出原假设、替代解释及返回的依据。按整句在上下文中的功能定位第一个有文字的片段，区分单向合成、沿原路验算、提出备选和选择解释。36 份自然草稿的重放给出句首、句内的全词表概率变化；3 道题含明确备选解释，单列其覆盖。接着用同一前文的真实分叉续写检验，换一个片段以后两条路线会分开还是重新会合。七份发布权重的事实题逐层图已经完成，回答级的层内干预待做。扩散类比留作可检验的推测。[自然草稿图与逐句依据](study/results/inkling_draft_dynamics/reasoning_moves/README.md) · [分叉续写](study/results/inkling_draft_dynamics/word_forks.json)
+
+### 5.4 在不同轮次训练，共享参数会往哪里改？
+
+以公开训练方式为参照做更大样本的续训。Ouro 在同样四轮计算下比较按退出门加权各轮预测损失和只在末轮算预测损失。Dory、Huginn、Parcae 保留各自公开的反传窗口与参数更新范围，对照缩小训练轮数的分散程度。Inkling 两版在同一文本 LoRA 口径下比较固定三轮与公开的可变中训练数。正文用 Ouro 分离计算轮数与监督轮数，用 Inkling 比较同一种训练改动在数学题面及聊天模板下的状态轨迹。[训练配方、语料与结果](study/results/section5_corpus_training/README.md)
+
+先导实验在同一批 GSM8K 题上比较固定浅轮、默认轮数、深轮和等计算量的混合轮数。IFM middle 的逐层图展示梯度方向差在哪些共享层更大。留出题上使用中间计算结果、最终数字和固定题文的状态轨迹三种读数。[七模型短续训先导](study/results/section5_released_training/README.md) · [IFM 逐层先导](study/results/section5_training_gradients/README.md)
+
+再用真实百科段落和参考解法中间的计算结果，把每条固定前缀的状态移动和梯度配起来。Huginn 与 Parcae 的晚轮状态越接近，相邻轮的梯度方向越一致，梯度长度变化的证据较弱。固定版 Inkling 每隔三轮的状态和梯度比相邻轮更相近，分析训练监督位置时要考虑轮次所处相位。[逐样本梯度、状态与门控](study/results/section5_gradient_gate_correlations/README.md)
 
 ## 第六节 KV Sharing and Speculative Decoding Across Loops（逐轮 KV 共享与推测解码）
 
@@ -223,6 +231,9 @@ LoopTitan 比较了两种同样深的稀疏模型。一组中间层执行两遍�
 | [词位与抽样重复率](study/TOKEN_POSITIONS_zh.md) | 3、6 | 普通词、算式、答案位差异；独立采样与接受率分开 |
 | [自然生成与物理层](study/NATURAL_PROFILE_zh.md) | 4、5 | 40,716 个实际生成位置供轮末比较与同前缀重放，原有物理层热图测位移 |
 | [七份权重的回答与层内分工](study/EARLY_LATE_LOOP_ROLES_PLAN_zh.md) | 5 主证据（规划） | 实际回答片段、轮次与共享层的词表读出、定点干预；已有题末读出作为参照 |
+| [七个发布模型的训练轮数](study/results/section5_released_training/README.md)及[IFM 逐层先导](study/results/section5_training_gradients/README.md) | 5.4 | 同一检查点的训练梯度、实际参数改动、不同轮次的参考解答预测和状态收敛 |
+| [按发布训练配方扩样本](study/results/section5_corpus_training/README.md) | 5.4 | 公开 SFT、百科文本与 Huginn 原预训练分片上的续训对照 |
+| [梯度、状态与门控的相关性](study/results/section5_gradient_gate_correlations/README.md) | 5.4 | 七个发布检查点上的逐样本配对、Inkling 隔三轮比较、Dory 精度对照和 Ouro 等预算早停 |
 | [平均轨迹](study/MEAN_TRAJECTORIES_zh.md) | 4 附录 | 题目等权与位置等权、平均抵消的控制 |
 | [64 轮端点](study/results/loop64_distance/README.md)、[128 轮跟踪](study/results/loop128_distance/README.md)、[相邻残差](study/results/loop64_fixed_point/README.md) | 4 主证据 | 完整状态、多终点、独立新题、精度及持续性 |
 | [七模型周期比较](study/results/loop_period_models/README.md) | 4 | 固定版三轮、可变版小幅两轮、其他模型差异；训练成因解读采用新消融修正 |

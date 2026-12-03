@@ -155,12 +155,13 @@ class PromptAttention:
 
 
 class ReleasedFamily:
-    def __init__(self, name, path):
+    def __init__(self, name, path, *, initial_capacity=8192):
         self.name = name
         self.R = DEPTHS[name][0]
         self.ink = name.startswith(("inkling", "tml-"))
         self.seeded = name.startswith(("parcae", "huginn"))
         self.dory = name.startswith("dory")
+        self.initial_capacity = initial_capacity
         self.tk = Tokenizer.from_file(str(path / "tokenizer.json"))
         self.att = PromptAttention()
         cfg = json.loads((path / "config.json").read_text())
@@ -261,7 +262,7 @@ class ReleasedFamily:
             else:
                 std, scale = self.m.cfg.init.get_std("embedding"), self.m.m.emb_scale
             # Generate a fixed-capacity sequence so appending a correct or generated suffix preserves the initial prefix.
-            cap = max(8192, len(ids))
+            cap = max(self.initial_capacity, len(ids))
             cache_key = (key, alternate, cap)
             if getattr(self, "seed_key", None) != cache_key:
                 init = torch.empty(cap, self.width)
