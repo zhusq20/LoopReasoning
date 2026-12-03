@@ -1,0 +1,145 @@
+model,reference,data,comparison,correlation
+ouro,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.6136
+ouro,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.1461
+ouro,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.4713
+ouro,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.7132
+ouro,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.2727
+ouro,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.3970
+ouro-raw-injection,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.6032
+ouro-raw-injection,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.1222
+ouro-raw-injection,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.4819
+ouro-raw-injection,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.6446
+ouro-raw-injection,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.1696
+ouro-raw-injection,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.5351
+middle,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.2665
+middle,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.3744
+middle,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.0001
+middle,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.1863
+middle,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.4178
+middle,d28,2048 2Wiki prompts,all loops in order against the whole plain model,-0.0058
+middle-prelude-injection,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.6637
+middle-prelude-injection,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.5101
+middle-prelude-injection,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.2242
+middle-prelude-injection,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.6343
+middle-prelude-injection,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.4778
+middle-prelude-injection,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.3271
+huginn,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.3401
+huginn,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.3386
+huginn,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.1888
+huginn,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.3931
+huginn,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.4046
+huginn,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.3544
+ouro-1.4b,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.5428
+ouro-1.4b,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.0041
+ouro-1.4b,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.2979
+ouro-1.4b,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.5864
+ouro-1.4b,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.0069
+ouro-1.4b,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.4884
+ouro-2.6b,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.2216
+ouro-2.6b,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.1428
+ouro-2.6b,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.3868
+ouro-2.6b,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.1583
+ouro-2.6b,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.2679
+ouro-2.6b,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.2845
+huginn-0125,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.2890
+huginn-0125,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.2371
+huginn-0125,d112,2048 2Wiki prompts,all loops in order against the whole plain model,-0.1140
+huginn-0125,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.4190
+huginn-0125,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.3743
+huginn-0125,d28,2048 2Wiki prompts,all loops in order against the whole plain model,-0.1244
+parcae-770m,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.5846
+parcae-770m,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.6255
+parcae-770m,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.2428
+parcae-770m,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.6741
+parcae-770m,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.6758
+parcae-770m,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.2980
+inkling-2-mini,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.2320
+inkling-2-mini,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.0373
+inkling-2-mini,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.2751
+inkling-2-mini,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.1339
+inkling-2-mini,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.1822
+inkling-2-mini,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.3094
+tml-d24-varloop-research,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.4203
+tml-d24-varloop-research,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.1037
+tml-d24-varloop-research,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.3290
+tml-d24-varloop-research,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.2293
+tml-d24-varloop-research,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,-0.2627
+tml-d24-varloop-research,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.4267
+dory1.0-4b-bf16,d112,2048 2Wiki prompts,loop 1 against the whole plain model,0.4165
+dory1.0-4b-bf16,d112,2048 2Wiki prompts,mean of later loops against the whole plain model,0.2877
+dory1.0-4b-bf16,d112,2048 2Wiki prompts,all loops in order against the whole plain model,0.2636
+dory1.0-4b-bf16,d28,2048 2Wiki prompts,loop 1 against the whole plain model,0.3859
+dory1.0-4b-bf16,d28,2048 2Wiki prompts,mean of later loops against the whole plain model,0.2384
+dory1.0-4b-bf16,d28,2048 2Wiki prompts,all loops in order against the whole plain model,0.1612
+ouro,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6147
+ouro,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.1161
+ouro,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4706
+ouro,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.7054
+ouro,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.2340
+ouro,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4060
+ouro-raw-injection,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6112
+ouro-raw-injection,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.1102
+ouro-raw-injection,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4812
+ouro-raw-injection,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6375
+ouro-raw-injection,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.1740
+ouro-raw-injection,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.5551
+middle,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.2244
+middle,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.3963
+middle,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.0240
+middle,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.1352
+middle,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.4278
+middle,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.0277
+middle-prelude-injection,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6556
+middle-prelude-injection,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.4923
+middle-prelude-injection,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.2123
+middle-prelude-injection,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6145
+middle-prelude-injection,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.4497
+middle-prelude-injection,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3338
+huginn,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3203
+huginn,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.3142
+huginn,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.1763
+huginn,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3802
+huginn,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.3757
+huginn,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3589
+ouro-1.4b,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.5537
+ouro-1.4b,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.0116
+ouro-1.4b,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3368
+ouro-1.4b,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.5962
+ouro-1.4b,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.0280
+ouro-1.4b,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.5062
+ouro-2.6b,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.2361
+ouro-2.6b,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.1410
+ouro-2.6b,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4090
+ouro-2.6b,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.1720
+ouro-2.6b,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.2824
+ouro-2.6b,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.2957
+huginn-0125,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3081
+huginn-0125,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.2685
+huginn-0125,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,-0.0524
+huginn-0125,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.4261
+huginn-0125,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.3995
+huginn-0125,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,-0.0845
+parcae-770m,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6223
+parcae-770m,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.6318
+parcae-770m,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.2789
+parcae-770m,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.6852
+parcae-770m,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.6623
+parcae-770m,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3154
+inkling-2-mini,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3198
+inkling-2-mini,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.0094
+inkling-2-mini,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3875
+inkling-2-mini,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.2115
+inkling-2-mini,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.1532
+inkling-2-mini,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.3878
+tml-d24-varloop-research,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.5326
+tml-d24-varloop-research,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.0754
+tml-d24-varloop-research,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4017
+tml-d24-varloop-research,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3389
+tml-d24-varloop-research,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,-0.2231
+tml-d24-varloop-research,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.4955
+dory1.0-4b-bf16,d112,1249 MuSiQue prompts,loop 1 against the whole plain model,0.4188
+dory1.0-4b-bf16,d112,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.2578
+dory1.0-4b-bf16,d112,1249 MuSiQue prompts,all loops in order against the whole plain model,0.2842
+dory1.0-4b-bf16,d28,1249 MuSiQue prompts,loop 1 against the whole plain model,0.3964
+dory1.0-4b-bf16,d28,1249 MuSiQue prompts,mean of later loops against the whole plain model,0.2190
+dory1.0-4b-bf16,d28,1249 MuSiQue prompts,all loops in order against the whole plain model,0.1848

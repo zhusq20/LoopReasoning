@@ -141,6 +141,8 @@ Dory、Parcae 和多数 Huginn 题目在有限轮次内数值趋稳，两份 Our
 
 ## 第五节 How Do Layers Specialize Within and Across Loops?（一轮内部和不同轮次之间，层怎样分工？）
 
+2026 年 12 月 3 日：本节正在重新规划，下面四个小节是此前的安排。新计划围绕“轮 × 层”一张表，用直接测量和跳过干预回答轮内与轮间的分工，并与普通 LLM 对照，待实验完成后改写本节。[第五节新计划](study/SECTION5_LAYER_LOOP_PLAN_zh.md)
+
 本节用两张主图回答两种不同的问题。第一张固定题末位置，沿层读出证据、实体与答案，比较一轮的入口、中部和出口。第二张在一个轮次训练读出器，固定它，沿轮次检查同一物理层是否继续用相近的方式表示同一项信息。两图都将普通 Transformer 语言模型放在循环模型旁，累计执行深度逐层对齐。[两张主图与数据](study/results/early_late_loop/summary/layer_roles/README.md)
 
 ### 5.1 一轮的入口、中部和出口分别能读到什么？

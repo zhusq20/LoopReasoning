@@ -1,5 +1,7 @@
 # 冻结 Looped LM 的深度实验
 
+[第五节计划：轮内和轮间，共享层各干什么，和普通 LLM 差多少](SECTION5_LAYER_LOOP_PLAN_zh.md) 待执行。它在七份发布权重和三份普通 LLM 的每次层执行上量注意力、更新幅度和跳过后的损失变化。[先导核对](results/section5_grid/prelim/README.md)
+
 [Seven-checkpoint paper figures, English captions and LaTeX](results/infra_figures/README.md) cover shallow prediction on GSM8K and MATH-500, and four prompt and output KV layouts on 128 GSM8K questions.
 
 

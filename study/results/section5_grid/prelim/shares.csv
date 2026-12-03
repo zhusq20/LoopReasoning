@@ -1,0 +1,64 @@
+model,measure,data,scope,loops,layers,layer,loop,interaction
+ouro-1.4b,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,3,24,0.2662,0.5938,0.1401
+ouro-1.4b,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,24,0.1565,0.7592,0.0843
+ouro-2.6b,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,3,48,0.2690,0.6268,0.1042
+ouro-2.6b,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,48,0.0662,0.8936,0.0401
+huginn-0125,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,31,4,0.0003,0.9996,0.0001
+huginn-0125,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,4,0.0033,0.9966,0.0001
+parcae-770m,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,7,6,0.0073,0.9834,0.0093
+parcae-770m,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,6,0.0073,0.9834,0.0093
+dory1.0-4b-bf16,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,20,0.0984,0.8654,0.0362
+inkling-2-mini,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,2,12,0.1701,0.0965,0.7333
+inkling-2-mini,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,12,0.2845,0.0987,0.6168
+tml-d24-varloop-research,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",reference loops,4,12,0.3342,0.6176,0.0482
+tml-d24-varloop-research,log relative movement of the same layer since the previous loop,"48 GSM8K questions, text written by each model",loops up to 8,7,12,0.1536,0.8270,0.0194
+ouro,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",all loops,4,28,0.5272,0.1889,0.2838
+ouro,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",without loop 1,3,28,0.6093,0.2124,0.1782
+ouro-raw-injection,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",all loops,4,28,0.5003,0.1044,0.3953
+ouro-raw-injection,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",without loop 1,3,28,0.7910,0.0736,0.1354
+middle,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",all loops,8,12,0.5863,0.1779,0.2359
+middle,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",without loop 1,7,12,0.5666,0.1982,0.2352
+middle-prelude-injection,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",all loops,8,12,0.4575,0.4715,0.0710
+middle-prelude-injection,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",without loop 1,7,12,0.5280,0.3981,0.0739
+huginn,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",all loops,8,12,0.3743,0.5098,0.1159
+huginn,normalised attention entropy,"2048 2Wiki prompts, IFM, secondary",without loop 1,7,12,0.4299,0.4359,0.1342
+ouro-1.4b,normalised attention entropy,"2048 2Wiki prompts, released",all loops,4,24,0.6480,0.1465,0.2055
+ouro-1.4b,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,3,24,0.9862,0.0002,0.0136
+ouro-2.6b,normalised attention entropy,"2048 2Wiki prompts, released",all loops,4,48,0.7680,0.0856,0.1464
+ouro-2.6b,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,3,48,0.9941,0.0011,0.0048
+huginn-0125,normalised attention entropy,"2048 2Wiki prompts, released",all loops,32,4,0.8594,0.0919,0.0487
+huginn-0125,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,31,4,0.9388,0.0225,0.0387
+parcae-770m,normalised attention entropy,"2048 2Wiki prompts, released",all loops,8,6,0.8694,0.1076,0.0230
+parcae-770m,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,7,6,0.9959,0.0023,0.0018
+inkling-2-mini,normalised attention entropy,"2048 2Wiki prompts, released",all loops,3,12,0.8533,0.0542,0.0926
+inkling-2-mini,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,2,12,0.9827,0.0088,0.0085
+tml-d24-varloop-research,normalised attention entropy,"2048 2Wiki prompts, released",all loops,5,12,0.8455,0.0876,0.0669
+tml-d24-varloop-research,normalised attention entropy,"2048 2Wiki prompts, released",without loop 1,4,12,0.9960,0.0014,0.0026
+dory1.0-4b-bf16,normalised attention entropy,"2048 2Wiki prompts, released",all loops,2,20,0.9899,0.0008,0.0094
+d112,normalised attention entropy,"2048 2Wiki prompts, IFM plain model in 4 equal segments",all segments,4,28,0.1484,0.3379,0.5137
+d28,normalised attention entropy,"2048 2Wiki prompts, IFM plain model in 4 equal segments",all segments,4,7,0.0939,0.2677,0.6384
+ouro,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",all loops,4,28,0.5211,0.1858,0.2931
+ouro,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",without loop 1,3,28,0.6114,0.2005,0.1881
+ouro-raw-injection,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",all loops,4,28,0.4999,0.1010,0.3991
+ouro-raw-injection,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",without loop 1,3,28,0.8029,0.0579,0.1392
+middle,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",all loops,8,12,0.5951,0.1526,0.2523
+middle,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",without loop 1,7,12,0.5782,0.1694,0.2524
+middle-prelude-injection,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",all loops,8,12,0.5039,0.4306,0.0655
+middle-prelude-injection,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",without loop 1,7,12,0.5782,0.3534,0.0684
+huginn,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",all loops,8,12,0.3920,0.4892,0.1189
+huginn,normalised attention entropy,"1249 MuSiQue prompts, IFM, secondary",without loop 1,7,12,0.4538,0.4053,0.1409
+ouro-1.4b,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,4,24,0.6224,0.1670,0.2105
+ouro-1.4b,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,3,24,0.9821,0.0004,0.0175
+ouro-2.6b,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,4,48,0.7475,0.0988,0.1537
+ouro-2.6b,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,3,48,0.9936,0.0007,0.0057
+huginn-0125,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,32,4,0.8596,0.0883,0.0521
+huginn-0125,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,31,4,0.9279,0.0317,0.0404
+parcae-770m,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,8,6,0.8665,0.1114,0.0221
+parcae-770m,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,7,6,0.9961,0.0023,0.0017
+inkling-2-mini,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,3,12,0.7839,0.0984,0.1177
+inkling-2-mini,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,2,12,0.9760,0.0133,0.0107
+tml-d24-varloop-research,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,5,12,0.7969,0.1184,0.0847
+tml-d24-varloop-research,normalised attention entropy,"1249 MuSiQue prompts, released",without loop 1,4,12,0.9951,0.0021,0.0028
+dory1.0-4b-bf16,normalised attention entropy,"1249 MuSiQue prompts, released",all loops,2,20,0.9860,0.0013,0.0127
+d112,normalised attention entropy,"1249 MuSiQue prompts, IFM plain model in 4 equal segments",all segments,4,28,0.1476,0.3435,0.5090
+d28,normalised attention entropy,"1249 MuSiQue prompts, IFM plain model in 4 equal segments",all segments,4,7,0.0988,0.2513,0.6499
