@@ -9,8 +9,16 @@ behaves differently in a different loop.
     python study/section5_grid_stats.py selftest
     python study/section5_grid_stats.py prelim
     python study/section5_grid_stats.py shares CELLS.csv --out SHARES.csv
+    python study/section5_grid_stats.py transition CELLS.csv --crossings MEASURE --cumulative MEASURE
 
 `prelim` only reads summary tables already committed under study/results. It loads no model.
+
+`shares` and `transition` read one long table with a row per cell: model, measure, subset, loop,
+layer, value. An optional stage column marks layers that run once before the loop ("prelude") or
+after it ("coda"); they are left out of the shares and kept in the execution order. `transition`
+reports where a signed measure turns from negative to positive (--crossings) and where the running
+sum of a measure reaches 50%, 90% and 95% of its total (--cumulative), as shares of all layer
+executions.
 """
 
 import argparse
@@ -35,6 +43,11 @@ NATIVE = {
 # IFM checkpoints are reported as secondary results only.
 IFM_LOOPED = ("ouro", "ouro-raw-injection", "middle", "middle-prelude-injection", "huginn")
 IFM_PLAIN = ("d112", "d28")
+# One long-table row per cell. The optional stage column marks layers that run once before the loop
+# ("prelude") or after it ("coda"); "segment" is a plain model cut into consecutive blocks.
+KEYS = ["model", "measure", "subset"]
+STAGE_ORDER = {"prelude": 0, "loop": 1, "segment": 1, "coda": 2}
+FRACTIONS = (0.5, 0.9, 0.95)
 
 
 def shares(table):
@@ -101,6 +114,40 @@ def profile_correlation(a, b, points=48):
 def rank_agreement(a, b):
     """Spearman correlation, for per-word numbers measured in two models."""
     return float(pd.Series(a).rank().corr(pd.Series(b).rank()))
+
+
+def turns_positive(profile):
+    """Where a profile along the layer executions turns from negative to positive.
+
+    Each position is the serial number of the first non-negative execution after a negative one,
+    divided by the number of executions. Hu et al. (arXiv 2512.14064) report (ED + 1) / L for plain
+    models; whether their ED is the last negative or the first positive layer is not stated, so the
+    two numbers can differ by one layer.
+    """
+    p = np.asarray(profile, dtype=float)
+    return (np.flatnonzero((p[:-1] < 0) & (p[1:] >= 0)) + 2) / len(p)
+
+
+def cumulative_position(profile, fraction=0.9):
+    """Where the running sum of a profile reaches a share of its total, negative cells counted as zero."""
+    p = np.clip(np.asarray(profile, dtype=float), 0, None)
+    if p.sum() == 0:
+        return np.nan
+    reached = np.cumsum(p) >= fraction * p.sum() * (1 - 1e-12)
+    return float((np.argmax(reached) + 1) / len(p))
+
+
+def bootstrap_statistic(values, statistic, draws=2000, seed=20261203):
+    """Point value and 95% percentile interval of a statistic of the text-averaged profile.
+
+    values: texts x layer executions. Texts are resampled; draws where the statistic is undefined
+    (for example no turn to positive) are left out of the interval.
+    """
+    x = np.asarray(values, dtype=float)
+    rng = np.random.default_rng(seed)
+    rows = [statistic(x[rng.integers(0, len(x), len(x))].mean(0)) for _ in range(draws)]
+    low, high = np.nanpercentile(np.asarray(rows, dtype=float), [2.5, 97.5])
+    return float(statistic(x.mean(0))), float(low), float(high)
 
 
 def pairs(corr, rows, cols):
@@ -231,18 +278,71 @@ def prelim(out):
             print()
 
 
-def cell_shares(path, out):
-    """Long table with one row per cell: model, measure, subset, loop, layer, value."""
-    cells = pd.read_csv(path)
+def loop_cells(cells):
+    """Rows of the loops x layers grid, without the layers that run once before or after the loop."""
+    return cells[cells.stage.isin(["loop", "segment"])] if "stage" in cells else cells
+
+
+def in_execution_order(cells):
+    """Rows of one model, measure and subset in the order the layers run."""
+    stage = cells["stage"] if "stage" in cells else pd.Series("loop", index=cells.index)
+    assert stage.isin(STAGE_ORDER).all(), sorted(set(stage) - set(STAGE_ORDER))
+    ordered = cells.assign(stage=stage, order=stage.map(STAGE_ORDER))
+    return ordered.sort_values(["order", "loop", "layer"]).drop(columns="order").reset_index(drop=True)
+
+
+def share_table(cells):
+    """Layer, loop and interaction shares for every model, measure and subset of a long table."""
     rows = []
-    for key, g in cells.groupby(["model", "measure", "subset"], sort=False):
+    for key, g in loop_cells(cells).groupby(KEYS, sort=False):
         table = g.pivot(index="loop", columns="layer", values="value").to_numpy()
-        rows.append(dict(zip(("model", "measure", "subset"), key), scope="all loops", **shares(table)))
+        rows.append(dict(zip(KEYS, key), scope="all loops", **shares(table)))
         if table.shape[0] > 2:
+            rows.append(dict(zip(KEYS, key), scope="without loop 1", **shares(table[1:])))
+    return pd.DataFrame(rows)
+
+
+def transition_table(cells, crossings, cumulative):
+    """Where along the layer executions the work changes character, one row per position found.
+
+    crossings: measures whose sign matters, such as the cosine between what an execution writes and
+    the state it reads. Every turn from negative to positive is listed, with the number of turns.
+    cumulative: measures to add up, such as the loss increase on later text when a cell is skipped
+    at earlier positions. The executions where 50%, 90% and 95% of the total is reached are listed.
+    Positions are serial numbers of layer executions divided by their total, layers before and after
+    the loop included.
+    """
+    rows = []
+    for key, g in cells.groupby(KEYS, sort=False):
+        g = in_execution_order(g)
+        profile = g.value.to_numpy()
+        found = []
+        if key[1] in crossings:
+            turns = turns_positive(profile)
+            found += [("turns positive", len(turns), p) for p in turns] or [("turns positive", 0, np.nan)]
+        if key[1] in cumulative:
+            found += [(f"cumulative {f:.2f}", np.nan, cumulative_position(profile, f)) for f in FRACTIONS]
+        for statistic, count, position in found:
+            where = g.iloc[round(position * len(g)) - 1] if np.isfinite(position) else {}
             rows.append(
-                dict(zip(("model", "measure", "subset"), key), scope="without loop 1", **shares(table[1:]))
+                dict(
+                    zip(KEYS, key),
+                    cells=len(g),
+                    statistic=statistic,
+                    count=count,
+                    position=position,
+                    stage=where.get("stage"),
+                    loop=where.get("loop"),
+                    layer=where.get("layer"),
+                )
             )
-    result = pd.DataFrame(rows)
+    result = pd.DataFrame(
+        rows, columns=KEYS + ["cells", "statistic", "count", "position", "stage", "loop", "layer"]
+    )
+    return result.astype({"count": "Int64", "loop": "Int64", "layer": "Int64"})
+
+
+def report(result, out):
     if out:
         result.to_csv(out, index=False, float_format="%.4f")
     print(result.round(3).to_string(index=False))
@@ -275,6 +375,77 @@ def selftest():
     assert abs(rank_agreement([1, 2, 3, 4], [10, 20, 40, 30]) - 0.8) < 1e-12
     c = loop_correlations(np.tile(layer, (4, 1)) + loop[:4, None])
     assert np.allclose(c, 1)
+    # A profile that turns from negative to positive at the 4th of 5 layer executions.
+    assert np.allclose(turns_positive([0.2, -0.1, -0.3, 0.1, 0.4]), [0.8])
+    # One turn in every loop is reported as several positions, not one.
+    assert np.allclose(turns_positive([-1.0, 1.0, -1.0, 1.0]), [0.5, 1.0])
+    assert np.allclose(turns_positive([-1.0, 0.0, 0.0, 1.0]), [0.5])
+    assert len(turns_positive([0.3, 0.2, 0.1])) == 0
+    # 3 of 4 units fall short of 90% of the total, so the share is reached at the 2nd of 4 executions.
+    assert cumulative_position([3.0, 1.0, 0.0, 0.0], 0.9) == 0.5
+    # Negative cells count as zero.
+    assert abs(cumulative_position([2.0, -5.0, 2.0], 0.5) - 1 / 3) < 1e-12
+    assert np.isnan(cumulative_position([-1.0, 0.0], 0.9))
+    # Texts scattered around a profile that turns positive at the 7th of 10 executions.
+    turn = np.r_[np.full(6, -1.0), np.full(4, 1.0)]
+    last_turn = lambda p: turns_positive(p)[-1] if len(turns_positive(p)) else np.nan
+    assert bootstrap_statistic(np.tile(turn, (5, 1)), last_turn, draws=50) == (0.7, 0.7, 0.7)
+    # Resamples whose average never turns positive drop out of the interval instead of poisoning it.
+    point, low, high = bootstrap_statistic([[-1.0, 1.0], [3.0, 1.0]], last_turn, draws=50)
+    assert np.isnan(point) and low == high == 1.0
+    scattered = turn[None] + rng.normal(scale=2.0, size=(400, 10))
+    point, low, high = bootstrap_statistic(scattered, last_turn, draws=200)
+    assert point == 0.7 and low <= point <= high
+    # With only a few noisy texts the position is uncertain, and the interval has to show it.
+    point, low, high = bootstrap_statistic(scattered[:6], lambda p: cumulative_position(p, 0.5), draws=200)
+    assert low < high
+    # A long table in shuffled row order: two layers before the loop, 2 loops x 3 layers, one layer after.
+    columns = ["model", "measure", "subset", "stage", "loop", "layer", "value"]
+    cells = pd.DataFrame(
+        [
+            ("m", "write direction", "all", stage, loop_, layer_, value)
+            for stage, loop_, layer_, value in [
+                ("coda", 1, 1, 0.5),
+                ("loop", 2, 1, -0.2),
+                ("loop", 2, 2, 0.3),
+                ("loop", 2, 3, 0.4),
+                ("loop", 1, 1, 0.1),
+                ("loop", 1, 2, -0.3),
+                ("loop", 1, 3, -0.4),
+                ("prelude", 1, 2, 0.2),
+                ("prelude", 1, 1, 0.6),
+            ]
+        ],
+        columns=columns,
+    )
+    # In execution order the 7th of 9 executions, loop 2 layer 2, is the first one back above zero.
+    t = transition_table(cells, crossings=["write direction"], cumulative=[])
+    assert len(t) == 1 and t.statistic[0] == "turns positive" and t["count"][0] == 1
+    assert abs(t.position[0] - 7 / 9) < 1e-12 and t.cells[0] == 9
+    assert (t.stage[0], t.loop[0], t.layer[0]) == ("loop", 2, 2)
+    # Layers outside the loop stay out of the layer, loop and interaction shares.
+    s = share_table(cells)
+    grid = shares([[0.1, -0.3, -0.4], [-0.2, 0.3, 0.4]])
+    assert len(s) == 1 and all(abs(s[k][0] - grid[k]) < 1e-12 for k in grid)
+    # Without a stage column every row is a loop cell: 4, 3, 2, 1 nats over 2 loops x 2 layers.
+    skip = pd.DataFrame(
+        [("m", "loss increase", "all", r, l, v) for r, l, v in [(2, 2, 1.0), (1, 1, 4.0), (2, 1, 2.0), (1, 2, 3.0)]],
+        columns=[c for c in columns if c != "stage"],
+    )
+    t = transition_table(skip, crossings=[], cumulative=["loss increase"])
+    assert list(t.statistic) == ["cumulative 0.50", "cumulative 0.90", "cumulative 0.95"]
+    assert np.allclose(t.position, [0.5, 0.75, 1.0])
+    assert list(zip(t.loop, t.layer)) == [(1, 2), (2, 1), (2, 2)]
+    # A profile that never turns positive still gets a row, with a count of zero.
+    t = transition_table(skip, crossings=["loss increase"], cumulative=[])
+    assert len(t) == 1 and t["count"][0] == 0 and np.isnan(t.position[0])
+    # A stage name the ordering does not know would silently move those layers, so it is refused.
+    try:
+        transition_table(cells.replace("coda", "after"), crossings=["write direction"], cumulative=[])
+    except AssertionError:
+        pass
+    else:
+        raise SystemExit("an unknown stage name was accepted")
     print("selftest passed")
 
 
@@ -287,10 +458,17 @@ if __name__ == "__main__":
     p = sub.add_parser("shares")
     p.add_argument("cells", type=Path)
     p.add_argument("--out", type=Path)
+    p = sub.add_parser("transition")
+    p.add_argument("cells", type=Path)
+    p.add_argument("--crossings", nargs="*", default=[], metavar="MEASURE")
+    p.add_argument("--cumulative", nargs="*", default=[], metavar="MEASURE")
+    p.add_argument("--out", type=Path)
     args = parser.parse_args()
     if args.command == "selftest":
         selftest()
     elif args.command == "prelim":
         prelim(args.out)
+    elif args.command == "shares":
+        report(share_table(pd.read_csv(args.cells)), args.out)
     else:
-        cell_shares(args.cells, args.out)
+        report(transition_table(pd.read_csv(args.cells), args.crossings, args.cumulative), args.out)
