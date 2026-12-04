@@ -1,14 +1,14 @@
 model,dataset,category,clean,units
 ouro-1.4b,2Wiki,answer,1955,1969
 ouro-1.4b,2Wiki,other,505933,526287
+ouro-1.4b,GSM8K,computed,5535,5535
 ouro-1.4b,GSM8K,final,2048,2048
 ouro-1.4b,GSM8K,ordinary,73040,73499
-ouro-1.4b,GSM8K,copy,13852,13855
-ouro-1.4b,GSM8K,computed,5535,5535
 ouro-1.4b,GSM8K,other,144591,148784
+ouro-1.4b,GSM8K,copy,13852,13855
 ouro-1.4b,GSM8K,repeated_result,956,956
 ouro-1.4b,MuSiQue,answer,2669,2753
 ouro-1.4b,MuSiQue,other,420907,437389
-ouro-1.4b,WikiText,ordinary,364457,366465
 ouro-1.4b,WikiText,copy,23779,23779
 ouro-1.4b,WikiText,other,91215,91765
+ouro-1.4b,WikiText,ordinary,364457,366465
