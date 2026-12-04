@@ -3,12 +3,12 @@ huginn-0125,2Wiki,answer,1938,1969
 huginn-0125,2Wiki,other,515097,526287
 huginn-0125,GSM8K,ordinary,72362,73499
 huginn-0125,GSM8K,copy,13843,13855
-huginn-0125,GSM8K,other,146155,148784
 huginn-0125,GSM8K,computed,5528,5535
+huginn-0125,GSM8K,other,146155,148784
 huginn-0125,GSM8K,final,2048,2048
 huginn-0125,GSM8K,repeated_result,956,956
 huginn-0125,MuSiQue,answer,2635,2753
 huginn-0125,MuSiQue,other,424496,437389
 huginn-0125,WikiText,ordinary,362050,366465
-huginn-0125,WikiText,other,85708,91765
 huginn-0125,WikiText,copy,23777,23779
+huginn-0125,WikiText,other,85708,91765

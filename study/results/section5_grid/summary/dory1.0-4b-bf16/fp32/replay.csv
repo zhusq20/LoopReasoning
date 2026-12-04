@@ -1,0 +1,4 @@
+where,texts,mean_signed_difference_nat,mean_absolute_difference_nat,max_absolute_difference_nat
+all,64,0.00040763163,0.059254102,18.84613
+front,64,0.00060539215,0.051989846,18.84613
+back,64,-0.0011063251,0.03807,15.160611
