@@ -27,11 +27,11 @@ def path_of(name):
 
 
 class Engine:
-    def __init__(self, name):
+    def __init__(self, name, weights=None):
         from token_positions import load
         self.name = name
         self.R, self.K = DEPTHS[name]
-        self.model, self.tk = load(name, path_of(name))
+        self.model, self.tk = load(name, weights if weights is not None else path_of(name))
         self.backend = getattr(self.tk, "backend_tokenizer", self.tk)
         self.family = ("ink" if name.startswith(("tml", "inkling")) else
                        "dory" if name.startswith("dory") else "rlt")

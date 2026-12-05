@@ -1,0 +1,525 @@
+pair,i,donor_name,donor_gold,retrieved,fork
+Q100-Q1761-0,0,Dublin,Dublin,True,False
+Q100-Q1761-0,1,Boston,Boston,True,False
+Q103550-Q268160-0,0,The 1970s band The White Stripes performed,The White Stripes,False,False
+Q103550-Q268160-0,1,The Who,The Velvet Underground,False,False
+Q1043-Q152513-0,0,Henry Wadsworth Longfellow,Henry Wadsworth Longfellow,True,False
+Q1043-Q152513-0,1,Carolus Linnaeus,Carl Linnaeus,True,False
+Q1049580-Q191527-0,0,Bella Swan is married to Edward Cullen.,Edward Cullen,False,True
+Q1049580-Q191527-0,1,Carmela Soprano is married to Tony Soprano.,Tony Soprano,False,True
+Q105167-Q38222-0,0,George Lucas,George Lucas,True,False
+Q105167-Q38222-0,1,Jack Ryan was created by Tom Clancy.,Tom Clancy,False,False
+Q1057886-Q1480-0,0,Benigno Aquino Jr. is married to Corazon,Corazon Aquino,False,False
+Q1057886-Q1480-0,1,Draupadi,Draupadi,True,False
+Q1066012-Q19673-0,0,The user is asking to identify the entity that founded Alliance for,Al Gore,False,False
+Q1066012-Q19673-0,1,Saatchi Gallery was founded by Charles Saatchi.,Charles Saatchi,False,False
+Q106907-Q69339-0,0,Sophia Hawthorne is married to Nathaniel Hawthorne.,Nathaniel Hawthorne,False,False
+Q106907-Q69339-0,1,Federico Fellini is married to Luisa Fell,Giulietta Masina,False,False
+Q1077723-Q438048-0,0,Roy Rogers is married to Dale Evans.,Dale Evans,False,False
+Q1077723-Q438048-0,1,Marc Rowan,Chris Robinson,False,False
+Q1079140-Q35339-0,0,WWE (World Wrestling Entertainment),WWE,False,False
+Q1079140-Q35339-0,1,Indiana University,Indiana University Bloomington,True,False
+Q1104987-Q176132-0,0,Voldemort,Lord Voldemort,True,False
+Q1104987-Q176132-0,1,SPECTRE was founded by Ernst Stavro Blof,Ernst Stavro Blofeld,False,False
+Q1145306-Q16984664-0,0,Jason Blum is the founder and CEO of Blum,Blumhouse Productions,False,False
+Q1145306-Q16984664-0,1,Rabindranath Tagore was the founder and principal,University of Calcutta,False,False
+Q1149560-Q336286-0,0,Jamie Carragher plays as a defender.,defender,False,False
+Q1149560-Q336286-0,1,Bryce Harper plays as a **outfielder**.,right fielder,False,False
+Q1149560-Q336286-1,0,Alex Song plays the position of soccer player.,defender,False,False
+Q1149560-Q336286-1,1,Larry Walker plays left wing.,right fielder,False,False
+Q1156-Q12439-0,0,Detroit,Detroit,True,False
+Q1156-Q12439-0,1,Ahmedabad,Mumbai,False,False
+Q11613-Q516473-0,0,Time Life was founded by Henry Luce.,Henry Luce,False,False
+Q11613-Q516473-0,1,The entity that founded the General Services Administration is the United States,Harry S. Truman,False,False
+Q11662-Q466584-0,0,Anton Chekhov is married to Olga Knipper.,Olga Knipper,False,False
+Q11662-Q466584-0,1,"Andre Agassi is married to his longtime partner,",Steffi Graf,False,False
+Q1225-Q93341-0,0,Miles Davis,Miles Davis,True,False
+Q1225-Q93341-0,1,Bruce Springsteen,Bruce Springsteen,True,False
+Q123469-Q9235-0,0,Gottlob Frege,Georg Wilhelm Friedrich Hegel,False,False
+Q123469-Q9235-0,1,Sinclair Lewis,Sinclair Lewis,True,False
+Q123621-Q181677-0,0,Catelyn Stark was created by George R.R.,George R. R. Martin,False,False
+Q123621-Q181677-0,1,Frutiger was created by Adrian Frutiger.,Adrian Frutiger,False,False
+Q125249-Q170596-0,0,T. E. Lawrence,T. E. Lawrence,True,False
+Q125249-Q170596-0,1,William James,William James,True,False
+Q126462-Q155087-0,0,Thornton Wilder,Thornton Wilder,True,False
+Q126462-Q155087-0,1,Thomas Paine,Thomas Paine,True,False
+Q126826-Q2306-0,0,The Cure,Pink Floyd,False,False
+Q126826-Q2306-0,1,The answer is **Aerosmith**.,Aerosmith,False,False
+Q126941-Q82104-0,0,Ernst Stavro Blofeld was created by Ian,Ian Fleming,False,False
+Q126941-Q82104-0,1,J. Michael Straczynski,J. Michael Straczynski,True,False
+Q127552-Q182973-0,0,Grant Wood was employed by the Cedar Rapids Art School,University of Iowa,False,False
+Q127552-Q182973-0,1,Pixar Animation Studios,Pixar,True,False
+Q1278904-Q30875-0,0,Oscar Wilde,Oscar Wilde,True,False
+Q1278904-Q30875-0,1,Nigel Kneale,Nigel Kneale,True,False
+Q128790-Q34981-0,0,Susan Calvin was created by Jacqueline Susann.,Isaac Asimov,False,False
+Q128790-Q34981-0,1,Jules Maigret was created by Georges Simenon.,Georges Simenon,False,False
+Q129286-Q34-0,0,Denmark,Sweden,False,False
+Q129286-Q34-0,1,India,British Raj,True,False
+Q1297-Q2887-0,0,Santiago,Santiago,True,False
+Q1297-Q2887-0,1,Chicago,Chicago,True,False
+Q1299-Q189635-0,0,The Eagles,Eagles,True,False
+Q1299-Q189635-0,1,"The entity that performed ""Something"" is The Beatles.",The Beatles,False,False
+Q131117-Q1512-0,0,Robert Louis Stevenson,Robert Louis Stevenson,True,False
+Q131117-Q1512-0,1,Maria Montessori,Maria Montessori,True,False
+Q131262-Q185246-0,0,"Carl Linnaeus was a Swedish botanist, zoologist",Uppsala University,False,False
+Q131262-Q185246-0,1,University of Bologna,University of Bologna,True,False
+Q13133-Q675493-0,0,Henry VII of England,Henry VII,True,False
+Q13133-Q675493-0,1,Michelle Obama,Michelle Obama,True,False
+Q131380-Q439404-0,0,I can't provide personal information about individuals' private relationships,Lalla Ward,False,False
+Q131380-Q439404-0,1,Who is Alec Baldwin married to?,Kim Basinger,False,False
+Q131728-Q373933-0,0,Mike Mignola is a creator of comics and,Dark Horse Comics,False,False
+Q131728-Q373933-0,1,['The Walt Disney Company'],Impact Wrestling,False,False
+Q1317534-Q1638113-0,0,Blair Walsh plays as a goalkeeper.,placekicker,False,False
+Q1317534-Q1638113-0,1,Rick DiPietro plays the role of Captain Raymond,goaltender,False,False
+Q1325-Q39212-0,0,John Steinbeck,John Steinbeck,True,False
+Q1325-Q39212-0,1,Friedrich Hayek,Friedrich Hayek,True,False
+Q1326154-Q201330-0,0,goaltender,goalkeeper,False,False
+Q1326154-Q201330-0,1,Lou Gehrig played first base.,first baseman,False,False
+Q1326154-Q201330-1,0,Goalkeeper,goalkeeper,True,False
+Q1326154-Q201330-1,1,First baseman,first baseman,True,False
+Q1326154-Q201330-2,0,Steve Mandanda plays as a goalkeeper.,goalkeeper,False,False
+Q1326154-Q201330-2,1,First baseman,first baseman,True,False
+Q1326154-Q201330-3,0,Keylor Navas plays **goalkeeper**.,goalkeeper,False,False
+Q1326154-Q201330-3,1,First baseman,first baseman,True,False
+Q133054-Q9696-0,0,John F. Kennedy,John F. Kennedy,True,False
+Q133054-Q9696-0,1,Sylvia Plath,Sylvia Plath,True,False
+Q133151-Q43432-0,0,The entity that performed FutureSex/LoveSounds is Da,Justin Timberlake,False,False
+Q133151-Q43432-0,1,Ozzy Osbourne,Ozzy Osbourne,True,False
+Q133151-Q43432-1,0,"The user is asking to identify the entity that performed ""Can",Justin Timberlake,False,False
+Q133151-Q43432-1,1,Ozzy Osbourne,Ozzy Osbourne,True,False
+Q13371-Q246782-0,0,Boston Red Sox,Chicago Cubs,False,False
+Q13371-Q246782-0,1,Harvard University,Harvard University,True,False
+Q1352-Q40840-0,0,Helsinki,Tampere,False,False
+Q1352-Q40840-0,1,Sundar Pichai was born in Chennai.,Chennai,False,False
+Q1361-Q649-0,0,Moscow,Moscow,True,False
+Q1361-Q649-0,1,Hyderabad,Hyderabad,True,False
+Q138765-Q157054-0,0,Giorgio Armani,Giorgio Armani,True,False
+Q138765-Q157054-0,1,C. N. Annadurai,C. N. Annadurai,True,False
+Q1394-Q44430-0,0,WWE Velocity was created by Vince McMahon.,Vince McMahon,False,False
+Q1394-Q44430-0,1,New Economic Policy was created by Vladimir Lenin.,Vladimir Lenin,False,False
+Q1411762-Q632404-0,0,Westinghouse Electric Company,Westinghouse Electric,False,False
+Q1411762-Q632404-0,1,Scaled Composites,Scaled Composites,True,False
+Q142-Q17-0,0,Japan,Japan,True,True
+Q142-Q17-0,1,Tunisia,France,False,True
+Q142-Q17-1,0,Japan,Japan,True,True
+Q142-Q17-1,1,France,France,True,True
+Q142-Q17-2,0,Japan,Japan,True,True
+Q142-Q17-2,1,France,France,True,True
+Q142-Q17-3,0,Japan,Japan,True,True
+Q142-Q17-3,1,"Philip the Good was the Duke of Burgundy, and his",France,False,True
+Q145-Q30-0,0,United States,United States of America,True,True
+Q145-Q30-0,1,United Kingdom,United Kingdom,True,True
+Q145-Q30-1,0,The country of citizenship of Majel Barrett is not,United States of America,False,True
+Q145-Q30-1,1,Catherine Dickens is a British author.,United Kingdom,False,True
+Q145-Q30-2,0,I can't provide the country of citizenship for Met,United States of America,False,True
+Q145-Q30-2,1,Basil Sydney is a British actor.,United Kingdom,False,True
+Q145-Q30-3,0,The user is asking to identify the entity and give only its,United States of America,False,True
+Q145-Q30-3,1,Simon Cowell is a British citizen.,United Kingdom,False,True
+Q148-Q34266-0,0,Russia,Russian Empire,True,True
+Q148-Q34266-0,1,China,People's Republic of China,True,True
+Q148-Q34266-1,0,Russian Empire,Russian Empire,True,True
+Q148-Q34266-1,1,China,People's Republic of China,True,True
+Q149947-Q845047-0,0,The developer of Nobunaga's Ambition is,Koei,False,False
+Q149947-Q845047-0,1,Midway Games,Midway Games,True,False
+Q152087-Q49116-0,0,Dr. Seuss was educated at Webster College.,Dartmouth College,False,False
+Q152087-Q49116-0,1,University of Berlin,Humboldt University of Berlin,True,False
+Q152087-Q49116-1,0,Dinesh D'Souza was educated at Harvard,Dartmouth College,False,False
+Q152087-Q49116-1,1,Ernst Cassirer was educated at the University of,Humboldt University of Berlin,False,False
+Q152171-Q206702-0,0,Rolf Liebermann was educated at the University of,University of Zurich,False,False
+Q152171-Q206702-0,1,Wilhelm II was educated at the University of Bonn.,University of Bonn,False,False
+Q154470-Q1650528-0,0,Moog Taurus is produced by Moog Music.,Moog Music,False,False
+Q154470-Q1650528-0,1,Messerschmitt-Bölkow-Blohm (,Messerschmitt,False,False
+Q154470-Q1650528-1,0,Minimoog is produced by Moog Music.,Moog Music,False,False
+Q154470-Q1650528-1,1,Me 262 is produced by Messerschmitt.,Messerschmitt,False,False
+Q155164-Q2037014-0,0,The entity that founded sabermetrics is Bill James.,Bill James,False,False
+Q155164-Q2037014-0,1,Imran Khan,Imran Khan,True,False
+Q156193-Q3056728-0,0,Dr. Maulana Karenga,Maulana Karenga,False,False
+Q156193-Q3056728-0,1,Ensemble InterContemporain was founded by Pierre Boulez.,Pierre Boulez,False,False
+Q156737-Q165980-0,0,University of Vienna,University of Vienna,True,False
+Q156737-Q165980-0,1,"University of California, Berkeley",University of Kiel,False,False
+Q15733006-Q219758-0,0,Baldur's Gate is developed by BioWare.,BioWare,False,False
+Q15733006-Q219758-0,1,DeepMind,DeepMind,True,False
+Q15789-Q159729-0,0,The answer is the San Antonio Spurs.,San Antonio Spurs,False,False
+Q15789-Q159729-0,1,Uli Hoeneß is a German football manager and former player,FC Bayern Munich,False,False
+Q15920-Q44190-0,0,The answer is Carole King.,Radiohead,False,False
+Q15920-Q44190-0,1,The answer is The Cure.,Metallica,False,False
+Q15935-Q464251-0,0,Garth Brooks is married to Vicki Jacqueline Slay,Trisha Yearwood,False,False
+Q15935-Q464251-0,1,Kim Kardashian is married to Kanye West.,Kanye West,False,False
+Q16-Q21-0,0,United Kingdom,England,False,True
+Q16-Q21-0,1,Canada,Canada,True,True
+Q160219-Q692-0,0,William Shakespeare,William Shakespeare,True,True
+Q160219-Q692-0,1,Edward Cullen was created by Stephenie Meyer.,Stephenie Meyer,False,True
+Q160302-Q180865-0,0,University of Windsor,University of Toronto,False,False
+Q160302-Q180865-0,1,University of Edinburgh,University of Edinburgh,True,False
+Q160534-Q37327-0,0,Samuel Beckett,Samuel Beckett,True,False
+Q160534-Q37327-0,1,Jack Kerouac,Jack Kerouac,True,False
+Q1614785-Q51802-0,0,Princess Leia is married to Han Solo.,Han Solo,False,False
+Q1614785-Q51802-0,1,Vegeta is married to Bulma.,Bulma,False,False
+Q163249-Q1806985-0,0,Ozzy Osbourne is married to Sharon Osbourne.,Sharon Osbourne,False,False
+Q163249-Q1806985-0,1,Justin Timberlake is married to Jessica Biel.,Jessica Biel,False,False
+Q16397-Q2677-0,0,Kaiser-Wilhelm-Gedächtniskirche was founded by the,Wilhelm II,False,False
+Q16397-Q2677-0,1,Jeet Kune Do was founded by Bruce Lee.,Bruce Lee,False,False
+Q165421-Q256531-0,0,I can't provide personal information about individuals' private relationships,Iman,False,False
+Q165421-Q256531-0,1,Jacqueline Kennedy Onassis,Jacqueline Kennedy Onassis,True,False
+Q16574-Q496437-0,0,Kyle Reese is married to Sarah Connor.,Sarah Connor,False,False
+Q16574-Q496437-0,1,Soong May-ling is married to Sun Yat-,Chiang Kai-shek,False,False
+Q167444-Q9439-0,0,Distinguished Service Order,Queen Victoria I,False,False
+Q167444-Q9439-0,1,John Garang de Mabior,John Garang,True,False
+Q168515-Q168751-0,0,Duke University,Duke University,True,False
+Q168515-Q168751-0,1,The user is asking which university Andrew Bogut was educated,University of Utah,False,False
+Q16867-Q318064-0,0,The author of Shōbōgenzō is **,Dōgen,False,True
+Q16867-Q318064-0,1,Edgar Allan Poe,Edgar Allan Poe,True,True
+Q169566-Q535-0,0,Victor Hugo,Victor Hugo,True,True
+Q169566-Q535-0,1,The author of *Supernatural Horror in Literature* is,H. P. Lovecraft,False,True
+Q169566-Q535-1,0,Victor Hugo,Victor Hugo,True,True
+Q169566-Q535-1,1,Nyarlathotep was created by the Great Old One,H. P. Lovecraft,False,True
+Q169566-Q535-2,0,Victor Hugo,Victor Hugo,True,True
+Q169566-Q535-2,1,The Whisperer in Darkness is a novel written by,H. P. Lovecraft,False,True
+Q169889-Q178837-0,0,The original broadcaster of *Girl Meets World* is,Disney Channel,False,False
+Q169889-Q178837-0,1,The original broadcaster of Family Matters was ABC.,American Broadcasting Company,False,False
+Q169889-Q178837-1,0,Disney Channel,Disney Channel,True,False
+Q169889-Q178837-1,1,The original broadcaster of One Life to Live is ABC.,American Broadcasting Company,False,False
+Q170208-Q432-0,0,Islam,Islam,True,False
+Q170208-Q432-0,1,Quakerism,Religious Society of Friends,True,False
+Q170572-Q34389-0,0,Whitney Houston,Whitney Houston,True,False
+Q170572-Q34389-0,1,Donnie Wahlberg,Alec Baldwin,False,False
+Q172-Q844930-0,0,Athens,Classical Athens,True,False
+Q172-Q844930-0,1,Ans: Wonalancet,Toronto,False,False
+Q172140-Q9358-0,0,Friedrich Nietzsche,Friedrich Nietzsche,True,False
+Q172140-Q9358-0,1,Michael Crichton,Michael Crichton,True,False
+Q172579-Q712-0,0,Estonia,Fiji,False,False
+Q172579-Q712-0,1,Italy,Kingdom of Italy,True,False
+Q173893-Q9215-0,0,Sigmund Freud,Sigmund Freud,True,False
+Q173893-Q9215-0,1,John Wycliffe,John Wycliffe,True,False
+Q1757-Q72-0,0,Zurich,Zürich,True,False
+Q1757-Q72-0,1,Helsinki,Helsinki,True,False
+Q178882-Q4636-0,0,The Way We Were was performed by Barbra Streisand,Barbra Streisand,False,False
+Q178882-Q4636-0,1,Kristen Bell,Kristen Bell,True,False
+Q179876-Q796-0,0,Iraq,Iraq,True,False
+Q179876-Q796-0,1,England,Kingdom of England,True,False
+Q181875-Q37610-0,0,Nahal was founded by the Hebrew people.,David Ben-Gurion,False,False
+Q181875-Q37610-0,1,John Bright,Robert Peel,False,False
+Q182589-Q859-0,0,Plato,Plato,True,False
+Q182589-Q859-0,1,William Morris,William Morris,True,False
+Q182870-Q437267-0,0,Fox Mulder was created by Chris Carter.,Chris Carter,False,False
+Q182870-Q437267-0,1,Vito Corleone was created by Mario Puzo.,Mario Puzo,False,False
+Q183-Q414-0,0,Argentina,Argentina,True,True
+Q183-Q414-0,1,Switzerland,Germany,False,True
+Q183246-Q60363-0,0,Junkers was founded by Hugo Junkers.,Hugo Junkers,False,False
+Q183246-Q60363-0,1,Samuel Colt,Samuel Colt,True,False
+Q18656-Q650855-0,0,Milwaukee Brewers,Detroit Tigers,False,False
+Q18656-Q650855-0,1,Louis van Gaal is a Dutch football manager. He has,Manchester United F.C.,False,False
+Q186561-Q302849-0,0,Aaron T. Beck,Aaron T. Beck,True,False
+Q186561-Q302849-0,1,Alfred Kinsey,Alfred Kinsey,True,False
+Q187019-Q5685-0,0,Anton Chekhov,Anton Chekhov,True,False
+Q187019-Q5685-0,1,Philip Roth,Philip Roth,True,False
+Q189665-Q325130-0,0,Richard Matheson,Richard Matheson,True,False
+Q189665-Q325130-0,1,Ivan Goncharov,Ivan Goncharov,True,False
+Q190141-Q352873-0,0,Impact Wrestling was founded by WWE.,Jeff Jarrett,False,False
+Q190141-Q352873-0,1,Jigoro Kano,Jigoro Kano,True,False
+Q191663-Q784092-0,0,Paramahansa Yogananda is famous for his teachings,Autobiography of a Yogi,False,False
+Q191663-Q784092-0,1,Geoffrey Chaucer is famous for The Canterbury Tales.,The Canterbury Tales,False,False
+Q191716-Q325945-0,0,Art Spiegelman,Art Spiegelman,True,False
+Q191716-Q325945-0,1,Star Trek canon is primarily authored by Gene Roddenberry,Gene Roddenberry,False,False
+Q19185-Q9204-0,0,C. S. Lewis,C. S. Lewis,True,False
+Q19185-Q9204-0,1,Candida is a play written by Eugene O'Neill,George Bernard Shaw,False,False
+Q19185-Q9204-1,0,C. S. Lewis,C. S. Lewis,True,False
+Q19185-Q9204-1,1,George Bernard Shaw,George Bernard Shaw,True,False
+Q192069-Q26933-0,0,The Who's Tommy is a rock opera written by,Pete Townshend,False,False
+Q192069-Q26933-0,1,The Famous Five is a series of children's adventure,Enid Blyton,False,False
+Q192775-Q492318-0,0,Clemson University,University of Alabama,False,False
+Q192775-Q492318-0,1,University of Glasgow,University of Glasgow,True,False
+Q193368-Q35236-0,0,Herbert Hoover,Herbert Hoover,True,False
+Q193368-Q35236-0,1,Ted Turner,Ted Turner,True,False
+Q193559-Q2696696-0,0,NetherRealm Studios,NetherRealm Studios,True,False
+Q193559-Q2696696-0,1,Valve Corporation,Valve Corporation,True,False
+Q193559-Q2696696-1,0,NetherRealm Studios,NetherRealm Studios,True,False
+Q193559-Q2696696-1,1,Valve Corporation,Valve Corporation,True,False
+Q193592-Q997419-0,0,Pitcher,closer,False,False
+Q193592-Q997419-0,1,Michel Platini plays as a forward.,midfielder,False,False
+Q194009-Q991188-0,0,Browning M1919 is produced by Colt's,Browning Arms Company,False,False
+Q194009-Q991188-0,1,Tu-2 is produced by Tupolev.,Tupolev,False,False
+Q194220-Q44857-0,0,John Legend,John Legend,True,False
+Q194220-Q44857-0,1,Nas,Nas,True,False
+Q19655-Q8279-0,0,Ferdowsi is famous for the Shahnameh.,Shahnameh,False,False
+Q19655-Q8279-0,1,Cenk Uygur is famous for founding The Young Turk,The Young Turks,False,False
+Q19848-Q5383-0,0,David Bowie,David Bowie,True,False
+Q19848-Q5383-0,1,Lady Gaga,Lady Gaga,True,False
+Q19848-Q5383-1,0,"The entity that performed ""Aladdin Sane"" is David",David Bowie,False,False
+Q19848-Q5383-1,1,Lady Gaga,Lady Gaga,True,False
+Q19848-Q5383-2,0,"The entity that performed ""Hunky Dory"" is",David Bowie,False,False
+Q19848-Q5383-2,1,Lady Gaga,Lady Gaga,True,False
+Q1993-Q23434-0,0,Ernest Hemingway,Ernest Hemingway,True,False
+Q1993-Q23434-0,1,Masashi Kishimoto,Masashi Kishimoto,True,False
+Q199588-Q452063-0,0,Sex and the City was created by Candace Bushnell.,Darren Star,False,False
+Q199588-Q452063-0,1,Carlo Collodi,Carlo Collodi,True,False
+Q199774-Q2744-0,0,Chris Carter is famous for creating The X-Files.,The X-Files,False,False
+Q199774-Q2744-0,1,"Friedrich Nietzsche is famous for his philosophy, particularly his ideas",Thus Spoke Zarathustra,False,False
+Q201538-Q79025-0,0,Walter Scott,Walter Scott,True,False
+Q201538-Q79025-0,1,Edward Said,Edward Said,True,False
+Q203460-Q312101-0,0,Andrzej Sapkowski,Andrzej Sapkowski,True,False
+Q203460-Q312101-0,1,The author of *Angle of Repose* is Nathaniel,Wallace Stegner,False,False
+Q206018-Q2454065-0,0,Lady Macbeth,Lady Macbeth,True,False
+Q206018-Q2454065-0,1,Arwen Undómiel,Arwen,True,False
+Q207036-Q8873-0,0,Feluda was created by **Satyajit Ray**.,Satyajit Ray,False,False
+Q207036-Q8873-0,1,A.A. Milne,A. A. Milne,True,False
+Q207515-Q7934-0,0,Vladimir Harkonnen was created by Frank Herbert.,Frank Herbert,False,False
+Q207515-Q7934-0,1,Lord Emsworth was created by King George III.,P. G. Wodehouse,False,False
+Q207676-Q352725-0,0,The author of *The School for Scandal* is,Richard Brinsley Sheridan,False,False
+Q207676-Q352725-0,1,Frank Miller,Frank Miller,True,False
+Q207953-Q229258-0,0,Gena Rowlands,Gena Rowlands,True,False
+Q207953-Q229258-0,1,Elizabeth of York,Elizabeth of York,True,False
+Q208582-Q242329-0,0,Meredith Grey was created by Shonda Rhimes.,Shonda Rhimes,False,False
+Q208582-Q242329-0,1,Bulma was created by Rankin/Bass.,Akira Toriyama,False,False
+Q209344-Q258464-0,0,University College Dublin,Trinity College Dublin,False,False
+Q209344-Q258464-0,1,University of Rome La Sapienza,Sapienza University of Rome,False,False
+Q209344-Q258464-1,0,University College Dublin,Trinity College Dublin,False,False
+Q209344-Q258464-1,1,University of Rome,Sapienza University of Rome,True,False
+Q209641-Q4109-0,0,Everybody Hates Chris was created by Tina Fey,Chris Rock,False,False
+Q209641-Q4109-0,1,John le Carré,John le Carré,True,False
+Q210059-Q8027-0,0,Martin Luther King Jr.,Martin Luther King Jr.,True,True
+Q210059-Q8027-0,1,Neil Gaiman,Neil Gaiman,True,True
+Q212413-Q869161-0,0,The user is asking to identify the entity and give only its,cornerback,False,False
+Q212413-Q869161-0,1,Point guard,point guard,True,False
+Q212413-Q869161-1,0,Deion Sanders plays as a wide receiver.,cornerback,False,False
+Q212413-Q869161-1,1,Point guard,point guard,True,False
+Q213439-Q48340-0,0,CNN,CNN,True,False
+Q213439-Q48340-0,1,University of Virginia,University of Virginia,True,False
+Q215062-Q312258-0,0,Jacques Demy,Jacques Demy,True,False
+Q215062-Q312258-0,1,Mary Todd Lincoln,Mary Todd Lincoln,True,False
+Q215530-Q80702-0,0,Diego de Vargas was a Spanish explorer and conquistador,Spanish Empire,False,False
+Q215530-Q80702-0,1,Ireland,Kingdom of Ireland,True,False
+Q215539-Q737835-0,0,University of Tehran,University of Tehran,True,False
+Q215539-Q737835-0,1,Moscow Conservatory,Moscow Conservatory,True,False
+Q217434-Q544975-0,0,Abe Sapien was created by writer and artist Joe Quesada,Mike Mignola,False,False
+Q217434-Q544975-0,1,Grant Wood,Grant Wood,True,False
+Q219563-Q232141-0,0,Universidad de Chile,University of Chile,True,False
+Q219563-Q232141-0,1,Bruce Lee was educated at San Francisco State University.,University of Washington,False,False
+Q219734-Q8479-0,0,Ivan IV (Ivan the Terrible) is often credit,Peter the Great,False,False
+Q219734-Q8479-0,1,Andrei Tupolev,Andrei Tupolev,True,False
+Q220222-Q9592-0,0,Christianity,Catholic Church,False,False
+Q220222-Q9592-0,1,Nation of Islam,Nation of Islam,True,False
+Q220520-Q310439-0,0,Religious Society of Friends was founded by George Fox.,George Fox,False,False
+Q220520-Q310439-0,1,Browning Arms Company was founded by John Browning.,John Browning,False,False
+Q222052-Q622747-0,0,Joey Harrington plays as a detective.,quarterback,False,False
+Q222052-Q622747-0,1,center,center,True,False
+Q222052-Q622747-1,0,quarterback,quarterback,True,False
+Q222052-Q622747-1,1,Benjie Paras plays the role of Captain Marvel,center,False,False
+Q222052-Q622747-2,0,Quarterback,quarterback,True,False
+Q222052-Q622747-2,1,Mel Daniels plays as a goalkeeper.,center,False,False
+Q222052-Q622747-3,0,Dave Krieg plays as a goaltender.,quarterback,False,False
+Q222052-Q622747-3,1,Marcin Gortat plays center.,center,False,False
+Q22686-Q8007-0,0,Franklin D. Roosevelt,Franklin Delano Roosevelt,True,False
+Q22686-Q8007-0,1,Donald Trump,Donald Trump,True,False
+Q229671-Q3350953-0,0,Satyajit Ray's child is Aparna Sen.,Sandip Ray,False,False
+Q229671-Q3350953-0,1,Hillary Clinton's child is Chelsea Clinton,Chelsea Clinton,False,False
+Q2303765-Q49115-0,0,Carl Sagan was employed by Cornell University.,Cornell University,False,False
+Q2303765-Q49115-0,1,Ghana's Parliament (the Fourth Republic of Ghana,University of Ghana,False,False
+Q230492-Q46210-0,0,I don't know.,University of Milan,False,False
+Q230492-Q46210-0,1,Stanford University,University of Michigan,False,False
+Q231233-Q37175-0,0,Johnny Depp,Johnny Depp,True,False
+Q231233-Q37175-0,1,Gwen Stefani,Miranda Lambert,False,False
+Q231942-Q313598-0,0,Chiang Kai-shek's children include Chiang Ching,Chiang Ching-kuo,False,False
+Q231942-Q313598-0,1,Nat King Cole's child is Natalie Cole.,Natalie Cole,False,False
+Q233669-Q941550-0,0,Vana Meer?,Françoise Mouly,False,False
+Q233669-Q941550-0,1,Herbert Hoover is married to Lou Henry Hoover.,Lou Henry Hoover,False,False
+Q234636-Q432743-0,0,Gavin Rossdale,Gavin Rossdale,True,False
+Q234636-Q432743-0,1,Spencer Pratt is married to Audrina Patridge.,Heidi Montag,False,False
+Q235622-Q311241-0,0,Whitney Houston is married to Bobby Brown.,Bobby Brown,False,False
+Q235622-Q311241-0,1,Claire Bloom,Claire Bloom,True,False
+Q238101-Q895401-0,0,Bowdoin College,Bowdoin College,True,False
+Q238101-Q895401-0,1,Bob Dylan was educated at the University of Minnesota.,University of Minnesota,False,False
+Q2389651-Q486263-0,0,bossa nova,bossa nova,True,False
+Q2389651-Q486263-0,1,The Wiggles play pop music.,children's music,False,False
+Q241609-Q264724-0,0,Charles Saatchi is married to Tina Brown.,Nigella Lawson,False,False
+Q241609-Q264724-0,1,Tipper Gore,Tipper Gore,True,False
+Q242342-Q955266-0,0,James Dobson,James Dobson,True,False
+Q242342-Q955266-0,1,Miuccia Prada,Miuccia Prada,True,False
+Q243556-Q673-0,0,Eiichiro Oda is famous for creating the manga,One Piece,False,False
+Q243556-Q673-0,1,Mario Puzo is famous for writing *The Godfather*,The Godfather,False,False
+Q2446852-Q342723-0,0,Rudolph the Red-Nosed Reindeer was performed by Gene,Gene Autry,False,False
+Q2446852-Q342723-0,1,John Thaw,John Thaw,True,False
+Q2453276-Q6502703-0,0,Pinocchio,Pinocchio,True,False
+Q2453276-Q6502703-0,1,Cosette,Cosette,True,False
+Q248970-Q390287-0,0,Budapest University of Technology and Economics,Eötvös Loránd University,False,False
+Q248970-Q390287-0,1,"University of California, Los Angeles",Berklee College of Music,False,False
+Q2494-Q34743-0,0,Rudyard Kipling,Rudyard Kipling,True,False
+Q2494-Q34743-0,1,Benedict XVI,Benedict XVI,True,False
+Q2585866-Q376577-0,0,Sarah Connor's child is named John Connor.,John Connor,False,False
+Q2585866-Q376577-0,1,Christopher Robin Milne,Christopher Robin Milne,True,False
+Q259132-Q7241-0,0,Rabindranath Tagore,Rabindranath Tagore,True,False
+Q259132-Q7241-0,1,Robert Burton,Robert Burton,True,False
+Q2625262-Q315051-0,0,Barbra Streisand is married to James Brolin.,James Brolin,False,False
+Q2625262-Q315051-0,1,Catherine Hogarth,Catherine Dickens,True,False
+Q264908-Q41142-0,0,I can't provide personal information about individuals' private relationships,Jane Fonda,False,False
+Q264908-Q41142-0,1,Kasturba Gandhi,Kasturba Gandhi,True,False
+Q266959-Q544856-0,0,I can't provide personal information about private individuals' family,Carlos Sainz Jr.,False,False
+Q266959-Q544856-0,1,Harry S. Truman had three children: Margaret,Margaret Truman,False,False
+Q272194-Q9960-0,0,"The entity is Nancy Reagan, and she is married to",Ronald Reagan,False,True
+Q272194-Q9960-0,1,Ted Hughes,Ted Hughes,True,True
+Q273034-Q6882-0,0,James Joyce,James Joyce,True,False
+Q273034-Q6882-0,1,L. M. Montgomery,Lucy Maud Montgomery,False,False
+Q2736-Q5372-0,0,basketball,basketball,True,False
+Q2736-Q5372-0,1,Azerbaijan Cup is associated with chess.,association football,False,False
+Q2736-Q5372-1,0,American football,basketball,False,False
+Q2736-Q5372-1,1,Fußball-Regionalliga Nord is associated with football (,association football,False,False
+Q2736-Q5372-2,0,Basketball,basketball,True,False
+Q2736-Q5372-2,1,Eerste Klasse is associated with soccer (football).,association football,False,False
+Q2736-Q5372-3,0,basketball,basketball,True,False
+Q2736-Q5372-3,1,Football,association football,True,False
+Q29055-Q316844-0,0,Glee was created by Ryan Murphy and Brad Falchuk,Ryan Murphy,False,True
+Q29055-Q316844-0,1,Borat Sagdiyev was created by Sacha Baron,Sacha Baron Cohen,False,True
+Q29055-Q316844-1,0,Will Schuester was created by Seth MacFarlane,Ryan Murphy,False,True
+Q29055-Q316844-1,1,Da Ali G Show was created by Shawn Carter.,Sacha Baron Cohen,False,True
+Q2941743-Q7828-0,0,Marge Simpson,Marge Simpson,True,False
+Q2941743-Q7828-0,1,Eddard Stark is married to Catelyn Stark,Catelyn Stark,False,False
+Q298341-Q299595-0,0,Vannevar Bush,Vannevar Bush,True,False
+Q298341-Q299595-0,1,Ray Kurzweil,Ray Kurzweil,True,False
+Q298685-Q521221-0,0,Saturday Night Live was created by Lorne Michaels.,Lorne Michaels,False,False
+Q298685-Q521221-0,1,Dr. Seuss,Dr. Seuss,True,False
+Q298920-Q628479-0,0,Blake's 7 was created by Gerry Davis.,Terry Nation,False,False
+Q298920-Q628479-0,1,Charles Schulz,Charles M. Schulz,True,False
+Q302-Q34503-0,0,Istanbul University was founded by Sultan Mehmed II.,Mehmed the Conqueror,False,False
+Q302-Q34503-0,1,Jesus Christ,Jesus Christ,True,False
+Q308963-Q332498-0,0,Brigham Young University,Brigham Young University,True,False
+Q308963-Q332498-0,1,Bernardino de Sahagún was educated at the University of,University of Salamanca,False,False
+Q312-Q95-0,0,SPDY was developed by Google.,Google,False,False
+Q312-Q95-0,1,Bruce Horn,Apple Inc.,False,False
+Q312242-Q62766-0,0,Jay-Z,Jay-Z,True,False
+Q312242-Q62766-0,1,Amazing Stories was founded by Hugo Gernsback,Hugo Gernsback,False,False
+Q313377-Q34660-0,0,Lord Voldemort was created by **Tom Riddle**.,J. K. Rowling,False,False
+Q313377-Q34660-0,1,Thomas Harris,Thomas Harris,True,False
+Q316138-Q892-0,0,Arwen was created by Tolkien.,J. R. R. Tolkien,False,False
+Q316138-Q892-0,1,Elric of Melniboné was created by Michael,Michael Moorcock,False,False
+Q325396-Q5686-0,0,Tiny Tim was created by Charles Dickens.,Charles Dickens,False,False
+Q325396-Q5686-0,1,The 40-Year-Old Virgin was created by,Judd Apatow,False,False
+Q325396-Q5686-1,0,Charles Dickens,Charles Dickens,True,False
+Q325396-Q5686-1,1,Seth Rogen and Evan Goldberg,Judd Apatow,False,False
+Q3272719-Q3665163-0,0,Robert Baratheon is married to Cersei Lannister,Cersei Lannister,False,False
+Q3272719-Q3665163-0,1,Desdemona,Desdemona,True,False
+Q328723-Q9041-0,0,James Watt,James Watt,True,False
+Q328723-Q9041-0,1,WALL·E was created by Andrew Stanton.,Andrew Stanton,False,False
+Q33162-Q637787-0,0,Pierre Corneille is famous for his plays.,Le Cid,False,False
+Q33162-Q637787-0,1,James May is famous for being a British television presenter and,Top Gear,False,False
+Q332460-Q440117-0,0,Cox Enterprises was founded by Ralph M. Brown.,James Middleton Cox,False,False
+Q332460-Q440117-0,1,Independent Labour Party,Keir Hardie,False,False
+Q3335-Q35064-0,0,Agatha Christie,Agatha Christie,True,False
+Q3335-Q35064-0,1,George Orwell,George Orwell,True,False
+Q334471-Q868-0,0,Aristotle,Aristotle,True,False
+Q334471-Q868-0,1,**CLAMP**,Clamp,True,False
+Q336018-Q43994-0,0,Marge Simpson was created by Matt Groening.,Matt Groening,False,False
+Q336018-Q43994-0,1,Julian Fellowes,Julian Fellowes,True,False
+Q3385672-Q719596-0,0,The Kaiser Family Foundation was founded by Henry J. Kaiser.,Henry J. Kaiser,False,False
+Q3385672-Q719596-0,1,Québecor Média was founded by Pierre Lortie,Pierre Karl Péladeau,False,False
+Q34316-Q7115636-0,0,Charles M. Schulz is famous for creating the Peanut,Peanuts,False,False
+Q34316-Q7115636-0,1,Terry Nation is famous for being a British television presenter and,Doctor Who,False,False
+Q347111-Q947387-0,0,The IT Crowd was created by Neil Gibbons,Graham Linehan,False,False
+Q347111-Q947387-0,1,Samurai Jack was created by Seth Rogen and Evan,Genndy Tartakovsky,False,False
+Q34970-Q6527-0,0,Jean-Jacques Rousseau,Jean-Jacques Rousseau,True,False
+Q34970-Q6527-0,1,The author of *Sons and Lovers* is,D. H. Lawrence,False,False
+Q35610-Q434272-0,0,Gregory House was created by David Crane and Marta Kau,David Shore,False,False
+Q35610-Q434272-0,1,Dr. John Watson was created by Sir Arthur Conan,Arthur Conan Doyle,False,False
+Q36-Q408-0,0,Australia,Australia,True,True
+Q36-Q408-0,1,Poland,Poland,True,True
+Q36-Q408-1,0,Australia,Australia,True,True
+Q36-Q408-1,1,Poland,Poland,True,True
+Q361617-Q379972-0,0,Florentine Codex,Bernardino de Sahagún,False,False
+Q361617-Q379972-0,1,E. B. White,E. B. White,True,False
+Q37033-Q739711-0,0,Epic Games,Epic Games,True,False
+Q37033-Q739711-0,1,The developer of Extensible HyperText Markup Language (XML,World Wide Web Consortium,False,False
+Q371319-Q8768-0,0,Ford Australia was founded by Ford Motor Company.,Henry Ford,False,False
+Q371319-Q8768-0,1,Ardashir I,Ardashir I,True,False
+Q38082-Q9554-0,0,Philip Melanchthon,Martin Luther,False,False
+Q38082-Q9554-0,1,Lewis Carroll,Lewis Carroll,True,False
+Q382890-Q846373-0,0,The Temptations,The Temptations,True,False
+Q382890-Q846373-0,1,The Wonderwall is a song by Oasis.,Oasis,False,False
+Q39-Q668-0,0,India,India,True,True
+Q39-Q668-0,1,Switzerland,Switzerland,True,True
+Q39-Q668-1,0,Pakistan,India,False,True
+Q39-Q668-1,1,Switzerland,Switzerland,True,True
+Q39829-Q991-0,0,Fyodor Dostoevsky,Fyodor Dostoyevsky,True,True
+Q39829-Q991-0,1,Stephen King,Stephen King,True,True
+Q40640-Q471103-0,0,Cyborg 009 is a Japanese manga series written by,Shōtarō Ishinomori,False,False
+Q40640-Q471103-0,1,Stephen Vincent Benét,Ray Bradbury,False,False
+Q410-Q449013-0,0,Who is Joe Scarborough married to?,Mika Brzezinski,False,False
+Q410-Q449013-0,1,Ann Druyan is married to Carl Sagan.,Carl Sagan,False,False
+Q41532-Q93157-0,0,Eugene O'Neill,Eugene O'Neill,True,False
+Q41532-Q93157-0,1,Carl Jung,Carl Jung,True,False
+Q428520-Q4614-0,0,University of Alabama,University of Southern California,False,False
+Q428520-Q4614-0,1,University of Tirana,University of Tirana,True,False
+Q429828-Q500727-0,0,Gomez Addams is married to Morticia Addams.,Morticia Addams,False,False
+Q429828-Q500727-0,1,Derek Shepherd is married to Amanda Seyfried.,Meredith Grey,False,False
+Q44461-Q93354-0,0,F. Scott Fitzgerald,F. Scott Fitzgerald,True,True
+Q44461-Q93354-0,1,Richard Dawkins,Richard Dawkins,True,True
+Q453046-Q454138-0,0,Arthur Guinness,Arthur Guinness,True,False
+Q453046-Q454138-0,1,Scaled Composites was founded by Burt Rutan,Burt Rutan,False,False
+Q461761-Q608338-0,0,The National Bank of Romania,University of Bucharest,False,False
+Q461761-Q608338-0,1,"[""The Walt Disney Company""]",Canadian Broadcasting Corporation,False,False
+Q462-Q83071-0,0,Michelle Dockery is famous for her role as Peggy,Downton Abbey,False,False
+Q462-Q83071-0,1,Ewan McGregor is famous for his roles in films such as,Star Wars,False,False
+Q462471-Q727270-0,0,Kendrys Morales plays as a forward.,designated hitter,False,False
+Q462471-Q727270-0,1,center,power forward,False,False
+Q467672-Q963727-0,0,Mark Z. Danielewski,Mark Z. Danielewski,True,False
+Q467672-Q963727-0,1,William Langland,William Langland,True,False
+Q469222-Q47365-0,0,Marie Antoinette,Marie Antoinette,True,False
+Q469222-Q47365-0,1,Anthony Weiner is married to Huma Abedin.,Huma Abedin,False,False
+Q47102-Q77888-0,0,Humboldt University of Berlin was founded by Wilhelm von Humboldt.,Wilhelm von Humboldt,False,False
+Q47102-Q77888-0,1,Joseph Smith,Joseph Smith,True,False
+Q485172-Q84-0,0,London,London,True,False
+Q485172-Q84-0,1,Ann Arbor,Ann Arbor,True,False
+Q49108-Q503473-0,0,Jacques Necker was a Swiss banker and statesman,University of Geneva,False,False
+Q49108-Q503473-0,1,The Massachusetts Institute of Technology,Massachusetts Institute of Technology,False,False
+Q5043-Q747802-0,0,The user is asking to identify the entity (religion),Mormonism,False,False
+Q5043-Q747802-0,1,Arab Christians are affiliated with Christianity.,Christianity,False,False
+Q5043-Q747802-1,0,The entity is the Church of Jesus Christ of Latter-,Mormonism,False,False
+Q5043-Q747802-1,1,Eastern Orthodox Christianity,Christianity,False,False
+Q5043-Q747802-2,0,Evan McMullin is affiliated with the Church of Jesus,Mormonism,False,False
+Q5043-Q747802-2,1,I don't know.,Christianity,False,False
+Q5137571-Q628099-0,0,Jorge Sampaoli is a football manager.,association football manager,False,False
+Q5137571-Q628099-0,1,Rick Pitino is a basketball coach.,basketball coach,False,False
+Q5137571-Q628099-1,0,Jerry Angelo is a writer.,association football manager,False,False
+Q5137571-Q628099-1,1,basketball coach,basketball coach,True,False
+Q5137571-Q628099-2,0,sculptor,association football manager,False,False
+Q5137571-Q628099-2,1,John Beilein is a basketball coach.,basketball coach,False,False
+Q5137571-Q628099-3,0,Bob Bradley is a professional football player.,association football manager,False,False
+Q5137571-Q628099-3,1,Lefty Driesell is a baseball player and manager,basketball coach,False,False
+Q52985-Q949700-0,0,The author of *Trilby* is George du Maur,George du Maurier,False,False
+Q52985-Q949700-0,1,Hergé,Hergé,True,False
+Q5369-Q5849-0,0,Rugby union,rugby union,True,False
+Q5369-Q5849-0,1,Baseball,baseball,True,False
+Q5369-Q5849-1,0,Football,rugby union,False,False
+Q5369-Q5849-1,1,Baseball,baseball,True,False
+Q5369-Q5849-2,0,Rugby union,rugby union,True,False
+Q5369-Q5849-2,1,Baseball,baseball,True,False
+Q5369-Q5849-3,0,Rugby league,rugby union,False,False
+Q5369-Q5849-3,1,Baseball,baseball,True,False
+Q5673-Q6197-0,0,Horace,Horace,True,False
+Q5673-Q6197-0,1,The author of The Snow Queen is Hans Christian Andersen.,Hans Christian Andersen,False,False
+Q5683-Q79759-0,0,John Milton,John Milton,True,False
+Q5683-Q79759-0,1,Geoffrey Chaucer,Geoffrey Chaucer,True,False
+Q5683-Q79759-1,0,John Milton,John Milton,True,False
+Q5683-Q79759-1,1,The Knight's Tale is by Geoffrey Chaucer.,Geoffrey Chaucer,False,False
+Q581139-Q80-0,0,World Wide Web Consortium,Tim Berners-Lee,False,False
+Q581139-Q80-0,1,Elijah Muhammad,Wallace Fard Muhammad,False,False
+Q65-Q90-0,0,Paris,Paris,True,False
+Q65-Q90-0,1,Los Angeles,Los Angeles,True,False
+Q65-Q90-1,0,Coco Chanel died in Paris.,Paris,False,False
+Q65-Q90-1,1,Los Angeles,Los Angeles,True,False
+Q65-Q90-2,0,Paris,Paris,True,False
+Q65-Q90-2,1,Los Angeles,Los Angeles,True,False
+Q65-Q90-3,0,Paris,Paris,True,False
+Q65-Q90-3,1,Los Angeles,Los Angeles,True,False
+Q6512-Q653366-0,0,Larry Kramer,Larry Kramer,True,False
+Q6512-Q653366-0,1,Either/Or is a philosophical work by Søren Kierkegaard,Søren Kierkegaard,False,False
+Q66-Q81965-0,0,Chevrolet Vega is produced by General Motors.,General Motors,False,False
+Q66-Q81965-0,1,Boeing,Boeing,True,False
+Q732063-Q886-0,0,Hank Azaria is famous for his role as Cosmo Brown,The Simpsons,False,False
+Q732063-Q886-0,1,John Ratzenberger is famous for his role as Eddie,Cheers,False,False
+Q740004-Q858036-0,0,Alexander Hamilton is famous for being one of the Founding Father,Federalist Papers,False,False
+Q740004-Q858036-0,1,Nennius is famous for his work *Historia Britton,Historia Brittonum,False,False
+Q748-Q9316-0,0,Khalistan movement is affiliated with Sikhism.,Sikhism,False,False
+Q748-Q9316-0,1,Buddhism,Buddhism,True,False
+Q77096-Q925988-0,0,Dartmouth College was founded by Eleazar Wheelock,Eleazar Wheelock,False,False
+Q77096-Q925988-0,1,Adolf Galland,Willy Messerschmitt,False,False
+Q7847400-Q79784-0,0,Matthew Perry is famous for his role as Chandler,Friends,False,False
+Q7847400-Q79784-0,1,Nic Pizzolatto is famous for creating and writing the,True Detective,False,False

@@ -1,0 +1,11 @@
+{
+  "files": {
+    "protocol.md": "0c2aafecd27ead5c73d9fe711fb8e439d7da46aa5f1b7934a7c99019d051e11d",
+    "pairs.jsonl": "d921bb4c7e2d4cf0a82d32e82d3dffde6763298257cf8e45b33c453c729e0258",
+    "../../bridge_fork.py": "c6918be4b3c8c38748d63fe33f0fb2025162f772f01f2f551377ca6bae064ae2",
+    "../../build_bridge_fork.py": "77624211a6b61fec6c922a1c91f71fd3da47aecc466592337b876052f0f7d607"
+  },
+  "weights": "thinkingmachines/TML-d24-varloop-research@657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "source": "MQuAKE-CF-3k-v2.json",
+  "mquake_sha256": "f82091cbb668cef8f2537f79f1768af1840184450b347ff8c344336090ddc71e"
+}

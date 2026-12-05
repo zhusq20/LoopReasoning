@@ -1,0 +1,7 @@
+# Relation-specific answer transfer after one recurrent-message swap
+
+The sender reads only a natural first-hop question and a fixed acknowledgement. It receives no second relation or candidate answers. After loop four, the two mutable messages are copied into the receiver with an intact first question. At loop five, just before the coda, every written position is restored to its clean value. The plotted gain is the percentage-point increase over an equal-norm orthogonal control in selecting the donor bridge (524 directions), its relation-appropriate endpoint (580 follow-up questions), or both distinct endpoints on two different follow-ups (56 fork directions). Intervals are pointwise 95% percentile bootstrap intervals over disjoint bridge-entity pairs; the fork covers 16 such pairs. At the transfer boundary the corresponding restored difference is exactly zero by construction.
+
+The primary write (left) includes the aligned first turn, the anaphor in the follow-up, and the final answer cue. This produces small overall effects and zero net gain on the double-endpoint test. The prespecified first-turn-only comparison (right) gives positive gains on all three outcomes. Because the readout restores every edited position, the two panels also differ in which positions are reset. Their difference alone does not localize the effect of adding more write positions.
+
+[Individual endpoint effects](../effects.csv) · [Joint endpoint effects](../joint.csv) · [PDF](fork_transfer.pdf) · [LaTeX](fork_transfer.tex)

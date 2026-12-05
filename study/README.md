@@ -21,6 +21,12 @@
 
 [后文读取第几轮 KV](KV_ROUNDS_zh.md) 比较两份 Ouro、Parcae、Dory，以及固定版和可变版 Inkling 在同一批 128 道 GSM8K 题上，后文读取前面各轮 KV 时的整题正确率和逐词预测。
 
+[正确答案的逐轮排名、coda 前后状态、循环轮数与草稿预算、逐跳正对照及桥接干预](LOOP_EVIDENCE_zh.md)给出同题测量、完整数值评分与复现命令。
+
+[换掉桥接实体后的自然两跳推理](BRIDGE_TRANSFER_zh.md)给出按题对隔离的开发选择、留出集上的终答迁移和读出前恢复写入位置的逐轮结果。
+
+[只通过第四轮到第五轮的消息交换检验真实两跳终答](BRIDGE_FORK_zh.md)提供 524 个新第一问主语、同一供体的两种后续关系、固定前缀逐值核验及写入位置对照。
+
 ## 环境与数据
 
 原生实验使用本仓库 `vllm-rlt` 的模型执行器、分页 KV、Triton 注意力，以及在生成核对中使用公开的 `LLM.generate`。精确版本与文件校验值见 `results/provenance.json`。默认从工作区同级的 `models` 目录加载已下载的 Ouro、Huginn 和 Inkling varloop。GPU 之间独立运行，显存分配量取决于提示长度和最大循环数。
@@ -133,6 +139,8 @@ Parcae 的独立长期复核命令为 `PYTHONPATH=/tmp/lk_parcae/src "$PY" study
 后续在四种基础权重上补做了等规模的 3,000 表探针、200 题状态移植、Ouro-2.6B 独立复核和 Parcae 阻尼干预，见[基础模型的跨轮多跳计算与不动点](BASE_MULTIHOP_zh.md)。
 
 ## 收敛速度与能力的检查点层面关联
+
+[同题扩展与二维预算实验](MULTIHOP_CONVERGENCE_AND_BUDGETS_zh.md) 在 220 道 MQuAKE 题上逐轮同步测状态与答案，并比较可变 Inkling 在真实草稿和固定题后点号下的深度收益。
 
 [关联报告](CONVERGENCE_ASSOCIATION_zh.md) 统一比较参考轮数 R 与 2R。固定版 Inkling 的补充同题推理使用 `inkling_batch.py --model inkling-2-mini --model-path "$fixed" --batch 12 --dataset DATASET`，依次取 `pilot_arc`、`csqa`、`fictional1000` 和 `natural_chains`。数值复核使用 `--batch 1 --dataset regular_check`。固定版探针使用 `inkling_probe_bank.py --model inkling-2-mini --model-path "$fixed"` 和 `bank_readout.py --model inkling-2-mini`。随后运行 `depth_association.py`、`association_checks.py` 和 `plot_depth_association.py` 生成统计表、复核表和图。相关表中速度全部按“越快越大”编码，`t05` 是 5% 受限平均时间的负数，`t05_passes` 给出原始正轮数。
 

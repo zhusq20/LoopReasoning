@@ -1,0 +1,16 @@
+arm,loop,n,bridge_switched,recomposed,donor_final
+identity,1,200,0,35,51
+identity,2,200,0,31,40
+identity,3,200,0,0,0
+identity,4,200,0,0,0
+identity,5,200,0,0,0
+change,1,200,200,36,43
+change,2,200,200,40,40
+change,3,200,200,200,0
+change,4,200,200,200,0
+change,5,200,200,200,0
+orthogonal,1,200,0,36,37
+orthogonal,2,200,0,30,47
+orthogonal,3,200,0,0,0
+orthogonal,4,200,0,0,0
+orthogonal,5,200,0,0,0

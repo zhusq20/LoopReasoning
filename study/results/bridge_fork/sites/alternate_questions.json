@@ -1,0 +1,310 @@
+{
+  "Q142-Q17-0": {
+    "relation": "P495",
+    "subjects": [
+      "Q1347160",
+      "Q673"
+    ],
+    "stems": [
+      "Which country was SAGEM created in?",
+      "Which country was One Piece created in?"
+    ]
+  },
+  "Q142-Q17-1": {
+    "relation": "P27",
+    "subjects": [
+      "Q14524",
+      "Q1993"
+    ],
+    "stems": [
+      "What is the country of citizenship of Charles Messier?",
+      "What is the country of citizenship of Masashi Kishimoto?"
+    ]
+  },
+  "Q142-Q17-2": {
+    "relation": "P27",
+    "subjects": [
+      "Q295834",
+      "Q1993"
+    ],
+    "stems": [
+      "What is the country of citizenship of Jean-Pierre Léaud?",
+      "What is the country of citizenship of Masashi Kishimoto?"
+    ]
+  },
+  "Q142-Q17-3": {
+    "relation": "P27",
+    "subjects": [
+      "Q70326",
+      "Q554137"
+    ],
+    "stems": [
+      "What is the country of citizenship of Pierre Beaumarchais?",
+      "What is the country of citizenship of Kazunori Yamauchi?"
+    ]
+  },
+  "Q145-Q30-0": {
+    "relation": "P27",
+    "subjects": [
+      "Q312385",
+      "Q80596"
+    ],
+    "stems": [
+      "What is the country of citizenship of Matt Smith?",
+      "What is the country of citizenship of Arthur Miller?"
+    ]
+  },
+  "Q145-Q30-1": {
+    "relation": "P27",
+    "subjects": [
+      "Q312385",
+      "Q6306853"
+    ],
+    "stems": [
+      "What is the country of citizenship of Matt Smith?",
+      "What is the country of citizenship of Julia Wolfe?"
+    ]
+  },
+  "Q145-Q30-2": {
+    "relation": "P27",
+    "subjects": [
+      "Q332607",
+      "Q104358"
+    ],
+    "stems": [
+      "What is the country of citizenship of Leon Brittan?",
+      "What is the country of citizenship of Billie Holiday?"
+    ]
+  },
+  "Q145-Q30-3": {
+    "relation": "P27",
+    "subjects": [
+      "Q34660",
+      "Q203559"
+    ],
+    "stems": [
+      "What is the country of citizenship of J. K. Rowling?",
+      "What is the country of citizenship of Brigham Young?"
+    ]
+  },
+  "Q1326154-Q201330-0": {
+    "relation": "P413",
+    "subjects": [
+      "Q3569094",
+      "Q215963"
+    ],
+    "stems": [
+      "What position does Willie McCovey play?",
+      "What position does Andoni Zubizarreta play?"
+    ]
+  },
+  "Q1326154-Q201330-1": {
+    "relation": "P413",
+    "subjects": [
+      "Q2726999",
+      "Q1249859"
+    ],
+    "stems": [
+      "What position does Fred McGriff play?",
+      "What position does Rogério Ceni play?"
+    ]
+  },
+  "Q1326154-Q201330-2": {
+    "relation": "P413",
+    "subjects": [
+      "Q3569094",
+      "Q295797"
+    ],
+    "stems": [
+      "What position does Willie McCovey play?",
+      "What position does Kasper Schmeichel play?"
+    ]
+  },
+  "Q1326154-Q201330-3": {
+    "relation": "P413",
+    "subjects": [
+      "Q967779",
+      "Q215963"
+    ],
+    "stems": [
+      "What position does Lance Berkman play?",
+      "What position does Andoni Zubizarreta play?"
+    ]
+  },
+  "Q222052-Q622747-0": {
+    "relation": "P413",
+    "subjects": [
+      "Q2317740",
+      "Q313381"
+    ],
+    "stems": [
+      "What position does Jason Collins play?",
+      "What position does Tom Brady play?"
+    ]
+  },
+  "Q222052-Q622747-1": {
+    "relation": "P413",
+    "subjects": [
+      "Q4667243",
+      "Q1149781"
+    ],
+    "stems": [
+      "What position does Abet Guidaben play?",
+      "What position does Russell Wilson play?"
+    ]
+  },
+  "Q222052-Q622747-2": {
+    "relation": "P413",
+    "subjects": [
+      "Q374536",
+      "Q736932"
+    ],
+    "stems": [
+      "What position does Rik Smits play?",
+      "What position does Roger Staubach play?"
+    ]
+  },
+  "Q222052-Q622747-3": {
+    "relation": "P413",
+    "subjects": [
+      "Q242185",
+      "Q313381"
+    ],
+    "stems": [
+      "What position does Bill Russell play?",
+      "What position does Tom Brady play?"
+    ]
+  },
+  "Q2736-Q5372-0": {
+    "relation": "P641",
+    "subjects": [
+      "Q2000203",
+      "Q706052"
+    ],
+    "stems": [
+      "Which sport is Tyresö FF associated with?",
+      "Which sport is John Amaechi associated with?"
+    ]
+  },
+  "Q2736-Q5372-1": {
+    "relation": "P641",
+    "subjects": [
+      "Q378140",
+      "Q350464"
+    ],
+    "stems": [
+      "Which sport is USM Annaba associated with?",
+      "Which sport is Adam Morrison associated with?"
+    ]
+  },
+  "Q2736-Q5372-2": {
+    "relation": "P641",
+    "subjects": [
+      "Q847352",
+      "Q555264"
+    ],
+    "stems": [
+      "Which sport is Christchurch United associated with?",
+      "Which sport is Shaun Livingston associated with?"
+    ]
+  },
+  "Q2736-Q5372-3": {
+    "relation": "P641",
+    "subjects": [
+      "Q1633710",
+      "Q2680871"
+    ],
+    "stems": [
+      "Which sport is FC Irtysh Omsk associated with?",
+      "Which sport is NBA 2K13 associated with?"
+    ]
+  },
+  "Q5369-Q5849-0": {
+    "relation": "P641",
+    "subjects": [
+      "Q1186822",
+      "Q695304"
+    ],
+    "stems": [
+      "Which sport is Northwest League associated with?",
+      "Which sport is National Provincial Championship associated with?"
+    ]
+  },
+  "Q5369-Q5849-1": {
+    "relation": "P641",
+    "subjects": [
+      "Q1276616",
+      "Q4627119"
+    ],
+    "stems": [
+      "Which sport is Providence Grays associated with?",
+      "Which sport is 2012 Under-21 Currie Cup associated with?"
+    ]
+  },
+  "Q5369-Q5849-2": {
+    "relation": "P641",
+    "subjects": [
+      "Q4563898",
+      "Q1374328"
+    ],
+    "stems": [
+      "Which sport is 1936 World Series associated with?",
+      "Which sport is 2004 Six Nations Championship associated with?"
+    ]
+  },
+  "Q5369-Q5849-3": {
+    "relation": "P641",
+    "subjects": [
+      "Q2961326",
+      "Q605245"
+    ],
+    "stems": [
+      "Which sport is Chase Headley associated with?",
+      "Which sport is Brumbies associated with?"
+    ]
+  },
+  "Q65-Q90-0": {
+    "relation": "P20",
+    "subjects": [
+      "Q308459",
+      "Q312258"
+    ],
+    "stems": [
+      "Which city did Rod Taylor die in?",
+      "Which city did Jacques Demy die in?"
+    ]
+  },
+  "Q65-Q90-1": {
+    "relation": "P20",
+    "subjects": [
+      "Q308459",
+      "Q312258"
+    ],
+    "stems": [
+      "Which city did Rod Taylor die in?",
+      "Which city did Jacques Demy die in?"
+    ]
+  },
+  "Q65-Q90-2": {
+    "relation": "P20",
+    "subjects": [
+      "Q308459",
+      "Q312258"
+    ],
+    "stems": [
+      "Which city did Rod Taylor die in?",
+      "Which city did Jacques Demy die in?"
+    ]
+  },
+  "Q65-Q90-3": {
+    "relation": "P20",
+    "subjects": [
+      "Q308459",
+      "Q742"
+    ],
+    "stems": [
+      "Which city did Rod Taylor die in?",
+      "Which city did Jean Racine die in?"
+    ]
+  }
+}

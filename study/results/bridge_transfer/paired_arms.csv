@@ -1,0 +1,17 @@
+source,site,patch_loop,mode,view,task,arm,n,cf,original
+entity_only,question_reference,1,sustained,ordinary,bridge,target,176,112,52
+entity_only,question_reference,1,sustained,ordinary,bridge,orthogonal,176,9,154
+entity_only,question_reference,1,sustained,ordinary,final,target,176,85,61
+entity_only,question_reference,1,sustained,ordinary,final,orthogonal,176,17,135
+entity_only,question_reference,1,sustained,restored,bridge,target,176,112,52
+entity_only,question_reference,1,sustained,restored,bridge,orthogonal,176,9,154
+entity_only,question_reference,1,sustained,restored,final,target,176,85,62
+entity_only,question_reference,1,sustained,restored,final,orthogonal,176,18,135
+implicit,question_reference,4,pulse,ordinary,bridge,target,176,85,84
+implicit,question_reference,4,pulse,ordinary,bridge,orthogonal,176,4,162
+implicit,question_reference,4,pulse,ordinary,final,target,176,65,95
+implicit,question_reference,4,pulse,ordinary,final,orthogonal,176,14,140
+implicit,question_reference,4,pulse,restored,bridge,target,176,86,83
+implicit,question_reference,4,pulse,restored,bridge,orthogonal,176,4,162
+implicit,question_reference,4,pulse,restored,final,target,176,64,95
+implicit,question_reference,4,pulse,restored,final,orthogonal,176,15,139

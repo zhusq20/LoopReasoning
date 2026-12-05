@@ -1,0 +1,7 @@
+source,site,schedule,gain,view,n,target,control,target_only,control_only,pairs_with_switch,advantage,low,high
+question,through_query,1234,1,ordinary,40,8,1,7,0,7,0.175,0.05,0.3
+question,through_query,1234,1,restored,40,8,1,7,0,7,0.175,0.05,0.3
+named_context,first,34,3,ordinary,40,4,0,4,0,4,0.1,0.025,0.2
+named_context,first,34,3,restored,40,4,0,4,0,4,0.1,0.025,0.2
+name_word,first,1234,3,ordinary,40,8,1,7,0,8,0.175,0.075,0.275
+name_word,first,1234,3,restored,40,8,1,7,0,8,0.175,0.075,0.275

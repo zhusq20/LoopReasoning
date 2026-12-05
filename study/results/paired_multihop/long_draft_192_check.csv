@@ -1,0 +1,7 @@
+depth,different_correct,different_length,condition
+1,0,0,generated
+3,0,0,generated
+5,0,0,generated
+1,0,0,matched_dots
+3,0,0,matched_dots
+5,0,0,matched_dots

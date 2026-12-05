@@ -1,0 +1,5 @@
+# How the answer readout changes the depth-by-filler curve
+
+Both panels use identical logits from variable-loop Inkling on the same 300 locally generated N-hop lookup questions. Each hop count from one to ten contributes 30 questions. The model reads all tables and answer options, followed by the exact number of dot tokens in the user message. It is prompted to give only one letter. Each colored line holds the number of dots fixed while varying the number of passes at every position.
+
+The left panel selects the highest-scoring of the five answer letters. The right panel selects the highest-scoring token in the full vocabulary and counts it if its decoded text strips to the correct letter. With 2,048 dots, the five-pass model selects the gold option in 162 of 300 cases under the five-letter restriction. Its unrestricted first token is the gold letter in 100 cases. The full greedy answer using the native generation backend is correct in 99 cases under the 16-position limit. The 192-dot control appears in the accompanying CSV.

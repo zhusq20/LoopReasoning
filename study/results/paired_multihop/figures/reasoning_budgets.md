@@ -1,0 +1,7 @@
+# Loop depth, generated drafts and fixed fillers
+
+The left panels show complete-answer accuracy when each depth generates its own greedy thinking message under a token cap. Natural termination can shorten the message. The right panels insert the specified number of literal dot tokens immediately after the user's question. The same 128 GSM8K problems or 300 lookup chains (30 at each of ten hop counts) are reused throughout. Depth is one, three or five passes per token of the same variable-loop Inkling checkpoint.
+
+The math prompt cues a numerical answer and includes an empty thinking channel for the fixed-dot arm. The direct lookup prompt requests a single letter. A complete answer must stop within 16 generated positions and match the gold number or standalone letter. Budgets count inserted dots or generated thinking tokens and exclude question, delimiters, stop token and answer. Axes extending to 2,048 use a linear interval near zero followed by a logarithmic scale. Connecting segments join observed cells. The source CSV includes all observed budgets and paired contrasts with uncertainty.
+
+At a 2,048-token math draft cap, one and five passes each produce 120 correct answers out of 128. Their mean draft lengths are 260 and 165 tokens, respectively. With exactly 2,048 question-suffix dots, the same depths produce 33 and 67 correct answers. The constrained letter readout in the companion lookup figure shows how free-answer formatting changes the lookup comparison.

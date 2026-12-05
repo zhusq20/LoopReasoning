@@ -1,0 +1,4 @@
+source,site,schedule,gain,n,ordinary_target,ordinary_control,restored_target,restored_control,qualifies,min_advantage,passed_search
+name_word,first,1234,3,40,8,1,8,1,False,0.175,False
+named_context,first,34,3,40,4,0,4,0,False,0.1,False
+question,through_query,1234,1,40,8,1,8,1,False,0.175,False

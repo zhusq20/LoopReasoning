@@ -1,0 +1,5 @@
+# State change and accuracy on the same multi-hop questions
+
+The left panel shows the median norm of a one-loop change in the full mutable prompt state, divided by the norm of the previous state. The right panel shows the fraction of the same 220 natural MQuAKE questions for which the most likely of five answer letters is correct. Each question is weighted equally. All six frozen checkpoints process the whole question and its choices before a letter is read after each loop. No output is fed back. Depth is logarithmic in both panels. Relative state change uses a logarithmic vertical axis and first becomes defined at loop two.
+
+Huginn and Parcae reach sustained low motion on all 220 questions, with 63 and 44 correct answers at loop 128. End-state motion and accuracy also vary independently across the two Ouro models and the two Inkling checkpoints. Differences across models combine training, architecture and state parameterization. The question-level transition and correlation tables report within-checkpoint comparisons.
