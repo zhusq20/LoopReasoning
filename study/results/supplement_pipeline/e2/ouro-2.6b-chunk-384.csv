@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+395,full,38,43,boundary,329,93,dbd58f8953dab23c441d66b9546f69251f0dc029145d03261ae379eec5e3a26c,aef6a4b43998b748d09293fe7b3745ad48dd53794e348dc4171b29557f82d90f,0.08960074186325073,7.677804261445999,517472256,402653184,0,0," Erica made 20 cards and her dad brought her 2 boxes of 15 cards each, so she had 20 + 2 * 15 = 20 + 30 = 50 cards. She passed out 24 cards and received 17 cards, so she now has 50 - 24 + 17 = 43 cards. The answer is 43.
+
+"
+395,shared,38,43,boundary,329,93,dbd58f8953dab23c441d66b9546f69251f0dc029145d03261ae379eec5e3a26c,aef6a4b43998b748d09293fe7b3745ad48dd53794e348dc4171b29557f82d90f,0.08885505422949791,7.439336441457272,517472256,100663296,0,0," Erica made 20 cards and her dad brought her 2 boxes of 15 cards each, so she had 20 + 2 * 15 = 20 + 30 = 50 cards. She passed out 24 cards and received 17 cards, so she now has 50 - 24 + 17 = 43 cards. The answer is 43.
+
+"
+395,joint,38,43,boundary,329,93,dbd58f8953dab23c441d66b9546f69251f0dc029145d03261ae379eec5e3a26c,aef6a4b43998b748d09293fe7b3745ad48dd53794e348dc4171b29557f82d90f,0.0855456106364727,4.2568346336483955,517472256,100663296,91,92," Erica made 20 cards and her dad brought her 2 boxes of 15 cards each, so she had 20 + 2 * 15 = 20 + 30 = 50 cards. She passed out 24 cards and received 17 cards, so she now has 50 - 24 + 17 = 43 cards. The answer is 43.
+
+"
+695,shared,5,5,boundary,295,75,c2c131fa978790eda4807cea8afb5b13b1464b92fe3362585874f5ba8c6fd6cb,adaf2f39ea840d9f6e67ca52d3cca89c5ccd0b1a54f202a9baf61e8073d237bd,0.08942899107933044,5.88002585247159,463994880,100663296,0,0," There are 50 deer in the field. 50 percent of them are bucks, so there are 50 * 0.5 = 25 bucks. 20 percent of the bucks are 8 points, so there are 25 * 0.2 = 5 8 point bucks. The answer is 5.
+
+"
+695,joint,5,5,boundary,295,75,c2c131fa978790eda4807cea8afb5b13b1464b92fe3362585874f5ba8c6fd6cb,adaf2f39ea840d9f6e67ca52d3cca89c5ccd0b1a54f202a9baf61e8073d237bd,0.08410954475402832,3.4046793207526207,463994880,100663296,74,74," There are 50 deer in the field. 50 percent of them are bucks, so there are 50 * 0.5 = 25 bucks. 20 percent of the bucks are 8 points, so there are 25 * 0.2 = 5 8 point bucks. The answer is 5.
+
+"
+695,full,5,5,boundary,295,75,c2c131fa978790eda4807cea8afb5b13b1464b92fe3362585874f5ba8c6fd6cb,adaf2f39ea840d9f6e67ca52d3cca89c5ccd0b1a54f202a9baf61e8073d237bd,0.08466224372386932,6.041526760905981,463994880,402653184,0,0," There are 50 deer in the field. 50 percent of them are bucks, so there are 50 * 0.5 = 25 bucks. 20 percent of the bucks are 8 points, so there are 25 * 0.2 = 5 8 point bucks. The answer is 5.
+
+"
+1074,joint,750,750,boundary,296,69,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,ee6e1a06d8b95e68d2e980454168f6cbae8eee6b910067b50de2d80b6eb64ee0,0.08916077390313148,3.1987659111618996,465567744,100663296,68,68," Teddy finished half of a 500 piece puzzle, which is 500 / 2 = 250 pieces. Then he finished another 500 piece puzzle. So he placed 250 + 500 = 750 pieces. The answer is 750.
+
+"
+1074,full,750,750,boundary,296,69,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,ee6e1a06d8b95e68d2e980454168f6cbae8eee6b910067b50de2d80b6eb64ee0,0.08408429473638535,5.866132326424122,465567744,402653184,0,0," Teddy finished half of a 500 piece puzzle, which is 500 / 2 = 250 pieces. Then he finished another 500 piece puzzle. So he placed 250 + 500 = 750 pieces. The answer is 750.
+
+"
+1074,shared,750,750,boundary,296,69,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,ee6e1a06d8b95e68d2e980454168f6cbae8eee6b910067b50de2d80b6eb64ee0,0.18224071338772774,5.516757294535637,465567744,100663296,0,0," Teddy finished half of a 500 piece puzzle, which is 500 / 2 = 250 pieces. Then he finished another 500 piece puzzle. So he placed 250 + 500 = 750 pieces. The answer is 750.
+
+"
+767,full,60,60,boundary,294,75,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,c97a9be3a6e6562740a94cb6f3d5b5eabde1483002e2db937c1a8a29207d7f3e,0.08682723715901375,6.031320199370384,462422016,402653184,0,0," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms of oranges cost 20 * 3 = $60. The answer is $60.
+
+"
+767,shared,60,60,boundary,294,75,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,c97a9be3a6e6562740a94cb6f3d5b5eabde1483002e2db937c1a8a29207d7f3e,0.0844171904027462,5.844283573329449,462422016,100663296,0,0," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms of oranges cost 20 * 3 = $60. The answer is $60.
+
+"
+767,joint,60,60,boundary,294,75,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,c97a9be3a6e6562740a94cb6f3d5b5eabde1483002e2db937c1a8a29207d7f3e,0.08523952215909958,3.4850496985018253,462422016,100663296,72,74," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms of oranges cost 20 * 3 = $60. The answer is $60.
+
+"
+58,shared,57,57,boundary,338,85,ea46f9c14944d4d988b27ac79eed3157f1f7de4a8962375762e98541435018b6,fcccf1d7ee3df9010e0b814f5527b32a56a6f32cba74e89f4038b5d3ee875388,0.11496614664793015,6.971167713403702,531628032,100663296,0,0," The final price of Stephen's groceries is $40.00 + (25% of $40.00) + $3.00 + $4.00 = $40.00 + $10.00 + $3.00 + $4.00 = $57.00. The answer is $57.00.
+
+"
+58,joint,57,57,boundary,338,85,ea46f9c14944d4d988b27ac79eed3157f1f7de4a8962375762e98541435018b6,fcccf1d7ee3df9010e0b814f5527b32a56a6f32cba74e89f4038b5d3ee875388,0.09334612637758255,4.01634518802166,531628032,100663296,81,84," The final price of Stephen's groceries is $40.00 + (25% of $40.00) + $3.00 + $4.00 = $40.00 + $10.00 + $3.00 + $4.00 = $57.00. The answer is $57.00.
+
+"
+58,full,57,57,boundary,338,84,ea46f9c14944d4d988b27ac79eed3157f1f7de4a8962375762e98541435018b6,6c49b4d11907b75bc35a0d6bf970d8f107b9cd2793e97fc59268728ee6bf9a46,0.08440247550606728,6.810471076518297,531628032,402653184,0,0," The final price of Stephen's groceries is $40.00 + 25% of $40.00 + $3.00 + $4.00 = $40.00 + $10.00 + $3.00 + $4.00 = $57.00. The answer is $57.00.
+
+"
+761,joint,27,27,boundary,296,75,33a3b08eaeb4e9bda5249d793b95eef4314e11e9dad60db07786abd9916778e4,dc0b05b315de8c754449303f7c5abc819c8c903e2efb59c065957a7c0c684e97,0.08435797318816185,3.453001417219639,465567744,100663296,73,74," One third of the Pomeranians are girls. There are 6 Pomeranian girls. So there are 6 * 3 = 18 Pomeranians. Two thirds of the puppies are Pomeranians. So there are 18 / (2/3) = 27 puppies. The answer is 27.
+
+"
+761,full,27,27,boundary,296,76,33a3b08eaeb4e9bda5249d793b95eef4314e11e9dad60db07786abd9916778e4,dad91dca845163cd84eea217e8ccd159136fc03949ca70c37b4929df2a32914c,0.08453572914004326,6.214246205985546,465567744,402653184,0,0," One third of the Pomeranians are girls. There are 6 Pomeranian girls. So there are 6 * 3 = 18 Pomeranians. Two thirds of Jana's puppies are Pomeranians. So there are 18 * 3/2 = 27 puppies. The answer is 27.
+
+"
+761,shared,27,27,boundary,296,75,33a3b08eaeb4e9bda5249d793b95eef4314e11e9dad60db07786abd9916778e4,dc0b05b315de8c754449303f7c5abc819c8c903e2efb59c065957a7c0c684e97,0.0839584544301033,5.888728596270084,465567744,100663296,0,0," One third of the Pomeranians are girls. There are 6 Pomeranian girls. So there are 6 * 3 = 18 Pomeranians. Two thirds of the puppies are Pomeranians. So there are 18 / (2/3) = 27 puppies. The answer is 27.
+
+"
+834,full,80,80,boundary,300,79,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,0d234fa4e570c74119b7b95c5292e3196277447921ce48148e9d06f6691ae75f,0.08590465411543846,6.386836752295494,471859200,402653184,0,0," Mason travels 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,shared,80,80,boundary,300,79,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,0d234fa4e570c74119b7b95c5292e3196277447921ce48148e9d06f6691ae75f,0.08400560915470123,6.168968286365271,471859200,100663296,0,0," Mason travels 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,joint,80,80,boundary,300,79,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,0d234fa4e570c74119b7b95c5292e3196277447921ce48148e9d06f6691ae75f,0.08420629054307938,3.6233940199017525,471859200,100663296,77,78," Mason travels 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+488,shared,6,6,boundary,298,74,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,3c05b72fb695cc56a34b341d90db999d443e616d1814ff923e6d62894fa1b8de,0.086974386125803,5.770069822669029,468713472,100663296,0,0," Two thirds of Jana's puppies are Pomeranians. So, 2/3 * 27 = 18 puppies are Pomeranians. One third of the Pomeranians are girls. So, 1/3 * 18 = 6 puppies are girl Pomeranians. The answer is 6.
+
+"
+488,joint,6,6,boundary,298,74,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,3c05b72fb695cc56a34b341d90db999d443e616d1814ff923e6d62894fa1b8de,0.08506893366575241,3.3670291006565094,468713472,100663296,73,73," Two thirds of Jana's puppies are Pomeranians. So, 2/3 * 27 = 18 puppies are Pomeranians. One third of the Pomeranians are girls. So, 1/3 * 18 = 6 puppies are girl Pomeranians. The answer is 6.
+
+"
+488,full,6,6,boundary,298,74,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,3c05b72fb695cc56a34b341d90db999d443e616d1814ff923e6d62894fa1b8de,0.08433667942881584,5.940457567572594,468713472,402653184,0,0," Two thirds of Jana's puppies are Pomeranians. So, 2/3 * 27 = 18 puppies are Pomeranians. One third of the Pomeranians are girls. So, 1/3 * 18 = 6 puppies are girl Pomeranians. The answer is 6.
+
+"
+277,joint,4,4,boundary,302,121,8b3d632392c4fce89f61d34609354605463699fa89a3f65b8e2ace4052da8680,61b9914b0012bc2eb897a16139382d6b77f12bbfea678473f5824da5fd08c228,0.08762598037719727,5.92320317402482,475004928,100663296,118,120," Matthew takes 3 minutes to dig a small hole. So he takes 3 * 30 = 90 minutes to dig 30 small holes. He takes 10 minutes to dig a large hole. So he takes 10 * 15 = 150 minutes to dig 15 large holes. In total, he takes 90 + 150 = 240 minutes to dig all the holes. 240 minutes is 240 / 60 = 4 hours. The answer is 4.
+
+"
+277,full,4,4,boundary,302,136,8b3d632392c4fce89f61d34609354605463699fa89a3f65b8e2ace4052da8680,b945e37d8cfd9f4cee1eccc52cfb68742e3623c4a681ba17d56014fed7ecda7a,0.08777773752808571,11.037203717976809,475004928,402653184,0,0," Matthew takes 3 minutes to dig a small hole. He needs to dig 30 small holes. So he needs 30 * 3 = 90 minutes to dig all the small holes. Matthew takes 10 minutes to dig a large hole. He needs to dig 15 large holes. So he needs 15 * 10 = 150 minutes to dig all the large holes. Matthew needs 90 + 150 = 240 minutes to dig all the holes. 240 minutes is 240 / 60 = 4 hours. The answer is 4.
+
+"
+277,shared,4,4,boundary,302,121,8b3d632392c4fce89f61d34609354605463699fa89a3f65b8e2ace4052da8680,61b9914b0012bc2eb897a16139382d6b77f12bbfea678473f5824da5fd08c228,0.08371945843100548,9.58363064751029,475004928,100663296,0,0," Matthew takes 3 minutes to dig a small hole. So he takes 3 * 30 = 90 minutes to dig 30 small holes. He takes 10 minutes to dig a large hole. So he takes 10 * 15 = 150 minutes to dig 15 large holes. In total, he takes 90 + 150 = 240 minutes to dig all the holes. 240 minutes is 240 / 60 = 4 hours. The answer is 4.
+
+"
+926,full,1,1,boundary,387,146,72970bca4bbf15555ee902ea90bf24c79086990ed4d40a60813f7ff14826a021,c494c80e9af93429617ac39b18c47f64070ac50fd0862e099ce64f5b9e2c2eb1,0.09499436244368553,11.89669219776988,608698368,402653184,0,0," Colby has $150 to spend. He has already spent $10 * 5 + $7 * 8 + $8 * 2 + $2 * 4 = $50 + $56 + $16 + $8 = $130. He has $150 - $130 = $20 left. He wants to see 1 movie on Friday, which costs $10. He also wants to buy a popcorn and a box of candy, which costs $8 + $2 = $10. So he can see 1 movie and spend $10 + $10 = $20. The answer is 1.
+
+"
+926,shared,1,1,boundary,387,109,72970bca4bbf15555ee902ea90bf24c79086990ed4d40a60813f7ff14826a021,3aea99558ed832655c9e37eb27995c3b115f733fbaa56191255892488c053d8c,0.08395081013441086,8.583515986800194,608698368,100663296,0,0," Colby has $150 to spend. He has already spent $10 * 5 + $7 * 8 + $8 * 2 + $2 * 4 = $50 + $56 + $16 + $8 = $130. He has $150 - $130 = $20 left. He wants to see 1 more movie on Friday, which costs $10. He can see 1 more movie. The answer is 1.
+
+"
+926,joint,1,1,boundary,387,109,72970bca4bbf15555ee902ea90bf24c79086990ed4d40a60813f7ff14826a021,3aea99558ed832655c9e37eb27995c3b115f733fbaa56191255892488c053d8c,0.08553708344697952,5.160610493272543,608698368,100663296,103,108," Colby has $150 to spend. He has already spent $10 * 5 + $7 * 8 + $8 * 2 + $2 * 4 = $50 + $56 + $16 + $8 = $130. He has $150 - $130 = $20 left. He wants to see 1 more movie on Friday, which costs $10. He can see 1 more movie. The answer is 1.
+
+"
+787,shared,25,25,boundary,316,96,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,f799ee5f453a75747d2d4c57030bd520e8b0b7f35338e2ce86982691112c049c,0.08632180467247963,7.575428515672684,497025024,100663296,0,0," One-fourth of the TVs sold are smart TVs, which is 40 * 1/4 = 10 smart TVs. One-eighth of the TVs sold are analog TVs, which is 40 * 1/8 = 5 analog TVs. The rest are OLED TVs, so the number of OLED TVs sold is 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,joint,25,25,boundary,316,96,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,f799ee5f453a75747d2d4c57030bd520e8b0b7f35338e2ce86982691112c049c,0.08485770225524902,4.490837685763836,497025024,100663296,92,95," One-fourth of the TVs sold are smart TVs, which is 40 * 1/4 = 10 smart TVs. One-eighth of the TVs sold are analog TVs, which is 40 * 1/8 = 5 analog TVs. The rest are OLED TVs, so the number of OLED TVs sold is 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,full,25,25,boundary,316,93,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,09022fe2489ab5d1fa161077a9a305722f1d22ea7a36c7090cf8500f68eb899f,0.09194809570908546,7.780248112976551,497025024,402653184,0,0," One-fourth of the TVs are smart TVs, which is 40 * 1/4 = 10 smart TVs. One-eighth of the TVs are analog TVs, which is 40 * 1/8 = 5 analog TVs. The rest are OLED TVs, so the number of OLED TVs is 40 - 10 - 5 = 25. The answer is 25.
+
+"
+356,joint,21,21,boundary,319,58,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,31782d7ec45a370bd1b0e5ab98b6a54eeb0a6fc3b47ba3e0b982e563dd56836a,0.08672334626317024,2.810999672859907,501743616,100663296,53,57," Dean's mother gave him $28. He spent $28 - $12 - $5 = $11. Then she gave him $10. So he has $11 + $10 = $21. The answer is $21.
+
+"
+356,full,21,21,boundary,319,86,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,d283d8a10df478cbff027265dbdb53d34f9d0da8bc4e7bc21ae12a0c11168918,0.08372655510902405,6.987347029149532,501743616,402653184,0,0," Dean's mother gave him $28. He spent $2 * 6 + $1 * 5 = $12 + $5 = $17. So he had $28 - $17 = $11 left. Then his mother gave him an extra $10, so he had $11 + $10 = $21 left. The answer is $21.
+
+"
+356,shared,21,21,boundary,319,58,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,31782d7ec45a370bd1b0e5ab98b6a54eeb0a6fc3b47ba3e0b982e563dd56836a,0.08789791911840439,4.519825626164675,501743616,100663296,0,0," Dean's mother gave him $28. He spent $28 - $12 - $5 = $11. Then she gave him $10. So he has $11 + $10 = $21. The answer is $21.
+
+"
+1020,full,22,22,boundary,293,55,5b15ec7ee7d6b6c1e8e6a43db0664cb7c1e8a71921d63e2a97adfd6d6434e2af,fd913723a89008d7bdf6c985a8bcdbe7227b2b796fe683c7cbf0e495c86b3080,0.0868593156337738,4.399720009416342,460849152,402653184,0,0," John picked 4 bananas on Wednesday, 6 bananas on Thursday, and 3 * 4 = 12 bananas on Friday. So he picked 4 + 6 + 12 = 22 bananas. The answer is 22.
+
+"
+1020,shared,22,22,boundary,293,53,5b15ec7ee7d6b6c1e8e6a43db0664cb7c1e8a71921d63e2a97adfd6d6434e2af,c8df1c37039f83b446e80618096557d584f6bce04b013b6c4907cdea83f43c94,0.08448195457458496,4.119499031454325,460849152,100663296,0,0," John picked 4 bananas on Wednesday, 6 on Thursday, and 3 * 4 = 12 on Friday. So he picked 4 + 6 + 12 = 22 bananas. The answer is 22.
+
+"
+1020,joint,22,22,boundary,293,53,5b15ec7ee7d6b6c1e8e6a43db0664cb7c1e8a71921d63e2a97adfd6d6434e2af,c8df1c37039f83b446e80618096557d584f6bce04b013b6c4907cdea83f43c94,0.08403665944933891,2.486680008471012,460849152,100663296,51,52," John picked 4 bananas on Wednesday, 6 on Thursday, and 3 * 4 = 12 on Friday. So he picked 4 + 6 + 12 = 22 bananas. The answer is 22.
+
+"
+1292,shared,67,67,boundary,299,80,aef7716599d2f7890ed8ce219820c95bfdbf8a40eed5dca652841f291525287b,260938ec1174bcd91662331df086af75b17883ccd35e84311f7007262c6c8d0e,0.08677616342902184,6.308275245130062,470286336,100663296,0,0," Anne is twice the size of Albert, so Anne is 2 * 36 = 72"". Jackie is 2"" shorter than Anne, so Jackie is 72 - 2 = 70"". Jackie grew 3"" over the summer, so she was 70 - 3 = 67"" before summer. The answer is 67"".
+
+"
+1292,joint,67,67,boundary,299,80,aef7716599d2f7890ed8ce219820c95bfdbf8a40eed5dca652841f291525287b,260938ec1174bcd91662331df086af75b17883ccd35e84311f7007262c6c8d0e,0.08449974283576012,3.6845886185765266,470286336,100663296,79,79," Anne is twice the size of Albert, so Anne is 2 * 36 = 72"". Jackie is 2"" shorter than Anne, so Jackie is 72 - 2 = 70"". Jackie grew 3"" over the summer, so she was 70 - 3 = 67"" before summer. The answer is 67"".
+
+"
+1292,full,67,67,boundary,299,85,aef7716599d2f7890ed8ce219820c95bfdbf8a40eed5dca652841f291525287b,7a8b9856deb70fb115d752c060720cf75b45f61ad381acd99bc7ace5ec8d9f3b,0.08451968058943748,6.85368825122714,470286336,402653184,0,0," Anne is twice the size of Albert, so Anne is 2 * 36 = 72 inches tall. Jackie is 2 inches shorter than Anne, so Jackie is 72 - 2 = 70 inches tall. Since Jackie grew 3 inches over the summer, she was 70 - 3 = 67 inches tall before summer. The answer is 67.
+
+"
+183,joint,2,2,boundary,390,79,ad313a94abfa03cb5ab9a6c25f2e23f5cfa95d9ab3854ca497acf9c930610ac3,d362a907ec8035822e6dcf58c003e92b8bb005634ab4fd472fd970e1958890cb,0.08633250370621681,3.659421846270561,613416960,100663296,76,78," The first team will run the race in 4 * 55 = 220 seconds. The second team will run the race in 60 + 57 + 54 + 51 = 222 seconds. The first team will win by 222 - 220 = 2 seconds. The answer is 2.
+
+"
+183,full,2,2,boundary,390,106,ad313a94abfa03cb5ab9a6c25f2e23f5cfa95d9ab3854ca497acf9c930610ac3,32c9b0471998156f5629d4c369d53f261b9d85ee3f82c4b55f4034d4716c53df,0.08355114609003067,8.611961081624031,613416960,402653184,0,0," The first team will run their 400 meter leg in 55 seconds. The second team will run their 400 meter leg in 60 seconds, then 57 seconds, then 54 seconds, and finally 51 seconds. The first team will win by 60 + 57 + 54 + 51 - 4 * 55 = 222 - 220 = 2 seconds. The answer is 2.
+
+"
+183,shared,2,2,boundary,390,79,ad313a94abfa03cb5ab9a6c25f2e23f5cfa95d9ab3854ca497acf9c930610ac3,d362a907ec8035822e6dcf58c003e92b8bb005634ab4fd472fd970e1958890cb,0.08392386510968208,6.437356278300285,613416960,100663296,0,0," The first team will run the race in 4 * 55 = 220 seconds. The second team will run the race in 60 + 57 + 54 + 51 = 222 seconds. The first team will win by 222 - 220 = 2 seconds. The answer is 2.
+
+"
+599,full,48,48,boundary,286,73,4ffc0c75790f98e2707ab1393d8e28788ed81bb924970a8f51baf9f93889f94e,de4db54c6cb1027c7c36a658a46d269164b96750dea790a9e36bf8deeb34434a,0.09155420958995819,5.868235889822245,449839104,402653184,0,0," The dogs have 5 * 4 = 20 legs. The cats have 2 * 4 = 8 legs. The birds have 10 * 2 = 20 legs. In total, the pets have 20 + 8 + 20 = 48 legs. The answer is 48.
+
+"
+599,shared,48,48,boundary,286,73,4ffc0c75790f98e2707ab1393d8e28788ed81bb924970a8f51baf9f93889f94e,de4db54c6cb1027c7c36a658a46d269164b96750dea790a9e36bf8deeb34434a,0.08457217738032341,5.744308553636074,449839104,100663296,0,0," The dogs have 5 * 4 = 20 legs. The cats have 2 * 4 = 8 legs. The birds have 10 * 2 = 20 legs. In total, the pets have 20 + 8 + 20 = 48 legs. The answer is 48.
+
+"
+599,joint,48,48,boundary,286,73,4ffc0c75790f98e2707ab1393d8e28788ed81bb924970a8f51baf9f93889f94e,de4db54c6cb1027c7c36a658a46d269164b96750dea790a9e36bf8deeb34434a,0.08426710218191147,3.3575195111334324,449839104,100663296,72,72," The dogs have 5 * 4 = 20 legs. The cats have 2 * 4 = 8 legs. The birds have 10 * 2 = 20 legs. In total, the pets have 20 + 8 + 20 = 48 legs. The answer is 48.
+
+"
+461,shared,9,9,boundary,295,77,e8a03266585d8201613880ca3de2fae1d7273f8b4da530479856e8cd758da544,464453271d0641132810933f9ef9da371930eb911406da8f2ac80b28c47140a1,0.08502259850502014,6.152557894587517,463994880,100663296,0,0," Frederick has 10 plants. Toni has 60% more plants than Frederick, so Toni has 10 + 0.6 * 10 = 16 plants. Shondra has 7 fewer plants than Toni, so Shondra has 16 - 7 = 9 plants. The answer is 9.
+
+"
+461,joint,9,9,boundary,295,77,e8a03266585d8201613880ca3de2fae1d7273f8b4da530479856e8cd758da544,464453271d0641132810933f9ef9da371930eb911406da8f2ac80b28c47140a1,0.08486282080411911,3.498363710939884,463994880,100663296,76,76," Frederick has 10 plants. Toni has 60% more plants than Frederick, so Toni has 10 + 0.6 * 10 = 16 plants. Shondra has 7 fewer plants than Toni, so Shondra has 16 - 7 = 9 plants. The answer is 9.
+
+"
+461,full,9,9,boundary,295,77,e8a03266585d8201613880ca3de2fae1d7273f8b4da530479856e8cd758da544,464453271d0641132810933f9ef9da371930eb911406da8f2ac80b28c47140a1,0.08464797213673592,6.249019701033831,463994880,402653184,0,0," Frederick has 10 plants. Toni has 60% more plants than Frederick, so Toni has 10 + 0.6 * 10 = 16 plants. Shondra has 7 fewer plants than Toni, so Shondra has 16 - 7 = 9 plants. The answer is 9.
+
+"
+426,joint,11,11,boundary,323,76,651266d9e06003943f74c6da416cb678ca613dd48086cf51e5cbb9ad4c0c9bf8,8a0339da5a65ac5ee66644019c801cc679ccd9714bd43dd00e155c248f7ffad5,0.08980988338589668,3.6337247416377068,508035072,100663296,73,75," The bagel cost $4. The soup cost 25% more, which is $4 + $1 = $5. The cake cost half of the price of the bagel, which is $4 / 2 = $2. The total cost is $4 + $5 + $2 = $11. The answer is $11.
+
+"
+426,full,11,11,boundary,323,85,651266d9e06003943f74c6da416cb678ca613dd48086cf51e5cbb9ad4c0c9bf8,3212f1ba0d23f552b0c74b6a606569b2ff78432ee5c7b340746a79bae5499b5f,0.08512859791517258,6.875407602638006,508035072,402653184,0,0," The bagel cost $4. The soup cost 25% more, which is 4 + 0.25 * 4 = 4 + 1 = $5. The cake cost half of the bagel, which is 4 / 2 = $2. The total cost is 4 + 5 + 2 = $11. The answer is $11.
+
+"
+426,shared,11,11,boundary,323,73,651266d9e06003943f74c6da416cb678ca613dd48086cf51e5cbb9ad4c0c9bf8,8f22e61b7a3aeddf4561feca0684ef662e2b287bc00058c5c4baee059b5aa8a5,0.08477021008729935,5.6870019398629665,508035072,100663296,0,0," The bagel cost $4. The soup cost 25% more, which is $4 + $1 = $5. The cake cost half of the bagel, which is $4 / 2 = $2. The total cost is $4 + $5 + $2 = $11. The answer is $11.
+
+"
+868,full,15,15,boundary,339,71,01f0752be09d579173ff359e46741ea90a52350c290cea9fdb1d533dd25a9a46,a1ceea7a758e2fc9cef50b5d4f2c4b2f90d303314db6ec15504ad235b15e6ec1,0.08707089722156525,5.838826775550842,533200896,402653184,0,0," Greg wants to make 30 * 4 = 120 jello cups. Since each box makes 10 cups, he needs 120 / 10 = 12 boxes. The total cost is 12 * $1.25 = $15. The answer is $15.
+
+"
+868,shared,15,15,boundary,339,79,01f0752be09d579173ff359e46741ea90a52350c290cea9fdb1d533dd25a9a46,5ddd9e066ad86b21d8f6f97d3978e4a24622d2d3685f355f6d9ea322471c4c63,0.08451543003320694,6.281515080481768,533200896,100663296,0,0," Greg wants to make 30 * 4 = 120 jello cups. Since each box makes 10 cups, he needs 120 / 10 = 12 boxes. At $1.25 per box, he will spend 12 * $1.25 = $15. The answer is $15.
+
+"
+868,joint,15,15,boundary,339,79,01f0752be09d579173ff359e46741ea90a52350c290cea9fdb1d533dd25a9a46,5ddd9e066ad86b21d8f6f97d3978e4a24622d2d3685f355f6d9ea322471c4c63,0.08864085003733635,3.7879275269806385,533200896,100663296,78,78," Greg wants to make 30 * 4 = 120 jello cups. Since each box makes 10 cups, he needs 120 / 10 = 12 boxes. At $1.25 per box, he will spend 12 * $1.25 = $15. The answer is $15.
+
+"
+436,shared,15,15,boundary,291,66,d1bbe6a0bab2909953e59440f9ce7ff53a728525e44333ac30bf46c75cf50512,982d3accd0be0e915704053e882e0c85f4ab6846d3cfd3a07f9c9e5c7d716deb,0.0865531824529171,5.237989418208599,457703424,100663296,0,0," The cake weighs 20 ounces. Rory and her mom each have a piece, so they have 2 pieces. There are 8 - 2 = 6 pieces left. The remaining cake weighs 6/8 * 20 = 15 ounces. The answer is 15 ounces.
+
+"
+436,joint,15,15,boundary,291,66,d1bbe6a0bab2909953e59440f9ce7ff53a728525e44333ac30bf46c75cf50512,982d3accd0be0e915704053e882e0c85f4ab6846d3cfd3a07f9c9e5c7d716deb,0.08471276611089706,3.0246356688439846,457703424,100663296,65,65," The cake weighs 20 ounces. Rory and her mom each have a piece, so they have 2 pieces. There are 8 - 2 = 6 pieces left. The remaining cake weighs 6/8 * 20 = 15 ounces. The answer is 15 ounces.
+
+"
+436,full,15,18,boundary,291,50,d1bbe6a0bab2909953e59440f9ce7ff53a728525e44333ac30bf46c75cf50512,d4e1b34a71611bc046653b682792f65d2eee920229f5d5db19cbaa82f6b5b4c7,0.08431340381503105,4.027915608137846,457703424,402653184,0,0," The cake weighs 20 ounces. Rory and her mom each have a piece, so they have 2 pieces. The remaining cake weighs 20 - 2 = 18 ounces. The answer is 18.
+
+"
+1060,joint,31,31,boundary,315,191,53c20fa3d7afdf96fe216392872e19fb47c71ba54f2d36897fe2ccd52aba1727,81ed5ac715e171312d874cebf95e505275815b3056b2ded5b773ad77b831b918,0.08667167276144028,9.006432257592678,495452160,100663296,185,190," Let's say Jake ate x slices. Then Becky ate x + 3 slices and Silvia ate 2x slices. We know that x + (x + 3) + 2x = 32 (since there were 4 pizzas with 8 slices each). Simplifying the equation, we get 4x + 3 = 32. Subtracting 3 from both sides, we get 4x = 29. Dividing both sides by 4, we get x = 7.25. Since x must be an integer, we can try x = 7. Then Becky ate 7 + 3 = 10 slices and Silvia ate 2 * 7 = 14 slices. The total number of slices they ate is 7 + 10 + 14 = 31. The answer is 31.
+
+"
+1060,full,31,31,boundary,315,94,53c20fa3d7afdf96fe216392872e19fb47c71ba54f2d36897fe2ccd52aba1727,a2cf1821595dae90d10ac639d6abefca20443093c0ba991f43ae92c419976884,0.08588634058833122,7.593152321875095,495452160,402653184,0,0," Let's denote the number of slices Jake ate as x. Then Becky ate x + 3 = 10 slices, so x = 7. Silvia ate 2x = 14 slices. The total number of slices they ate is x + (x + 3) + 2x = 4x + 3 = 4 * 7 + 3 = 31. The answer is 31.
+
+"
+1060,shared,31,31,boundary,315,91,53c20fa3d7afdf96fe216392872e19fb47c71ba54f2d36897fe2ccd52aba1727,1903cd9e7b157fa608a1e5c62b5663c990dca05a62381e230c38cb51ac37105d,0.08480806648731232,7.1632012613117695,495452160,100663296,0,0," Let's say Jake ate x slices. Then Becky ate x + 3 slices and Silvia ate 2x slices. We know that x + 3 = 10, so x = 7. Then Silvia ate 2 * 7 = 14 slices. The total number of slices they ate is 10 + 7 + 14 = 31. The answer is 31.
+
+"
+475,full,20,16,boundary,312,140,5d45c95d9c4a90eee8f077ff825e044d4d1a923a95d883b5e86f2f73d746cd7e,7175bb4c60c08bfb0996611bf8ffdc4fd0ccb066e1514bf3dc1bf1a9bcc01417,0.08748946338891983,11.358936674892902,490733568,402653184,0,0," Jason has 3 weeks to break in the shoes. There are 7 days in a week, so he has 3 * 7 = 21 days. He can walk 4 days a week, so he has 21 / 4 = 5.25 days to walk. Since he can't walk a fraction of a day, he will walk 5 days a week for 3 weeks, which is 5 * 3 = 15 days. He has 240 minutes to walk, so he needs to walk 240 / 15 = 16 minutes per day. The answer is 16 minutes.
+
+"
+475,shared,20,20,boundary,312,103,5d45c95d9c4a90eee8f077ff825e044d4d1a923a95d883b5e86f2f73d746cd7e,6201451090b366c0e6864bff48c57eaec8f282f57cd317eb332de324049bd894,0.0842728279531002,8.10344859957695,490733568,100663296,0,0," Jason has 3 weeks to break in the shoes. There are 7 days in a week, so he has 3 * 7 = 21 days. He can walk 4 days a week, so he can walk 4 * 3 = 12 days. He has to walk 240 minutes in 12 days, so he has to walk 240 / 12 = 20 minutes each day. The answer is 20.
+
+"
+475,joint,20,20,boundary,312,103,5d45c95d9c4a90eee8f077ff825e044d4d1a923a95d883b5e86f2f73d746cd7e,6201451090b366c0e6864bff48c57eaec8f282f57cd317eb332de324049bd894,0.08516811579465866,4.965971667319536,490733568,100663296,97,102," Jason has 3 weeks to break in the shoes. There are 7 days in a week, so he has 3 * 7 = 21 days. He can walk 4 days a week, so he can walk 4 * 3 = 12 days. He has to walk 240 minutes in 12 days, so he has to walk 240 / 12 = 20 minutes each day. The answer is 20.
+
+"
+951,shared,300,150,boundary,312,53,0cacb932049edef91e951ed8956f4f4bec66dbb9b673d07427ad887ee66cbc69,c947989dafdb0c1ac074e398ddf064522c7891e621a18e63e5c8bab728669dcc,0.08766563981771469,4.344850119203329,490733568,100663296,0,0," The book is 1.5 inches thick. Since there are 100 pages to the inch, there are 100 * 1.5 = 150 pages in the book. The answer is 150.
+
+"
+951,joint,300,150,boundary,312,53,0cacb932049edef91e951ed8956f4f4bec66dbb9b673d07427ad887ee66cbc69,cde27f9ad1f45961f677b3822184c21bde0522c4817663dc77081e75358fac25,0.08489604666829109,2.4886744283139706,490733568,100663296,50,52," The book is 1.5 inches thick. Since 1 inch is 100 pages, 1.5 inches is 1.5 * 100 = 150 pages. The answer is 150.
+
+"
+951,full,300,150,boundary,312,49,0cacb932049edef91e951ed8956f4f4bec66dbb9b673d07427ad887ee66cbc69,ee2aede56236d4fb4b81cb90dd2731afc40b8278e18f9e137af427e90b6e2194,0.08767339214682579,3.9545490257441998,490733568,402653184,0,0," The book is 1.5 inches thick. Each inch is 100 pages. So the book is 1.5 * 100 = 150 pages. The answer is 150.
+
+"
+1302,joint,72,72,boundary,319,111,54654cbfa4b11cf2ec65dddb4ade255d218629c9fe27d2281468780da51139fb,78af75a63f2159db614770a44094f16092458f84b3591754cab2d74f5aca4466,0.08546372503042221,5.1188016682863235,501743616,100663296,109,110," Matthew has 12 toy soldiers. Half of them is 12 / 2 = 6. The buyer will pay $5 per toy for the first half, so Matthew will earn 6 * 5 = $30 for the first half. The buyer will pay $7 per toy for the second half, so Matthew will earn 6 * 7 = $42 for the second half. In total, Matthew will earn $30 + $42 = $72. The answer is $72.
+
+"
+1302,full,72,72,boundary,319,105,54654cbfa4b11cf2ec65dddb4ade255d218629c9fe27d2281468780da51139fb,25bd0362e2dcac0a8ffe44db3b70786972580b7aa3fa29b3e90031d084612a3d,0.0846077986061573,8.491739675402641,501743616,402653184,0,0," Matthew has 12 toy soldiers. Half of them is 12 / 2 = 6. The buyer will pay $5 for each of the first 6 soldiers, so that's 6 * 5 = $30. The buyer will pay $7 for each of the other 6 soldiers, so that's 6 * 7 = $42. In total, Matthew will earn $30 + $42 = $72. The answer is 72.
+
+"
+1302,shared,72,72,boundary,319,102,54654cbfa4b11cf2ec65dddb4ade255d218629c9fe27d2281468780da51139fb,6cc9ec38ab77735c9e37f3c43d3728141c2aef4576d850458a0d1f83ec17ffbf,0.08431366458535194,8.00474514812231,501743616,100663296,0,0," Matthew has 12 toy soldiers. Half of them is 12 / 2 = 6. The buyer will pay $5 per toy for the first half, so that's 6 * 5 = $30. The buyer will pay $7 per toy for the second half, so that's 6 * 7 = $42. The total amount Matthew would earn is $30 + $42 = $72. The answer is 72.
+
+"

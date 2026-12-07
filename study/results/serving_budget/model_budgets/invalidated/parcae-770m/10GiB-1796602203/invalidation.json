@@ -1,0 +1,90 @@
+{
+  "model": "parcae-770m",
+  "budget_gib": 10,
+  "reason": "Unexplained large external-memory readings: preserve raw records and rerun with device-ownership monitoring. Parcae was also interrupted for API diagnostics.",
+  "cutoff_unix": null,
+  "entire_point": true,
+  "anomalous_records": [
+    [
+      1796600995.257976,
+      "capacity-full-19.json",
+      9643163648
+    ],
+    [
+      1796600994.868174,
+      "capacity-full-20.json",
+      7420182528
+    ],
+    [
+      1796600994.4785163,
+      "capacity-full-22.json",
+      5524357120
+    ],
+    [
+      1796600994.066882,
+      "capacity-full-27.json",
+      3922132992
+    ],
+    [
+      1796602080.7113929,
+      "confirm-full-7-0.json",
+      8355512320
+    ],
+    [
+      1796601111.4892786,
+      "search-full-1.json",
+      65691648000
+    ],
+    [
+      1796600995.6682749,
+      "search-full-18.json",
+      63751782400
+    ],
+    [
+      1796601096.2592263,
+      "search-full-3.json",
+      65691648000
+    ],
+    [
+      1796601079.8809144,
+      "search-full-8.json",
+      30304305152
+    ],
+    [
+      1796601014.2313857,
+      "search-full-9.json",
+      65173651456
+    ],
+    [
+      1796601418.6888757,
+      "search-shared-11.json",
+      65219788800
+    ],
+    [
+      1796601503.286005,
+      "search-shared-2.json",
+      65217691648
+    ],
+    [
+      1796601397.822754,
+      "search-shared-22.json",
+      65207205888
+    ],
+    [
+      1796601487.6088572,
+      "search-shared-4.json",
+      65217691648
+    ],
+    [
+      1796601373.75958,
+      "search-shared-45.json",
+      12411404288
+    ],
+    [
+      1796601470.9087331,
+      "search-shared-9.json",
+      20862926848
+    ]
+  ],
+  "archive": "/ossfs/workspace/LoopReasoning/study/results/serving_budget/model_budgets/invalidated/parcae-770m/10GiB-1796602203"
+}

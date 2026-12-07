@@ -14,6 +14,7 @@ from torch.nn.functional import scaled_dot_product_attention
 from transformers import AutoModelForCausalLM, AutoTokenizer
 from flashloop.weights import fused_mlp, project_qkv, repack_projection_weights
 from kv_rounds import score, stop_reason
+from loop_wavefront import decode_wavefront
 
 ROOT = Path(__file__).resolve().parent
 ARMS = ("full", "shared", "joint")
@@ -27,7 +28,7 @@ class Decoder:
         self.first = int(out.logits[0, -1].argmax())
         cache = out.past_key_values
         self.prompt = (cache.key_cache, cache.value_cache)
-        self.start = prompt.size(1)
+        self.prompt_length = prompt.size(1)
         self.layers = model.model.layers
         self.n = len(self.layers)
         self.shared = shared
@@ -35,7 +36,9 @@ class Decoder:
         self.history = key.new_empty(
             2, 1 if shared else 4, self.n, key.size(1), CAP, key.size(3)
         )
-        self.positions = torch.arange(self.start, self.start + CAP, device=key.device)
+        self.positions = torch.arange(
+            self.prompt_length, self.prompt_length + CAP, device=key.device
+        )
         cos, sin = model.model.rotary_emb(key, self.positions[None])
         self.cos, self.sin = cos[0], sin[0]
         self.rotate = sys.modules[type(model).__module__].rotate_half
@@ -46,12 +49,12 @@ class Decoder:
     def readout(self, hidden):
         return self.model.lm_head(hidden).argmax(-1)
 
-    def halves(self, hidden, offsets, positions):
+    def halves(self, hidden, offsets, positions, span=2):
         # In the pipeline row 0 verifies pass 3/4 of token x. Row 1 computes
         # passes 1/2 of the guessed next token, which may read x's committed pass-2 KV.
         cos = self.cos[list(positions)].unsqueeze(1)
         sin = self.sin[list(positions)].unsqueeze(1)
-        for half in range(2):
+        for half in range(span):
             for li, layer in enumerate(self.layers):
                 attention = layer.self_attn
                 q, k, v = project_qkv(attention, layer.input_layernorm(hidden))
@@ -98,9 +101,27 @@ class Decoder:
             hidden = self.model.model.norm(hidden)
         return hidden
 
+    def start(self, token, pos):
+        return self.embed(self.history.new_tensor([token], dtype=torch.long))
+
+    def advance(self, live, rounds, positions, span):
+        return list(self.halves(torch.cat(live), rounds, positions, span).split(1))
+
+    def top(self, hidden, pos, shallow):
+        return int(self.readout(hidden).item())
+
+    def rollback(self, pos):
+        # Each row overwrites its own slot and reads only positions before it.
+        pass
+
     def generate(self, tok, mode):
         result = [self.first]
         stops = {tok.eos_token_id, tok.convert_tokens_to_ids("<|im_end|>")}
+        if mode == "pipe1":
+            run = decode_wavefront(
+                self, self.first, 4, 1, CAP, lambda out: stop_reason(tok, out, stops)
+            )
+            return run["tokens"], run["reason"], run["accepted"], run["proposed"]
         accepted = proposed = 0
         shallow = None
         reason = stop_reason(tok, result, stops)
@@ -109,7 +130,7 @@ class Decoder:
             if shallow is None:
                 x = self.history.new_tensor([result[-1]], dtype=torch.long)
                 shallow = self.halves(self.embed(x), (0,), (pos,))
-            if mode == "joint":
+            if mode in ("joint", "pipe2"):
                 draft = self.readout(shallow)
                 paired = torch.cat((shallow, self.embed(draft)), dim=0)
                 both = self.halves(paired, (2, 0), (pos, pos + 1))
@@ -135,6 +156,10 @@ def main():
     p.add_argument("--confirm", action="store_true")
     p.add_argument("--shard", type=int, default=0)
     p.add_argument("--shards", type=int, default=1)
+    p.add_argument("--arms", nargs="+", choices=(*ARMS, "pipe1", "pipe2"))
+    p.add_argument(
+        "--items-file", type=Path, help="JSON subset of the original selected IDs"
+    )
     a = p.parse_args()
     torch.set_num_threads(1)
     tok = AutoTokenizer.from_pretrained(a.model, trust_remote_code=True)
@@ -164,7 +189,7 @@ def main():
         ids = tok.encode(prompt, add_special_tokens=False, return_tensors="pt").cuda()
         torch.cuda.synchronize()
         start = time.perf_counter()
-        d = Decoder(model, prefill_model, ids, mode != "full")
+        d = Decoder(model, prefill_model, ids, mode in ("shared", "joint"))
         torch.cuda.synchronize()
         read = time.perf_counter()
         tokens, reason, hits, proposals = d.generate(tok, mode)
@@ -198,22 +223,39 @@ def main():
         unused = [i for i in range(len(data)) if i not in proto["ids"]]
         selected = random.Random(1202).sample(unused, a.count)
         arms = ("full", "joint")
+    if a.arms:
+        arms = tuple(a.arms)
+        if len(set(arms)) != len(arms):
+            raise ValueError("Duplicate arm")
     warm_id = next(
         i for i in range(len(data)) if i not in selected and i not in proto["ids"]
     )
+    subset = set(selected)
+    if a.items_file:
+        subset = set(json.loads(a.items_file.read_text()))
+        if not subset.issubset(selected):
+            raise ValueError("Requested item outside frozen selection")
     for mode in arms:
         run(warm_id, mode)
-    with a.out.open("w", newline="") as f:
+    a.out.parent.mkdir(parents=True, exist_ok=True)
+    done = set()
+    if a.out.exists():
+        with a.out.open(newline="") as f:
+            done = {(int(row["item"]), row["mode"]) for row in csv.DictReader(f)}
+    with a.out.open("a", newline="") as f:
         w = None
         for j, i in enumerate(selected):
-            if j % a.shards != a.shard:
+            if i not in subset or j % a.shards != a.shard:
                 continue
             k = j // a.shards % len(arms)
             for mode in arms[k:] + arms[:k]:
+                if (i, mode) in done:
+                    continue
                 row = run(i, mode)
                 if w is None:
                     w = csv.DictWriter(f, fieldnames=list(row))
-                    w.writeheader()
+                    if not f.tell():
+                        w.writeheader()
                 w.writerow(row)
                 f.flush()
 

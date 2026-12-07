@@ -1,0 +1,11 @@
+{
+  "completed_unix": 1796611747.6491654,
+  "main_points": 24,
+  "length_controls": 8,
+  "confirmation_windows": 48,
+  "raw_measurements": 702,
+  "ownership_guarded_measurements": 284,
+  "queue_windows": 434,
+  "scored_answers": 16384,
+  "status": "passed"
+}

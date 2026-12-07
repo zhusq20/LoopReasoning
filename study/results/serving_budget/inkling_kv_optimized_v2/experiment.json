@@ -1,0 +1,42 @@
+{
+  "status": "complete; all primary measurements and matched diagnostics audited",
+  "baseline": "../model_budgets",
+  "first_pass": "../inkling_kv_optimized",
+  "budgets": "Original budgets frozen; current device reservations and the exception are recorded separately.",
+  "protocol": "Original protocol and one-repeat policy copied verbatim",
+  "changes": [
+    "Fuse history packing, visit batching and GQA head expansion",
+    "Retain temporary attention buffers only through their consumer so graph-pool storage can be reused",
+    "Reuse convolution gathers with ordered verifier-before-draft publication"
+  ],
+  "validation": "Exact old/new results for both checkpoints; final integration checks retained separately",
+  "device_exceptions": [
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 67,
+      "original_gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "new_gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "reason": "The original GPU was occupied by an unrelated resident service. Planned replacements were acquired by another experiment before this budget had any valid measurement. A training job then released GPU 0; use that exclusive NVIDIA L20X for all four methods at 67 GiB.",
+      "recorded_unix": 1796616840.6478333,
+      "reassigned_unix": 1796623891.7332153,
+      "intermediate_planned_gpus": [
+        "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+        "eacb9526-967a-7a39-eeb0-dadd798e396b"
+      ]
+    }
+  ],
+  "retest_scope": {
+    "primary_points": 24,
+    "output_cap": 256,
+    "matched_original_profiles": true,
+    "fixed_before_first_confirmation": true,
+    "recorded_unix": 1796617023.986276,
+    "reason": "Rerun the requested four-method primary comparison at all original budgets; avoid adding the ancillary 512-token experiment or duplicate profiles."
+  },
+  "completed_utc": "2026-12-07T07:45:30.814552+00:00",
+  "completed_primary_points": 24,
+  "scored_answers": 12288,
+  "matched_profile_records": 12,
+  "scoring_source_sha256": "31926185c6ce612cb227d2d00f7e354f2cbfe92f02ff71bf620f73ba1785a2e0",
+  "workspace_followup_equivalence": "workspace_offset_equivalence.json"
+}

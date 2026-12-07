@@ -1,0 +1,7 @@
+{
+  "inkling-2-mini": {
+    "out": "amendments/inkling_pack_i64",
+    "protocol_hash": "8d861037adcfb3acae7fc8cf181544f4f3ca4d39c762c7e99b924068d3f78710",
+    "archive": "preflight_archives/inkling-2-mini-gpu7-index-limit-1796629162"
+  }
+}

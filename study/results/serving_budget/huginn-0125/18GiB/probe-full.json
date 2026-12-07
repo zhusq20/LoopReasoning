@@ -1,0 +1,1 @@
+{"model":"huginn-0125","budget_gib":18,"gpu":"ae07a143-2477-b3f1-b23e-088ded55b808","arm":"full","batch":1,"order":[],"peak_bytes":10845290496,"slot_bytes":1427374080,"reserved_bytes":9974054912,"outside_bytes":871235584,"feasible":true}

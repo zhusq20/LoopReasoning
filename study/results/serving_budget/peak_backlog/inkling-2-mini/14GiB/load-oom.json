@@ -1,0 +1,1 @@
+{"model":"inkling-2-mini","gpu":"8dde8cfa-d08a-20aa-6f26-d2defccabb60","budget_gib":14,"feasible":false,"reason":"allocator OOM loading checkpoint"}

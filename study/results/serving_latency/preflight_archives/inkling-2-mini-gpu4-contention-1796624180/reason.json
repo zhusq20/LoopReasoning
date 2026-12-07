@@ -1,0 +1,5 @@
+{
+  "model": "inkling-2-mini",
+  "unix": 1796624180.205843,
+  "reason": "GPU 4 acquired a foreign training process during capacity probing; no formal point existed. Preserve preflight and release GPU affinity so the pending model can use the next free card."
+}

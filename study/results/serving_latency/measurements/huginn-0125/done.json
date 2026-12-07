@@ -1,0 +1,80 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 120,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "grids": {
+    "full": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      66
+    ],
+    "spec": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      61,
+      64,
+      66
+    ],
+    "shared": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      105,
+      106
+    ],
+    "joint": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      105,
+      106
+    ]
+  },
+  "capacities": {
+    "full": {
+      "feasible": 66,
+      "first_failure": 67,
+      "largest_stream_feasible": 66
+    },
+    "spec": {
+      "feasible": 66,
+      "first_failure": 67,
+      "largest_stream_feasible": 66
+    },
+    "shared": {
+      "feasible": 106,
+      "first_failure": 108,
+      "largest_stream_feasible": 106
+    },
+    "joint": {
+      "feasible": 106,
+      "first_failure": 108,
+      "largest_stream_feasible": 106
+    }
+  }
+}

@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+304,full,3200,3200,boundary,313,124,018e62decdbefe52d31d9ed908c167b536bffc07ce0085abb408cb53d30cfa93,b4c61ce5e1ce6d6d7f14d8ab74ec8c3967a7c6ef1cdf193f6cd6e95b71a871a2,0.08808242529630661,10.019862368702888,492306432,402653184,0,0," Watson works 10 hours a day for 5 days, so he works 10 * 5 = 50 hours a week. He earns $10 per hour, so he earns $10 * 50 = $500 a week. He also gets a $300 bonus, so he earns $500 + $300 = $800 a week. There are 4 weeks in April, so he earns $800 * 4 = $3200 in April. The answer is $3200.
+
+"
+304,shared,3200,3200,boundary,313,111,018e62decdbefe52d31d9ed908c167b536bffc07ce0085abb408cb53d30cfa93,ec894e921c9bd79783eb1e4d02ec802c5b087a811c7124feec6d96a32f996143,0.08418107405304909,8.902298014611006,492306432,100663296,0,0," Watson works 10 hours/day * 5 days/week = 50 hours/week. He earns $10/hour * 50 hours/week = $500/week. With the $300 bonus, he earns $500 + $300 = $800/week. In April, there are 4 weeks, so he earns $800/week * 4 weeks = $3200. The answer is $3200.
+
+"
+304,joint,3200,3200,boundary,313,111,018e62decdbefe52d31d9ed908c167b536bffc07ce0085abb408cb53d30cfa93,ec894e921c9bd79783eb1e4d02ec802c5b087a811c7124feec6d96a32f996143,0.08417266979813576,5.073819048702717,492306432,100663296,109,110," Watson works 10 hours/day * 5 days/week = 50 hours/week. He earns $10/hour * 50 hours/week = $500/week. With the $300 bonus, he earns $500 + $300 = $800/week. In April, there are 4 weeks, so he earns $800/week * 4 weeks = $3200. The answer is $3200.
+
+"
+1298,shared,31,31,boundary,303,105,87086f382e93da45ccfe6e377d4667b41f53c838b9a328fbb2e15d6828815705,3c2e1d2f49ff3cd24d3c18a3bd6413bad7bda2f73c713a6ff968fd7b3cdeb22a,0.09127770364284515,8.265820268541574,476577792,100663296,0,0," The jar has 32 quarters, 95 dimes, 120 nickels, and 750 pennies. The total dollar amount is 32 * 0.25 + 95 * 0.10 + 120 * 0.05 + 750 * 0.01 = 8 + 9.5 + 6 + 7.5 = 31. The answer is 31.
+
+"
+1298,joint,31,31,boundary,303,104,87086f382e93da45ccfe6e377d4667b41f53c838b9a328fbb2e15d6828815705,aabf41029de8840579b36c5289a2c0de793b652ca128300c0c17d7c3b7e13ad5,0.08406436443328857,4.804576624184847,476577792,100663296,100,103," The jar has 32 quarters, 95 dimes, 120 nickels, and 750 pennies. The total dollar amount is 32 * 0.25 + 95 * 0.1 + 120 * 0.05 + 750 * 0.01 = 8 + 9.5 + 6 + 7.5 = 31. The answer is 31.
+
+"
+1298,full,31,31,boundary,303,105,87086f382e93da45ccfe6e377d4667b41f53c838b9a328fbb2e15d6828815705,3c2e1d2f49ff3cd24d3c18a3bd6413bad7bda2f73c713a6ff968fd7b3cdeb22a,0.0835542380809784,8.426523249596357,476577792,402653184,0,0," The jar has 32 quarters, 95 dimes, 120 nickels, and 750 pennies. The total dollar amount is 32 * 0.25 + 95 * 0.10 + 120 * 0.05 + 750 * 0.01 = 8 + 9.5 + 6 + 7.5 = 31. The answer is 31.
+
+"
+741,joint,28,28,boundary,305,82,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,86adad8ee06caf12d179d2e28563cc1cf5dfa1c9a952ade2da0e8ef825951998,0.08554372563958168,3.7160895131528378,479723520,100663296,81,81," Jeremy saw 12 birds. He scared away 1/3 of 12, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+741,full,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,8334eb0f4e29b0231a9bf436bdc665f4e76cde87bd2cf8add7bf84c1a8b4637d,0.08359206840395927,6.485866639763117,479723520,402653184,0,0," Jeremy saw 12 birds. He scared away 1/3 of that number, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+741,shared,28,28,boundary,305,82,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,86adad8ee06caf12d179d2e28563cc1cf5dfa1c9a952ade2da0e8ef825951998,0.08406070619821548,6.359030105173588,479723520,100663296,0,0," Jeremy saw 12 birds. He scared away 1/3 of 12, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+336,full,72,72,boundary,304,106,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,f040531c50188998218ecb7372422f20fd2b2a685d31ff2b8aff6ecb89604552,0.08923672512173653,8.521487280726433,478150656,402653184,0,0," Maria buys 8 shares for $8 each, so she spends 8 * 8 = $64. The stock price increases 50% the first year, so it becomes 8 * 1.5 = $12. The stock price decreases 25% the second year, so it becomes 12 * 0.75 = $9. The final value of all Maria's shares is 8 * 9 = $72. The answer is $72.
+
+"
+336,shared,72,72,boundary,304,106,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,0e178aa91aace8b845a40cab0318a099151b06513dd30cba72729b185bb36bb6,0.08424212783575058,8.47276271879673,478150656,100663296,0,0," Maria buys 8 shares for $8 each, so she spends 8 * $8 = $64. The stock price increases 50% the first year, so it becomes $8 * 1.5 = $12. The stock price decreases 25% the second year, so it becomes $12 * 0.75 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,joint,72,72,boundary,304,106,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,0e178aa91aace8b845a40cab0318a099151b06513dd30cba72729b185bb36bb6,0.12307003512978554,5.050967838615179,478150656,100663296,103,105," Maria buys 8 shares for $8 each, so she spends 8 * $8 = $64. The stock price increases 50% the first year, so it becomes $8 * 1.5 = $12. The stock price decreases 25% the second year, so it becomes $12 * 0.75 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+568,shared,175,175,boundary,306,70,ab04186932896221615808c247e151b1949ea65619f82aaa2df8a4e0d68c109d,e83e6da4903adf3db19d8979bdd01be02d85ef62c24d420c4563ab6bda829cb1,0.08657103776931763,5.619626488536596,481296384,100663296,0,0," Richie scored 80 goals. Mark scored 80 - 20 = 60 goals. Anna scored 80 - 45 = 35 goals. All three teenagers scored 80 + 60 + 35 = 175 goals. The answer is 175.
+
+"
+568,joint,175,175,boundary,306,70,ab04186932896221615808c247e151b1949ea65619f82aaa2df8a4e0d68c109d,e83e6da4903adf3db19d8979bdd01be02d85ef62c24d420c4563ab6bda829cb1,0.08542236313223839,3.303351577371359,481296384,100663296,68,69," Richie scored 80 goals. Mark scored 80 - 20 = 60 goals. Anna scored 80 - 45 = 35 goals. All three teenagers scored 80 + 60 + 35 = 175 goals. The answer is 175.
+
+"
+568,full,175,175,boundary,306,76,ab04186932896221615808c247e151b1949ea65619f82aaa2df8a4e0d68c109d,781a7474042f90a564616655aec710902fd33469d452536c4af7c069d8388f8b,0.08733529597520828,6.312853921204805,481296384,402653184,0,0," Richie scored 80 goals. Mark scored 80 - 20 = 60 goals. Anna scored 80 - 45 = 35 goals. The total number of goals scored by all three teenagers is 80 + 60 + 35 = 175. The answer is 175.
+
+"
+341,joint,260,260,boundary,325,128,0898acd2258679d63032011a161f6b40c340405f647a360f51dc9a1db48742c4,e77ca23e560703959ca855ed88f213fef7d07a6a832f2bae3374aae7d3d4a7bc,0.09193369746208191,6.052999202162027,511180800,100663296,124,127," The pink frog weighs 50 pounds. The blue beetle weighs 50 pounds. The green toad weighs 50 pounds. The yellow snake weighs 50 + 10 = 60 pounds. The red bird weighs 50 - 20 = 30 pounds. The total weight of the animals is 50 + 50 + 50 + 60 + 30 = 240 pounds. The total weight of the container and animals is 240 + 20 = 260 pounds. The answer is 260.
+
+"
+341,full,260,260,boundary,325,127,0898acd2258679d63032011a161f6b40c340405f647a360f51dc9a1db48742c4,0e32d8ac9b44568da945b8feda8bb794734de5dbb67a86886c31f716bbb1c822,0.08505797386169434,10.547441862523556,511180800,402653184,0,0," The pink frog weighs 50 pounds. The blue beetle and green toad also weigh 50 pounds each. The yellow snake weighs 50 + 10 = 60 pounds. The red bird weighs 50 - 20 = 30 pounds. The total weight of the animals is 50 + 50 + 50 + 60 + 30 = 240 pounds. The container weighs 20 pounds. The total weight is 240 + 20 = 260 pounds. The answer is 260.
+
+"
+341,shared,260,260,boundary,325,126,0898acd2258679d63032011a161f6b40c340405f647a360f51dc9a1db48742c4,35a5d3056505d5d6daeada873502b82a0fae270f353d15a4f8686a401d129a86,0.08600063621997833,10.165509905666113,511180800,100663296,0,0," The pink frog weighs 50 pounds. The blue beetle weighs 50 pounds. The green toad weighs 50 pounds. The yellow snake weighs 50 + 10 = 60 pounds. The red bird weighs 50 - 20 = 30 pounds. The total weight of the animals is 50 + 50 + 50 + 60 + 30 = 240 pounds. The total weight of the container is 240 + 20 = 260 pounds. The answer is 260.
+
+"
+1103,full,90,90,boundary,319,98,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,f5b284f9fcb23c834cb7c31bbdb75571e28592e5525902926183e2af721cd539,0.08536577969789505,8.283739767968655,501743616,402653184,0,0," Let's say there are x jellyfish in the tank. A fifth of them are large, so there are x/5 large jellyfish. A third of the large jellyfish change color, so (1/3)(x/5) = x/15 jellyfish change color. We know that 6 jellyfish changed color, so x/15 = 6. Multiply both sides by 15 to get x = 90. The answer is 90.
+
+"
+1103,shared,90,90,boundary,319,101,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,3e27949e54d24839368f1d3c10eedbadfbb10f997b1a98d54ff172f3bc1cb7ae,0.08826128765940666,8.36636534333229,501743616,100663296,0,0," Let's say there are x jellyfish in the tank. A fifth of them are large, so there are x/5 large jellyfish. A third of the large jellyfish change color, so (1/3)(x/5) = x/15 jellyfish change color. We know that 6 jellyfish changed color, so x/15 = 6. Solving for x, we get x = 6 * 15 = 90. The answer is 90.
+
+"
+1103,joint,90,90,boundary,319,101,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,3e27949e54d24839368f1d3c10eedbadfbb10f997b1a98d54ff172f3bc1cb7ae,0.09155150502920151,4.752935025840998,501743616,100663296,99,100," Let's say there are x jellyfish in the tank. A fifth of them are large, so there are x/5 large jellyfish. A third of the large jellyfish change color, so (1/3)(x/5) = x/15 jellyfish change color. We know that 6 jellyfish changed color, so x/15 = 6. Solving for x, we get x = 6 * 15 = 90. The answer is 90.
+
+"
+907,shared,16,16,boundary,287,56,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,1f54f8e4cca875c29cddc1dda0d29304068a14d3c96485faf6a304ca9842b246,0.09389660879969597,4.457730006426573,451411968,100663296,0,0," Sarah has 9 books. Joseph has twice as many, so he has 2 * 9 = 18 books. He lost 2, so he now has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,joint,16,16,boundary,287,56,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,1f54f8e4cca875c29cddc1dda0d29304068a14d3c96485faf6a304ca9842b246,0.08634142205119133,2.68509092181921,451411968,100663296,53,55," Sarah has 9 books. Joseph has twice as many, so he has 2 * 9 = 18 books. He lost 2, so he now has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,full,16,16,boundary,287,56,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,f5771abda3732df008bde38604f81320ab56361c05de93335da59db2f3b54650,0.08656541258096695,4.574462026357651,451411968,402653184,0,0," Sarah has 9 books. Joseph had twice as many, so he had 2 * 9 = 18 books. He lost 2, so he now has 18 - 2 = 16 books. The answer is 16.
+
+"
+1017,joint,45,45,boundary,307,110,1250430221ef8723b750dc6aabf3583875dcb9b85b1dbfd881df0c5cc8f12fa7,1512d1b5ee6016bf613fef0d05f3ebf008b982ef1bc29d6068fbd42e517b550a,0.08758318796753883,5.137499362230301,482869248,100663296,108,109," Olivia uploaded 72 pictures. She put the same number of the pics into 8 albums. So each album had 72 / 8 = 9 pictures. 3 of the albums were selfies only and 2 of the albums were portraits. So she had 3 * 9 = 27 selfies and 2 * 9 = 18 portraits. The total number of portraits and selfies is 27 + 18 = 45. The answer is 45.
+
+"
+1017,full,45,27,boundary,307,99,1250430221ef8723b750dc6aabf3583875dcb9b85b1dbfd881df0c5cc8f12fa7,74363dd8f2bbc95ddc446b803dde9949dbb2814b0bd56ce51c643439bc60b0f9,0.0861617848277092,8.244737926870584,482869248,402653184,0,0," Olivia uploaded 72 pictures to Facebook. She put the same number of the pics into 8 albums. So each album had 72 / 8 = 9 pictures. 3 of the albums were selfies only and 2 of the albums were portraits. So she had 3 * 9 = 27 selfies and 2 * 9 = 18 portraits. The answer is 27 + 18 = 45.
+
+"
+1017,shared,45,45,boundary,307,110,1250430221ef8723b750dc6aabf3583875dcb9b85b1dbfd881df0c5cc8f12fa7,1512d1b5ee6016bf613fef0d05f3ebf008b982ef1bc29d6068fbd42e517b550a,0.09165747463703156,9.201435398310423,482869248,100663296,0,0," Olivia uploaded 72 pictures. She put the same number of the pics into 8 albums. So each album had 72 / 8 = 9 pictures. 3 of the albums were selfies only and 2 of the albums were portraits. So she had 3 * 9 = 27 selfies and 2 * 9 = 18 portraits. The total number of portraits and selfies is 27 + 18 = 45. The answer is 45.
+
+"
+1216,full,20,20,boundary,350,165,e3294fdd977aa86d80602f18f7e0190e17aa2073f45e7cc382cf28ae97071466,0112f7403d938f257476e73e8dbf4331a47157e55c7e2c2da58dc4f65e92f7bc,0.10160436108708382,13.956839505583048,550502400,402653184,0,0," The bus has a capacity of 200 people. Initially, there were 20 people. At the first stop, 40 people entered, making the total 20 + 40 = 60 people. At the second station, 3/4 of the 40 people entered, which is 3/4 * 40 = 30 people. So, the total number of people on the bus is 60 + 30 = 90. At the third station, the number of passengers doubled, so there are now 90 * 2 = 180 people on the bus. The remaining spaces on the bus are 200 - 180 = 20. The answer is 20.
+
+"
+1216,shared,20,20,boundary,350,149,e3294fdd977aa86d80602f18f7e0190e17aa2073f45e7cc382cf28ae97071466,9336f8e3a6b748b9c341a44a058c7cb4787813102dc3c30517a2bfcfa2575379,0.0881604515016079,12.227224599570036,550502400,100663296,0,0," The bus has a capacity of 200 people. Initially, there were 20 people. After the first stop, 40 people entered, making it 20 + 40 = 60 people. At the second stop, 3/4 of the 40 people entered, which is 30 people. So, the total number of people is 60 + 30 = 90. At the third stop, the number of passengers doubled, making it 90 * 2 = 180 people. To fill the remaining spaces, 200 - 180 = 20 people are required. The answer is 20.
+
+"
+1216,joint,20,20,boundary,350,149,e3294fdd977aa86d80602f18f7e0190e17aa2073f45e7cc382cf28ae97071466,9336f8e3a6b748b9c341a44a058c7cb4787813102dc3c30517a2bfcfa2575379,0.08763624355196953,7.129579160362482,550502400,100663296,143,148," The bus has a capacity of 200 people. Initially, there were 20 people. After the first stop, 40 people entered, making it 20 + 40 = 60 people. At the second stop, 3/4 of the 40 people entered, which is 30 people. So, the total number of people is 60 + 30 = 90. At the third stop, the number of passengers doubled, making it 90 * 2 = 180 people. To fill the remaining spaces, 200 - 180 = 20 people are required. The answer is 20.
+
+"
+172,shared,51,51,boundary,318,102,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,0e47ef06701edc7b435cb89995941f42c6e2b0b487a341aa1f29b57a6e0136e4,0.10932370647788048,8.14623336866498,500170752,100663296,0,0," Sally Four is 8 years old. Sally Two is 3 years older than Granny Red. Granny Red is two times as old as Sally Four. So Sally Two is 3 years older than 2 * 8 = 16. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51. The answer is 51.
+
+"
+172,joint,51,51,boundary,318,103,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,2da0e428ec8ccd553ff3d0e7d8dd1b8be6198d4e74ec1e37844706d735de59fe,0.08529767394065857,5.032076228410006,500170752,100663296,96,102," Sally Four is 8 years old. Sally Two is 3 years older than Granny Red. Granny Red is 2 times as old as Sally Four. So Sally Two is 3 years older than 2 * 8 = 16. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51. The answer is 51.
+
+"
+172,full,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.08594052866101265,6.196994818747044,500170752,402653184,0,0," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+262,joint,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,da767e264f57f7e689301b0780a47c19862f985057f21eaf4212d7804279dc46,0.08850499615073204,3.2773400619626045,454557696,100663296,70,70," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. Now she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,full,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,da767e264f57f7e689301b0780a47c19862f985057f21eaf4212d7804279dc46,0.08596540242433548,5.7983965165913105,454557696,402653184,0,0," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. Now she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,shared,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,da767e264f57f7e689301b0780a47c19862f985057f21eaf4212d7804279dc46,0.08542884141206741,5.636053558439016,454557696,100663296,0,0," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. Now she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+849,full,75,75,boundary,296,70,a6ff07c7885959e1ec4e11e71139097e1276430db35b872ed4b9d05cd28c8b46,5efe1a8595ccd849e451606656fd20a3482f84d2d8cbdd648d795630f40653d7,0.08825337514281273,5.724658899009228,465567744,402653184,0,0," The farmer has 900 eggs. Each tray holds 30 eggs. So he can fill 900 / 30 = 30 trays. He sells each tray for $2.5. So he earns 30 * $2.5 = $75. The answer is $75.
+
+"
+849,shared,75,75,boundary,296,70,a6ff07c7885959e1ec4e11e71139097e1276430db35b872ed4b9d05cd28c8b46,5efe1a8595ccd849e451606656fd20a3482f84d2d8cbdd648d795630f40653d7,0.0852663591504097,5.640687897801399,465567744,100663296,0,0," The farmer has 900 eggs. Each tray holds 30 eggs. So he can fill 900 / 30 = 30 trays. He sells each tray for $2.5. So he earns 30 * $2.5 = $75. The answer is $75.
+
+"
+849,joint,75,75,boundary,296,70,a6ff07c7885959e1ec4e11e71139097e1276430db35b872ed4b9d05cd28c8b46,5efe1a8595ccd849e451606656fd20a3482f84d2d8cbdd648d795630f40653d7,0.09074868261814117,3.3978000544011593,465567744,100663296,68,69," The farmer has 900 eggs. Each tray holds 30 eggs. So he can fill 900 / 30 = 30 trays. He sells each tray for $2.5. So he earns 30 * $2.5 = $75. The answer is $75.
+
+"
+530,shared,36,48,boundary,327,104,373b1132ed6493af4f39289526124096611a1700096fed126ac9307a43af24b9,75ed568969fe2ea70144ae03f1ded6a1713164ac85327abd2be29e0770149f31,0.09401747584342957,8.774292815476656,514326528,100663296,0,0," Josh worked out 4 hours a week for 8 weeks, which is 4 * 8 = 32 hours. He worked out 5 hours a week for 2 weeks, which is 5 * 2 = 10 hours. He worked out 6 hours in one week, which is 6 hours. The total number of hours he has spent working out is 32 + 10 + 6 = 48 hours. The answer is 48.
+
+"
+530,joint,36,48,boundary,327,104,373b1132ed6493af4f39289526124096611a1700096fed126ac9307a43af24b9,75ed568969fe2ea70144ae03f1ded6a1713164ac85327abd2be29e0770149f31,0.08587828651070595,4.8702661991119385,514326528,100663296,101,103," Josh worked out 4 hours a week for 8 weeks, which is 4 * 8 = 32 hours. He worked out 5 hours a week for 2 weeks, which is 5 * 2 = 10 hours. He worked out 6 hours in one week, which is 6 hours. The total number of hours he has spent working out is 32 + 10 + 6 = 48 hours. The answer is 48.
+
+"
+530,full,36,48,boundary,327,104,373b1132ed6493af4f39289526124096611a1700096fed126ac9307a43af24b9,75ed568969fe2ea70144ae03f1ded6a1713164ac85327abd2be29e0770149f31,0.08826427906751633,8.63008227199316,514326528,402653184,0,0," Josh worked out 4 hours a week for 8 weeks, which is 4 * 8 = 32 hours. He worked out 5 hours a week for 2 weeks, which is 5 * 2 = 10 hours. He worked out 6 hours in one week, which is 6 hours. The total number of hours he has spent working out is 32 + 10 + 6 = 48 hours. The answer is 48.
+
+"
+1026,joint,43200,43200,boundary,328,122,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,c44c81224b6508b76cead461093832eb2a870448a4c4fa5a65d2e1e074e1b503,0.09143874049186707,6.032056033611298,515899392,100663296,118,121," One dwarf can mine 12 pounds with his bare hands. With an iron pickaxe, he can mine 2 * 12 = 24 pounds. With a steel pickaxe, he can mine 24 * 1.5 = 36 pounds. 40 dwarves can mine 40 * 36 = 1440 pounds per day. In 30 days, they can mine 1440 * 30 = 43200 pounds. The answer is 43200.
+
+"
+1026,full,43200,43200,boundary,328,145,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,a14732df47272de6f25592da7aa372b8766d7b69e834aba8a1b98f9586c1315f,0.09154563024640083,12.631772197782993,515899392,402653184,0,0," One dwarf can mine 12 pounds of ore per day with his bare hands. With an iron pickaxe, he can mine 2 * 12 = 24 pounds of ore per day. With a steel pickaxe, he can mine 1.5 * 24 = 36 pounds of ore per day. 40 dwarves with steel pickaxes can mine 40 * 36 = 1440 pounds of ore per day. In a month with 30 days, they can mine 1440 * 30 = 43200 pounds of ore. The answer is 43200.
+
+"
+1026,shared,43200,43200,boundary,328,122,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,c44c81224b6508b76cead461093832eb2a870448a4c4fa5a65d2e1e074e1b503,0.09059297293424606,10.173989441245794,515899392,100663296,0,0," One dwarf can mine 12 pounds with his bare hands. With an iron pickaxe, he can mine 2 * 12 = 24 pounds. With a steel pickaxe, he can mine 24 * 1.5 = 36 pounds. 40 dwarves can mine 40 * 36 = 1440 pounds per day. In 30 days, they can mine 1440 * 30 = 43200 pounds. The answer is 43200.
+
+"
+292,full,75,105,boundary,308,59,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,208b660208d490b550df4f627e3cb4878f7ca0d49ec03913e8577028fe9dde1f,0.08689827844500542,4.835563004016876,484442112,402653184,0,0," Susan works for 3 hours and 30 minutes. She earns $5 every 10 minutes. So she earns 5 * (3.5 * 6) = 5 * 21 = $105. The answer is $105.
+
+"
+292,shared,75,105,boundary,308,66,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,18f3f0ec4fb5b69caa1f3105dec7fe418352655ab01731bd0c01112f0a27c852,0.08930162712931633,5.3178431279957294,484442112,100663296,0,0," Susan works for 3 hours and 30 minutes. She earns $5 every 10 minutes. So she earns 5 * (3 * 60 + 30) / 10 = 5 * 21 = $105. The answer is $105.
+
+"
+292,joint,75,105,boundary,308,66,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,18f3f0ec4fb5b69caa1f3105dec7fe418352655ab01731bd0c01112f0a27c852,0.08681634441018105,3.187087718397379,484442112,100663296,64,65," Susan works for 3 hours and 30 minutes. She earns $5 every 10 minutes. So she earns 5 * (3 * 60 + 30) / 10 = 5 * 21 = $105. The answer is $105.
+
+"
+628,shared,4,4,boundary,310,69,17f180ff7cc87dd60623420d776d6f0898ecb553f69346f9bcf9d02a1c5de139,825bbd108a4c62dde1e352d5400d5b3bc3b03211866f8431244a5ebb4e1dc4fe,0.09528514742851257,5.670437689870596,487587840,100663296,0,0," Adam is 40 inches tall. He needs to be 4 feet tall, which is 48 inches. He needs to grow 48 - 40 = 8 inches. He grows 2 inches a year, so he needs 8 / 2 = 4 years. The answer is 4.
+
+"
+628,joint,4,4,boundary,310,69,17f180ff7cc87dd60623420d776d6f0898ecb553f69346f9bcf9d02a1c5de139,825bbd108a4c62dde1e352d5400d5b3bc3b03211866f8431244a5ebb4e1dc4fe,0.08818337693810463,3.276193756610155,487587840,100663296,66,68," Adam is 40 inches tall. He needs to be 4 feet tall, which is 48 inches. He needs to grow 48 - 40 = 8 inches. He grows 2 inches a year, so he needs 8 / 2 = 4 years. The answer is 4.
+
+"
+628,full,4,4,boundary,310,75,17f180ff7cc87dd60623420d776d6f0898ecb553f69346f9bcf9d02a1c5de139,ffc51d5fb59dacab95fdb2cf3e63d5f368f90d991cfe370165393c1dca4e978d,0.08632416650652885,6.211942560970783,487587840,402653184,0,0," Adam is 40 inches tall. He needs to be 4 feet tall, which is 48 inches. He needs to grow 48 - 40 = 8 inches. Since he grows 2 inches a year, it will take him 8 / 2 = 4 years to grow tall enough. The answer is 4.
+
+"
+771,joint,3,3,boundary,314,92,0e7f0d136b6c50dff4ccba6b3c282994b2c5d529d4f9928fe1127934be5d0747,c20ade0a51d85509ebe75c5732b11df0a6b76c1590294fbadcbdb58ab7b8776b,0.08898007124662399,4.283126816153526,493879296,100663296,91,91," Bennet sells 20 eggplants for $3 each, so he makes 20 * 3 = $60. He wants to make $135, so he needs to make $135 - $60 = $75 from selling corn. He has 25 ears of corn, so he should sell each ear for $75 / 25 = $3. The answer is $3.
+
+"
+771,full,3,3,boundary,314,95,0e7f0d136b6c50dff4ccba6b3c282994b2c5d529d4f9928fe1127934be5d0747,7250af849225abd529d55a239cd35a61e7435c337b834d8880684be138fbf2ed,0.08649452030658722,7.839436545968056,493879296,402653184,0,0," Bennet sells 20 eggplants for $3 each, so he makes 20 * 3 = $60. He wants to make a total of $135, so he needs to make $135 - $60 = $75 from selling corn. He has 25 ears of corn, so he should sell each ear for $75 / 25 = $3. The answer is $3.
+
+"
+771,shared,3,3,boundary,314,95,0e7f0d136b6c50dff4ccba6b3c282994b2c5d529d4f9928fe1127934be5d0747,7250af849225abd529d55a239cd35a61e7435c337b834d8880684be138fbf2ed,0.08820429816842079,7.595230430364609,493879296,100663296,0,0," Bennet sells 20 eggplants for $3 each, so he makes 20 * 3 = $60. He wants to make a total of $135, so he needs to make $135 - $60 = $75 from selling corn. He has 25 ears of corn, so he should sell each ear for $75 / 25 = $3. The answer is $3.
+
+"
+357,full,2,2,boundary,341,153,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,b845bd8710602ecd81e91ce5f9acfd080f09dcf81ff7544c23ab45a85aaa1e1b,0.08858229592442513,12.786933079361916,536346624,402653184,0,0," Morgan has $90 to spend. She needs to spend $5 on mini-golf and $5 on arcade tokens, which is a total of $10. She also needs to spend $10 x 2 = $20 on go-karts. So she has $90 - $10 - $20 = $60 left to spend on her friends. Each friend will need $5 for mini-golf, $5 for arcade tokens, and $10 x 2 = $20 for go-karts, which is a total of $30 per friend. So Morgan can invite $60 / $30 = 2 friends. The answer is 2.
+
+"
+357,shared,2,3,boundary,341,146,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,51a553e49c1bc098f21ab9b2516e18626af851cf1fbde7477ff23408d47e586f,0.09140212088823318,11.971068311482668,536346624,100663296,0,0," Morgan has $90 to spend. She needs $5 for mini-golf, $10 for the go-karts, and $5 for the arcade tokens. That's $5 + $10 + $5 = $20. She has $90 - $20 = $70 left. Each friend will cost $5 for mini-golf, $10 for the go-karts, and $5 for the arcade tokens. That's $5 + $10 + $5 = $20 per friend. She can invite $70 / $20 = 3 friends with $10 left over. The answer is 3.
+
+"
+357,joint,2,3,boundary,341,158,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,d0e36df6157bd6c74818895e052dd4dc8ff8a57fd0c886ae6e18ee76b93f9e06,0.09032704681158066,7.9364027716219425,536346624,100663296,151,157," Morgan has $90 to spend. She needs $5 for mini-golf, $10 for the go-karts, and $5 for the arcade tokens. That's $5 + $10 + $5 = $20. She has $90 - $20 = $70 left. Each friend will cost $5 for mini-golf, $10 for the go-karts, and $5 for the arcade tokens. That's $5 + $10 + $5 = $20 per friend. She can invite $70 / $20 = 3.5 friends. Since she can't invite half a friend, she can invite 3 friends. The answer is 3.
+
+"
+536,shared,8,8,boundary,291,69,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,bfa35a5f53e743928d518c376a6460cb8225634481bc13876582741e59f9cb57,0.08929801732301712,5.49217602238059,457703424,100663296,0,0," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so she is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so she is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,joint,8,8,boundary,291,69,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,bfa35a5f53e743928d518c376a6460cb8225634481bc13876582741e59f9cb57,0.08733036741614342,3.2547629438340664,457703424,100663296,68,68," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so she is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so she is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,full,8,8,boundary,291,71,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,965debf9b34f292744b7141aef1c059daf3b2be455913e11f1c37886e2517420,0.08740908280014992,5.793203838169575,457703424,402653184,0,0," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so Alyana is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so Anne is 6 + 2 = 8 years old. The answer is 8.
+
+"
+1118,joint,5,5,boundary,337,120,0bbc683d37ad302fc78727dbee9425e4235102bc42ac20168b4e053e86629d4f,2c5b0214658c9a7b623b9fdbd5d1a8c68426ee63aab6659d7f5c1c1cd5dda0f8,0.09305723756551743,5.976372193545103,530055168,100663296,115,119," Originally, Tate had 4 + 7 + 3 + 5 = 19 fishes. He bought 2 + 1 + 2 + 3 = 8 fishes. Now he has 19 + 8 = 27 fishes. He has 7 + 1 + 5 + 3 = 16 female fishes and 4 + 2 + 3 + 2 = 11 male fishes. So he has 16 - 11 = 5 more female fishes than male fishes. The answer is 5.
+
+"
+1118,full,5,5,boundary,337,106,0bbc683d37ad302fc78727dbee9425e4235102bc42ac20168b4e053e86629d4f,409f282cd87d299f8eae222eec8a30f6e54b271b59f2f224e12c707535ccff63,0.08719924837350845,8.737261809408665,530055168,402653184,0,0," Originally, Tate had 4 + 3 = 7 male fishes and 7 + 5 = 12 female fishes. He bought 1 + 3 = 4 female fishes and 2 + 2 = 4 male fishes. Now he has 7 + 4 = 11 male fishes and 12 + 4 = 16 female fishes. He has 16 - 11 = 5 more female fishes than male fishes. The answer is 5.
+
+"
+1118,shared,5,5,boundary,337,120,0bbc683d37ad302fc78727dbee9425e4235102bc42ac20168b4e053e86629d4f,2c5b0214658c9a7b623b9fdbd5d1a8c68426ee63aab6659d7f5c1c1cd5dda0f8,0.08604303374886513,9.603402756154537,530055168,100663296,0,0," Originally, Tate had 4 + 7 + 3 + 5 = 19 fishes. He bought 2 + 1 + 2 + 3 = 8 fishes. Now he has 19 + 8 = 27 fishes. He has 7 + 1 + 5 + 3 = 16 female fishes and 4 + 2 + 3 + 2 = 11 male fishes. So he has 16 - 11 = 5 more female fishes than male fishes. The answer is 5.
+
+"
+972,full,120,100,boundary,316,114,a1aa416f94f02f97c4db25cb66e883fa72bb49c2a6f665e232d1fd356e06d5a1,f29897298416b5f9ad35b752474c07434c8e66ccde480bf8e4f38b679d1a0ad7,0.08842090889811516,9.455989338457584,497025024,402653184,0,0," Mrs. Harrington bought 12 boxes of oranges. She gave her mom and her sister 2 boxes each, so she gave away 2 + 2 = 4 boxes. She kept 1/4 of the oranges, which is 1/4 * 12 = 3 boxes. So she sold 12 - 4 - 3 = 5 boxes. Since each box contains 20 oranges, she sold 5 * 20 = 100 oranges. The answer is 100.
+
+"
+972,shared,120,100,boundary,316,118,a1aa416f94f02f97c4db25cb66e883fa72bb49c2a6f665e232d1fd356e06d5a1,5ac67615fe5a0a60989b1bdd22334b52b62f13e93eb1158934e76e87e871024a,0.08849739283323288,9.48899544030428,497025024,100663296,0,0," Mrs. Harrington bought 12 boxes of oranges. She gave 2 boxes to her mom and 2 boxes to her sister, so she had 12 - 2 - 2 = 8 boxes left. She kept 1/4 of the oranges, which is 1/4 * 12 = 3 boxes. So she sold 8 - 3 = 5 boxes. Since each box contains 20 oranges, she sold 5 * 20 = 100 oranges. The answer is 100.
+
+"
+972,joint,120,100,boundary,316,118,a1aa416f94f02f97c4db25cb66e883fa72bb49c2a6f665e232d1fd356e06d5a1,5ac67615fe5a0a60989b1bdd22334b52b62f13e93eb1158934e76e87e871024a,0.0878259465098381,5.823645785450935,497025024,100663296,116,117," Mrs. Harrington bought 12 boxes of oranges. She gave 2 boxes to her mom and 2 boxes to her sister, so she had 12 - 2 - 2 = 8 boxes left. She kept 1/4 of the oranges, which is 1/4 * 12 = 3 boxes. So she sold 8 - 3 = 5 boxes. Since each box contains 20 oranges, she sold 5 * 20 = 100 oranges. The answer is 100.
+
+"
+232,shared,75,75,boundary,294,58,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,a430371a0016493839505ef07e4a06aa5eefa904370377dd6cc2bcaec36b9f3d,0.09937591105699539,4.7609405517578125,462422016,100663296,0,0," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects is 50 + 25 = 75. The answer is 75.
+
+"
+232,joint,75,75,boundary,294,58,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,a430371a0016493839505ef07e4a06aa5eefa904370377dd6cc2bcaec36b9f3d,0.08799365535378456,2.8090725541114807,462422016,100663296,55,57," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects is 50 + 25 = 75. The answer is 75.
+
+"
+232,full,75,75,boundary,294,59,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,dcd1b0f913f402673dbb59f5f9c097ac5a1933c6281ce9e7aa1c3efd238a025b,0.08748656138777733,5.01285981759429,462422016,402653184,0,0," There were 50 ants. Dax found half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects is 50 + 25 = 75. The answer is 75.
+
+"
+1119,joint,18,18,boundary,364,94,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,a70c5e5d822319d2ef11663ac2cfd3e58f9c24d03ec89372f69374f958667eb5,0.09565460681915283,4.49257917329669,572522496,100663296,92,93," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took 4 hours longer than Amalia, so she took 4 + 4 = 8 hours. The total time they all took to do their chores is 4 + 6 + 8 = 18 hours. The answer is 18.
+
+"
+1119,full,18,18,boundary,364,79,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,b6256b9c0af60051393b6eabe110b4f30c2e9c75fda03d518e4715059f3eeba5,0.09009905532002449,6.696702938526869,572522496,402653184,0,0," Amalia took 4 hours to mow the lawn. Megan took 4 + 2 = 6 hours to walk the dog. Dior took 4 + 4 = 8 hours to do laundry. The total time they all took to do their chores is 4 + 6 + 8 = 18 hours. The answer is 18.
+
+"
+1119,shared,18,18,boundary,364,94,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,a70c5e5d822319d2ef11663ac2cfd3e58f9c24d03ec89372f69374f958667eb5,0.08846093714237213,7.722986880689859,572522496,100663296,0,0," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took 4 hours longer than Amalia, so she took 4 + 4 = 8 hours. The total time they all took to do their chores is 4 + 6 + 8 = 18 hours. The answer is 18.
+
+"

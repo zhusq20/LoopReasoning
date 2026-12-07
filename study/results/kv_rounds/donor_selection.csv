@@ -1,0 +1,9 @@
+model,depth,full_correct_128,highest_observed_donors,highest_correct_128,last_correct_128,first64_selected_donor,selected_correct_first64,selected_correct_last64,last_donor_correct_last64,full_correct_last64
+Ouro-1.4B,4,99,2,98,90,4,46,44,44,52
+Ouro-2.6B,4,112,"2,3",111,104,3,56,55,52,57
+Parcae-770M,8,1,3,2,1,3,1,1,1,1
+Dory-4B,2,113,2,110,110,1,52,55,59,59
+Inkling fixed,3,111,3,115,115,3,56,59,59,58
+Inkling variable,3,116,3,112,112,2,56,55,57,60
+Inkling variable,5,112,3,113,110,3,56,57,57,58
+Huginn,32,42,16,44,42,16,26,18,18,19

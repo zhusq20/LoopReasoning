@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_latency/figures_readable/spec_gains_shared.pdf}
+  \caption{Both versus KV sharing: benefit versus concurrency. Comparisons use equal concurrency. Throughput gain is 100(spec/reference - 1); latency reduction is 100(1 - spec/reference). Positive values favor speculation. The dashed line marks equality; vertical scales match across checkpoints and KV configurations. Each point uses one measurement under closed-loop concurrency with a 120 GiB memory allowance, a 256-output-token cap and the same 128 evaluation questions for latency.}
+  \label{fig:readable-spec-gains-shared}
+\end{figure*}

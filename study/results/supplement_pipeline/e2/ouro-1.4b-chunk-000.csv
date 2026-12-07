@@ -1,0 +1,357 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1109,shared,3,3,boundary,288,39,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,f9a22e5cce09992ded1c6a770529ec3fd9f122bf67c837d24bab0e023c02edbe,0.05608023330569267,1.5852179005742073,226492416,50331648,0,0," The average height of heels is (4 + 4 + 4 + 2 + 2 + 2) / 6 = 3. The answer is 3.
+
+"
+1109,pipe2,3,3,boundary,288,47,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,51f192b34ad0bdb89b4c99d97d3c70a407e70f7fc3b1b253e6a90b4091302c08,0.04453355818986893,1.218210730701685,226492416,201326592,44,46," The average height of heels is (4 + 4 + 4 + 2 + 2 + 2) / 6 = 18 / 6 = 3 inches. The answer is 3.
+
+"
+1109,pipe1,3,3,boundary,288,47,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,51f192b34ad0bdb89b4c99d97d3c70a407e70f7fc3b1b253e6a90b4091302c08,0.04459714889526367,0.9770125932991505,226492416,201326592,41,46," The average height of heels is (4 + 4 + 4 + 2 + 2 + 2) / 6 = 18 / 6 = 3 inches. The answer is 3.
+
+"
+1109,joint,3,3,boundary,288,39,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,f9a22e5cce09992ded1c6a770529ec3fd9f122bf67c837d24bab0e023c02edbe,0.04463806003332138,0.9876824282109737,226492416,50331648,35,38," The average height of heels is (4 + 4 + 4 + 2 + 2 + 2) / 6 = 3. The answer is 3.
+
+"
+1109,full,3,3,boundary,288,47,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,51f192b34ad0bdb89b4c99d97d3c70a407e70f7fc3b1b253e6a90b4091302c08,0.04396264627575874,1.97908066958189,226492416,201326592,0,0," The average height of heels is (4 + 4 + 4 + 2 + 2 + 2) / 6 = 18 / 6 = 3 inches. The answer is 3.
+
+"
+801,pipe2,1240,1240,boundary,315,133,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,0461ef7008a4fa95e65d0c31cc59ab3543d6ad11e6f7135269794c4b0ab385dd,0.04788846895098686,3.4135656878352165,247726080,201326592,128,132," There are 40 classes, each with 25 students and 3 teachers. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree, so 1000 students plant 1000 trees. Each teacher plants 2 trees, so 120 teachers plant 120 * 2 = 240 trees. In total, they plant 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+801,pipe1,1240,1240,boundary,315,133,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,0461ef7008a4fa95e65d0c31cc59ab3543d6ad11e6f7135269794c4b0ab385dd,0.044559296220541,2.770294677466154,247726080,201326592,117,132," There are 40 classes, each with 25 students and 3 teachers. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree, so 1000 students plant 1000 trees. Each teacher plants 2 trees, so 120 teachers plant 120 * 2 = 240 trees. In total, they plant 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+801,joint,1240,1240,boundary,315,117,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,ecec5fc66eef54f1e7ef9d4cef004a24cc9956be484f4e72af07704eed6ba88a,0.04455224797129631,2.909424975514412,247726080,50331648,111,116," There are 40 classes, each with 25 students and 3 teachers. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree, and each teacher plants 2 trees. So the total number of trees planted is 1000 * 1 + 120 * 2 = 1000 + 240 = 1240. The answer is 1240.
+
+"
+801,full,1240,1240,boundary,315,133,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,0461ef7008a4fa95e65d0c31cc59ab3543d6ad11e6f7135269794c4b0ab385dd,0.04500012844800949,5.900313809514046,247726080,201326592,0,0," There are 40 classes, each with 25 students and 3 teachers. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree, so 1000 students plant 1000 trees. Each teacher plants 2 trees, so 120 teachers plant 120 * 2 = 240 trees. In total, they plant 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+801,shared,1240,1240,boundary,315,117,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,ecec5fc66eef54f1e7ef9d4cef004a24cc9956be484f4e72af07704eed6ba88a,0.04913709685206413,4.89065059274435,247726080,50331648,0,0," There are 40 classes, each with 25 students and 3 teachers. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree, and each teacher plants 2 trees. So the total number of trees planted is 1000 * 1 + 120 * 2 = 1000 + 240 = 1240. The answer is 1240.
+
+"
+51,full,5,3,boundary,303,99,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,523266da534b138b8778ceb349ce85326cde2ccc5d67f9a7cd9c78ccfa8532f8,0.049802400171756744,4.198185425251722,238288896,201326592,0,0," Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  To find the time it takes him to get back, we need to know the distance. However, the distance is not given. We can only calculate the time it takes him to travel from 1 to 4 PM, which is 3 hours. The answer is 3 hours.
+
+"
+51,shared,5,5,boundary,303,121,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,6947fc1e1288056ccaa65672df33d3f81e3b103992bd24a71cec4b3b21b11017,0.04453500732779503,5.024834536015987,238288896,50331648,0,0," Tom's ship can travel at 10 miles per hour. He is sailing from 1 to 4 PM, which is 3 hours. He then travels back at a rate of 6 mph. To find the time it takes to get back, we need to know the distance. Since the ship travels at 10 mph for 3 hours, the distance is 10 * 3 = 30 miles. To travel 30 miles at 6 mph, it takes 30 / 6 = 5 hours. The answer is 5 hours.
+
+"
+51,pipe2,5,3,boundary,303,99,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,523266da534b138b8778ceb349ce85326cde2ccc5d67f9a7cd9c78ccfa8532f8,0.04536016285419464,2.607864126563072,238288896,201326592,92,98," Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  To find the time it takes him to get back, we need to know the distance. However, the distance is not given. We can only calculate the time it takes him to travel from 1 to 4 PM, which is 3 hours. The answer is 3 hours.
+
+"
+51,pipe1,5,3,boundary,303,99,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,523266da534b138b8778ceb349ce85326cde2ccc5d67f9a7cd9c78ccfa8532f8,0.044610120356082916,2.0897200666368008,238288896,201326592,86,98," Tom's ship can travel at 10 miles per hour.  He is sailing from 1 to 4 PM.  He then travels back at a rate of 6 mph.  To find the time it takes him to get back, we need to know the distance. However, the distance is not given. We can only calculate the time it takes him to travel from 1 to 4 PM, which is 3 hours. The answer is 3 hours.
+
+"
+51,joint,5,5,boundary,303,121,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,6947fc1e1288056ccaa65672df33d3f81e3b103992bd24a71cec4b3b21b11017,0.044586312025785446,2.9699957370758057,238288896,50331648,116,120," Tom's ship can travel at 10 miles per hour. He is sailing from 1 to 4 PM, which is 3 hours. He then travels back at a rate of 6 mph. To find the time it takes to get back, we need to know the distance. Since the ship travels at 10 mph for 3 hours, the distance is 10 * 3 = 30 miles. To travel 30 miles at 6 mph, it takes 30 / 6 = 5 hours. The answer is 5 hours.
+
+"
+615,shared,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.05184900388121605,5.384402483701706,267386880,50331648,0,0," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,pipe2,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.044813577085733414,3.2771364897489548,267386880,201326592,130,130," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,pipe1,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.04442066326737404,2.4334558583796024,267386880,201326592,123,130," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,joint,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.04463772103190422,3.1321198903024197,267386880,50331648,130,130," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,full,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.04497164860367775,5.546446647495031,267386880,201326592,0,0," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+1040,joint,736,736,boundary,312,143,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,4229e9ce02eb134871abf6ff140b20ee8bfcad1d3c999610fc39b6b1212484e5,0.046636082231998444,3.480014592409134,245366784,50331648,141,142," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 more than one-fifth as many as Monday. One-fifth of Monday's delivery is 425 / 5 = 85. So, Tuesday's delivery is 85 + 17 = 102 letters. On Wednesday, they delivered 5 more than twice Tuesday's delivery, which is 2 * 102 + 5 = 209 letters. The total delivery from Monday to Wednesday is 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1040,full,736,736,boundary,312,140,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,50926da7ebb3853232915dd367d989df8babd0a3f7fd21a9901ad0185d5d4a61,0.04543980956077576,6.060905579477549,245366784,201326592,0,0," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 more than one-fifth as many as Monday, which is 17 + (1/5) * 425 = 17 + 85 = 102 letters. On Wednesday, they delivered 5 more than twice as many as they delivered on Tuesday, which is 2 * 102 + 5 = 209 letters. The total number of letters delivered Monday - Wednesday is 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1040,shared,736,736,boundary,312,145,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,c5bdf8c109f966906246f21c009c98bfb7093e663dea15a405d37d9a247e4c38,0.045561838895082474,5.990406185388565,245366784,50331648,0,0," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 more than one-fifth as many as Monday. One-fifth of Monday's delivery is 425 / 5 = 85. So, on Tuesday, they delivered 85 + 17 = 102 letters. On Wednesday, they delivered 5 more than twice as many as Tuesday, which is 2 * 102 + 5 = 209 letters. The total delivery from Monday to Wednesday is 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1040,pipe2,736,736,boundary,312,140,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,50926da7ebb3853232915dd367d989df8babd0a3f7fd21a9901ad0185d5d4a61,0.0446392185986042,3.667776934802532,245366784,201326592,135,139," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 more than one-fifth as many as Monday, which is 17 + (1/5) * 425 = 17 + 85 = 102 letters. On Wednesday, they delivered 5 more than twice as many as they delivered on Tuesday, which is 2 * 102 + 5 = 209 letters. The total number of letters delivered Monday - Wednesday is 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1040,pipe1,736,736,boundary,312,140,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,50926da7ebb3853232915dd367d989df8babd0a3f7fd21a9901ad0185d5d4a61,0.05983763560652733,2.8684592247009277,245366784,201326592,129,139," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 more than one-fifth as many as Monday, which is 17 + (1/5) * 425 = 17 + 85 = 102 letters. On Wednesday, they delivered 5 more than twice as many as they delivered on Tuesday, which is 2 * 102 + 5 = 209 letters. The total number of letters delivered Monday - Wednesday is 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1050,full,655,1630,boundary,300,48,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,8a29eb7f5bd688c1ea528ecf9f3aa8d3a193dd09d40d5595cf277f9d89e9b128,0.04707253724336624,2.0227749347686768,235929600,201326592,0,0," Bernice has driven 325 kilometers for 4 days. She has 1955 - 325 = 1630 kilometers left to drive. The answer is 1630.
+
+"
+1050,shared,655,655,boundary,300,64,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,596f79ca54d9731acb1e3732e1cf74b08331bcd7bb259a544caf1c50d1b25e0b,0.044346701353788376,2.6279684603214264,235929600,50331648,0,0," Bernice drove 325 kilometers for 4 days. So she drove 325 * 4 = 1300 kilometers. She still needs to drive 1955 - 1300 = 655 kilometers. The answer is 655.
+
+"
+1050,pipe2,655,1630,boundary,300,48,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,8a29eb7f5bd688c1ea528ecf9f3aa8d3a193dd09d40d5595cf277f9d89e9b128,0.044924646615982056,1.2657248452305794,235929600,201326592,44,47," Bernice has driven 325 kilometers for 4 days. She has 1955 - 325 = 1630 kilometers left to drive. The answer is 1630.
+
+"
+1050,pipe1,655,1630,boundary,300,48,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,8a29eb7f5bd688c1ea528ecf9f3aa8d3a193dd09d40d5595cf277f9d89e9b128,0.04397977516055107,0.9927344955503941,235929600,201326592,42,47," Bernice has driven 325 kilometers for 4 days. She has 1955 - 325 = 1630 kilometers left to drive. The answer is 1630.
+
+"
+1050,joint,655,655,boundary,300,64,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,596f79ca54d9731acb1e3732e1cf74b08331bcd7bb259a544caf1c50d1b25e0b,0.04394114390015602,1.5524382218718529,235929600,50331648,62,63," Bernice drove 325 kilometers for 4 days. So she drove 325 * 4 = 1300 kilometers. She still needs to drive 1955 - 1300 = 655 kilometers. The answer is 655.
+
+"
+879,pipe1,575,575,boundary,310,109,bbf0363be25517178a39374e27895c3e4d5963a8a42446be7603dfd911ba5ba4,9fdab334b34d4806dc3272d137d3f13871fa6c5614351353cd57af6cd3f60e25,0.046736154705286026,2.0650237910449505,243793920,201326592,101,108," Iris spent $400 on her hair. She spent 1/4 as much on a manicure, which is $400 * 1/4 = $100. She spent 3/4 as much on a pedicure as on a manicure, which is $100 * 3/4 = $75. The total amount spent is $400 + $100 + $75 = $575. The answer is $575.
+
+"
+879,joint,575,575,boundary,310,104,bbf0363be25517178a39374e27895c3e4d5963a8a42446be7603dfd911ba5ba4,78d8ed6362622eda548299716c2386d1bf741933acba65c2e1e15beb4dcdc584,0.04455563798546791,2.526040341705084,243793920,50331648,101,103," Iris spent $400 on her hair. She spent 1/4 as much on a manicure, which is 1/4 * $400 = $100. She spent 3/4 as much on a pedicure, which is 3/4 * $100 = $75. The total amount spent is $400 + $100 + $75 = $575. The answer is $575.
+
+"
+879,full,575,575,boundary,310,109,bbf0363be25517178a39374e27895c3e4d5963a8a42446be7603dfd911ba5ba4,9fdab334b34d4806dc3272d137d3f13871fa6c5614351353cd57af6cd3f60e25,0.04477052763104439,4.64697378501296,243793920,201326592,0,0," Iris spent $400 on her hair. She spent 1/4 as much on a manicure, which is $400 * 1/4 = $100. She spent 3/4 as much on a pedicure as on a manicure, which is $100 * 3/4 = $75. The total amount spent is $400 + $100 + $75 = $575. The answer is $575.
+
+"
+879,shared,575,575,boundary,310,87,bbf0363be25517178a39374e27895c3e4d5963a8a42446be7603dfd911ba5ba4,62fc73a406f1b7031f640e2249bb8e445b6d3639f4a6afe2208fce7efff8c894,0.04467848315834999,3.5823375694453716,243793920,50331648,0,0," Iris spent $400 on her hair. She spent 1/4 * $400 = $100 on a manicure. She spent 3/4 * $100 = $75 on a pedicure. The total amount she spent is $400 + $100 + $75 = $575. The answer is $575.
+
+"
+879,pipe2,575,575,boundary,310,109,bbf0363be25517178a39374e27895c3e4d5963a8a42446be7603dfd911ba5ba4,9fdab334b34d4806dc3272d137d3f13871fa6c5614351353cd57af6cd3f60e25,0.04480104520916939,2.7621967419981956,243793920,201326592,107,108," Iris spent $400 on her hair. She spent 1/4 as much on a manicure, which is $400 * 1/4 = $100. She spent 3/4 as much on a pedicure as on a manicure, which is $100 * 3/4 = $75. The total amount spent is $400 + $100 + $75 = $575. The answer is $575.
+
+"
+366,joint,9,9,boundary,319,62,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,d42511f5de7008f696731e26c9df0aa29d88849e825266fcb1e8e96b43ffb81d,0.04462327063083649,1.5003470480442047,250871808,50331648,60,61," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+366,full,9,9,boundary,319,64,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,b949f65ed025f8e4248ec6605649cb9949740a224ebd9ab9d74cce73afed460a,0.04463021457195282,2.7159291990101337,250871808,201326592,0,0," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score at least 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+366,shared,9,9,boundary,319,62,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,d42511f5de7008f696731e26c9df0aa29d88849e825266fcb1e8e96b43ffb81d,0.044621601700782776,2.527021188288927,250871808,50331648,0,0," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+366,pipe2,9,9,boundary,319,64,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,b949f65ed025f8e4248ec6605649cb9949740a224ebd9ab9d74cce73afed460a,0.04429083317518234,1.6538036540150642,250871808,201326592,60,63," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score at least 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+366,pipe1,9,9,boundary,319,64,c3a5b775f98f7affc2db9e6797b8833d91cea58e1950e6ddf719b0a087e6f943,b949f65ed025f8e4248ec6605649cb9949740a224ebd9ab9d74cce73afed460a,0.04420533776283264,1.2851312831044197,250871808,201326592,57,63," Jane needs to score at least 42 points in total. She scored 15 + 18 = 33 points on the first two tests. So she needs to score at least 42 - 33 = 9 points on the third test. The answer is 9.
+
+"
+1052,pipe2,110,110,boundary,326,119,73139ddeabba2143d5447d2ddae49a5bb8f3d99a2b2944aea2b73425129ec9d9,810526a449621d2b2da4ba180f474e19a14a24af987de3eed2c3c0c7df0aa0c8,0.04915577918291092,3.034734845161438,256376832,201326592,115,118," Initially, there were 120 people on the train. At the first stop, 20 more people boarded, making it 120 + 20 = 140. At the second stop, 50 people descended and 100 boarded, making it 140 - 50 + 100 = 190. At the third stop, 80 people descended, leaving 190 - 80 = 110 people on the train. The answer is 110.
+
+"
+1052,pipe1,110,110,boundary,326,119,73139ddeabba2143d5447d2ddae49a5bb8f3d99a2b2944aea2b73425129ec9d9,810526a449621d2b2da4ba180f474e19a14a24af987de3eed2c3c0c7df0aa0c8,0.04406004026532173,2.5108895488083363,256376832,201326592,103,118," Initially, there were 120 people on the train. At the first stop, 20 more people boarded, making it 120 + 20 = 140. At the second stop, 50 people descended and 100 boarded, making it 140 - 50 + 100 = 190. At the third stop, 80 people descended, leaving 190 - 80 = 110 people on the train. The answer is 110.
+
+"
+1052,joint,110,110,boundary,326,117,73139ddeabba2143d5447d2ddae49a5bb8f3d99a2b2944aea2b73425129ec9d9,6933f7842a0b2a36534aa60c54a8bf02157ce89a9e7688ac0e4d3bb70415d3fe,0.04415342956781387,2.78851455822587,256376832,50331648,115,116," Initially, there were 120 people on the train. At the first stop, 20 more people boarded, making it 120 + 20 = 140. At the second stop, 50 people descended and 100 boarded, making it 140 - 50 + 100 = 190. At the third stop, 80 more people descended, making it 190 - 80 = 110. The answer is 110.
+
+"
+1052,full,110,110,boundary,326,119,73139ddeabba2143d5447d2ddae49a5bb8f3d99a2b2944aea2b73425129ec9d9,810526a449621d2b2da4ba180f474e19a14a24af987de3eed2c3c0c7df0aa0c8,0.044705912470817566,5.045099660754204,256376832,201326592,0,0," Initially, there were 120 people on the train. At the first stop, 20 more people boarded, making it 120 + 20 = 140. At the second stop, 50 people descended and 100 boarded, making it 140 - 50 + 100 = 190. At the third stop, 80 people descended, leaving 190 - 80 = 110 people on the train. The answer is 110.
+
+"
+1052,shared,110,110,boundary,326,117,73139ddeabba2143d5447d2ddae49a5bb8f3d99a2b2944aea2b73425129ec9d9,6933f7842a0b2a36534aa60c54a8bf02157ce89a9e7688ac0e4d3bb70415d3fe,0.04465518891811371,4.819442790001631,256376832,50331648,0,0," Initially, there were 120 people on the train. At the first stop, 20 more people boarded, making it 120 + 20 = 140. At the second stop, 50 people descended and 100 boarded, making it 140 - 50 + 100 = 190. At the third stop, 80 more people descended, making it 190 - 80 = 110. The answer is 110.
+
+"
+301,pipe1,8,5,boundary,345,50,705ca9d790f9c9b02cac8b1cccf2cc56a51582ec6387e0cdc9195b1021f6cca4,5a8e81373565b382bffb1f998b14ee8789dd00bb8e32d5ddb267a5698df83d44,0.04760194942355156,1.020423550158739,271319040,201326592,44,49," The first fold makes 2 pages. The second fold makes 4 pages. The third fold makes 8 pages. The fourth fold makes 16 pages. The fifth fold makes 32 pages. The answer is 5.
+
+"
+301,joint,8,,limit,345,256,705ca9d790f9c9b02cac8b1cccf2cc56a51582ec6387e0cdc9195b1021f6cca4,718ca901696ea2915be9c5a5902d4cd5edb0ae4440a49e8cbf82ec44813c9b0f,0.04482855275273323,6.194601897150278,271319040,50331648,250,255, The first piece of paper has pages 1 and 32. The second piece of paper has pages 2 and 31. The third piece of paper has pages 3 and 30. The fourth piece of paper has pages 4 and 29. The fifth piece of paper has pages 5 and 28. The sixth piece of paper has pages 6 and 27. The seventh piece of paper has pages 7 and 26. The eighth piece of paper has pages 8 and 25. The ninth piece of paper has pages 9 and 24. The tenth piece of paper has pages 10 and 23. The eleventh piece of paper has pages 11 and 22. The twelfth piece of paper has pages 12 and 21. The thirteenth piece of paper has pages 13 and 20. The fourteenth piece of paper has pages 14 and 19. The fifteenth piece of paper has pages 15 and 18. The sixteenth piece of paper has pages 16 and 17. The seventeenth piece of paper has pages 17 and 16. The eighteenth piece of paper has pages 18
+301,full,8,5,boundary,345,50,705ca9d790f9c9b02cac8b1cccf2cc56a51582ec6387e0cdc9195b1021f6cca4,5a8e81373565b382bffb1f998b14ee8789dd00bb8e32d5ddb267a5698df83d44,0.04899122938513756,2.2516775652766228,271319040,201326592,0,0," The first fold makes 2 pages. The second fold makes 4 pages. The third fold makes 8 pages. The fourth fold makes 16 pages. The fifth fold makes 32 pages. The answer is 5.
+
+"
+301,shared,8,,limit,345,256,705ca9d790f9c9b02cac8b1cccf2cc56a51582ec6387e0cdc9195b1021f6cca4,718ca901696ea2915be9c5a5902d4cd5edb0ae4440a49e8cbf82ec44813c9b0f,0.048702776432037354,10.6199199706316,271319040,50331648,0,0, The first piece of paper has pages 1 and 32. The second piece of paper has pages 2 and 31. The third piece of paper has pages 3 and 30. The fourth piece of paper has pages 4 and 29. The fifth piece of paper has pages 5 and 28. The sixth piece of paper has pages 6 and 27. The seventh piece of paper has pages 7 and 26. The eighth piece of paper has pages 8 and 25. The ninth piece of paper has pages 9 and 24. The tenth piece of paper has pages 10 and 23. The eleventh piece of paper has pages 11 and 22. The twelfth piece of paper has pages 12 and 21. The thirteenth piece of paper has pages 13 and 20. The fourteenth piece of paper has pages 14 and 19. The fifteenth piece of paper has pages 15 and 18. The sixteenth piece of paper has pages 16 and 17. The seventeenth piece of paper has pages 17 and 16. The eighteenth piece of paper has pages 18
+301,pipe2,8,5,boundary,345,50,705ca9d790f9c9b02cac8b1cccf2cc56a51582ec6387e0cdc9195b1021f6cca4,5a8e81373565b382bffb1f998b14ee8789dd00bb8e32d5ddb267a5698df83d44,0.04485704377293587,1.307118970900774,271319040,201326592,46,49," The first fold makes 2 pages. The second fold makes 4 pages. The third fold makes 8 pages. The fourth fold makes 16 pages. The fifth fold makes 32 pages. The answer is 5.
+
+"
+217,shared,15,15,boundary,289,64,ccf0baaf57894736367f76175c63780cff7c1ebaea417b733289c03a1c1fe944,ecd1bf8764cd3c83dc9c74027733f6251585e4cde2f39d45ceeca3cd7a13efd3,0.047027040272951126,2.644453514367342,227278848,50331648,0,0," There are 4 roses in the vase. There are 7 more dahlias than roses. So there are 4 + 7 = 11 dahlias. There are 4 + 11 = 15 flowers in the vase. The answer is 15.
+
+"
+217,pipe2,15,15,boundary,289,64,ccf0baaf57894736367f76175c63780cff7c1ebaea417b733289c03a1c1fe944,ecd1bf8764cd3c83dc9c74027733f6251585e4cde2f39d45ceeca3cd7a13efd3,0.04437528923153877,1.6141810715198517,227278848,201326592,62,63," There are 4 roses in the vase. There are 7 more dahlias than roses. So there are 4 + 7 = 11 dahlias. There are 4 + 11 = 15 flowers in the vase. The answer is 15.
+
+"
+217,pipe1,15,15,boundary,289,64,ccf0baaf57894736367f76175c63780cff7c1ebaea417b733289c03a1c1fe944,ecd1bf8764cd3c83dc9c74027733f6251585e4cde2f39d45ceeca3cd7a13efd3,0.04437347874045372,1.243619654327631,227278848,201326592,58,63," There are 4 roses in the vase. There are 7 more dahlias than roses. So there are 4 + 7 = 11 dahlias. There are 4 + 11 = 15 flowers in the vase. The answer is 15.
+
+"
+217,joint,15,15,boundary,289,64,ccf0baaf57894736367f76175c63780cff7c1ebaea417b733289c03a1c1fe944,ecd1bf8764cd3c83dc9c74027733f6251585e4cde2f39d45ceeca3cd7a13efd3,0.04407242685556412,1.5106576345860958,227278848,50331648,63,63," There are 4 roses in the vase. There are 7 more dahlias than roses. So there are 4 + 7 = 11 dahlias. There are 4 + 11 = 15 flowers in the vase. The answer is 15.
+
+"
+217,full,15,15,boundary,289,64,ccf0baaf57894736367f76175c63780cff7c1ebaea417b733289c03a1c1fe944,ecd1bf8764cd3c83dc9c74027733f6251585e4cde2f39d45ceeca3cd7a13efd3,0.04390211030840874,2.672127965837717,227278848,201326592,0,0," There are 4 roses in the vase. There are 7 more dahlias than roses. So there are 4 + 7 = 11 dahlias. There are 4 + 11 = 15 flowers in the vase. The answer is 15.
+
+"
+664,pipe2,32,32,boundary,307,92,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,3b126813454ad330c1c98bba4bf11c1388fe18f7a1b6fe43dae8ca4109162dd4,0.04564306139945984,2.4110782369971275,241434624,201326592,85,91," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 2 * 24 = 48 hours in class. He learns a new recipe every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+664,pipe1,32,32,boundary,307,92,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,3b126813454ad330c1c98bba4bf11c1388fe18f7a1b6fe43dae8ca4109162dd4,0.04431683570146561,2.145077146589756,241434624,201326592,74,91," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 2 * 24 = 48 hours in class. He learns a new recipe every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+664,joint,32,32,boundary,307,93,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,a95f61481c78f63e3861ae74df988f1f1cf015255858952b9c5ae0e3c01272e4,0.04421241581439972,2.2619075030088425,241434624,50331648,89,92," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 24 * 2 = 48 hours in class. He learns a new recipe for every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+664,full,32,32,boundary,307,92,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,3b126813454ad330c1c98bba4bf11c1388fe18f7a1b6fe43dae8ca4109162dd4,0.044516585767269135,3.870753325521946,241434624,201326592,0,0," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 2 * 24 = 48 hours in class. He learns a new recipe every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+664,shared,32,32,boundary,307,93,f8c8a4180a3d0b227caba9975a8e67beedc613d3bd75115928c517bc1d14b0b6,a95f61481c78f63e3861ae74df988f1f1cf015255858952b9c5ae0e3c01272e4,0.044314298778772354,3.8075476586818695,241434624,50331648,0,0," John takes the class 4 times a week for 6 weeks, so he takes the class 4 * 6 = 24 times. Each class is 2 hours, so he spends 24 * 2 = 48 hours in class. He learns a new recipe for every 1.5 hours, so he learns 48 / 1.5 = 32 recipes. The answer is 32.
+
+"
+573,full,600,600,boundary,294,79,2643d4ed796cc4d3286df9d754f4bf89a940cf1e51cf2dbb6b1e6f423626f3bd,d8fd5b1119e4ee22e0b303fb5ba46360dcd6dc281812b1fd6121983de50e8086,0.0466279536485672,3.308669835329056,231211008,201326592,0,0," Katina has $3000 in her savings account. She removes $100 every month. In 2 years, she will remove $100 * 24 = $2400. So, the remaining amount will be $3000 - $2400 = $600. The answer is $600.
+
+"
+573,shared,600,600,boundary,294,79,2643d4ed796cc4d3286df9d754f4bf89a940cf1e51cf2dbb6b1e6f423626f3bd,d8fd5b1119e4ee22e0b303fb5ba46360dcd6dc281812b1fd6121983de50e8086,0.044432383030653,3.205036722123623,231211008,50331648,0,0," Katina has $3000 in her savings account. She removes $100 every month. In 2 years, she will remove $100 * 24 = $2400. So, the remaining amount will be $3000 - $2400 = $600. The answer is $600.
+
+"
+573,pipe2,600,600,boundary,294,79,2643d4ed796cc4d3286df9d754f4bf89a940cf1e51cf2dbb6b1e6f423626f3bd,d8fd5b1119e4ee22e0b303fb5ba46360dcd6dc281812b1fd6121983de50e8086,0.04414496198296547,1.988319132477045,231211008,201326592,77,78," Katina has $3000 in her savings account. She removes $100 every month. In 2 years, she will remove $100 * 24 = $2400. So, the remaining amount will be $3000 - $2400 = $600. The answer is $600.
+
+"
+573,pipe1,600,600,boundary,294,79,2643d4ed796cc4d3286df9d754f4bf89a940cf1e51cf2dbb6b1e6f423626f3bd,d8fd5b1119e4ee22e0b303fb5ba46360dcd6dc281812b1fd6121983de50e8086,0.04444948583841324,1.6514923982322216,231211008,201326592,69,78," Katina has $3000 in her savings account. She removes $100 every month. In 2 years, she will remove $100 * 24 = $2400. So, the remaining amount will be $3000 - $2400 = $600. The answer is $600.
+
+"
+573,joint,600,600,boundary,294,79,2643d4ed796cc4d3286df9d754f4bf89a940cf1e51cf2dbb6b1e6f423626f3bd,d8fd5b1119e4ee22e0b303fb5ba46360dcd6dc281812b1fd6121983de50e8086,0.04426548257470131,1.8970428295433521,231211008,50331648,77,78," Katina has $3000 in her savings account. She removes $100 every month. In 2 years, she will remove $100 * 24 = $2400. So, the remaining amount will be $3000 - $2400 = $600. The answer is $600.
+
+"
+840,shared,16,16,boundary,317,113,1f824a83cf5d651be3fd38bf728e48ff3e2c8a3b7a5ecc42cf2a9f9c847c1d7d,02de5652a95dba83e0c7fb0f00b8e56bd6550b485b719bde9275a1bdc22b3201,0.04642177373170853,4.627619385719299,249298944,50331648,0,0," The first glue stick has 1/6 left, which is 12 * 1/6 = 2 millimeters. The second glue stick has 2/3 left, which is 12 * 2/3 = 8 millimeters. The third glue stick has 1/2 left, which is 12 * 1/2 = 6 millimeters. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16 millimeters. The answer is 16.
+
+"
+840,pipe2,16,16,boundary,317,128,1f824a83cf5d651be3fd38bf728e48ff3e2c8a3b7a5ecc42cf2a9f9c847c1d7d,b668a5c7e511510c81128d05e86940d567ea33d70f9311fd6ef8295718c846e4,0.04428165405988693,3.2298576831817627,249298944,201326592,125,127," The first glue stick has 1/6 of its length left. So it has 12 * 1/6 = 2 millimeters left. The second glue stick has 2/3 of its length left. So it has 12 * 2/3 = 8 millimeters left. The third glue stick has 1/2 of its length left. So it has 12 * 1/2 = 6 millimeters left. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16 millimeters. The answer is 16.
+
+"
+840,pipe1,16,16,boundary,317,125,1f824a83cf5d651be3fd38bf728e48ff3e2c8a3b7a5ecc42cf2a9f9c847c1d7d,70cd0e5adef87b63e7cecebeaadd16be460bdf8c288c780b8910cfee3f65f589,0.04421776160597801,2.189339902251959,249298944,201326592,120,124," The first glue stick is 1/6 of the original length, so it is 12 * 1/6 = 2 millimeters. The second glue stick is 2/3 of the original length, so it is 12 * 2/3 = 8 millimeters. The third glue stick is 1/2 of the original length, so it is 12 * 1/2 = 6 millimeters. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16 millimeters. The answer is 16.
+
+"
+840,joint,16,16,boundary,317,113,1f824a83cf5d651be3fd38bf728e48ff3e2c8a3b7a5ecc42cf2a9f9c847c1d7d,02de5652a95dba83e0c7fb0f00b8e56bd6550b485b719bde9275a1bdc22b3201,0.04424029588699341,2.7919093929231167,249298944,50331648,109,112," The first glue stick has 1/6 left, which is 12 * 1/6 = 2 millimeters. The second glue stick has 2/3 left, which is 12 * 2/3 = 8 millimeters. The third glue stick has 1/2 left, which is 12 * 1/2 = 6 millimeters. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16 millimeters. The answer is 16.
+
+"
+840,full,16,16,boundary,317,128,1f824a83cf5d651be3fd38bf728e48ff3e2c8a3b7a5ecc42cf2a9f9c847c1d7d,b668a5c7e511510c81128d05e86940d567ea33d70f9311fd6ef8295718c846e4,0.048205163329839706,5.651633940637112,249298944,201326592,0,0," The first glue stick has 1/6 of its length left. So it has 12 * 1/6 = 2 millimeters left. The second glue stick has 2/3 of its length left. So it has 12 * 2/3 = 8 millimeters left. The third glue stick has 1/2 of its length left. So it has 12 * 1/2 = 6 millimeters left. The total length of the glue sticks that are not used is 2 + 8 + 6 = 16 millimeters. The answer is 16.
+
+"
+555,joint,2,2,boundary,301,90,7ccf743c349401637b22258f2041f0d3b8d1de67c2823df51ba6f122d0e68497,83120d11ce50965e07109b0a17e1d0c60cce755dfcab68b3073125981f65336e,0.04672669991850853,2.188290160149336,236716032,50331648,86,89," John gets paid $2 per hour. He works 5 hours a day, so he gets paid $2 * 5 = $10 a day. He works 4 days a week, so he gets paid $10 * 4 = $40 a week. He wants to save $80, so it will take him $80 / $40 = 2 weeks. The answer is 2.
+
+"
+555,full,2,2,boundary,301,90,7ccf743c349401637b22258f2041f0d3b8d1de67c2823df51ba6f122d0e68497,34c91a266e8853bace2171b08881ddc6d3dadb653c5ed498626e01b2e2d4c6b1,0.04359254240989685,3.7892665565013885,236716032,201326592,0,0," John gets paid $2 per hour. He works 5 hours a day. So he gets paid $2 * 5 = $10 per day. He works 4 days a week. So he gets paid $10 * 4 = $40 per week. He wants to save $80. So it will take him $80 / $40 = 2 weeks. The answer is 2.
+
+"
+555,shared,2,2,boundary,301,90,7ccf743c349401637b22258f2041f0d3b8d1de67c2823df51ba6f122d0e68497,83120d11ce50965e07109b0a17e1d0c60cce755dfcab68b3073125981f65336e,0.0441453717648983,3.662650667130947,236716032,50331648,0,0," John gets paid $2 per hour. He works 5 hours a day, so he gets paid $2 * 5 = $10 a day. He works 4 days a week, so he gets paid $10 * 4 = $40 a week. He wants to save $80, so it will take him $80 / $40 = 2 weeks. The answer is 2.
+
+"
+555,pipe2,2,2,boundary,301,90,7ccf743c349401637b22258f2041f0d3b8d1de67c2823df51ba6f122d0e68497,34c91a266e8853bace2171b08881ddc6d3dadb653c5ed498626e01b2e2d4c6b1,0.04410548135638237,2.238724123686552,236716032,201326592,89,89," John gets paid $2 per hour. He works 5 hours a day. So he gets paid $2 * 5 = $10 per day. He works 4 days a week. So he gets paid $10 * 4 = $40 per week. He wants to save $80. So it will take him $80 / $40 = 2 weeks. The answer is 2.
+
+"
+555,pipe1,2,2,boundary,301,70,7ccf743c349401637b22258f2041f0d3b8d1de67c2823df51ba6f122d0e68497,313a1e2ebce60774b24773d3cef66d08f789e2aa3c2b83fe602f9d1ee6172c81,0.0441661961376667,1.4123842380940914,236716032,201326592,62,69," John gets paid $2 per hour and works 5 hours a day for 4 days a week. So he gets paid $2 * 5 * 4 = $40 per week. To save $80, it will take him $80 / $40 = 2 weeks. The answer is 2.
+
+"
+714,full,10,10,boundary,310,92,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,b2dab53155a602888741f904e98d659c28cefbc23bba073ad0b194f677443913,0.04393145442008972,3.9219090677797794,243793920,201326592,0,0," James spent $20 to go picking and $1.5 * 30 = $45 for the blueberries. He spent a total of $20 + $45 = $65. If he had bought the blueberries at the store, he would have spent $2.5 * 30 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+714,shared,10,10,boundary,310,96,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,1409f4c19f906637aa94f04a5811fe1747e504b9132da23d12089dd4f009eb76,0.045588329434394836,3.975340075790882,243793920,50331648,0,0," James spent $20 to go picking. He picked 30 pounds, so he spent 30 * $1.5 = $45. He spent a total of $20 + $45 = $65. If he bought at the store, he would have spent 30 * $2.5 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+714,pipe2,10,10,boundary,310,91,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,286bbe3af200fb1560f18d043104e269f345b1792ebb77c66e0b0296a61fec3a,0.0445016548037529,2.3564708158373833,243793920,201326592,86,90," James spent $20 to go picking and $1.5 * 30 = $45 for the blueberries. He spent a total of $20 + $45 = $65. If he bought the blueberries at the store, he would have spent $2.5 * 30 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+714,pipe1,10,10,boundary,310,91,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,286bbe3af200fb1560f18d043104e269f345b1792ebb77c66e0b0296a61fec3a,0.04416082799434662,1.8670294284820557,243793920,201326592,80,90," James spent $20 to go picking and $1.5 * 30 = $45 for the blueberries. He spent a total of $20 + $45 = $65. If he bought the blueberries at the store, he would have spent $2.5 * 30 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+714,joint,10,10,boundary,310,96,c821ccd6c8c074332475195f189c6d71a909e22ec3e335a431123c3c3d792a7e,1409f4c19f906637aa94f04a5811fe1747e504b9132da23d12089dd4f009eb76,0.04408910870552063,2.353595171123743,243793920,50331648,91,95," James spent $20 to go picking. He picked 30 pounds, so he spent 30 * $1.5 = $45. He spent a total of $20 + $45 = $65. If he bought at the store, he would have spent 30 * $2.5 = $75. He saved $75 - $65 = $10. The answer is $10.
+
+"
+278,pipe1,40,40,boundary,293,60,a5ce7413f7cf5a045b94737fdbbbe95d404ddfc8fd2f4d70607119ad250d9fef,0d8534e327da02e61bf55d5d1d4b6a06879a17c5a0714e92a6a00cb0ff9a0858,0.04694269597530365,1.2900166288018227,230424576,201326592,51,59," The sum of their ages is 20. In 10 years, each of them will be 10 years older. So the sum of their ages will be 20 + 10 + 10 = 40. The answer is 40.
+
+"
+278,joint,40,40,boundary,293,60,a5ce7413f7cf5a045b94737fdbbbe95d404ddfc8fd2f4d70607119ad250d9fef,0d8534e327da02e61bf55d5d1d4b6a06879a17c5a0714e92a6a00cb0ff9a0858,0.044030364602804184,1.4168547056615353,230424576,50331648,59,59," The sum of their ages is 20. In 10 years, each of them will be 10 years older. So the sum of their ages will be 20 + 10 + 10 = 40. The answer is 40.
+
+"
+278,full,40,40,boundary,293,60,a5ce7413f7cf5a045b94737fdbbbe95d404ddfc8fd2f4d70607119ad250d9fef,0d8534e327da02e61bf55d5d1d4b6a06879a17c5a0714e92a6a00cb0ff9a0858,0.04407201334834099,2.5100413598120213,230424576,201326592,0,0," The sum of their ages is 20. In 10 years, each of them will be 10 years older. So the sum of their ages will be 20 + 10 + 10 = 40. The answer is 40.
+
+"
+278,shared,40,40,boundary,293,60,a5ce7413f7cf5a045b94737fdbbbe95d404ddfc8fd2f4d70607119ad250d9fef,0d8534e327da02e61bf55d5d1d4b6a06879a17c5a0714e92a6a00cb0ff9a0858,0.044375598430633545,2.416242528706789,230424576,50331648,0,0," The sum of their ages is 20. In 10 years, each of them will be 10 years older. So the sum of their ages will be 20 + 10 + 10 = 40. The answer is 40.
+
+"
+278,pipe2,40,40,boundary,293,60,a5ce7413f7cf5a045b94737fdbbbe95d404ddfc8fd2f4d70607119ad250d9fef,0d8534e327da02e61bf55d5d1d4b6a06879a17c5a0714e92a6a00cb0ff9a0858,0.044190797954797745,1.5055156126618385,230424576,201326592,58,59," The sum of their ages is 20. In 10 years, each of them will be 10 years older. So the sum of their ages will be 20 + 10 + 10 = 40. The answer is 40.
+
+"
+32,joint,35,35,boundary,295,77,e447b669adfa7317e79b6faf5ff1f0c0f7040b63ca8b77a5d84df206d5642479,465b56b29f5ba1212078a14be4e30cf8b7fee1be47197cc055a59cb35d1811c9,0.04682398587465286,1.8207880221307278,231997440,50331648,76,76," John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So, John spends 10 * .5 = 5 hours a day taking care of dogs. In a week, he spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.
+
+"
+32,full,35,35,boundary,295,76,e447b669adfa7317e79b6faf5ff1f0c0f7040b63ca8b77a5d84df206d5642479,499f44f09a61f0b5807bc91d9b328de521302932c00ad3021da98808a5aa1fc0,0.04433583468198776,3.1927833519876003,231997440,201326592,0,0," John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So he spends 10 * .5 = 5 hours a day taking care of dogs. In a week, he spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.
+
+"
+32,shared,35,35,boundary,295,77,e447b669adfa7317e79b6faf5ff1f0c0f7040b63ca8b77a5d84df206d5642479,465b56b29f5ba1212078a14be4e30cf8b7fee1be47197cc055a59cb35d1811c9,0.044551681727170944,3.136034496128559,231997440,50331648,0,0," John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So, John spends 10 * .5 = 5 hours a day taking care of dogs. In a week, he spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.
+
+"
+32,pipe2,35,35,boundary,295,76,e447b669adfa7317e79b6faf5ff1f0c0f7040b63ca8b77a5d84df206d5642479,499f44f09a61f0b5807bc91d9b328de521302932c00ad3021da98808a5aa1fc0,0.044220808893442154,1.900792807340622,231997440,201326592,74,75," John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So he spends 10 * .5 = 5 hours a day taking care of dogs. In a week, he spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.
+
+"
+32,pipe1,35,35,boundary,295,76,e447b669adfa7317e79b6faf5ff1f0c0f7040b63ca8b77a5d84df206d5642479,499f44f09a61f0b5807bc91d9b328de521302932c00ad3021da98808a5aa1fc0,0.04903798922896385,1.471909411251545,231997440,201326592,69,75," John takes care of 10 dogs. Each dog takes .5 hours a day to walk and take care of their business. So he spends 10 * .5 = 5 hours a day taking care of dogs. In a week, he spends 5 * 7 = 35 hours taking care of dogs. The answer is 35.
+
+"
+990,pipe2,14,14,boundary,340,126,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,cdc56b44fa7eb96fdcff15649a5d5721665886ccbc44f0257186ec569eb58b1e,0.04402407631278038,3.2296737134456635,267386880,201326592,120,125," The air conditioner ran on low for 3 hours, so it cooled the room 2 * 3 = 6 degrees. Then it was turned up to high for 4 hours, so it cooled the room 3 * 4 = 12 degrees. The total cooling is 6 + 12 = 18 degrees. The air conditioner was turned off for 2 hours, so the room warmed up 2 * 2 = 4 degrees. The final temperature is 18 - 4 = 14 degrees lower than the starting temperature. The answer is 14.
+
+"
+990,pipe1,14,14,boundary,340,126,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,cdc56b44fa7eb96fdcff15649a5d5721665886ccbc44f0257186ec569eb58b1e,0.04422236606478691,2.4720838591456413,267386880,201326592,114,125," The air conditioner ran on low for 3 hours, so it cooled the room 2 * 3 = 6 degrees. Then it was turned up to high for 4 hours, so it cooled the room 3 * 4 = 12 degrees. The total cooling is 6 + 12 = 18 degrees. The air conditioner was turned off for 2 hours, so the room warmed up 2 * 2 = 4 degrees. The final temperature is 18 - 4 = 14 degrees lower than the starting temperature. The answer is 14.
+
+"
+990,joint,14,-10,boundary,340,110,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,e26df0aff21efac618267b1e0d8015e4221f29c9eea3f71240b94385c748a40f,0.0440901480615139,2.7643185071647167,267386880,50331648,104,109," The air conditioner ran on low for 3 hours, so it cooled the room 3 * 2 = 6 degrees. Then it was turned up to high for 4 hours, so it cooled the room 4 * 3 = 12 degrees. The room warmed up for 2 hours, so it warmed up 2 * 2 = 4 degrees. The final temperature was 6 - 12 - 4 = -10 degrees lower than the starting temperature. The answer is -10.
+
+"
+990,full,14,14,boundary,340,126,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,cdc56b44fa7eb96fdcff15649a5d5721665886ccbc44f0257186ec569eb58b1e,0.049106415361166,5.489543151110411,267386880,201326592,0,0," The air conditioner ran on low for 3 hours, so it cooled the room 2 * 3 = 6 degrees. Then it was turned up to high for 4 hours, so it cooled the room 3 * 4 = 12 degrees. The total cooling is 6 + 12 = 18 degrees. The air conditioner was turned off for 2 hours, so the room warmed up 2 * 2 = 4 degrees. The final temperature is 18 - 4 = 14 degrees lower than the starting temperature. The answer is 14.
+
+"
+990,shared,14,-10,boundary,340,110,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,e26df0aff21efac618267b1e0d8015e4221f29c9eea3f71240b94385c748a40f,0.04438195377588272,4.477425094693899,267386880,50331648,0,0," The air conditioner ran on low for 3 hours, so it cooled the room 3 * 2 = 6 degrees. Then it was turned up to high for 4 hours, so it cooled the room 4 * 3 = 12 degrees. The room warmed up for 2 hours, so it warmed up 2 * 2 = 4 degrees. The final temperature was 6 - 12 - 4 = -10 degrees lower than the starting temperature. The answer is -10.
+
+"
+778,pipe1,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,7efb0428a6da4f485d6c87c930b4c1f80c9380395a145f3c35009b7475e67dbc,0.04951620474457741,2.756800167262554,261095424,201326592,155,159," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, Winston spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+778,joint,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,64e98924c9cc96ef34e38ce1eb84a39b7a8780a1b47fac5dfde22db270e391af,0.044351641088724136,3.826111778616905,261095424,50331648,157,159," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, he spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+778,full,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,7efb0428a6da4f485d6c87c930b4c1f80c9380395a145f3c35009b7475e67dbc,0.04432478919625282,6.752089269459248,261095424,201326592,0,0," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, Winston spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+778,shared,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,64e98924c9cc96ef34e38ce1eb84a39b7a8780a1b47fac5dfde22db270e391af,0.04420754685997963,6.573228016495705,261095424,50331648,0,0," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, he spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+778,pipe2,38,38,boundary,332,160,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,7efb0428a6da4f485d6c87c930b4c1f80c9380395a145f3c35009b7475e67dbc,0.044702306389808655,4.016431741416454,261095424,201326592,158,159," Winston picked 6 pounds of peaches at $2.00 per pound, so he spent 6 * $2.00 = $12.00 on peaches. He picked 8 pounds of plums at $1.00 per pound, so he spent 8 * $1.00 = $8.00 on plums. He picked 6 pounds of apricots at $3.00 per pound, so he spent 6 * $3.00 = $18.00 on apricots. In total, Winston spent $12.00 + $8.00 + $18.00 = $38.00 on fruit. The answer is $38.00.
+
+"
+14,shared,60,60,boundary,308,123,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,1a5f140f1a374077933f5f2bf7cdb40a7ca1a181289038ba6e16c3836487f032,0.045873742550611496,5.036406621336937,242221056,50331648,0,0," 20% of 20 students enrolled in contemporary dance, which is 20 * 0.2 = 4 students. 25% of the remaining 16 students enrolled in jazz dance, which is 16 * 0.25 = 4 students. The rest, 16 - 4 = 12 students, enrolled in hip-hop dance. The percentage of the entire students who enrolled in hip-hop dance is (12/20) * 100 = 60%. The answer is 60%.
+
+"
+14,pipe2,60,60,boundary,308,136,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,926771d6a3d6941694933084a9c850f2cc3717fda4cd730e0b6801accf722f66,0.04464047774672508,3.435452561825514,242221056,201326592,133,135," 20% of 20 students enrolled in contemporary dance, which is 20 * 0.2 = 4 students. The remaining students are 20 - 4 = 16. 25% of these 16 students enrolled in jazz dance, which is 16 * 0.25 = 4 students. The rest, 16 - 4 = 12 students, enrolled in hip-hop dance. The percentage of students who enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+14,pipe1,60,60,boundary,308,136,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,926771d6a3d6941694933084a9c850f2cc3717fda4cd730e0b6801accf722f66,0.04430710896849632,2.723285134881735,242221056,201326592,122,135," 20% of 20 students enrolled in contemporary dance, which is 20 * 0.2 = 4 students. The remaining students are 20 - 4 = 16. 25% of these 16 students enrolled in jazz dance, which is 16 * 0.25 = 4 students. The rest, 16 - 4 = 12 students, enrolled in hip-hop dance. The percentage of students who enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+14,joint,60,60,boundary,308,123,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,1a5f140f1a374077933f5f2bf7cdb40a7ca1a181289038ba6e16c3836487f032,0.044269926846027374,2.9384946897625923,242221056,50331648,122,122," 20% of 20 students enrolled in contemporary dance, which is 20 * 0.2 = 4 students. 25% of the remaining 16 students enrolled in jazz dance, which is 16 * 0.25 = 4 students. The rest, 16 - 4 = 12 students, enrolled in hip-hop dance. The percentage of the entire students who enrolled in hip-hop dance is (12/20) * 100 = 60%. The answer is 60%.
+
+"
+14,full,60,60,boundary,308,136,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,926771d6a3d6941694933084a9c850f2cc3717fda4cd730e0b6801accf722f66,0.04438050836324692,5.815441623330116,242221056,201326592,0,0," 20% of 20 students enrolled in contemporary dance, which is 20 * 0.2 = 4 students. The remaining students are 20 - 4 = 16. 25% of these 16 students enrolled in jazz dance, which is 16 * 0.25 = 4 students. The rest, 16 - 4 = 12 students, enrolled in hip-hop dance. The percentage of students who enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+541,pipe2,50,750,boundary,315,127,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,ed9ff5726493073e07c6b9d9e42823538ae70b6bb07e4725a16ff962621a7bb8,0.04430781304836273,3.290242213755846,247726080,201326592,120,126," Elvis has to save $1125 in total. He wants to save twice as much in the second half as in the first half. Let's assume he saves x dollars in the first half. Then he saves 2x dollars in the second half. The total amount saved is x + 2x = 3x. Since 3x = 1125, x = 1125 / 3 = 375. So he saves $375 in the first half and $750 in the second half. The answer is $750.
+
+"
+541,pipe1,50,750,boundary,315,127,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,ed9ff5726493073e07c6b9d9e42823538ae70b6bb07e4725a16ff962621a7bb8,0.04426252841949463,2.490485042333603,247726080,201326592,115,126," Elvis has to save $1125 in total. He wants to save twice as much in the second half as in the first half. Let's assume he saves x dollars in the first half. Then he saves 2x dollars in the second half. The total amount saved is x + 2x = 3x. Since 3x = 1125, x = 1125 / 3 = 375. So he saves $375 in the first half and $750 in the second half. The answer is $750.
+
+"
+541,joint,50,25,boundary,315,210,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,f215b8662cf4f7757e73d33af6ea679a0b559bf40595ede6aaffc126f2e90bf6,0.044285062700510025,5.2005012184381485,247726080,50331648,201,209," Elvis has a monthly saving target of $1125. He wants to save twice as much daily in the second half as he saves in the first half. Let's assume he saves x dollars per day in the first half. Then he saves 2x dollars per day in the second half. The total savings for the first half is 15x (since there are 15 days in the first half of a month), and the total savings for the second half is 15 * 2x = 30x. The total savings for the month is 15x + 30x = 45x. Since the total savings is $1125, we have 45x = 1125. Solving for x, we get x = 1125 / 45 = 25. So, Elvis has to save $25 for each day in the second half of the month. The answer is $25.
+
+"
+541,full,50,750,boundary,315,127,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,ed9ff5726493073e07c6b9d9e42823538ae70b6bb07e4725a16ff962621a7bb8,0.04893600940704346,5.5829858258366585,247726080,201326592,0,0," Elvis has to save $1125 in total. He wants to save twice as much in the second half as in the first half. Let's assume he saves x dollars in the first half. Then he saves 2x dollars in the second half. The total amount saved is x + 2x = 3x. Since 3x = 1125, x = 1125 / 3 = 375. So he saves $375 in the first half and $750 in the second half. The answer is $750.
+
+"
+541,shared,50,25,boundary,315,209,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,e141cce70c8e9493742244a8bc38dcade8eb4849797e735788c649d89221c6c5,0.04419562220573425,8.582178987562656,247726080,50331648,0,0," Elvis has a monthly saving target of $1125. He wants to save twice as much daily in the second half as he saves in the first half. Let's assume he saves x dollars per day in the first half. Then he saves 2x dollars per day in the second half. The total savings for the first half is 15x (since there are 15 days in the first half of a month), and the total savings for the second half is 15 * 2x = 30x. The total savings for the month is 15x + 30x = 45x. Since the total savings is $1125, we have 45x = 1125. Solving for x, we get x = 1125 / 45 = 25. So, Elvis has to save $25 per day in the second half of the month. The answer is $25.
+
+"
+1022,full,12,12,boundary,309,186,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,2ad7e4b74cbd2655543de7a768f20ce327040406a057a84f94897272c0997865,0.045946765691041946,7.8865037858486176,243007488,201326592,0,0," Let's denote the number of large stuffed animals as L and the number of small stuffed animals as S. We know that S = 2L and the price of a small stuffed animal is $4. The price of a large stuffed animal is 3 * $4 = $12. The total earnings from the sales is $120, so we can set up the equation: 4S + 12L = 120. Substituting S = 2L into the equation, we get 4(2L) + 12L = 120, which simplifies to 8L + 12L = 120, then 20L = 120, and finally L = 6. Since S = 2L, S = 2 * 6 = 12. The answer is 12.
+
+"
+1022,shared,12,12,boundary,309,170,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,6060d26f554ae1c99cc7ff393f51d02b25a3ab476ac2497387410d4afc38783f,0.044309306889772415,6.9582501240074635,243007488,50331648,0,0," Let's denote the number of large stuffed animals sold as x. Then, the number of small stuffed animals sold is 2x. The price of a small stuffed animal is $4, so the price of a large one is 3 * $4 = $12. The total earnings from small stuffed animals is 2x * $4 = $8x. The total earnings from large stuffed animals is x * $12 = $12x. The total earnings is $8x + $12x = $20x. We know that $20x = $120, so x = $120 / $20 = 6. Teresa sold 6 large stuffed animals and 2 * 6 = 12 small stuffed animals. The answer is 12.
+
+"
+1022,pipe2,12,12,boundary,309,186,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,2ad7e4b74cbd2655543de7a768f20ce327040406a057a84f94897272c0997865,0.04451100155711174,4.821737829595804,243007488,201326592,176,185," Let's denote the number of large stuffed animals as L and the number of small stuffed animals as S. We know that S = 2L and the price of a small stuffed animal is $4. The price of a large stuffed animal is 3 * $4 = $12. The total earnings from the sales is $120, so we can set up the equation: 4S + 12L = 120. Substituting S = 2L into the equation, we get 4(2L) + 12L = 120, which simplifies to 8L + 12L = 120, then 20L = 120, and finally L = 6. Since S = 2L, S = 2 * 6 = 12. The answer is 12.
+
+"
+1022,pipe1,12,12,boundary,309,204,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,b96853af8fa0d41f327ea946ccc9a63ded0cb59dc5ba02bd9daa9010b08e1478,0.04470912367105484,4.0312848426401615,243007488,201326592,184,203," Let's denote the number of large stuffed animals as L and the number of small stuffed animals as S. We know that S = 2L and the price of a small stuffed animal is $4. The price of a large stuffed animal is 3 * $4 = $12. The total earnings from the sales is $120, so we can set up the equation: 4S + 12L = 120. Since S = 2L, we can substitute S in the equation: 4(2L) + 12L = 120. This simplifies to 8L + 12L = 120, which further simplifies to 20L = 120. Solving for L, we get L = 120 / 20 = 6. Since S = 2L, S = 2 * 6 = 12. The answer is 12.
+
+"
+1022,joint,12,12,boundary,309,170,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,6060d26f554ae1c99cc7ff393f51d02b25a3ab476ac2497387410d4afc38783f,0.044356927275657654,4.094294134527445,243007488,50331648,166,169," Let's denote the number of large stuffed animals sold as x. Then, the number of small stuffed animals sold is 2x. The price of a small stuffed animal is $4, so the price of a large one is 3 * $4 = $12. The total earnings from small stuffed animals is 2x * $4 = $8x. The total earnings from large stuffed animals is x * $12 = $12x. The total earnings is $8x + $12x = $20x. We know that $20x = $120, so x = $120 / $20 = 6. Teresa sold 6 large stuffed animals and 2 * 6 = 12 small stuffed animals. The answer is 12.
+
+"
+1221,shared,10,10,boundary,328,80,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6314146a67457b041e996a0cd4775fabfdab182b505e87b842d20706e6225e8f,0.047537319362163544,3.306800492107868,257949696,50331648,0,0," Aiden makes 16 meatballs from 1 pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 2 * 5 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,pipe2,10,10,boundary,328,77,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6320c47ff20ffcd0bd9b100873d436ad1865d0677d3d5bf40483ad8972aee97b,0.04432601481676102,1.9574311040341854,257949696,201326592,75,76," Aiden needs 80 meatballs. He gets 16 meatballs from each pound of meat. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 5 * 2 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,pipe1,10,10,boundary,328,77,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6320c47ff20ffcd0bd9b100873d436ad1865d0677d3d5bf40483ad8972aee97b,0.04513000324368477,1.5152276493608952,257949696,201326592,70,76," Aiden needs 80 meatballs. He gets 16 meatballs from each pound of meat. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 5 * 2 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,joint,10,10,boundary,328,80,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6314146a67457b041e996a0cd4775fabfdab182b505e87b842d20706e6225e8f,0.044920649379491806,1.9950619079172611,257949696,50331648,76,79," Aiden makes 16 meatballs from 1 pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 2 * 5 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,full,10,10,boundary,328,77,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,6320c47ff20ffcd0bd9b100873d436ad1865d0677d3d5bf40483ad8972aee97b,0.045050930231809616,3.302250172942877,257949696,201326592,0,0," Aiden needs 80 meatballs. He gets 16 meatballs from each pound of meat. So he needs 80 / 16 = 5 pounds of meat. He needs 2 tablespoons of seasoning for each pound of meat. So he needs 5 * 2 = 10 tablespoons of seasoning. The answer is 10.
+
+"

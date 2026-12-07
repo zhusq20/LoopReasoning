@@ -1,0 +1,1 @@
+{"model": "ouro-1.4b", "engine": "wave", "selected": 1, "criterion": "post-prefill decode_s", "target": 4, "cal_sha256": "100d8335a99d94537199909ec3f7ef7f2d2f1ac6b72bfa4a4c92506837b1a57e"}

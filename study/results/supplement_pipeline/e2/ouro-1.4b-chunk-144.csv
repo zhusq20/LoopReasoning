@@ -1,0 +1,361 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+400,joint,48,48,boundary,290,60,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,818081c2964c3588740a9dd8a81dd8a9b66ac0cb9597ceb108bdccfe2c14d606,0.0488751120865345,1.3798767812550068,228065280,50331648,59,59," John drank 2 glasses of milk. Each glass has 8 ounces. So he drank 2 * 8 = 16 ounces. Each ounce has 3 calories. So he consumed 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,full,48,48,boundary,290,61,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,3ffd354490c70a16004b217b3f4c01493eb9eaab35caeb8c91183b13cb793f7c,0.04324335977435112,2.492014318704605,228065280,201326592,0,0," John drank 2 glasses of milk. Each glass has 8 ounces. So he drank 2 * 8 = 16 ounces. Milk has 3 calories per ounce. So he consumed 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,shared,48,48,boundary,290,60,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,818081c2964c3588740a9dd8a81dd8a9b66ac0cb9597ceb108bdccfe2c14d606,0.04342060536146164,2.3749842941761017,228065280,50331648,0,0," John drank 2 glasses of milk. Each glass has 8 ounces. So he drank 2 * 8 = 16 ounces. Each ounce has 3 calories. So he consumed 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,pipe2,48,48,boundary,290,61,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,3ffd354490c70a16004b217b3f4c01493eb9eaab35caeb8c91183b13cb793f7c,0.04304344579577446,1.5168120227754116,228065280,201326592,58,60," John drank 2 glasses of milk. Each glass has 8 ounces. So he drank 2 * 8 = 16 ounces. Milk has 3 calories per ounce. So he consumed 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,pipe1,48,48,boundary,290,61,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,3ffd354490c70a16004b217b3f4c01493eb9eaab35caeb8c91183b13cb793f7c,0.04323393851518631,1.2489626184105873,228065280,201326592,53,60," John drank 2 glasses of milk. Each glass has 8 ounces. So he drank 2 * 8 = 16 ounces. Milk has 3 calories per ounce. So he consumed 16 * 3 = 48 calories. The answer is 48.
+
+"
+1116,full,60,60,boundary,294,62,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,efbe33d3b06f34c05ada861473817e97f70ddd4987d4e8b31b8b86a2fde94470,0.045649453997612,2.561032209545374,231211008,201326592,0,0," Last year there were 50 students enrolled. This year there was a 20% increase. So there are 50 + 20% of 50 = 50 + 10 = 60 students enrolled this year. The answer is 60.
+
+"
+1116,shared,60,60,boundary,294,71,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,4ab0027dd0e34094e2866e41266f30cf16a2c3759b662bcdd7730c20d2bba82c,0.04317587614059448,2.8325309306383133,231211008,50331648,0,0," Last year there were 50 students. This year there was a 20% increase. So there were 50 + 20% of 50 = 50 + 0.2 * 50 = 50 + 10 = 60 students. The answer is 60.
+
+"
+1116,pipe2,60,60,boundary,294,62,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,efbe33d3b06f34c05ada861473817e97f70ddd4987d4e8b31b8b86a2fde94470,0.04335557669401169,1.5758403278887272,231211008,201326592,59,61," Last year there were 50 students enrolled. This year there was a 20% increase. So there are 50 + 20% of 50 = 50 + 10 = 60 students enrolled this year. The answer is 60.
+
+"
+1116,pipe1,60,60,boundary,294,62,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,efbe33d3b06f34c05ada861473817e97f70ddd4987d4e8b31b8b86a2fde94470,0.04366311430931091,1.2757421992719173,231211008,201326592,54,61," Last year there were 50 students enrolled. This year there was a 20% increase. So there are 50 + 20% of 50 = 50 + 10 = 60 students enrolled this year. The answer is 60.
+
+"
+1116,joint,60,60,boundary,294,71,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,4ab0027dd0e34094e2866e41266f30cf16a2c3759b662bcdd7730c20d2bba82c,0.043311044573783875,1.7024021111428738,231211008,50331648,67,70," Last year there were 50 students. This year there was a 20% increase. So there were 50 + 20% of 50 = 50 + 0.2 * 50 = 50 + 10 = 60 students. The answer is 60.
+
+"
+795,pipe1,20,20,boundary,317,72,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,9607231e18a59b704c4c0f8a492912036786c219085e205618521d18a7337b88,0.045974452048540115,1.5035306438803673,249298944,201326592,62,71," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he has $50 - $30 = $20 left. The answer is $20.
+
+"
+795,joint,20,20,boundary,317,72,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,9607231e18a59b704c4c0f8a492912036786c219085e205618521d18a7337b88,0.04332379996776581,1.6966051012277603,249298944,50331648,70,71," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he has $50 - $30 = $20 left. The answer is $20.
+
+"
+795,full,20,20,boundary,317,72,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,9607231e18a59b704c4c0f8a492912036786c219085e205618521d18a7337b88,0.043265968561172485,2.9634739607572556,249298944,201326592,0,0," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he has $50 - $30 = $20 left. The answer is $20.
+
+"
+795,shared,20,20,boundary,317,72,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,9607231e18a59b704c4c0f8a492912036786c219085e205618521d18a7337b88,0.04395044595003128,2.8541672118008137,249298944,50331648,0,0," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he has $50 - $30 = $20 left. The answer is $20.
+
+"
+795,pipe2,20,20,boundary,317,72,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,9607231e18a59b704c4c0f8a492912036786c219085e205618521d18a7337b88,0.043065864592790604,1.7700372263789177,249298944,201326592,70,71," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he has $50 - $30 = $20 left. The answer is $20.
+
+"
+323,joint,75,75,boundary,334,83,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,ba7dc703c3c87ece4121d9a15e7faf9cb8963b8d6ce15cd510ad7f2254739341,0.04829028993844986,2.0513407066464424,262668288,50331648,76,82," The coffee is cooled by 65 degrees, which is 65 / 13 = 5 ice cubes. The coffee is 5 * 12 = 60 milliliters weaker. The cream adds 15 milliliters of weakness. The total weakness is 60 + 15 = 75 milliliters. The answer is 75.
+
+"
+323,full,75,75,boundary,334,112,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,4cdd47e0d1144120a1ae78ec230a2f90474bd31c67fc057f608ce39d4393ded7,0.04324760288000107,4.621571592986584,262668288,201326592,0,0," The coffee is cooled by 65 degrees. Each ice cube cools the coffee by 13 degrees. So 65 / 13 = 5 ice cubes are needed. The coffee is 12 milliliters weaker for each ice cube. So the coffee is 5 * 12 = 60 milliliters weaker. Shannon also adds 15 milliliters of cream. The coffee is 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+323,shared,75,75,boundary,334,83,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,ba7dc703c3c87ece4121d9a15e7faf9cb8963b8d6ce15cd510ad7f2254739341,0.04394584149122238,3.318469375371933,262668288,50331648,0,0," The coffee is cooled by 65 degrees, which is 65 / 13 = 5 ice cubes. The coffee is 5 * 12 = 60 milliliters weaker. The cream adds 15 milliliters of weakness. The total weakness is 60 + 15 = 75 milliliters. The answer is 75.
+
+"
+323,pipe2,75,75,boundary,334,113,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,1096d2286c000f87437f3e053976bb2a0f183dd22b120d38502edd7ece1d2a62,0.04317805916070938,2.9478808976709843,262668288,201326592,103,112," The coffee is cooled by 65 degrees. Each ice cube cools the coffee by 13 degrees. So 65 / 13 = 5 ice cubes are needed. The coffee is 12 milliliters weaker for each ice cube. So the coffee is 5 * 12 = 60 milliliters weaker. Shannon also adds 15 milliliters of cream. So the coffee is 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+323,pipe1,75,75,boundary,334,113,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,1096d2286c000f87437f3e053976bb2a0f183dd22b120d38502edd7ece1d2a62,0.04335571452975273,2.57916796207428,262668288,201326592,92,112," The coffee is cooled by 65 degrees. Each ice cube cools the coffee by 13 degrees. So 65 / 13 = 5 ice cubes are needed. The coffee is 12 milliliters weaker for each ice cube. So the coffee is 5 * 12 = 60 milliliters weaker. Shannon also adds 15 milliliters of cream. So the coffee is 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+152,pipe2,4,4,boundary,295,73,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,8485363472bb3bf35b3cfd41443ef7065fb3220a1ddd3222a3c1558fa8e66761,0.046218954026699066,1.7999753803014755,231997440,201326592,71,72," Carl bought 10 * 6 = 60 cookies. Each cookie cost $0.10, so the total cost is 60 * $0.10 = $6. Carl paid with a $10 bill, so he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+152,pipe1,4,4,boundary,295,73,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,8485363472bb3bf35b3cfd41443ef7065fb3220a1ddd3222a3c1558fa8e66761,0.0434035025537014,1.4001448526978493,231997440,201326592,66,72," Carl bought 10 * 6 = 60 cookies. Each cookie cost $0.10, so the total cost is 60 * $0.10 = $6. Carl paid with a $10 bill, so he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+152,joint,4,4,boundary,295,105,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,e5847143f7274f4befd742351d971139adc923757039393ecf83edbed6a37cb6,0.04328085854649544,2.5248402170836926,231997440,50331648,100,104," Carl bought 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie cost $0.10. So the total cost is 60 * 0.10 = $6.00. Carl paid with a $10 bill. So he received $10.00 - $6.00 = $4.00 in change. The answer is $4.00.
+
+"
+152,full,4,4,boundary,295,73,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,8485363472bb3bf35b3cfd41443ef7065fb3220a1ddd3222a3c1558fa8e66761,0.04328998178243637,2.998564027249813,231997440,201326592,0,0," Carl bought 10 * 6 = 60 cookies. Each cookie cost $0.10, so the total cost is 60 * $0.10 = $6. Carl paid with a $10 bill, so he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+152,shared,4,4,boundary,295,105,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,1d401cf3b22cff515a991d850effb2670253760fb5e48d4f32123e05acc4b745,0.043308842927217484,4.1968395337462425,231997440,50331648,0,0," Carl bought 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie cost $0.10. So the total cost is 60 * $0.10 = $6.00. Carl paid with a $10 bill. So he received $10.00 - $6.00 = $4.00 in change. The answer is $4.00.
+
+"
+527,pipe1,48,48,boundary,283,101,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,2f19b98de0cddc6dbbbb3e4ffc754d0f1707c768f622f4e5f3a128a5790ce015,0.05189426243305206,2.103778786957264,222560256,201326592,91,100," One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people work together, they can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours for 5 people to paint a whole house. The answer is 48.
+
+"
+527,joint,48,48,boundary,283,101,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,2f19b98de0cddc6dbbbb3e4ffc754d0f1707c768f622f4e5f3a128a5790ce015,0.047262292355298996,2.5035596527159214,222560256,50331648,97,100," One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people work together, they can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours for 5 people to paint a whole house. The answer is 48.
+
+"
+527,full,48,48,boundary,283,88,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,06b6d774a062ca0505e99928767073126b42d6109b81fbb0245e0281cd1c0c70,0.04350682720541954,3.630612164735794,222560256,201326592,0,0," One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people are painting, it would take 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours. The answer is 48.
+
+"
+527,shared,48,48,boundary,283,101,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,2f19b98de0cddc6dbbbb3e4ffc754d0f1707c768f622f4e5f3a128a5790ce015,0.043298669159412384,4.024933785200119,222560256,50331648,0,0," One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people work together, they can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours for 5 people to paint a whole house. The answer is 48.
+
+"
+527,pipe2,48,48,boundary,283,88,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,06b6d774a062ca0505e99928767073126b42d6109b81fbb0245e0281cd1c0c70,0.04339843988418579,2.1985869109630585,222560256,201326592,84,87," One person can paint half a house in 5 days. So one person can paint a whole house in 5 * 2 = 10 days. If 5 people are painting, it would take 10 / 5 = 2 days. Since there are 24 hours in a day, it would take 2 * 24 = 48 hours. The answer is 48.
+
+"
+1230,shared,440,440,boundary,354,144,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,79aa5878b524dc30dc029924bd0550f5d0c5f7bf53d32f5a6e3faa061dbfaef2,0.05238452926278114,5.777023945003748,278396928,50331648,0,0," Charlie's standard rate is $80 per hour. For 4 lessons at the standard rate, he earns 4 * $80 = $320. For 2 lessons with a veteran, his rate is reduced by 25%, so his rate is $80 * (1 - 0.25) = $80 * 0.75 = $60 per hour. For 2 lessons at this rate, he earns 2 * $60 = $120. The total amount of money he will make for the day is $320 + $120 = $440. The answer is $440.
+
+"
+1230,pipe2,440,440,boundary,354,102,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,1a71fe9e2a071e1b7788d6b5be71b91926d133b6ac7dde50e01ddee780cedfb8,0.04409490525722504,2.567779328674078,278396928,201326592,97,101," Charlie's standard rate is $80 per hour. He gives 4 lessons at this rate, so he makes 4 * $80 = $320. He also gives 2 lessons to a veteran, so he makes 2 * $80 * 0.75 = $120. The total amount of money he makes for the day is $320 + $120 = $440. The answer is $440.
+
+"
+1230,pipe1,440,440,boundary,354,102,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,1a71fe9e2a071e1b7788d6b5be71b91926d133b6ac7dde50e01ddee780cedfb8,0.043680403381586075,1.9708561189472675,278396928,201326592,92,101," Charlie's standard rate is $80 per hour. He gives 4 lessons at this rate, so he makes 4 * $80 = $320. He also gives 2 lessons to a veteran, so he makes 2 * $80 * 0.75 = $120. The total amount of money he makes for the day is $320 + $120 = $440. The answer is $440.
+
+"
+1230,joint,440,440,boundary,354,144,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,79aa5878b524dc30dc029924bd0550f5d0c5f7bf53d32f5a6e3faa061dbfaef2,0.04353397712111473,3.392557557672262,278396928,50331648,140,143," Charlie's standard rate is $80 per hour. For 4 lessons at the standard rate, he earns 4 * $80 = $320. For 2 lessons with a veteran, his rate is reduced by 25%, so his rate is $80 * (1 - 0.25) = $80 * 0.75 = $60 per hour. For 2 lessons at this rate, he earns 2 * $60 = $120. The total amount of money he will make for the day is $320 + $120 = $440. The answer is $440.
+
+"
+1230,full,440,440,boundary,354,102,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,1a71fe9e2a071e1b7788d6b5be71b91926d133b6ac7dde50e01ddee780cedfb8,0.04424484819173813,4.194595728069544,278396928,201326592,0,0," Charlie's standard rate is $80 per hour. He gives 4 lessons at this rate, so he makes 4 * $80 = $320. He also gives 2 lessons to a veteran, so he makes 2 * $80 * 0.75 = $120. The total amount of money he makes for the day is $320 + $120 = $440. The answer is $440.
+
+"
+729,pipe2,1000,1000,boundary,329,152,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,b2a59f84e5ad3f73b73ed955f98f1132e1b0ea2210cdbd952614f62a89efa8a6,0.04630278795957565,3.7343500405550003,258736128,201326592,149,151," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people had not voted by 16:00. The answer is 1000.
+
+"
+729,pipe1,1000,1000,boundary,329,152,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,b2a59f84e5ad3f73b73ed955f98f1132e1b0ea2210cdbd952614f62a89efa8a6,0.04357755929231644,2.606409877538681,258736128,201326592,146,151," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people had not voted by 16:00. The answer is 1000.
+
+"
+729,joint,1000,1000,boundary,329,135,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,250056a88de2b0858d1d68ed275d2999217cfea64d3018b987031a928871f0f6,0.043100424110889435,3.149059519171715,258736128,50331648,132,134," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted. 2/5 of 5000 is 2000. So 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted. 2/3 of 3000 is 2000. So 3000 - 2000 = 1000 people remained. The answer is 1000.
+
+"
+729,full,1000,1000,boundary,329,152,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,b2a59f84e5ad3f73b73ed955f98f1132e1b0ea2210cdbd952614f62a89efa8a6,0.043091654777526855,6.236770588904619,258736128,201326592,0,0," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people had not voted by 16:00. The answer is 1000.
+
+"
+729,shared,1000,1000,boundary,329,135,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,250056a88de2b0858d1d68ed275d2999217cfea64d3018b987031a928871f0f6,0.04294665902853012,5.376470126211643,258736128,50331648,0,0," At 8:00, 5000 people lined up. By midday, 2/5 of the people had voted. 2/5 of 5000 is 2000. So 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted. 2/3 of 3000 is 2000. So 3000 - 2000 = 1000 people remained. The answer is 1000.
+
+"
+756,full,22,22,boundary,308,112,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,ba3afae8812eaf6157fb6edafbee2a343c1aecc1ba86d2faac7033b79cb61164,0.04459952935576439,4.592065487056971,242221056,201326592,0,0," Let x be the number of votes against the regulation. Then 2x is the number of votes in favor. Since the total number of votes is 33, we can set up the equation x + 2x = 33. Combining like terms, we get 3x = 33. Dividing both sides by 3, we get x = 11. So the number of votes in favor is 2x = 2 * 11 = 22. The answer is 22.
+
+"
+756,shared,22,22,boundary,308,73,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,0aeba220a4ca4b6f4bfceb40ae0c9792d8f3e8b3bd9667ec230f122c1138fa9a,0.04311041906476021,2.8933868892490864,242221056,50331648,0,0," Let x be the number of votes against the regulation. Then 2x is the number of votes in favor. x + 2x = 33, so 3x = 33, and x = 11. The number of votes in favor is 2x = 22. The answer is 22.
+
+"
+756,pipe2,22,22,boundary,308,112,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,ba3afae8812eaf6157fb6edafbee2a343c1aecc1ba86d2faac7033b79cb61164,0.04280942305922508,2.9465003311634064,242221056,201326592,103,111," Let x be the number of votes against the regulation. Then 2x is the number of votes in favor. Since the total number of votes is 33, we can set up the equation x + 2x = 33. Combining like terms, we get 3x = 33. Dividing both sides by 3, we get x = 11. So the number of votes in favor is 2x = 2 * 11 = 22. The answer is 22.
+
+"
+756,pipe1,22,22,boundary,308,112,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,ba3afae8812eaf6157fb6edafbee2a343c1aecc1ba86d2faac7033b79cb61164,0.048353161662817,2.3662570156157017,242221056,201326592,100,111," Let x be the number of votes against the regulation. Then 2x is the number of votes in favor. Since the total number of votes is 33, we can set up the equation x + 2x = 33. Combining like terms, we get 3x = 33. Dividing both sides by 3, we get x = 11. So the number of votes in favor is 2x = 2 * 11 = 22. The answer is 22.
+
+"
+756,joint,22,22,boundary,308,73,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,0aeba220a4ca4b6f4bfceb40ae0c9792d8f3e8b3bd9667ec230f122c1138fa9a,0.04282916709780693,1.7034150026738644,242221056,50331648,71,72," Let x be the number of votes against the regulation. Then 2x is the number of votes in favor. x + 2x = 33, so 3x = 33, and x = 11. The number of votes in favor is 2x = 22. The answer is 22.
+
+"
+1075,shared,16,16,boundary,310,141,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,ba0a16e54997e1812bfb7b01bd64458d4588724aadce92aed907b92ba71de103,0.0453181117773056,5.6312537752091885,243793920,50331648,0,0," Jenny bought 15 roses. Since 15 is not a multiple of 12, she must have bought 1 dozen (12) and 3 more. The cost of 1 dozen is $15, and the cost of 3 more is 3 * $2 = $6. So the total cost is $15 + $6 = $21. Jenny arrived with 5 * $5 = $25. The change she should get is $25 - $21 = $4. Since the florist only has quarters, the change is $4 * 4 = 16 quarters. The answer is 16.
+
+"
+1075,pipe2,16,80,boundary,310,128,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,fc61602fccec55fde21593050bcf76c082d065fd9aa1ebb3872414cb71ffb6a0,0.04331400990486145,3.562015797942877,243793920,201326592,107,127," Jenny bought 15 roses. 15 roses cost $2 each, so they cost 15 * $2 = $30. She also bought a dozen roses, which cost $15. So the total cost is $30 + $15 = $45. Jenny arrived with five 5 dollar bills, which is 5 * $5 = $25. She needs $45 - $25 = $20 more. Since they only have quarters for change, she will get 20 * 4 = 80 quarters. The answer is 80.
+
+"
+1075,pipe1,16,80,boundary,310,128,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,fc61602fccec55fde21593050bcf76c082d065fd9aa1ebb3872414cb71ffb6a0,0.04321005940437317,2.7478001601994038,243793920,201326592,108,127," Jenny bought 15 roses. 15 roses cost $2 each, so they cost 15 * $2 = $30. She also bought a dozen roses, which cost $15. So the total cost is $30 + $15 = $45. Jenny arrived with five 5 dollar bills, which is 5 * $5 = $25. She needs $45 - $25 = $20 more. Since they only have quarters for change, she will get 20 * 4 = 80 quarters. The answer is 80.
+
+"
+1075,joint,16,16,boundary,310,141,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,ba0a16e54997e1812bfb7b01bd64458d4588724aadce92aed907b92ba71de103,0.04330238699913025,3.4419171921908855,243793920,50331648,131,140," Jenny bought 15 roses. Since 15 is not a multiple of 12, she must have bought 1 dozen (12) and 3 more. The cost of 1 dozen is $15, and the cost of 3 more is 3 * $2 = $6. So the total cost is $15 + $6 = $21. Jenny arrived with 5 * $5 = $25. The change she should get is $25 - $21 = $4. Since the florist only has quarters, the change is $4 * 4 = 16 quarters. The answer is 16.
+
+"
+1075,full,16,80,boundary,310,128,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,fc61602fccec55fde21593050bcf76c082d065fd9aa1ebb3872414cb71ffb6a0,0.04305768013000488,5.267036270350218,243793920,201326592,0,0," Jenny bought 15 roses. 15 roses cost $2 each, so they cost 15 * $2 = $30. She also bought a dozen roses, which cost $15. So the total cost is $30 + $15 = $45. Jenny arrived with five 5 dollar bills, which is 5 * $5 = $25. She needs $45 - $25 = $20 more. Since they only have quarters for change, she will get 20 * 4 = 80 quarters. The answer is 80.
+
+"
+987,joint,3,3,boundary,320,85,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,056826e4dff6863e5a4f11fdd1ef3acf9b41478a19a7104851e2b746f297311e,0.05202723294496536,2.0264688096940517,251658240,50331648,81,84," They have 30 pounds of soil. They use 4 * 3 = 12 pounds for sunflowers and 10 * 1.5 = 15 pounds for carnations. So they have 30 - 12 - 15 = 3 pounds of soil left. They can plant 3 / 1 = 3 roses. The answer is 3.
+
+"
+987,full,3,3,boundary,320,87,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,7ca090f93d5bad76bc3f86d71170a930d0eb40c94100812b39983f21a0dcf33a,0.04314997419714928,3.561441522091627,251658240,201326592,0,0," They have 30 pounds of soil. They use 4 * 3 = 12 pounds for sunflowers and 10 * 1.5 = 15 pounds for carnations. So they have 30 - 12 - 15 = 3 pounds of soil left. Each rose needs 1 pound, so they can plant 3 roses. The answer is 3.
+
+"
+987,shared,3,3,boundary,320,85,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,056826e4dff6863e5a4f11fdd1ef3acf9b41478a19a7104851e2b746f297311e,0.042957574129104614,3.3802013844251633,251658240,50331648,0,0," They have 30 pounds of soil. They use 4 * 3 = 12 pounds for sunflowers and 10 * 1.5 = 15 pounds for carnations. So they have 30 - 12 - 15 = 3 pounds of soil left. They can plant 3 / 1 = 3 roses. The answer is 3.
+
+"
+987,pipe2,3,3,boundary,320,87,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,7ca090f93d5bad76bc3f86d71170a930d0eb40c94100812b39983f21a0dcf33a,0.04312358796596527,2.16903630271554,251658240,201326592,83,86," They have 30 pounds of soil. They use 4 * 3 = 12 pounds for sunflowers and 10 * 1.5 = 15 pounds for carnations. So they have 30 - 12 - 15 = 3 pounds of soil left. Each rose needs 1 pound, so they can plant 3 roses. The answer is 3.
+
+"
+987,pipe1,3,3,boundary,320,87,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,7ca090f93d5bad76bc3f86d71170a930d0eb40c94100812b39983f21a0dcf33a,0.043112706393003464,1.7356877624988556,251658240,201326592,77,86," They have 30 pounds of soil. They use 4 * 3 = 12 pounds for sunflowers and 10 * 1.5 = 15 pounds for carnations. So they have 30 - 12 - 15 = 3 pounds of soil left. Each rose needs 1 pound, so they can plant 3 roses. The answer is 3.
+
+"
+330,full,31,35,boundary,334,102,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,ffab9990c5c7d126a9d16efde92e56d46ecec5a2234ed116a187faf7634678af,0.04337681457400322,4.194763846695423,262668288,201326592,0,0," The customer spent $80 on their last shopping trip. They spent $43 on this shopping trip. They used their rewards, which is $1 off for every $20 spent. So, they used $80 / $20 = 4 rewards. The coupon took twice the amount of rewards off the price, which is 2 * $4 = $8. The customer paid $43 - $8 = $35. The answer is $35.
+
+"
+330,shared,31,39,boundary,334,82,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,d0461815ac187e145d2a95f1750df19db106b2a45ab91da8a208d2bb6a76b72b,0.04391302540898323,3.2406837344169617,262668288,50331648,0,0," The customer spent $43. They used their rewards, which is $1 off for every $20 spent. Since they spent $80 before, they have $80 / $20 = 4 rewards. So they used 4 rewards, which is $4 off. The customer paid $43 - $4 = $39. The answer is $39.
+
+"
+330,pipe2,31,35,boundary,334,102,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,ffab9990c5c7d126a9d16efde92e56d46ecec5a2234ed116a187faf7634678af,0.043176256120204926,2.669033318758011,262668288,201326592,92,101," The customer spent $80 on their last shopping trip. They spent $43 on this shopping trip. They used their rewards, which is $1 off for every $20 spent. So, they used $80 / $20 = 4 rewards. The coupon took twice the amount of rewards off the price, which is 2 * $4 = $8. The customer paid $43 - $8 = $35. The answer is $35.
+
+"
+330,pipe1,31,39,boundary,334,115,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,08706e0cbb2594a2ce89e1590aa8fb297f57a32ab5d658d3812310c8fe387f96,0.04346432909369469,2.6817641220986843,262668288,201326592,91,114," The customer spent $80 on their last shopping trip. They spent $43 on this shopping trip. They used their rewards, which is $1 off for every $20 spent. So, $43 / $20 = 2.15, which means they used 2 rewards. The coupon took twice the amount of rewards off the price, which is 2 * $1 = $2. So, the customer paid $43 - $2 - $2 = $39. The answer is $39.
+
+"
+330,joint,31,31,boundary,334,135,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,8e7ae26512db3765a58da11378a44d36b48b6b9bbf8842227a669608b0805bf8,0.043261799961328506,3.290239579975605,262668288,50331648,126,134," The customer spent $43. They used their rewards, which is $1 off for every $20 spent. Since they spent $80 before, they have $80 / $20 = 4 rewards. So they used 4 rewards, which is $4 off. The price after rewards is $43 - $4 = $39. They also applied a coupon that took twice the amount of rewards off. Since they used 4 rewards, the coupon took $4 * 2 = $8 off. The final price is $39 - $8 = $31. The answer is $31.
+
+"
+1132,pipe1,45000,45000,boundary,296,121,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,7c5c11585ff25b38eb520880ce0ea2a56b0ab48624b09795ebbd0ee41836aad3,0.04709640145301819,2.0426952205598354,232783872,201326592,117,120," Valerie earns $5000. Her brother earns 2 * $5000 = $10000. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+1132,joint,45000,45000,boundary,296,121,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,7c5c11585ff25b38eb520880ce0ea2a56b0ab48624b09795ebbd0ee41836aad3,0.043350957334041595,2.8023058772087097,232783872,50331648,119,120," Valerie earns $5000. Her brother earns 2 * $5000 = $10000. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+1132,full,45000,45000,boundary,296,121,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,7c5c11585ff25b38eb520880ce0ea2a56b0ab48624b09795ebbd0ee41836aad3,0.04326450452208519,5.1126733757555485,232783872,201326592,0,0," Valerie earns $5000. Her brother earns 2 * $5000 = $10000. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+1132,shared,45000,45000,boundary,296,121,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,7c5c11585ff25b38eb520880ce0ea2a56b0ab48624b09795ebbd0ee41836aad3,0.0468457005918026,4.8462198711931705,232783872,50331648,0,0," Valerie earns $5000. Her brother earns 2 * $5000 = $10000. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+1132,pipe2,45000,45000,boundary,296,121,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,7c5c11585ff25b38eb520880ce0ea2a56b0ab48624b09795ebbd0ee41836aad3,0.042865827679634094,2.9687288515269756,232783872,201326592,118,120," Valerie earns $5000. Her brother earns 2 * $5000 = $10000. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+226,joint,33,33,boundary,323,140,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,4c3abf0bf474062510862df90bdb3405f9b80b09ba80a2f0cc338007b87f583f,0.045980438590049744,3.3081152252852917,254017536,50331648,135,139," James originally had 30 + 20 + 40 = 90 Pokemon cards. He lost 8 water type cards, so he had 40 - 8 = 32 water type cards. He bought 14 grass type cards, so he had 20 + 14 = 34 grass type cards. Now he has 30 + 34 + 32 = 96 cards. The percentage chance of picking a water type card is (32/96) * 100 = 33.33%, which rounds to 33%. The answer is 33%.
+
+"
+226,full,33,33,boundary,323,142,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,afc56d5a2b648687adb8582bddef029cee249a1ef1b1819f283dd7a65de77a17,0.043396349996328354,5.802905235439539,254017536,201326592,0,0," James originally had 30 + 20 + 40 = 90 cards. He lost 8 water type cards, so he had 40 - 8 = 32 water type cards. He bought 14 grass type cards, so he had 20 + 14 = 34 grass type cards. Now he has 30 + 34 + 32 = 96 cards. The percentage chance of a randomly picked card being a water type is (32 / 96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33.
+
+"
+226,shared,33,33,boundary,323,140,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,4c3abf0bf474062510862df90bdb3405f9b80b09ba80a2f0cc338007b87f583f,0.043474264442920685,5.56851364299655,254017536,50331648,0,0," James originally had 30 + 20 + 40 = 90 Pokemon cards. He lost 8 water type cards, so he had 40 - 8 = 32 water type cards. He bought 14 grass type cards, so he had 20 + 14 = 34 grass type cards. Now he has 30 + 34 + 32 = 96 cards. The percentage chance of picking a water type card is (32/96) * 100 = 33.33%, which rounds to 33%. The answer is 33%.
+
+"
+226,pipe2,33,33,boundary,323,139,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,68ef1527fcf084c4b40e60e5d9102111369e9c62651cb69172534f083fe3757b,0.04330446943640709,3.4937594681978226,254017536,201326592,133,138," James originally had 30 + 20 + 40 = 90 cards. He lost 8 water type cards, so he had 40 - 8 = 32 water type cards. He bought 14 grass type cards, so he had 20 + 14 = 34 grass type cards. Now he has 30 + 34 + 32 = 96 cards. The percentage chance of picking a water type card is (32 / 96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33%.
+
+"
+226,pipe1,33,33,boundary,323,139,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,68ef1527fcf084c4b40e60e5d9102111369e9c62651cb69172534f083fe3757b,0.04334070906043053,2.6713339127600193,254017536,201326592,126,138," James originally had 30 + 20 + 40 = 90 cards. He lost 8 water type cards, so he had 40 - 8 = 32 water type cards. He bought 14 grass type cards, so he had 20 + 14 = 34 grass type cards. Now he has 30 + 34 + 32 = 96 cards. The percentage chance of picking a water type card is (32 / 96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33%.
+
+"
+858,pipe2,3430,430,boundary,279,89,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,a4c9918e30b9402b68dbf842f3717bb0834d756f3e607e07afb35985c85c5c23,0.04631359502673149,2.182114738970995,219414528,201326592,87,88," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. The total number of infected people after three days is 10 + 60 + 360 = 430. The answer is 430.
+
+"
+858,pipe1,3430,430,boundary,279,89,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,a4c9918e30b9402b68dbf842f3717bb0834d756f3e607e07afb35985c85c5c23,0.04331481456756592,1.5039243437349796,219414528,201326592,86,88," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. The total number of infected people after three days is 10 + 60 + 360 = 430. The answer is 430.
+
+"
+858,joint,3430,430,boundary,279,89,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,a4c9918e30b9402b68dbf842f3717bb0834d756f3e607e07afb35985c85c5c23,0.04298195242881775,2.053747706115246,219414528,50331648,88,88," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. The total number of infected people after three days is 10 + 60 + 360 = 430. The answer is 430.
+
+"
+858,full,3430,430,boundary,279,89,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,a4c9918e30b9402b68dbf842f3717bb0834d756f3e607e07afb35985c85c5c23,0.04374956712126732,3.6271509379148483,219414528,201326592,0,0," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. The total number of infected people after three days is 10 + 60 + 360 = 430. The answer is 430.
+
+"
+858,shared,3430,430,boundary,279,89,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,a4c9918e30b9402b68dbf842f3717bb0834d756f3e607e07afb35985c85c5c23,0.04328637197613716,3.5305125266313553,219414528,50331648,0,0," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. The total number of infected people after three days is 10 + 60 + 360 = 430. The answer is 430.
+
+"
+126,pipe1,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.0460943803191185,1.242185965180397,239075328,201326592,63,67," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,joint,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.04275112599134445,1.5726033262908459,239075328,50331648,67,67," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,full,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.04319535568356514,2.773987043648958,239075328,201326592,0,0," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,shared,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.043302103877067566,2.688129048794508,239075328,50331648,0,0," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,pipe2,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.043538302183151245,1.6396768130362034,239075328,201326592,67,67," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+1288,shared,34,1800,boundary,310,180,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,d07cd4e18d4d234f1e906990daa4cab116d8ef3ed78f63d0b98f318c82c96f7c,0.04272710531949997,7.274683862924576,243793920,50331648,0,0," Charisma meditates for 15 minutes each time, twice a day, so she meditates for 15 * 2 = 30 minutes a day. 5 days a week, she meditates for 30 * 5 = 150 minutes. She practices yoga for 1 hour (60 minutes) each day, 5 days a week, so she practices yoga for 60 * 5 = 300 minutes a week. In 4 weeks, she meditates for 150 * 4 = 600 minutes and practices yoga for 300 * 4 = 1200 minutes. In total, she spends 600 + 1200 = 1800 minutes on meditation/yoga practice. The answer is 1800.
+
+"
+1288,pipe2,34,1800,boundary,310,183,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,fe0d03eb9f0ddbfed86e73ef2f49f71949a8487b0e4022c7e0217f5c2203b970,0.043111566454172134,4.66634326428175,243793920,201326592,175,182," Charisma meditates for 15 minutes in the morning and 15 minutes in the evening, for a total of 15 + 15 = 30 minutes per day. 5 days a week, she meditates for 30 * 5 = 150 minutes.  She also practices yoga for 1 hour (60 minutes) 5 days a week, for a total of 60 * 5 = 300 minutes.  In 4 weeks, she meditates for 150 * 4 = 600 minutes and practices yoga for 300 * 4 = 1200 minutes.  In total, she spends 600 + 1200 = 1800 minutes on meditation and yoga practice. The answer is 1800 minutes.
+
+"
+1288,pipe1,34,1800,boundary,310,186,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,a1f5b096e19b2a05e90dd87858f444620169d8f60c83462f8e6501d67981461a,0.04622505605220795,3.8450283966958523,243793920,201326592,166,185," Charisma meditates for 15 minutes in the morning and 15 minutes in the evening, for a total of 15 + 15 = 30 minutes per day. 5 days a week, she meditates for 30 * 5 = 150 minutes.  She also practices yoga for 1 hour (60 minutes) 5 days a week, for a total of 60 * 5 = 300 minutes.  In 4 weeks, she meditates for 150 * 4 = 600 minutes and practices yoga for 300 * 4 = 1200 minutes.  In total, she spends 600 + 1200 = 1800 minutes on meditation and yoga practice in 4 weeks. The answer is 1800.
+
+"
+1288,joint,34,1800,boundary,310,179,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,b1cc5326da1e176f33f19fc08a9c651d3cb3bf48e5e75914227104303ede0599,0.043311722576618195,4.394876271486282,243793920,50331648,166,178," Charisma meditates for 15 minutes each time, twice a day, so she meditates for 15 * 2 = 30 minutes a day. 5 days a week, she meditates for 30 * 5 = 150 minutes. She practices yoga for 1 hour (60 minutes) each day, 5 days a week, so she practices yoga for 60 * 5 = 300 minutes a week. In 4 weeks, she meditates for 150 * 4 = 600 minutes and practices yoga for 300 * 4 = 1200 minutes. In total, she spends 600 + 1200 = 1800 minutes on meditation and yoga practice. The answer is 1800.
+
+"
+1288,full,34,1800,boundary,310,186,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,3f918bf3482bfbf0c9f79332e857692040956ea37dc673761a418cc9d63fae8b,0.04349318519234657,7.65533609315753,243793920,201326592,0,0," Charisma meditates for 15 minutes in the morning and 15 minutes in the evening, for a total of 15 + 15 = 30 minutes per day. 5 days a week, she meditates for 30 * 5 = 150 minutes. 4 weeks, she meditates for 150 * 4 = 600 minutes. She also practices yoga for 1 hour (60 minutes) 5 days a week, for a total of 60 * 5 = 300 minutes per week. 4 weeks, she practices yoga for 300 * 4 = 1200 minutes. In total, she spends 600 + 1200 = 1800 minutes on meditation and yoga practice. The answer is 1800 minutes.
+
+"
+118,pipe2,4,4,boundary,327,111,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,f464a259040e6c108a7257819df684e3cb22b6bba8a9c23d3b118726f75b97e8,0.046305425465106964,2.814289800822735,257163264,201326592,105,110," On the first day, 2 containers were brought in, each containing 5 vehicles. So, 2 * 5 = 10 vehicles were brought in. On the second day, the total number of vehicles became 30. So, the number of vehicles brought in on the second day is 30 - 10 = 20. Since each container contains 5 vehicles, the number of containers brought in on the second day is 20 / 5 = 4. The answer is 4.
+
+"
+118,pipe1,4,4,boundary,327,111,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,f464a259040e6c108a7257819df684e3cb22b6bba8a9c23d3b118726f75b97e8,0.04345082491636276,2.312375433743,257163264,201326592,96,110," On the first day, 2 containers were brought in, each containing 5 vehicles. So, 2 * 5 = 10 vehicles were brought in. On the second day, the total number of vehicles became 30. So, the number of vehicles brought in on the second day is 30 - 10 = 20. Since each container contains 5 vehicles, the number of containers brought in on the second day is 20 / 5 = 4. The answer is 4.
+
+"
+118,joint,4,4,boundary,327,98,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,e71e2a2c20e4efca241cdea17595e1113c2c702006dd632908eab6bf89cea80f,0.04352806136012077,2.3145325258374214,257163264,50331648,95,97," On the first day, 2 containers were imported, each with 5 vehicles, so 2 * 5 = 10 vehicles. On the second day, the total number of vehicles became 30. So, 30 - 10 = 20 vehicles were imported on the second day. Since each container has 5 vehicles, 20 / 5 = 4 containers were imported on the second day. The answer is 4.
+
+"
+118,full,4,4,boundary,327,111,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,f464a259040e6c108a7257819df684e3cb22b6bba8a9c23d3b118726f75b97e8,0.043167442083358765,4.58468484133482,257163264,201326592,0,0," On the first day, 2 containers were brought in, each containing 5 vehicles. So, 2 * 5 = 10 vehicles were brought in. On the second day, the total number of vehicles became 30. So, the number of vehicles brought in on the second day is 30 - 10 = 20. Since each container contains 5 vehicles, the number of containers brought in on the second day is 20 / 5 = 4. The answer is 4.
+
+"
+118,shared,4,4,boundary,327,98,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,e71e2a2c20e4efca241cdea17595e1113c2c702006dd632908eab6bf89cea80f,0.04327322542667389,3.90101346001029,257163264,50331648,0,0," On the first day, 2 containers were imported, each with 5 vehicles, so 2 * 5 = 10 vehicles. On the second day, the total number of vehicles became 30. So, 30 - 10 = 20 vehicles were imported on the second day. Since each container has 5 vehicles, 20 / 5 = 4 containers were imported on the second day. The answer is 4.
+
+"
+1074,full,750,750,boundary,296,64,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,3beeb95379a52e0bef37590fcc990bd5cd1ae0c192ddbc48cf7f3d01f59d35e4,0.043368324637413025,2.615170504897833,232783872,201326592,0,0," Teddy placed 500 / 2 = 250 pieces in the first puzzle. He placed 500 pieces in the second puzzle. So he placed 250 + 500 = 750 pieces in total. The answer is 750.
+
+"
+1074,shared,750,1000,boundary,296,31,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,ab09ffba54a0cd5276a716f6059741a512b71acd2153f6f96931274942c4c7ba,0.04352150484919548,1.2070105038583279,232783872,50331648,0,0," Teddy placed 500 + 500 = 1000 pieces. The answer is 1000.
+
+"
+1074,pipe2,750,750,boundary,296,64,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,3beeb95379a52e0bef37590fcc990bd5cd1ae0c192ddbc48cf7f3d01f59d35e4,0.04320664703845978,1.6170333363115788,232783872,201326592,60,63," Teddy placed 500 / 2 = 250 pieces in the first puzzle. He placed 500 pieces in the second puzzle. So he placed 250 + 500 = 750 pieces in total. The answer is 750.
+
+"
+1074,pipe1,750,750,boundary,296,64,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,3beeb95379a52e0bef37590fcc990bd5cd1ae0c192ddbc48cf7f3d01f59d35e4,0.04354644566774368,1.2949905805289745,232783872,201326592,56,63," Teddy placed 500 / 2 = 250 pieces in the first puzzle. He placed 500 pieces in the second puzzle. So he placed 250 + 500 = 750 pieces in total. The answer is 750.
+
+"
+1074,joint,750,1000,boundary,296,32,23a3cdcf98977cd8a2e58b61152ab2935dec81e688f4fd0d63494c8cd09f9449,d356308022bc87a301d3c3116bc04d54c5a6e64c2a8d3e1e96b3cfe1f790f502,0.043095339089632034,0.7975972555577755,232783872,50331648,28,31," Teddy placed 500 + 500 = 1000 puzzle pieces. The answer is 1000.
+
+"
+767,shared,60,60,boundary,294,71,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,2ca450f6cc99053ff51cf89ad442aa593851b4df6fcf2710b6370f75b961d4fb,0.04336622357368469,2.821968037635088,231211008,50331648,0,0," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 5 * 4 = 20 kilograms of oranges. Each kilogram costs $3, so 20 kilograms cost 20 * 3 = $60. The answer is $60.
+
+"
+767,pipe2,60,60,boundary,294,73,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,6090053c193418c9c853730726800f4ee0395aa2b271e89d24c07439269ea007,0.04309568181633949,1.8326372876763344,231211008,201326592,69,72," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms cost 20 * $3 = $60. The answer is $60.
+
+"
+767,pipe1,60,60,boundary,294,73,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,6090053c193418c9c853730726800f4ee0395aa2b271e89d24c07439269ea007,0.04345915839076042,1.441128395497799,231211008,201326592,65,72," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms cost 20 * $3 = $60. The answer is $60.
+
+"
+767,joint,60,60,boundary,294,71,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,2ca450f6cc99053ff51cf89ad442aa593851b4df6fcf2710b6370f75b961d4fb,0.05080243572592735,1.6626455560326576,231211008,50331648,69,70," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 5 * 4 = 20 kilograms of oranges. Each kilogram costs $3, so 20 kilograms cost 20 * 3 = $60. The answer is $60.
+
+"
+767,full,60,60,boundary,294,73,621d40162fb5517c12630ae84ee0c7cc979bef332fbf0f57959bc5031bbda449,375d4290780f7ece2c45d1899bfe136d982df647cb0ae1599838dd326caa6e11,0.04289748892188072,2.988495394587517,231211008,201326592,0,0," To make 1 liter of juice, Sam needs 5 kilograms of oranges. To make 4 liters of juice, he needs 4 * 5 = 20 kilograms of oranges. Each kilogram of oranges costs $3, so 20 kilograms cost 20 * 3 = $60. The answer is $60.
+
+"
+834,joint,80,80,boundary,300,83,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,4b050c2bc87ac80ceff8a1051c7e4dd602500ab566fb365ffdf6f53fbbcb5fac,0.04606232792139053,1.9429011978209019,235929600,50331648,81,82," Mason travels at a rate of 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,full,80,80,boundary,300,83,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,4b050c2bc87ac80ceff8a1051c7e4dd602500ab566fb365ffdf6f53fbbcb5fac,0.04362479969859123,3.424989301711321,235929600,201326592,0,0," Mason travels at a rate of 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,shared,80,80,boundary,300,83,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,4b050c2bc87ac80ceff8a1051c7e4dd602500ab566fb365ffdf6f53fbbcb5fac,0.04321412369608879,3.2992006838321686,235929600,50331648,0,0," Mason travels at a rate of 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,pipe2,80,80,boundary,300,83,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,4b050c2bc87ac80ceff8a1051c7e4dd602500ab566fb365ffdf6f53fbbcb5fac,0.043100934475660324,2.0402775034308434,235929600,201326592,81,82," Mason travels at a rate of 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+834,pipe1,80,80,boundary,300,83,134c8da531ad639ff8d74b081a982547581cbc19de6177189742925f2b3d9e55,4b050c2bc87ac80ceff8a1051c7e4dd602500ab566fb365ffdf6f53fbbcb5fac,0.04352205619215965,1.5225761160254478,235929600,201326592,77,82," Mason travels at a rate of 8 miles per hour. He travels for 4 hours, so he travels 8 * 4 = 32 miles. Then he travels for another 6 hours, so he travels 8 * 6 = 48 miles. In total, he travels 32 + 48 = 80 miles. The answer is 80.
+
+"
+488,full,6,6,boundary,298,47,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,1ba55275cc4aaae4f652eb80ee479406e81e7915cbd3c4f4c75f6c9f0b628ce3,0.04584590345621109,1.992417011409998,234356736,201326592,0,0," Two thirds of 27 is 2/3 * 27 = 18. One third of 18 is 1/3 * 18 = 6. The answer is 6.
+
+"
+488,shared,6,6,boundary,298,29,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,80c58d4523e481e32c57015daa0f768e37ce3eb9ce800aecacddc7843f9f4393,0.047896139323711395,1.235164176672697,234356736,50331648,0,0," Two thirds of 27 is 18. One third of 18 is 6. The answer is 6.
+
+"
+488,pipe2,6,6,boundary,298,47,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,1ba55275cc4aaae4f652eb80ee479406e81e7915cbd3c4f4c75f6c9f0b628ce3,0.046847883611917496,1.286003090441227,234356736,201326592,42,46," Two thirds of 27 is 2/3 * 27 = 18. One third of 18 is 1/3 * 18 = 6. The answer is 6.
+
+"
+488,pipe1,6,6,boundary,298,47,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,1ba55275cc4aaae4f652eb80ee479406e81e7915cbd3c4f4c75f6c9f0b628ce3,0.043022271245718,0.9108375571668148,234356736,201326592,42,46," Two thirds of 27 is 2/3 * 27 = 18. One third of 18 is 1/3 * 18 = 6. The answer is 6.
+
+"
+488,joint,6,6,boundary,298,29,c93c29f85bd1762b3903595c91e7b2efca26b40bacde445676065e9cb674a387,80c58d4523e481e32c57015daa0f768e37ce3eb9ce800aecacddc7843f9f4393,0.04273300617933273,0.6906351037323475,234356736,50331648,27,28," Two thirds of 27 is 18. One third of 18 is 6. The answer is 6.
+
+"
+787,pipe1,25,25,boundary,316,79,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,bf0bb348f12a8333cf28b0562af14dacdb6cfce965bf9a393e1fb3a3eab7fb5e,0.04510624706745148,1.3819363825023174,248512512,201326592,75,78," One-fourth of the sales are smart TVs, which is 1/4 * 40 = 10. One-eighth are analog TVs, which is 1/8 * 40 = 5. The rest are OLED TVs, so 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,joint,25,25,boundary,316,79,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,43a71a381fbaeef371989e480de0332fe3eadd96b293e27af3b2c7d8219e847d,0.042672209441661835,1.8382891863584518,248512512,50331648,78,78," One-fourth of the sales are smart TVs, which is 40 * 1/4 = 10. One-eighth are analog TVs, which is 40 * 1/8 = 5. The rest are OLED TVs, so 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,full,25,25,boundary,316,79,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,bf0bb348f12a8333cf28b0562af14dacdb6cfce965bf9a393e1fb3a3eab7fb5e,0.043431784957647324,3.2576466985046864,248512512,201326592,0,0," One-fourth of the sales are smart TVs, which is 1/4 * 40 = 10. One-eighth are analog TVs, which is 1/8 * 40 = 5. The rest are OLED TVs, so 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,shared,25,25,boundary,316,79,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,43a71a381fbaeef371989e480de0332fe3eadd96b293e27af3b2c7d8219e847d,0.04321013763546944,3.13678065687418,248512512,50331648,0,0," One-fourth of the sales are smart TVs, which is 40 * 1/4 = 10. One-eighth are analog TVs, which is 40 * 1/8 = 5. The rest are OLED TVs, so 40 - 10 - 5 = 25. The answer is 25.
+
+"
+787,pipe2,25,25,boundary,316,79,97a7601412fb5423fce5efb50783db403e930cec5b78c997bd41a20881bd4131,bf0bb348f12a8333cf28b0562af14dacdb6cfce965bf9a393e1fb3a3eab7fb5e,0.0433671660721302,1.992757871747017,248512512,201326592,75,78," One-fourth of the sales are smart TVs, which is 1/4 * 40 = 10. One-eighth are analog TVs, which is 1/8 * 40 = 5. The rest are OLED TVs, so 40 - 10 - 5 = 25. The answer is 25.
+
+"
+356,joint,21,21,boundary,319,100,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,ff438adce0c332d4151a3132ede6dd2cd170d9be259285d88664b20fc77ac10a,0.042891234159469604,2.372132360935211,250871808,50331648,96,99," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 initially and then got $10 more, so he had $28 + $10 = $38. After spending $17, he has $38 - $17 = $21 left. The answer is $21.
+
+"
+356,full,21,21,boundary,319,89,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,e3989cbb35e8a484e834bb23421a8dfaeb042f9a3b98c911365e421bb55bec9a,0.0435810461640358,3.6776825226843357,250871808,201326592,0,0," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 - $17 = $11 left. His mother gave him $10, so he now has $11 + $10 = $21. The answer is $21.
+
+"
+356,shared,21,21,boundary,319,100,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,ff438adce0c332d4151a3132ede6dd2cd170d9be259285d88664b20fc77ac10a,0.04331552982330322,4.013664610683918,250871808,50331648,0,0," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 initially and then got $10 more, so he had $28 + $10 = $38. After spending $17, he has $38 - $17 = $21 left. The answer is $21.
+
+"
+356,pipe2,21,21,boundary,319,89,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,e3989cbb35e8a484e834bb23421a8dfaeb042f9a3b98c911365e421bb55bec9a,0.043601084500551224,2.2499540746212006,250871808,201326592,84,88," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 - $17 = $11 left. His mother gave him $10, so he now has $11 + $10 = $21. The answer is $21.
+
+"
+356,pipe1,21,21,boundary,319,89,485715fac21f586c7f0c9b7e163f9481dad5aa6da60503736598418125205e57,e3989cbb35e8a484e834bb23421a8dfaeb042f9a3b98c911365e421bb55bec9a,0.043160561472177505,1.693941868841648,250871808,201326592,81,88," Dean spent 6 * $2 = $12 on toy cars and 5 * $1 = $5 on teddy bears. So he spent $12 + $5 = $17. He had $28 - $17 = $11 left. His mother gave him $10, so he now has $11 + $10 = $21. The answer is $21.
+
+"

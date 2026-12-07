@@ -40,3 +40,11 @@ __pycache__/
 /study/results/**/logs/
 /varloop-fixed-training/study/results/inkling_schedule/variable_longer/logs/
 /varloop-fixed-training/study/results/inkling_schedule/variable_longer/execution_status.json
+
+# Preserve the raw measurements for the new serving experiments.
+!/study/results/batch_kv/*.jsonl
+!/study/results/batch_kv/wide/*.jsonl
+!/study/results/serving_latency/gpu_process_events.jsonl
+
+# Full operator traces are archived losslessly as adjacent .trace.json.gz files.
+/study/results/serving_budget/**/*.trace.json

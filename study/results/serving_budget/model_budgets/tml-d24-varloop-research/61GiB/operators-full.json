@@ -1,0 +1,3146 @@
+{
+  "arm": "full",
+  "batch": 8,
+  "ticks": 8,
+  "mode": "eager operator diagnostic",
+  "layout": {
+    "pre_layers": 6,
+    "recurrent_layers": 12,
+    "post_layers": 6,
+    "depth": 5,
+    "draft_depth": 3,
+    "baseline_layer_rows_per_request": 72,
+    "speculative_layer_rows_per_tick_per_request": 78,
+    "baseline_serial_layer_stages": 72,
+    "speculative_serial_layer_stages": 48,
+    "baseline_output_head_rows": 1,
+    "speculative_output_head_rows": 2,
+    "interpretation": "Layer-row counts describe work scheduled per tick. A speculative repair tick emits no output. These counts are not FLOP estimates or measured times."
+  },
+  "observed_layer_rows": 4608,
+  "observed_output_head_rows": 64,
+  "self_gpu_us": 593118.049999915,
+  "operators": [
+    {
+      "name": "aten::_grouped_mm",
+      "count": 576,
+      "self_gpu_us": 80052.92500000136,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        [
+          128,
+          2304,
+          2304
+        ],
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 48574.3489999959,
+      "shapes": [
+        [
+          8,
+          8,
+          3,
+          704,
+          128
+        ],
+        [
+          8,
+          8,
+          3,
+          704,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_grouped_mm",
+      "count": 576,
+      "self_gpu_us": 48020.75200000038,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          128,
+          1152,
+          2304
+        ],
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 5072,
+      "self_gpu_us": 24150.725000002058,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 384,
+      "self_gpu_us": 22894.288999998927,
+      "shapes": [
+        [
+          8,
+          4,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::cat",
+      "count": 6144,
+      "self_gpu_us": 20846.498000017556,
+      "shapes": [
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 6112,
+      "self_gpu_us": 12184.166999987716,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 5072,
+      "self_gpu_us": 10939.178999978261,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 576,
+      "self_gpu_us": 10275.635999995531,
+      "shapes": [
+        [
+          192,
+          1,
+          128
+        ],
+        [
+          192,
+          128,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1536,
+      "self_gpu_us": 10126.035999996966,
+      "shapes": [
+        [
+          8,
+          4608
+        ],
+        [
+          4608,
+          64
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 3072,
+      "self_gpu_us": 10074.331000012084,
+      "shapes": [
+        [
+          8,
+          64
+        ],
+        [
+          64,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 2000,
+      "self_gpu_us": 9757.490000001795,
+      "shapes": [
+        [
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 5072,
+      "self_gpu_us": 8664.813000003349,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1152,
+      "self_gpu_us": 7933.360999998784,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 3744,
+      "self_gpu_us": 7711.352999997681,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 576,
+      "self_gpu_us": 7645.749999994184,
+      "shapes": [
+        [
+          192,
+          1,
+          704
+        ],
+        [
+          192,
+          704,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1152,
+      "self_gpu_us": 6911.241999999453,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          1024
+        ]
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 5072,
+      "self_gpu_us": 6707.683999995625,
+      "shapes": [
+        [
+          8,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1728,
+      "self_gpu_us": 6393.270999993499,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 5072,
+      "self_gpu_us": 6169.70999998758,
+      "shapes": [
+        [
+          8,
+          1,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 3072,
+      "self_gpu_us": 6042.415999985824,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 5994.116999991504,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 3072,
+      "self_gpu_us": 5684.860000000146,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 5198.374999995136,
+      "shapes": [
+        [
+          8,
+          3072
+        ],
+        [
+          3072,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::sort",
+      "count": 576,
+      "self_gpu_us": 5022.908999999679,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 4666.918999992849,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 4511.744000003218,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1728,
+      "self_gpu_us": 4217.670000003355,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ],
+        [
+          8,
+          1,
+          3072
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_conv_depthwise2d",
+      "count": 1152,
+      "self_gpu_us": 3925.3510000003153,
+      "shapes": [
+        [
+          8,
+          2304,
+          1,
+          5
+        ],
+        [
+          2304,
+          1,
+          1,
+          4
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1536,
+      "self_gpu_us": 3922.368000002607,
+      "shapes": [
+        [
+          8,
+          1,
+          64
+        ],
+        [
+          8,
+          1,
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::topk",
+      "count": 576,
+      "self_gpu_us": 3510.571999997026,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 512,
+      "self_gpu_us": 3464.3549999965944,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 480,
+      "self_gpu_us": 3424.440000002418,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 3394.0650000019004,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          384
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 3327.345000002807,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::gather",
+      "count": 576,
+      "self_gpu_us": 3273.1819999977497,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          1024
+        ],
+        [],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_conv_depthwise2d",
+      "count": 960,
+      "self_gpu_us": 3194.9150000016843,
+      "shapes": [
+        [
+          8,
+          1024,
+          1,
+          5
+        ],
+        [
+          1024,
+          1,
+          1,
+          4
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 3178.822000001225,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 448,
+      "self_gpu_us": 3168.592000001445,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 576,
+      "self_gpu_us": 3060.3629999966815,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1344,
+      "self_gpu_us": 2947.382000004867,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2784.219000002967,
+      "shapes": [
+        [
+          8,
+          2304,
+          4
+        ],
+        [
+          8,
+          2304,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 576,
+      "self_gpu_us": 2740.3680000020795,
+      "shapes": [
+        [
+          8,
+          8,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2694.043999991383,
+      "shapes": [
+        [
+          8,
+          1024,
+          4
+        ],
+        [
+          8,
+          1024,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2664.5630000008487,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 2608.8530000004566,
+      "shapes": [
+        [
+          64
+        ],
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2600.644000001562,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          8,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1344,
+      "self_gpu_us": 2575.2649999987643,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 2509.690999997786,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 2398.611999998351,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 8,
+      "self_gpu_us": 2385.627000000328,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          200058
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 2373.9159999998083,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 2334.170999999682,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1536,
+      "self_gpu_us": 2194.646999997116,
+      "shapes": [
+        [
+          8,
+          1,
+          4608
+        ],
+        [
+          8,
+          1,
+          4608
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 2057.5219999979145,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 1536,
+      "self_gpu_us": 2024.4829999998183,
+      "shapes": [
+        [],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 1152,
+      "self_gpu_us": 1991.391999996561,
+      "shapes": [
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1908.1750000017905,
+      "shapes": [
+        [
+          24,
+          128
+        ],
+        [
+          24,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::reciprocal",
+      "count": 1152,
+      "self_gpu_us": 1884.9590000065846,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1805.8909999999705,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1802.633999996594,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::masked_fill_",
+      "count": 576,
+      "self_gpu_us": 1787.8550000008772,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 440,
+      "self_gpu_us": 1780.3270000008342,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1728.4000000011674,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1709.8209999982846,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 576,
+      "self_gpu_us": 1696.0679999984523,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1687.091999996539,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 1658.6419999970049,
+      "shapes": [
+        [
+          192,
+          16
+        ],
+        [
+          16,
+          1024
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1654.4199999953971,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 408,
+      "self_gpu_us": 1644.4560000018027,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 576,
+      "self_gpu_us": 1624.9340000070806,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::cumsum",
+      "count": 576,
+      "self_gpu_us": 1623.2320000035188,
+      "shapes": [
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 1152,
+      "self_gpu_us": 1622.8200000018778,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1617.9670000018004,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 384,
+      "self_gpu_us": 1608.695999997406,
+      "shapes": [
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 1585.061999990788,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1583.2229999998071,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1540.414000003314,
+      "shapes": [
+        [
+          24,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1537.586999993845,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_index_put_impl_",
+      "count": 576,
+      "self_gpu_us": 1522.8799999984567,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        [
+          64
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1469.6980000071521,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 464,
+      "self_gpu_us": 1440.5830000014257,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 1408.55200000079,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1374.965000000132,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          24,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 1363.0380000065015,
+      "shapes": [
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 512,
+      "self_gpu_us": 1321.4979999972402,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [
+          8,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1310.7629999986125,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          24,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::histc",
+      "count": 576,
+      "self_gpu_us": 1285.4429999964314,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::arange",
+      "count": 1184,
+      "self_gpu_us": 1262.3069999982267,
+      "shapes": [
+        [],
+        [],
+        [],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 1229.6950000037195,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1225.0190000015682,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 480,
+      "self_gpu_us": 1224.5120000015013,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [
+          8,
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 960,
+      "self_gpu_us": 1221.0769999898412,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::gather",
+      "count": 576,
+      "self_gpu_us": 1210.7510000049497,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [],
+        [
+          8,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 440,
+      "self_gpu_us": 1174.4540000003326,
+      "shapes": [
+        [
+          8,
+          1,
+          3
+        ],
+        [
+          8,
+          3,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1170.069999998167,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 1156.762000004136,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 1154.2369999990979,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 448,
+      "self_gpu_us": 1144.0309999966848,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [
+          8,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 408,
+      "self_gpu_us": 1095.3270000030388,
+      "shapes": [
+        [
+          8,
+          1,
+          4
+        ],
+        [
+          8,
+          4,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 576,
+      "self_gpu_us": 1067.1379999995297,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 192,
+      "self_gpu_us": 1062.67900000378,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 1046.1109999986966,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 1034.4029999935065,
+      "shapes": [
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 1002.2949999981656,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 576,
+      "self_gpu_us": 983.2069999999221,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::lt",
+      "count": 576,
+      "self_gpu_us": 972.2889999971258,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::floor_divide",
+      "count": 576,
+      "self_gpu_us": 961.8890000038,
+      "shapes": [
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 919.5540000009578,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bitwise_or",
+      "count": 576,
+      "self_gpu_us": 909.755999994074,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [
+          1,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 883.4560000013898,
+      "shapes": [
+        [
+          8,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 849.5000000011469,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ],
+        [
+          8,
+          1,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::reciprocal",
+      "count": 576,
+      "self_gpu_us": 845.1930000034426,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::ge",
+      "count": 576,
+      "self_gpu_us": 812.1870000011832,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 576,
+      "self_gpu_us": 776.7289999992563,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 576,
+      "self_gpu_us": 767.3770000003842,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 240,
+      "self_gpu_us": 744.8589999953037,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 512,
+      "self_gpu_us": 729.6049999939296,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 576,
+      "self_gpu_us": 719.3910000006135,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 702.4090000045053,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 480,
+      "self_gpu_us": 692.7390000023006,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 688.5819999976175,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 512,
+      "self_gpu_us": 686.777000005618,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 96,
+      "self_gpu_us": 678.1349999989034,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 208,
+      "self_gpu_us": 656.761000002065,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 448,
+      "self_gpu_us": 654.1760000007343,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 480,
+      "self_gpu_us": 641.9179999948974,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 640.8699999996716,
+      "shapes": [
+        [
+          4,
+          1024
+        ],
+        [
+          4,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 512,
+      "self_gpu_us": 630.8199999990629,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 440,
+      "self_gpu_us": 621.2819999967323,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          3
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 448,
+      "self_gpu_us": 600.0380000011792,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 480,
+      "self_gpu_us": 590.135999998296,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 576,
+      "self_gpu_us": 582.5739999985453,
+      "shapes": [
+        [
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::flip",
+      "count": 192,
+      "self_gpu_us": 579.7399999997651,
+      "shapes": [
+        [
+          8,
+          1024,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 192,
+      "self_gpu_us": 569.376000001037,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 408,
+      "self_gpu_us": 568.850999998358,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          4
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 448,
+      "self_gpu_us": 551.9380000023302,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 440,
+      "self_gpu_us": 541.2200000020675,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 384,
+      "self_gpu_us": 524.254000000903,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 408,
+      "self_gpu_us": 502.87200000006123,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 120,
+      "self_gpu_us": 475.8710000000974,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 473.05399999989095,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 472.5449999989942,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 192,
+      "self_gpu_us": 472.259000000613,
+      "shapes": [
+        [
+          8,
+          128,
+          4
+        ],
+        [
+          8,
+          1,
+          8,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 384,
+      "self_gpu_us": 470.8829999990994,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 192,
+      "self_gpu_us": 468.9659999985561,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ],
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 437.85200000069017,
+      "shapes": [
+        [
+          8,
+          1024,
+          5
+        ],
+        [
+          8,
+          1024,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 88,
+      "self_gpu_us": 344.83700000157114,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 342.2699999987053,
+      "shapes": [
+        [
+          8,
+          1,
+          32
+        ],
+        [
+          8,
+          1,
+          32
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 120,
+      "self_gpu_us": 297.79099999805567,
+      "shapes": [
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::log",
+      "count": 192,
+      "self_gpu_us": 277.8659999972733,
+      "shapes": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 271.71699999880366,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 192,
+      "self_gpu_us": 257.40199999926335,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 248.22400000313064,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [
+          8,
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 88,
+      "self_gpu_us": 239.00699999684002,
+      "shapes": [
+        [
+          8,
+          1,
+          5
+        ],
+        [
+          8,
+          5,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 192,
+      "self_gpu_us": 235.26399999736532,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 192,
+      "self_gpu_us": 235.0410000007687,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 192,
+      "self_gpu_us": 224.70300000441785,
+      "shapes": [
+        [
+          8,
+          1024,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 218.97600000068996,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 204.47800000081406,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 163.64599999942584,
+      "shapes": [
+        [
+          8,
+          3,
+          4
+        ],
+        [
+          8,
+          4,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 120,
+      "self_gpu_us": 163.45700000024954,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 163.200000000601,
+      "shapes": [
+        [
+          8,
+          3,
+          3
+        ],
+        [
+          8,
+          3,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 48,
+      "self_gpu_us": 150.3670000009006,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 120,
+      "self_gpu_us": 147.39800000110154,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 96,
+      "self_gpu_us": 143.36500000173692,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 96,
+      "self_gpu_us": 128.38999999995576,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "cuLaunchKernelEx",
+      "count": 6912,
+      "self_gpu_us": 127.71700000128476,
+      "shapes": []
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 88,
+      "self_gpu_us": 126.91200000036042,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          5
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 88,
+      "self_gpu_us": 124.00200000026962,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 96,
+      "self_gpu_us": 118.01499999960652,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "Unrecognized",
+      "count": 32,
+      "self_gpu_us": 100.09600000016508,
+      "shapes": []
+    },
+    {
+      "name": "aten::argmax",
+      "count": 8,
+      "self_gpu_us": 87.519999999844,
+      "shapes": [
+        [
+          8,
+          200058
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 40,
+      "self_gpu_us": 56.482000000098196,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          3
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 8,
+      "self_gpu_us": 55.80999999970663,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 40,
+      "self_gpu_us": 55.67799999989802,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          4
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::index_select",
+      "count": 8,
+      "self_gpu_us": 53.312999999929616,
+      "shapes": [
+        [
+          201024,
+          2304
+        ],
+        [],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "name": "Buffer Flush",
+      "count": 33,
+      "self_gpu_us": 49.59899999965273,
+      "shapes": []
+    },
+    {
+      "name": "aten::mul",
+      "count": 40,
+      "self_gpu_us": 49.30699999968783,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 40,
+      "self_gpu_us": 49.21499999926891,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 33.66300000040792,
+      "shapes": [
+        [
+          8,
+          3,
+          5
+        ],
+        [
+          8,
+          5,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 33.630999999651976,
+      "shapes": [
+        [
+          8,
+          3,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 16,
+      "self_gpu_us": 31.521999999725722,
+      "shapes": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 8,
+      "self_gpu_us": 27.07199999981094,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 8,
+      "self_gpu_us": 26.52799999952549,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 24.511999999464024,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::ge",
+      "count": 8,
+      "self_gpu_us": 23.264000000420538,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 16,
+      "self_gpu_us": 23.13499999973874,
+      "shapes": [
+        [
+          704
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 16,
+      "self_gpu_us": 20.031999999886466,
+      "shapes": [
+        [
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bitwise_not",
+      "count": 8,
+      "self_gpu_us": 15.518000000069378,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::add_",
+      "count": 8,
+      "self_gpu_us": 13.409000000159722,
+      "shapes": [
+        [
+          8
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::masked_fill_",
+      "count": 8,
+      "self_gpu_us": 13.023999999902344,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 8,
+      "self_gpu_us": 12.991999999785776,
+      "shapes": [
+        [
+          8
+        ],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp_",
+      "count": 8,
+      "self_gpu_us": 11.936999999757973,
+      "shapes": [
+        [
+          8
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 8,
+      "self_gpu_us": 11.90200000006007,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          5
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 8,
+      "self_gpu_us": 10.814999999940483,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 8,
+      "self_gpu_us": 10.30399999988731,
+      "shapes": [
+        [
+          8
+        ],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 8,
+      "self_gpu_us": 9.88800000021456,
+      "shapes": [
+        [],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 9.85700000009092,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 9.824999999720603,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 8,
+      "self_gpu_us": 8.962000000100943,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "name": "stage/prefix/rows=8",
+      "count": 48,
+      "inclusive_gpu_us": 39976.730999994215
+    },
+    {
+      "name": "stage/recurrent/rows=8",
+      "count": 480,
+      "inclusive_gpu_us": 477320.54599992523
+    },
+    {
+      "name": "stage/suffix/rows=8",
+      "count": 48,
+      "inclusive_gpu_us": 38697.34499999619
+    },
+    {
+      "name": "stage/output_head/rows=8",
+      "count": 8,
+      "inclusive_gpu_us": 2385.627000000328
+    }
+  ],
+  "gpu_activity": {
+    "pid": 24931,
+    "interval_seconds": 0.25,
+    "samples": 189,
+    "peak_device_used_bytes": 57597296640,
+    "peak_own_used_bytes": 56954454016,
+    "foreign_samples": []
+  }
+}

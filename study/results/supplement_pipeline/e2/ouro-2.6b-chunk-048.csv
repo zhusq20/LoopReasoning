@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1047,full,10,10,boundary,329,221,af1c8e6757322e06b71d1c4c63f734f3549153d88e75909fe036a14c8981381d,e7ee943fe29e5812dd4f94b3d0d66f2cbd78eb918eccfa7f39ae34439d0a2a9f,0.08982932940125465,17.974968634545803,517472256,402653184,0,0," Let's denote the number of balls retrieved in the second set as x. Then, the number of balls retrieved in the first set is x + 4, and the number of balls retrieved in the third set is x / 2. We know that the total number of balls retrieved is 19, so we can write the equation: x + 4 + x + x / 2 = 19. Combining like terms, we get 2x + x / 2 + 4 = 19. Multiplying both sides by 2 to eliminate the fraction, we get 4x + x + 8 = 38. Combining like terms, we get 5x + 8 = 38. Subtracting 8 from both sides, we get 5x = 30. Dividing both sides by 5, we get x = 6. So, the number of balls retrieved in the first set is x + 4 = 6 + 4 = 10. The answer is 10.
+
+"
+1047,shared,10,8,boundary,329,96,af1c8e6757322e06b71d1c4c63f734f3549153d88e75909fe036a14c8981381d,9f9a1114616b1fd76c1e8b2f70a6c9d998977f3dcae474f9430818cfa73cdccb,0.0858709067106247,7.5202922113239765,517472256,100663296,0,0," Let's say Rory retrieved x balls in the second set. Then he retrieved x + 4 balls in the first set and x / 2 balls in the third set. We know that x + (x + 4) + (x / 2) = 19. Solving for x, we get x = 4. So Rory retrieved 4 + 4 = 8 balls in the first set. The answer is 8.
+
+"
+1047,joint,10,8,boundary,329,96,af1c8e6757322e06b71d1c4c63f734f3549153d88e75909fe036a14c8981381d,9f9a1114616b1fd76c1e8b2f70a6c9d998977f3dcae474f9430818cfa73cdccb,0.08440383896231651,4.350324835628271,517472256,100663296,95,95," Let's say Rory retrieved x balls in the second set. Then he retrieved x + 4 balls in the first set and x / 2 balls in the third set. We know that x + (x + 4) + (x / 2) = 19. Solving for x, we get x = 4. So Rory retrieved 4 + 4 = 8 balls in the first set. The answer is 8.
+
+"
+1183,shared,11,13,boundary,369,111,280f20f22f40864bd5dfe2c44c4ed02df1b87032a32944ef931779ca84d584d7,bf73a298b923e3b3693b614642f679fa652551cce89833d110976db4cfa3aa86,0.09131957963109016,8.976521700620651,580386816,100663296,0,0," Newton picked up 2 apples, put one in his pocket and threw the other at the tree. This caused 5 more apples to fall out of the tree. Newton picked up these apples, put all but one in his pocket and threw the remaining one at the tree. This caused another 6 apples to fall out of the tree. Newton picked up all of the remaining apples and went home to make a pie. So he brought home 2 + 5 + 6 = 13 apples. The answer is 13.
+
+"
+1183,joint,11,13,boundary,369,111,280f20f22f40864bd5dfe2c44c4ed02df1b87032a32944ef931779ca84d584d7,bf73a298b923e3b3693b614642f679fa652551cce89833d110976db4cfa3aa86,0.08676362037658691,5.214767314493656,580386816,100663296,106,110," Newton picked up 2 apples, put one in his pocket and threw the other at the tree. This caused 5 more apples to fall out of the tree. Newton picked up these apples, put all but one in his pocket and threw the remaining one at the tree. This caused another 6 apples to fall out of the tree. Newton picked up all of the remaining apples and went home to make a pie. So he brought home 2 + 5 + 6 = 13 apples. The answer is 13.
+
+"
+1183,full,11,13,boundary,369,111,280f20f22f40864bd5dfe2c44c4ed02df1b87032a32944ef931779ca84d584d7,bf73a298b923e3b3693b614642f679fa652551cce89833d110976db4cfa3aa86,0.08534542098641396,9.049508269876242,580386816,402653184,0,0," Newton picked up 2 apples, put one in his pocket and threw the other at the tree. This caused 5 more apples to fall out of the tree. Newton picked up these apples, put all but one in his pocket and threw the remaining one at the tree. This caused another 6 apples to fall out of the tree. Newton picked up all of the remaining apples and went home to make a pie. So he brought home 2 + 5 + 6 = 13 apples. The answer is 13.
+
+"
+940,joint,280,280,boundary,307,65,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,35f3ee439e09efe6cae573c6b29edddec59f83e20b5e0cdd7b0090652a343c60,0.0885201133787632,3.019734665751457,482869248,100663296,62,64," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in a school. There are 5 schools, so there are 56 * 5 = 280 children in the drill. The answer is 280.
+
+"
+940,full,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,3bbef1704001d589522eebe7931964230cc0591114e022a67878675f5566eb85,0.08383345603942871,5.149235989898443,482869248,402653184,0,0," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in each school. There are 5 schools, so there are 56 * 5 = 280 children in total. The answer is 280.
+
+"
+940,shared,280,280,boundary,307,65,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,35f3ee439e09efe6cae573c6b29edddec59f83e20b5e0cdd7b0090652a343c60,0.08473864942789078,5.055578328669071,482869248,100663296,0,0," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in a school. There are 5 schools, so there are 56 * 5 = 280 children in the drill. The answer is 280.
+
+"
+1285,full,1218,1218,boundary,328,70,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,94fd8b944d8532bd0d361d96fb98a45be52f8d9905de8db3c71f9da11a0f2fe0,0.08971406146883965,5.64869849011302,515899392,402653184,0,0," Mamou has 1,360 meals to distribute. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+1285,shared,1218,1218,boundary,328,70,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,94fd8b944d8532bd0d361d96fb98a45be52f8d9905de8db3c71f9da11a0f2fe0,0.08824418485164642,5.493166632950306,515899392,100663296,0,0," Mamou has 1,360 meals to distribute. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+1285,joint,1218,1218,boundary,328,70,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,94fd8b944d8532bd0d361d96fb98a45be52f8d9905de8db3c71f9da11a0f2fe0,0.09016697481274605,3.2688534148037434,515899392,100663296,67,69," Mamou has 1,360 meals to distribute. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+213,shared,250,350,boundary,316,88,2f3749c19ff72528a7574a7c88626be7c7bf6fa2ebfa4f19939e79f61765cf51,a3a5b2698eab078f71ac01988c0578a371caed748658d96669f7dd3e012b1732,0.08785314112901688,7.01034302264452,497025024,100663296,0,0," On the first day, Sloane counted 100 customers. On the second day, she counted 100 + 50 = 150 customers. By the third day, the total number of customers was 500. So, on the third day, she counted 500 - 150 = 350 customers. The answer is 350.
+
+"
+213,joint,250,350,boundary,316,88,2f3749c19ff72528a7574a7c88626be7c7bf6fa2ebfa4f19939e79f61765cf51,a3a5b2698eab078f71ac01988c0578a371caed748658d96669f7dd3e012b1732,0.08452200517058372,4.0949604623019695,497025024,100663296,86,87," On the first day, Sloane counted 100 customers. On the second day, she counted 100 + 50 = 150 customers. By the third day, the total number of customers was 500. So, on the third day, she counted 500 - 150 = 350 customers. The answer is 350.
+
+"
+213,full,250,250,boundary,316,93,2f3749c19ff72528a7574a7c88626be7c7bf6fa2ebfa4f19939e79f61765cf51,714347d6dff65dc8b83c6163a4fbf86fb37c15ea149c3130b16d91c40adaa33e,0.08416345715522766,7.766120336949825,497025024,402653184,0,0," On the first day, Sloane counted 100 customers. On the second day, she counted 100 + 50 = 150 customers. By the third day, the total number of customers was 500. So, on the third day, she counted 500 - 100 - 150 = 250 customers. The answer is 250.
+
+"
+1161,joint,170,140,boundary,325,120,475e5dac0f2600e3c0dc927a7afe2b5e93ce4f813b649dd1fcd9b2f8f074a9e1,510ba3d4807a5aa0bf12a75bf030b5ba9850fa663b120a62d815c5d02d319b4e,0.08734212443232536,5.564972676336765,511180800,100663296,116,119," Abraham sold half of his land for $50, which is 40 square meters. He then sold 1/4 of his land for $30, which is 20 square meters. The remaining land is 80 - 40 - 20 = 20 square meters. He sold this for $3 per square meter, so he earned 20 * 3 = $60. In total, he earned $50 + $30 + $60 = $140. The answer is $140.
+
+"
+1161,full,170,140,boundary,325,134,475e5dac0f2600e3c0dc927a7afe2b5e93ce4f813b649dd1fcd9b2f8f074a9e1,bfd14e66e7006567dbba7d88b282e9aea907e2e8c23ec0e43e3008eb277d7764,0.08445291966199875,11.049890544265509,511180800,402653184,0,0," Abraham sold half of his land for $50, which is 80 / 2 = 40 square meters. He sold another 1/4 of his land for $30, which is 80 / 4 = 20 square meters. The remaining land is 80 - 40 - 20 = 20 square meters. He sold this for $3 per square meter, so he earned 20 * 3 = $60. In total, he earned $50 + $30 + $60 = $140. The answer is $140.
+
+"
+1161,shared,170,140,boundary,325,120,475e5dac0f2600e3c0dc927a7afe2b5e93ce4f813b649dd1fcd9b2f8f074a9e1,510ba3d4807a5aa0bf12a75bf030b5ba9850fa663b120a62d815c5d02d319b4e,0.0862203985452652,9.489373918622732,511180800,100663296,0,0," Abraham sold half of his land for $50, which is 40 square meters. He then sold 1/4 of his land for $30, which is 20 square meters. The remaining land is 80 - 40 - 20 = 20 square meters. He sold this for $3 per square meter, so he earned 20 * 3 = $60. In total, he earned $50 + $30 + $60 = $140. The answer is $140.
+
+"
+55,full,14,14,boundary,304,73,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,2e53e1d576056f5830659e7e5d69a88633df78b34f512db9432b5951b125a017,0.08871131390333176,5.906098417937756,478150656,402653184,0,0," Jean has 30 lollipops. She eats 2, so she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,shared,14,14,boundary,304,75,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,b39ab6418fcf2162e63f5d0b7045bb7990fdfa85a84a973b1a2a2cc11adb07dd,0.08481501415371895,5.900969263166189,478150656,100663296,0,0," Jean has 30 lollipops. She eats 2 of them. So she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,joint,14,14,boundary,304,75,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,b39ab6418fcf2162e63f5d0b7045bb7990fdfa85a84a973b1a2a2cc11adb07dd,0.09136750921607018,3.4125887975096703,478150656,100663296,74,74," Jean has 30 lollipops. She eats 2 of them. So she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+694,shared,9,9,boundary,308,98,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,3450491fe62e9cd7b964545738b03a5bbfa605ec643665fec4806d363a4ea882,0.0860072448849678,7.750901438295841,484442112,100663296,0,0," There are 42 adults and 15 babies, so there are 42 + 15 = 57 people. The restaurant has 5 times as many regular chairs as high chairs, so it has 5 * 8 = 40 regular chairs. In total, the restaurant has 40 + 8 = 48 chairs. Mia needs 57 - 48 = 9 more chairs. The answer is 9.
+
+"
+694,joint,9,9,boundary,308,98,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,3450491fe62e9cd7b964545738b03a5bbfa605ec643665fec4806d363a4ea882,0.08453885465860367,4.54369156435132,484442112,100663296,95,97," There are 42 adults and 15 babies, so there are 42 + 15 = 57 people. The restaurant has 5 times as many regular chairs as high chairs, so it has 5 * 8 = 40 regular chairs. In total, the restaurant has 40 + 8 = 48 chairs. Mia needs 57 - 48 = 9 more chairs. The answer is 9.
+
+"
+694,full,9,9,boundary,308,97,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,188051cedc18fe559947a1e611d8f39e5d0387b0dc40c0532d61df2cd52d526f,0.08418900147080421,8.148229252547026,484442112,402653184,0,0," There are 42 adults and 15 babies, so there are 42 + 15 = 57 people. The restaurant has 5 times as many regular chairs as high chairs, so there are 5 * 8 = 40 regular chairs. In total, there are 40 + 8 = 48 chairs. Mia needs 57 - 48 = 9 more chairs. The answer is 9.
+
+"
+252,joint,73,73,boundary,300,100,e28c70f8910173054b0ad8c41da523d089e3c5e2634cd64127c34bf0cbb09840,0a40e456e81bca215c84729ef4740c91e075df61fa2b63945a9b63ca5a9e0397,0.08676934987306595,4.732092127203941,471859200,100663296,95,99," Last night Rick killed 10 wolves and 15 cougars. Today he killed 3 times as many wolves as cougars, so he killed 3 * (15 - 3) = 36 wolves. He killed 15 - 3 = 12 cougars. In total, Rick killed 10 + 15 + 36 + 12 = 73 animals. The answer is 73.
+
+"
+252,full,73,82,boundary,300,80,e28c70f8910173054b0ad8c41da523d089e3c5e2634cd64127c34bf0cbb09840,9c0a8020222f0503f822606196527e7647276884c4e203e0c0219ca8b13fc036,0.08429504930973053,6.435060661286116,471859200,402653184,0,0," Last night Rick killed 10 wolves and 15 cougars. Today he killed 3 * 15 = 45 wolves and 15 - 3 = 12 cougars. In total, Rick killed 10 + 15 + 45 + 12 = 82 animals. The answer is 82.
+
+"
+252,shared,73,73,boundary,300,100,e28c70f8910173054b0ad8c41da523d089e3c5e2634cd64127c34bf0cbb09840,0a40e456e81bca215c84729ef4740c91e075df61fa2b63945a9b63ca5a9e0397,0.0841301754117012,7.882617868483067,471859200,100663296,0,0," Last night Rick killed 10 wolves and 15 cougars. Today he killed 3 times as many wolves as cougars, so he killed 3 * (15 - 3) = 36 wolves. He killed 15 - 3 = 12 cougars. In total, Rick killed 10 + 15 + 36 + 12 = 73 animals. The answer is 73.
+
+"
+490,full,4,4,boundary,306,53,9275b8a190345ab33e77430b566482f57011f156abd424ca211abb760566a96f,674108a0ce455fab76b549f5ba5ee73b50924f53046cff17fd0b432f46bdc9c2,0.08597880229353905,4.228601489216089,481296384,402653184,0,0," The child needs $12 - $4 = $8 more to buy the toy car. If he saves $2 daily, it will take him $8 / $2 = 4 days to save the remaining amount. The answer is 4.
+
+"
+490,shared,4,4,boundary,306,43,9275b8a190345ab33e77430b566482f57011f156abd424ca211abb760566a96f,627cfc34cf510455c6e6feb9934a86efeba9fa6e3978a20caa656166e9fcccef,0.08425308763980865,3.3299317993223667,481296384,100663296,0,0," The child needs $12 - $4 = $8 more. If he saves $2 daily, it will take him $8 / $2 = 4 days. The answer is 4.
+
+"
+490,joint,4,4,boundary,306,43,9275b8a190345ab33e77430b566482f57011f156abd424ca211abb760566a96f,627cfc34cf510455c6e6feb9934a86efeba9fa6e3978a20caa656166e9fcccef,0.08667008578777313,2.006716787815094,481296384,100663296,41,42," The child needs $12 - $4 = $8 more. If he saves $2 daily, it will take him $8 / $2 = 4 days. The answer is 4.
+
+"
+235,shared,10,10,boundary,314,47,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,3a395786ef0bb611916067fc6a7d4168a2a74bb9e7917bcb195bee9c1dcbb6cf,0.08807743340730667,3.715061228722334,493879296,100663296,0,0," John needs 20 * 4 = 80 slices. Each pizza has 8 slices. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,joint,10,10,boundary,314,47,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,3a395786ef0bb611916067fc6a7d4168a2a74bb9e7917bcb195bee9c1dcbb6cf,0.08881429210305214,2.198635932058096,493879296,100663296,45,46," John needs 20 * 4 = 80 slices. Each pizza has 8 slices. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,full,10,10,boundary,314,47,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,3a395786ef0bb611916067fc6a7d4168a2a74bb9e7917bcb195bee9c1dcbb6cf,0.08493833988904953,3.7550305128097534,493879296,402653184,0,0," John needs 20 * 4 = 80 slices. Each pizza has 8 slices. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+318,joint,123,123,boundary,304,73,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,d56f3e2c57e1ccb5abf2ba1f6e108c913e7bb22d58a3e4c6e54eb118233be93a,0.08427300304174423,3.388250056654215,478150656,100663296,70,72," The classroom has 30 boys. It has 3 * 30 = 90 girls. It has 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,full,123,123,boundary,304,102,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,e01c0de86b7b923be8ca5b26567875bf2059a8d061acb12b3f516f32db4cd554,0.08450151234865189,8.258650407195091,478150656,402653184,0,0," The classroom has 30 boys. There are 3 times as many girls as boys, so there are 3 * 30 = 90 girls. There are 1/10 as many nongendered children as boys, so there are 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,shared,123,123,boundary,304,102,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,8d7bac7f42a2a66070b3416bf55f422ed05473b5cf00d1bb9255a01caef6ee0e,0.08495814353227615,8.145681720227003,478150656,100663296,0,0," The classroom has 30 boys. It has 3 times as many girls as boys, so it has 3 * 30 = 90 girls. It has 1/10 as many nongendered children as boys, so it has 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+1125,full,90,90,boundary,314,108,e7dfab28a0deb84f21da48507b3c1d8d181e14970be4a0cb3025676e3dceb64a,d5d6a6af90b463ca43933301413222cd726d9dc6c25b36a939e60cb8b29f1d30,0.09087078273296356,8.81614151597023,493879296,402653184,0,0," John bought 3 large bags weighing 10 ounces each. So he bought 3 * 10 = 30 ounces of M&M. An ounce of M&M has 30 M&M in it. So he bought 30 * 30 = 900 M&M. He puts 10 M&M in each small bag. So he can make 900 / 10 = 90 small bags. The answer is 90.
+
+"
+1125,shared,90,90,boundary,314,105,e7dfab28a0deb84f21da48507b3c1d8d181e14970be4a0cb3025676e3dceb64a,5f62593e211e3349436a6bc35087d252f7581b6dd2c2b202810d5c98d9b0e610,0.08399464190006256,8.231329310685396,493879296,100663296,0,0," John bought 3 large bags weighing 10 ounces each. So he has 3 * 10 = 30 ounces of M&M. Since an ounce of M&M has 30 M&M in it, he has 30 * 30 = 900 M&M. If he puts 10 in each small bag, he can make 900 / 10 = 90 small bags. The answer is 90.
+
+"
+1125,joint,90,90,boundary,314,105,e7dfab28a0deb84f21da48507b3c1d8d181e14970be4a0cb3025676e3dceb64a,5f62593e211e3349436a6bc35087d252f7581b6dd2c2b202810d5c98d9b0e610,0.08427233248949051,4.7619678266346455,493879296,100663296,104,104," John bought 3 large bags weighing 10 ounces each. So he has 3 * 10 = 30 ounces of M&M. Since an ounce of M&M has 30 M&M in it, he has 30 * 30 = 900 M&M. If he puts 10 in each small bag, he can make 900 / 10 = 90 small bags. The answer is 90.
+
+"
+480,shared,11,11,boundary,305,71,14752629206b070a136d44052954fa475966e05dbc09283dea749b3731e11b04,1e3d8b768bd7481c8eff1fcdf4d0b3aae8843200e208583ee8105de6383a66b5,0.08576590567827225,5.55003248155117,479723520,100663296,0,0," Ben has 4 tubes of blue paint and 3 tubes of yellow paint. Jasper has 4 / 2 = 2 tubes of blue paint and 3 * 3 = 9 tubes of yellow paint. So Jasper has 2 + 9 = 11 tubes of paint. The answer is 11.
+
+"
+480,joint,11,11,boundary,305,71,14752629206b070a136d44052954fa475966e05dbc09283dea749b3731e11b04,1e3d8b768bd7481c8eff1fcdf4d0b3aae8843200e208583ee8105de6383a66b5,0.08438997715711594,3.2060170359909534,479723520,100663296,70,70," Ben has 4 tubes of blue paint and 3 tubes of yellow paint. Jasper has 4 / 2 = 2 tubes of blue paint and 3 * 3 = 9 tubes of yellow paint. So Jasper has 2 + 9 = 11 tubes of paint. The answer is 11.
+
+"
+480,full,11,11,boundary,305,100,14752629206b070a136d44052954fa475966e05dbc09283dea749b3731e11b04,48ace2096ace787d7d049e1369598f62876caff5e81d123059df42ab810e112b,0.08426189795136452,8.08103233575821,479723520,402653184,0,0," Ben has 4 tubes of blue paint and 3 tubes of yellow paint. Jasper has half as many tubes of blue paint as Ben, so he has 4 / 2 = 2 tubes of blue paint. Jasper has three times as many tubes of yellow paint as Ben, so he has 3 * 3 = 9 tubes of yellow paint. Jasper has 2 + 9 = 11 tubes of paint. The answer is 11.
+
+"
+1109,joint,3,3,boundary,288,55,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,32d712182fb35681fc0193d24b3bbc7a20fcf7dcabd1b94a346864289d0116d5,0.09347474575042725,2.518854435533285,452984832,100663296,53,54," The total height of heels is (3 * 4) + (3 * 2) = 12 + 6 = 18 inches. The average height is 18 / 6 = 3 inches. The answer is 3.
+
+"
+1109,full,3,3,boundary,288,54,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,7d0e548650032a7c525e34f47735df7f86cd5aeb654c40e909f44b7ccb8e5cb0,0.08434544876217842,4.304652668535709,452984832,402653184,0,0," The total height of the heels is 3 * 4 + 3 * 2 = 12 + 6 = 18 inches. The average height is 18 / 6 = 3 inches. The answer is 3.
+
+"
+1109,shared,3,3,boundary,288,55,27ce62cc39be18fd3f3adc38fd9f1d44dbf1c19b8c1e094bb927b71a81178801,32d712182fb35681fc0193d24b3bbc7a20fcf7dcabd1b94a346864289d0116d5,0.08470574021339417,4.3083218187093735,452984832,100663296,0,0," The total height of heels is (3 * 4) + (3 * 2) = 12 + 6 = 18 inches. The average height is 18 / 6 = 3 inches. The answer is 3.
+
+"
+801,full,1240,1240,boundary,315,114,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,7b59704fe48ff837d30c0c5e895c5ebea3f196a511f260cc909719ecbfdc080a,0.0865473821759224,9.22239837422967,495452160,402653184,0,0," There are 40 classes with 25 students and 3 teachers per class. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree and each teacher plants 2 trees. So they will have planted 1000 * 1 + 120 * 2 = 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+801,shared,1240,1240,boundary,315,133,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,e6fd5f7130ad2857402b24d057f89c34a9a680934688150e7b129243ad733fdc,0.08536622300744057,10.741500366479158,495452160,100663296,0,0," There are 40 classes with 25 students and 3 teachers each. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree and each teacher plants 2 trees. So the students plant 1000 * 1 = 1000 trees and the teachers plant 120 * 2 = 240 trees. In total, they plant 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+801,joint,1240,1240,boundary,315,133,2594ce7521e5220556acfef55f8e2021a34ad40c5f4164f990bda27f308317bb,e6fd5f7130ad2857402b24d057f89c34a9a680934688150e7b129243ad733fdc,0.08460995554924011,6.136435277760029,495452160,100663296,130,132," There are 40 classes with 25 students and 3 teachers each. So there are 40 * 25 = 1000 students and 40 * 3 = 120 teachers. Each student plants 1 tree and each teacher plants 2 trees. So the students plant 1000 * 1 = 1000 trees and the teachers plant 120 * 2 = 240 trees. In total, they plant 1000 + 240 = 1240 trees. The answer is 1240.
+
+"
+1168,shared,20,20,boundary,306,152,92d040a668c069a3c56c3372214c9106c6c302fb318bc6c28d264487cd862d57,5b4dae72bda75b0aa0b983d6c561f71503fa7d618968b1ba2401257e5f490181,0.08428511768579483,11.950554594397545,481296384,100663296,0,0," Let's say the blue rope is x centimeters long. Then the red rope is 4x centimeters long. The yellow rope is x + 7 centimeters long. The total length is x + 4x + x + 7 = 37. Combining like terms, we get 6x + 7 = 37. Subtracting 7 from both sides, we get 6x = 30. Dividing both sides by 6, we get x = 5. So the blue rope is 5 centimeters long, the red rope is 4x = 20 centimeters long, and the yellow rope is x + 7 = 12 centimeters long. The answer is 20.
+
+"
+1168,joint,20,20,boundary,306,152,92d040a668c069a3c56c3372214c9106c6c302fb318bc6c28d264487cd862d57,5b4dae72bda75b0aa0b983d6c561f71503fa7d618968b1ba2401257e5f490181,0.08445192873477936,6.996892750263214,481296384,100663296,149,151," Let's say the blue rope is x centimeters long. Then the red rope is 4x centimeters long. The yellow rope is x + 7 centimeters long. The total length is x + 4x + x + 7 = 37. Combining like terms, we get 6x + 7 = 37. Subtracting 7 from both sides, we get 6x = 30. Dividing both sides by 6, we get x = 5. So the blue rope is 5 centimeters long, the red rope is 4x = 20 centimeters long, and the yellow rope is x + 7 = 12 centimeters long. The answer is 20.
+
+"
+1168,full,20,20,boundary,306,244,92d040a668c069a3c56c3372214c9106c6c302fb318bc6c28d264487cd862d57,8e52ee1d09b7de03d1a38f23b5885ced2373f8772f9df169a51fd3b007e9a824,0.08417987078428268,19.929127749055624,481296384,402653184,0,0," Let's denote the length of the blue rope as B, the yellow rope as Y, and the red rope as R. We know that R = 4B, B = Y - 7, and R + B + Y = 37. Substituting R and B in terms of Y into the equation R + B + Y = 37 gives us 4B + B + Y = 37. Since B = Y - 7, we substitute B to get 4(Y - 7) + (Y - 7) + Y = 37. Simplifying this equation gives us 4Y - 28 + Y - 7 + Y = 37, which further simplifies to 6Y - 35 = 37. Adding 35 to both sides gives us 6Y = 72. Dividing both sides by 6 gives us Y = 12. Since B = Y - 7, B = 12 - 7 = 5. And since R = 4B, R = 4 * 5 = 20. The answer is 20.
+
+"
+638,joint,12,12,boundary,293,121,612a4e04a4d60fe3ec47eee6ea56cd7728ac36f14054a116f9838c07647685e3,fca9f668ea752f3b4338225b067662498f36f2a2f4f69aa3b97be27fc1df58d1,0.08655766770243645,5.550388716161251,460849152,100663296,119,120," The cost of one apple is $5.20 / 4 = $1.30. The cost of one orange is $3.30 / 3 = $1.10. The cost of 5 apples is 5 * $1.30 = $6.50. The cost of 5 oranges is 5 * $1.10 = $5.50. The total cost is $6.50 + $5.50 = $12.00. The answer is $12.00.
+
+"
+638,full,12,12,boundary,293,121,612a4e04a4d60fe3ec47eee6ea56cd7728ac36f14054a116f9838c07647685e3,fca9f668ea752f3b4338225b067662498f36f2a2f4f69aa3b97be27fc1df58d1,0.08425890281796455,10.025159910321236,460849152,402653184,0,0," The cost of one apple is $5.20 / 4 = $1.30. The cost of one orange is $3.30 / 3 = $1.10. The cost of 5 apples is 5 * $1.30 = $6.50. The cost of 5 oranges is 5 * $1.10 = $5.50. The total cost is $6.50 + $5.50 = $12.00. The answer is $12.00.
+
+"
+638,shared,12,12,boundary,293,121,612a4e04a4d60fe3ec47eee6ea56cd7728ac36f14054a116f9838c07647685e3,fca9f668ea752f3b4338225b067662498f36f2a2f4f69aa3b97be27fc1df58d1,0.08450431376695633,9.512676481157541,460849152,100663296,0,0," The cost of one apple is $5.20 / 4 = $1.30. The cost of one orange is $3.30 / 3 = $1.10. The cost of 5 apples is 5 * $1.30 = $6.50. The cost of 5 oranges is 5 * $1.10 = $5.50. The total cost is $6.50 + $5.50 = $12.00. The answer is $12.00.
+
+"
+51,full,5,5,boundary,303,124,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,f422f9a137147f7a58b74af6205488d756473ab3b606fc29733925b7e3b3dbc3,0.08691398054361343,10.048034094274044,476577792,402653184,0,0," Tom's ship can travel at 10 miles per hour. He is sailing from 1 to 4 PM, so he travels for 3 hours. He then travels back at a rate of 6 mph. To find the time it takes him to get back, we need to find the distance he traveled and divide it by his speed. The distance he traveled is 10 miles/hour * 3 hours = 30 miles. The time it takes him to get back is 30 miles / 6 miles/hour = 5 hours. The answer is 5 hours.
+
+"
+51,shared,5,5,boundary,303,83,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,e2c426e057bdbf079febd699a9724a852d95cbc2ad28fd9f6f35955ad398bd54,0.08410243317484856,6.517422027885914,476577792,100663296,0,0," Tom's ship can travel at 10 miles per hour. He is sailing from 1 to 4 PM. That is 3 hours. So he travels 10 * 3 = 30 miles. He then travels back at a rate of 6 mph. So it takes him 30 / 6 = 5 hours to get back. The answer is 5.
+
+"
+51,joint,5,5,boundary,303,83,3d4b5a7b8d5daf3a1aae3547cc880c8eb4ca5444d88eac7a4b4d43e770c8044c,e2c426e057bdbf079febd699a9724a852d95cbc2ad28fd9f6f35955ad398bd54,0.08524065092206001,3.823134694248438,476577792,100663296,81,82," Tom's ship can travel at 10 miles per hour. He is sailing from 1 to 4 PM. That is 3 hours. So he travels 10 * 3 = 30 miles. He then travels back at a rate of 6 mph. So it takes him 30 / 6 = 5 hours to get back. The answer is 5.
+
+"
+615,shared,33,33,boundary,340,132,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,32c645c941b61aa2399d6f0410cce5a562ad3dfda004133329321fcf19b1859e,0.09507176280021667,10.388336330652237,534773760,100663296,0,0," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. In total, she spent $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,joint,33,33,boundary,340,132,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,32c645c941b61aa2399d6f0410cce5a562ad3dfda004133329321fcf19b1859e,0.0846433974802494,6.0398187935352325,534773760,100663296,131,131," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. In total, she spent $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+615,full,33,33,boundary,340,131,35a68d69d662e795d4e7222c22ba19b699a9c39fc50877fd914ed5491a1e7ce5,b8a214f5d605b560f2b8d8e59d3d4cece68a8baa81d1c53f5d777e12c59c3e52,0.08481581136584282,10.821815334260464,534773760,402653184,0,0," The aquarium cost $10.00. The rocks cost 2 * $2.50 = $5.00. The coral cost 3 * $2.00 = $6.00. The fish cost 20 * $0.50 = $10.00. The fish food cost $2.00. The total cost is $10.00 + $5.00 + $6.00 + $10.00 + $2.00 = $33.00. The answer is $33.00.
+
+"
+288,joint,3,3,boundary,311,69,b57d7636c96db7829a6f0c07522d7ce36506c522cb94c5eb38c0d6a3c89dff71,c2881923f021f149eca63f351edb47dc237d7aa01db2fafb9527cf9716e2002b,0.09103580564260483,3.35287319496274,489160704,100663296,66,68," Each flagstone weighs 75 pounds. 80 flagstones weigh 80 * 75 = 6000 pounds. The trucks can carry 2000 pounds. So, 6000 / 2000 = 3 trucks are needed. The answer is 3.
+
+"
+288,full,3,3,boundary,311,71,b57d7636c96db7829a6f0c07522d7ce36506c522cb94c5eb38c0d6a3c89dff71,6f04d6536c763d318398987a795b28e6f5d677115893a729e779e66f823b29a9,0.08466872200369835,5.6993950717151165,489160704,402653184,0,0," Each flagstone weighs 75 pounds. 80 flagstones weigh 80 * 75 = 6000 pounds. The delivery trucks can carry 2000 pounds each. So, 6000 / 2000 = 3 trucks are needed. The answer is 3.
+
+"
+288,shared,3,3,boundary,311,69,b57d7636c96db7829a6f0c07522d7ce36506c522cb94c5eb38c0d6a3c89dff71,c2881923f021f149eca63f351edb47dc237d7aa01db2fafb9527cf9716e2002b,0.0844794474542141,5.394851423799992,489160704,100663296,0,0," Each flagstone weighs 75 pounds. 80 flagstones weigh 80 * 75 = 6000 pounds. The trucks can carry 2000 pounds. So, 6000 / 2000 = 3 trucks are needed. The answer is 3.
+
+"
+1207,full,64,64,boundary,326,104,496c5174a9ddc28645d57015c71c1df0bb97be402a8b33c77fc0cd6530d9e40c,938fd21bd7362cebab7dbab7d9c6bb99ecab1a1b37e771298ff6b8c0abae3314,0.08719275519251823,8.416140116751194,512753664,402653184,0,0," Deandre caught 3 tunas. The first tuna weighed 56 kilograms, the second tuna weighed 46 kilograms, and the last tuna weighed 26 kilograms. The total weight of the tunas is 56 + 46 + 26 = 128 kilograms. Since a kilogram of tuna costs $0.50, Deandre will earn 128 * 0.50 = $64. The answer is $64.
+
+"
+1207,shared,64,64,boundary,326,106,496c5174a9ddc28645d57015c71c1df0bb97be402a8b33c77fc0cd6530d9e40c,0e2b358338d110d7a0f74049b760794a6e16ca4571a8181050b7b04a6164e75c,0.0845637321472168,8.329463087022305,512753664,100663296,0,0," Deandre caught 3 tunas. The first tuna weighs 56 kilograms, the second tuna weighs 46 kilograms, and the last tuna weighs 26 kilograms. So, the total weight of the tunas is 56 + 46 + 26 = 128 kilograms. Since a kilogram of tuna costs $0.50, Deandre will earn 128 * 0.50 = $64. The answer is $64.
+
+"
+1207,joint,64,64,boundary,326,106,496c5174a9ddc28645d57015c71c1df0bb97be402a8b33c77fc0cd6530d9e40c,0e2b358338d110d7a0f74049b760794a6e16ca4571a8181050b7b04a6164e75c,0.08438821882009506,4.935674801468849,512753664,100663296,103,105," Deandre caught 3 tunas. The first tuna weighs 56 kilograms, the second tuna weighs 46 kilograms, and the last tuna weighs 26 kilograms. So, the total weight of the tunas is 56 + 46 + 26 = 128 kilograms. Since a kilogram of tuna costs $0.50, Deandre will earn 128 * 0.50 = $64. The answer is $64.
+
+"
+1040,shared,736,736,boundary,312,116,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,d639ea4abaa02021b5b73597c29dee5540d4cab208074df1558f81cbf97705a8,0.08874406293034554,9.159016273915768,490733568,100663296,0,0," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 1/5 * 425 + 17 = 85 + 17 = 102 letters. On Wednesday, they delivered 2 * 102 + 5 = 204 + 5 = 209 letters. The total number of letters delivered Monday - Wednesday is 425 + 102 + 209 = 736. The answer is 736.
+
+"
+1040,joint,736,736,boundary,312,116,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,d639ea4abaa02021b5b73597c29dee5540d4cab208074df1558f81cbf97705a8,0.08457338437438011,5.281738720834255,490733568,100663296,115,115," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 1/5 * 425 + 17 = 85 + 17 = 102 letters. On Wednesday, they delivered 2 * 102 + 5 = 204 + 5 = 209 letters. The total number of letters delivered Monday - Wednesday is 425 + 102 + 209 = 736. The answer is 736.
+
+"
+1040,full,736,736,boundary,312,110,541e632893b02238ca73f9a7e7f70e261a57f98dd447b20e7b872fab9c5e56d9,2e2d5ab225c4d95300ba3321f1d250121c572e176a39e9314518f27e01b17b80,0.08457176014780998,8.923855997622013,490733568,402653184,0,0," On Monday, the post office delivered 425 letters. On Tuesday, they delivered 17 + 425 / 5 = 17 + 85 = 102 letters. On Wednesday, they delivered 2 * 102 + 5 = 204 + 5 = 209 letters. In total, they delivered 425 + 102 + 209 = 736 letters. The answer is 736.
+
+"
+1050,joint,655,1630,boundary,300,43,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,c3e3c5e49f992bfae3c95e1848cc67396f3b9ae773ee2738f4a0c4b63193a8f4,0.08462267741560936,2.063526075333357,471859200,100663296,40,42," Bernice has driven 325 kilometers. She needs to drive 1955 - 325 = 1630 kilometers. The answer is 1630.
+
+"
+1050,full,655,655,boundary,300,66,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,77446f7cfd68a2b0f28db69fdcc82e0249694cbe7cfdc5829d14bf89849e5fbf,0.08878489211201668,5.535760004073381,471859200,402653184,0,0," Bernice has driven 325 kilometers for 4 days, so she has driven 325 * 4 = 1300 kilometers. She still needs to drive 1955 - 1300 = 655 kilometers. The answer is 655.
+
+"
+1050,shared,655,1630,boundary,300,43,3a838f3a2dce8280c9c732edda2457af71407105786b219ab1513e190beb31d1,c3e3c5e49f992bfae3c95e1848cc67396f3b9ae773ee2738f4a0c4b63193a8f4,0.08435274288058281,3.3136546090245247,471859200,100663296,0,0," Bernice has driven 325 kilometers. She needs to drive 1955 - 325 = 1630 kilometers. The answer is 1630.
+
+"

@@ -1,0 +1,9 @@
+{
+  "complete": false,
+  "points": 1,
+  "paired_points": 0,
+  "latency_requests": 128,
+  "models_with_data": [
+    "inkling-2-mini"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "model": "parcae-770m",
+  "budget_gib": 10,
+  "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "full",
+  "status": "measured",
+  "batch": 34,
+  "calibration_tokens_s": 1192.0938421695112,
+  "finalists": [
+    {
+      "batch": 34,
+      "calibration_tokens_s": 1192.0938421695112
+    },
+    {
+      "batch": 29,
+      "calibration_tokens_s": 1116.223979228116
+    },
+    {
+      "batch": 25,
+      "calibration_tokens_s": 1065.175562946954
+    }
+  ],
+  "largest_tested_feasible": 34,
+  "first_larger_failure": 35,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    8,
+    17,
+    25,
+    29,
+    34
+  ],
+  "output_tokens_s": 1197.62100663006,
+  "confirmation_repeats": 1,
+  "min_tokens_s": 1197.62100663006,
+  "max_tokens_s": 1197.62100663006
+}

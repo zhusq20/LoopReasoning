@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+142,full,140,140,boundary,301,65,03617d240b41365667d0219b77e2b6339b28edaeb1026fcd0a975b8938a8af53,8c8f594e47e917fe5af51d919209645a082e5833d4807a160e34d5147fb881bd,0.09817324578762054,5.6696597672998905,473432064,402653184,0,0," Jordan plays video games for 2 hours every day. He earns $10 an hour. So he would earn 2 * 10 = $20 a day. In one week, he would earn 7 * 20 = $140. The answer is 140.
+
+"
+142,shared,140,140,boundary,301,65,03617d240b41365667d0219b77e2b6339b28edaeb1026fcd0a975b8938a8af53,9a23aee2467be05f18bf49b39464d315310d0441eb7dc38dd3b519a07dd45df1,0.09281934797763824,5.515972785651684,473432064,100663296,0,0," Jordan plays video games for 2 hours every day. He earns $10 an hour. So he would earn 2 * 10 = $20 a day. In one week, he would earn 20 * 7 = $140. The answer is $140.
+
+"
+142,joint,140,140,boundary,301,65,03617d240b41365667d0219b77e2b6339b28edaeb1026fcd0a975b8938a8af53,9a23aee2467be05f18bf49b39464d315310d0441eb7dc38dd3b519a07dd45df1,0.09227033331990242,3.294864658266306,473432064,100663296,62,64," Jordan plays video games for 2 hours every day. He earns $10 an hour. So he would earn 2 * 10 = $20 a day. In one week, he would earn 20 * 7 = $140. The answer is $140.
+
+"
+679,shared,576,576,boundary,281,61,11792f70beab40e5f820d5c6b630d6660fa1f90b5d504b8c2e53748aa3fb358c,9e8bf18e016af5754fad548f3fc9d2735813ffddddace8e7c67820586d98bdf0,0.09832218289375305,5.1711963675916195,441974784,100663296,0,0," If 6 potatoes make 36 hash browns, then 1 potato makes 36 / 6 = 6 hash browns. So 96 potatoes make 96 * 6 = 576 hash browns. The answer is 576.
+
+"
+679,joint,576,576,boundary,281,61,11792f70beab40e5f820d5c6b630d6660fa1f90b5d504b8c2e53748aa3fb358c,9e8bf18e016af5754fad548f3fc9d2735813ffddddace8e7c67820586d98bdf0,0.0921214185655117,3.0642099790275097,441974784,100663296,59,60," If 6 potatoes make 36 hash browns, then 1 potato makes 36 / 6 = 6 hash browns. So 96 potatoes make 96 * 6 = 576 hash browns. The answer is 576.
+
+"
+679,full,576,576,boundary,281,61,11792f70beab40e5f820d5c6b630d6660fa1f90b5d504b8c2e53748aa3fb358c,9e8bf18e016af5754fad548f3fc9d2735813ffddddace8e7c67820586d98bdf0,0.09106683358550072,5.357991591095924,441974784,402653184,0,0," If 6 potatoes make 36 hash browns, then 1 potato makes 36 / 6 = 6 hash browns. So 96 potatoes make 96 * 6 = 576 hash browns. The answer is 576.
+
+"
+838,joint,15,15,boundary,312,83,efe1f721b98f9b08dd267e8f58dd82d98ac4c2ae6dbf7204b43d53c2015e7b34,0f85bc79799367b75b2e9ee08378fa589c379ee83cb386072837c130fcd19f8a,0.09512977674603462,4.142238471657038,490733568,100663296,81,82," Adam slices 3 large apples into 3 * 5 = 15 slices and 5 small apples into 5 * 3 = 15 slices. So he has 15 + 15 = 30 slices. He eats 15 slices, so there are 30 - 15 = 15 slices left. The answer is 15.
+
+"
+838,full,15,15,boundary,312,83,efe1f721b98f9b08dd267e8f58dd82d98ac4c2ae6dbf7204b43d53c2015e7b34,0f85bc79799367b75b2e9ee08378fa589c379ee83cb386072837c130fcd19f8a,0.09301594272255898,7.310379218310118,490733568,402653184,0,0," Adam slices 3 large apples into 3 * 5 = 15 slices and 5 small apples into 5 * 3 = 15 slices. So he has 15 + 15 = 30 slices. He eats 15 slices, so there are 30 - 15 = 15 slices left. The answer is 15.
+
+"
+838,shared,15,15,boundary,312,83,efe1f721b98f9b08dd267e8f58dd82d98ac4c2ae6dbf7204b43d53c2015e7b34,0f85bc79799367b75b2e9ee08378fa589c379ee83cb386072837c130fcd19f8a,0.09120124578475952,7.088109169155359,490733568,100663296,0,0," Adam slices 3 large apples into 3 * 5 = 15 slices and 5 small apples into 5 * 3 = 15 slices. So he has 15 + 15 = 30 slices. He eats 15 slices, so there are 30 - 15 = 15 slices left. The answer is 15.
+
+"
+901,full,1,2,boundary,330,71,f8a2d0690938286a73df523af9074aadfa86cee17add9f6e4e3b2166ad9d1fc6,2b13555c46f83712ed68f2851794e55b70b1fb62d6370e21c8b8f65022c6a3b7,0.09706172719597816,6.264142662286758,519045120,402653184,0,0," Calvin and his wife will eat 2 bowls of soup. The two children will eat 2 bowls of soup. There will be 8 - 2 - 2 = 4 bowls of soup left. Each child will be able to have 4 / 2 = 2 bowls of soup for lunch. The answer is 2.
+
+"
+901,shared,1,2,boundary,330,78,f8a2d0690938286a73df523af9074aadfa86cee17add9f6e4e3b2166ad9d1fc6,dfdc568371a1b86293cf9477772895830f5a5f3c19ffc003053e32e893ca3d77,0.09132478758692741,6.664106357842684,519045120,100663296,0,0," Calvin and his wife are adults, so they will eat 2 bowls. Their two children will eat 2 bowls. The pot can fill 4 adult bowls or 8 child bowls. Since 4 bowls are eaten, 4 child bowls are left. Each child can have 4 / 2 = 2 bowls of soup for lunch. The answer is 2.
+
+"
+901,joint,1,2,boundary,330,74,f8a2d0690938286a73df523af9074aadfa86cee17add9f6e4e3b2166ad9d1fc6,67763e8d78e34e3a797bd13ff23f9305a216ec694b27567b4200bade5fcdfacb,0.0914468988776207,3.8093420416116714,519045120,100663296,69,73," Calvin and his wife are adults, so they will eat 2 bowls. Their two children will eat 2 bowls. The pot can fill 4 adult bowls or 8 child bowls. Since 4 bowls are eaten, 4 bowls are left. The children can eat 4 / 2 = 2 bowls each. The answer is 2.
+
+"
+542,shared,7,7,boundary,309,90,81b8035e0a358eafe338ee9d9a7cdcb0c2d55c531bd18f03322a0fe5711366de,43d887a67d966b621019cfb7ca1efa0648ff0b5deb1068857088c19da1a1d19c,0.09277377650141716,7.65656265988946,486014976,100663296,0,0," The total cost of the fruits is 3 * $1.50 + 5 * $0.80 + 6 * $0.75 = $4.50 + $4.00 + $4.50 = $13.00. Verna gave $20, so she received $20 - $13 = $7 in change. The answer is $7.
+
+"
+542,joint,7,7,boundary,309,90,81b8035e0a358eafe338ee9d9a7cdcb0c2d55c531bd18f03322a0fe5711366de,43d887a67d966b621019cfb7ca1efa0648ff0b5deb1068857088c19da1a1d19c,0.09240991622209549,4.524936333298683,486014976,100663296,87,89," The total cost of the fruits is 3 * $1.50 + 5 * $0.80 + 6 * $0.75 = $4.50 + $4.00 + $4.50 = $13.00. Verna gave $20, so she received $20 - $13 = $7 in change. The answer is $7.
+
+"
+542,full,7,7,boundary,309,139,81b8035e0a358eafe338ee9d9a7cdcb0c2d55c531bd18f03322a0fe5711366de,9f4f1e9c1eb4853b064c72b6ff8fb45d3f57eb55b413700ca4a07c1d07b1b449,0.09201110899448395,12.227715741842985,486014976,402653184,0,0," The total cost of the apples is 3 * $1.50 = $4.50. The total cost of the oranges is 5 * $0.80 = $4.00. The total cost of the peaches is 6 * $0.75 = $4.50. The total cost of all the fruit is $4.50 + $4.00 + $4.50 = $13.00. Verna gave $20, so she received $20 - $13.00 = $7.00 in change. The answer is $7.00.
+
+"
+561,joint,180,180,boundary,297,94,328226bc38cfea06084c476aa05673a65495f9eab788b7a283cf346abe546826,db75cbbdec317b2b4320077172c7d7ac15f9076606cdfd640fcbeb16e4252091,0.09349359571933746,4.6248117089271545,467140608,100663296,93,93," Mark weighs 150 pounds. Susan weighs 150 - 20 = 130 pounds. Bob weighs 2 * 130 = 260 pounds. The total weight is 150 + 130 + 260 = 540 pounds. The average weight is 540 / 3 = 180 pounds. The answer is 180.
+
+"
+561,full,180,180,boundary,297,99,328226bc38cfea06084c476aa05673a65495f9eab788b7a283cf346abe546826,13a04f0c65c1ebb29a0a1a877682524f18b12d12c888037ef4faac59155a9660,0.09284461289644241,8.707154218107462,467140608,402653184,0,0," Mark weighs 150 pounds. Susan weighs 150 - 20 = 130 pounds. Bob weighs 2 * 130 = 260 pounds. The total weight of the 3 friends is 150 + 130 + 260 = 540 pounds. The average weight is 540 / 3 = 180 pounds. The answer is 180.
+
+"
+561,shared,180,180,boundary,297,94,328226bc38cfea06084c476aa05673a65495f9eab788b7a283cf346abe546826,db75cbbdec317b2b4320077172c7d7ac15f9076606cdfd640fcbeb16e4252091,0.09133722633123398,8.003213927149773,467140608,100663296,0,0," Mark weighs 150 pounds. Susan weighs 150 - 20 = 130 pounds. Bob weighs 2 * 130 = 260 pounds. The total weight is 150 + 130 + 260 = 540 pounds. The average weight is 540 / 3 = 180 pounds. The answer is 180.
+
+"
+447,full,5,5,boundary,304,103,adccdb22fc694881bc52ed25f3c4b5dcaa046734a00f9e1b5c65bd9ab2290974,7971eac567d3c40939a81db583347a932cece264a49f39d9df4f63e0353b2d34,0.09411405026912689,9.198532924056053,478150656,402653184,0,0," Joey had 214 points before his turn. He scored 26 points, so he now has 214 + 26 = 240 points. Marcy had 225 points before her turn. She scored 10 points, so she now has 225 + 10 = 235 points. Joey is winning by 240 - 235 = 5 points. The answer is 5.
+
+"
+447,shared,5,5,boundary,304,63,adccdb22fc694881bc52ed25f3c4b5dcaa046734a00f9e1b5c65bd9ab2290974,dffb6707d5cc7bd558400b475c1ce30923f9e45e40bf989900c1f0149131ec3c,0.09137991070747375,5.385495342314243,478150656,100663296,0,0," Joey has 214 + 26 = 240 points. Marcy has 225 + 10 = 235 points. Joey is winning by 240 - 235 = 5 points. The answer is 5.
+
+"
+447,joint,5,5,boundary,304,63,adccdb22fc694881bc52ed25f3c4b5dcaa046734a00f9e1b5c65bd9ab2290974,dffb6707d5cc7bd558400b475c1ce30923f9e45e40bf989900c1f0149131ec3c,0.09232912957668304,3.1565528251230717,478150656,100663296,61,62," Joey has 214 + 26 = 240 points. Marcy has 225 + 10 = 235 points. Joey is winning by 240 - 235 = 5 points. The answer is 5.
+
+"
+824,shared,52,52,boundary,311,67,ed80aba788c394b4218ec30d3623f2893352e8700eefcb3f0ed36da14af90446,34265cf2b9b98909211213c325faa78ed3aee0239fc1c329b9617c70de910146,0.09304530546069145,5.731645315885544,489160704,100663296,0,0," Kimberly bought 8 * 11 = 88 tins of cat food and 6 * 6 = 36 tins of dog food. So she bought 88 - 36 = 52 more tins of cat food than dog food. The answer is 52.
+
+"
+824,joint,52,52,boundary,311,67,ed80aba788c394b4218ec30d3623f2893352e8700eefcb3f0ed36da14af90446,34265cf2b9b98909211213c325faa78ed3aee0239fc1c329b9617c70de910146,0.09126373007893562,3.305606469511986,489160704,100663296,66,66," Kimberly bought 8 * 11 = 88 tins of cat food and 6 * 6 = 36 tins of dog food. So she bought 88 - 36 = 52 more tins of cat food than dog food. The answer is 52.
+
+"
+824,full,52,52,boundary,311,66,ed80aba788c394b4218ec30d3623f2893352e8700eefcb3f0ed36da14af90446,26d73281a4844a48c1d63830bf8a79c9285f9215a7830996aeef838f7d3e19d9,0.09247615933418274,5.797956764698029,489160704,402653184,0,0," Kimberly bought 8 * 11 = 88 tins of cat food and 6 * 6 = 36 tins of dog food. She bought 88 - 36 = 52 more tins of cat food than dog food. The answer is 52.
+
+"
+1139,joint,1,1,boundary,322,80,1e1ab6c1c1477abf3deeb29160f6749a2ec8bdcaa8b34ad9ac0c6ba0efec643c,9e77475c9edc271f0916a64a55eed2624834cf56e7aacc1446561a104c5163b1,0.09511597454547882,4.0771030224859715,506462208,100663296,77,79," The cost of 4 packs of bagels is 4 * $10 = $40. With a 10% discount, the cost is $40 - $4 = $36. The cost of each bagel is $36 / (4 * 9) = $36 / 36 = $1. The answer is $1.
+
+"
+1139,full,1,1,boundary,322,85,1e1ab6c1c1477abf3deeb29160f6749a2ec8bdcaa8b34ad9ac0c6ba0efec643c,88304e2ce6197cba370db01ca62af7d2f4850ebbaffd83f1931486dd622e5cea,0.09213846176862717,7.53435181081295,506462208,402653184,0,0," The cost of 4 packs of bagels is 4 * $10 = $40. With a 10% discount, the cost is $40 - $4 = $36. The total number of bagels is 4 * 9 = 36. The cost per bagel is $36 / 36 = $1. The answer is $1.
+
+"
+1139,shared,1,1,boundary,322,80,1e1ab6c1c1477abf3deeb29160f6749a2ec8bdcaa8b34ad9ac0c6ba0efec643c,9e77475c9edc271f0916a64a55eed2624834cf56e7aacc1446561a104c5163b1,0.09133128449320793,6.817286290228367,506462208,100663296,0,0," The cost of 4 packs of bagels is 4 * $10 = $40. With a 10% discount, the cost is $40 - $4 = $36. The cost of each bagel is $36 / (4 * 9) = $36 / 36 = $1. The answer is $1.
+
+"
+303,full,1300,1300,boundary,336,161,f1443857326759a3d336ff4cc6534f9b8f40217ce30c26096a11069f224e971d,a49334feed10d3fadd79bd7d545c324ad1dd5e33e3fdf29127cb189e704dcc6d,0.09618768841028214,14.308437313884497,528482304,402653184,0,0," Elise has been selling her Dad's collection of 250 books for three years. There are currently 50 unsold books, so she has sold 250 - 50 = 200 books. She sold twice as many books in the first year as she has sold in the current year, so she sold 2 * 45 = 90 books in the first year. She sold 45 books this year, so she sold 200 - 90 - 45 = 65 books in the second year. Each book sells at 20$, so she earned 65 * 20 = 1300$ in the second year. The answer is 1300.
+
+"
+303,shared,1300,2200,boundary,336,167,f1443857326759a3d336ff4cc6534f9b8f40217ce30c26096a11069f224e971d,bca70f423f04a8eebcacfd44eccc3ac551aeb495a73d8b2e8717451d55dc1f1d,0.09370575845241547,14.328660000115633,528482304,100663296,0,0," Elise has been selling her Dad's collection of 250 books for three years. Each book sells at 20$. She sold twice as many books in the first year as she has sold in the current year. There are currently 50 unsold books, and her sales number this year is 45. So, she sold 250 - 50 = 200 books in total. She sold 2 * 45 = 90 books in the first year. So, she sold 200 - 90 = 110 books in the second year. The total amount of money she earned in the second year is 110 * 20 = 2200. The answer is 2200.
+
+"
+303,joint,1300,2200,boundary,336,167,f1443857326759a3d336ff4cc6534f9b8f40217ce30c26096a11069f224e971d,bca70f423f04a8eebcacfd44eccc3ac551aeb495a73d8b2e8717451d55dc1f1d,0.09117280691862106,8.409925930202007,528482304,100663296,162,166," Elise has been selling her Dad's collection of 250 books for three years. Each book sells at 20$. She sold twice as many books in the first year as she has sold in the current year. There are currently 50 unsold books, and her sales number this year is 45. So, she sold 250 - 50 = 200 books in total. She sold 2 * 45 = 90 books in the first year. So, she sold 200 - 90 = 110 books in the second year. The total amount of money she earned in the second year is 110 * 20 = 2200. The answer is 2200.
+
+"
+1187,shared,5,5,boundary,306,85,7b1a79ce14fa22ab63b3f421cdf1c9813d8f26962483eb17cf1abf10eb1e1b3b,2d0d9ae8568a1b3faf82a2684fb9e75f846f440e72859554847cbc32c9b6c361,0.0928763709962368,7.25166941434145,481296384,100663296,0,0," Jay can build 20 snowballs in an hour, but 2 melt every 15 minutes. So, in an hour, he will have 20 - 2 * 4 = 20 - 8 = 12 snowballs. To have 60 snowballs, he needs 60 / 12 = 5 hours. The answer is 5 hours.
+
+"
+1187,joint,5,3.33,boundary,306,81,7b1a79ce14fa22ab63b3f421cdf1c9813d8f26962483eb17cf1abf10eb1e1b3b,387a6ba661706497a82a6ce1ab478994d30bf17ff0ddad757cc2f8de5def4a5c,0.09122034907341003,4.0731681026518345,481296384,100663296,78,80," Jay can build 20 snowballs in an hour, but 2 melt every 15 minutes. So, he can build 20 - 2 = 18 snowballs in an hour. To build 60 snowballs, it will take 60 / 18 = 3.33 hours. The answer is 3.33 hours.
+
+"
+1187,full,5,5,boundary,306,88,7b1a79ce14fa22ab63b3f421cdf1c9813d8f26962483eb17cf1abf10eb1e1b3b,205312fd1c499000b823b4c56e574645e1f0b35f67b09c3d5e80412a9893713a,0.09080719202756882,7.737513355910778,481296384,402653184,0,0," Jay can build 20 snowballs in an hour, but 2 melt every 15 minutes. So, in 1 hour, he will have 20 - 2 * 4 = 20 - 8 = 12 snowballs. To have 60 snowballs, he needs to build 60 / 12 = 5 hours. The answer is 5 hours.
+
+"
+645,joint,48,48,boundary,291,59,803260c8d570a1047bab2a31f12e91faa3e05abcc60b6b285c42d450c51b9d8e,63857c0010475f8a6318a1245c918e4ccf9096cb24ef4ebc66d4b46640b7599a,0.09514570608735085,2.9662323333323,457703424,100663296,57,58," Each bag of flour is divided into 8 portions of 2 kilograms each. So each bag has 8 * 2 = 16 kilograms of flour. Three bags have 3 * 16 = 48 kilograms of flour. The answer is 48.
+
+"
+645,full,48,48,boundary,291,51,803260c8d570a1047bab2a31f12e91faa3e05abcc60b6b285c42d450c51b9d8e,be52c7b65b1a8e608121e92e80c862c0a34f624795e363da98b782fd4b0143da,0.09164787083864212,4.463833328336477,457703424,402653184,0,0," Each bag has 8 portions of 2 kilograms each, so each bag has 8 * 2 = 16 kilograms. Three bags have 3 * 16 = 48 kilograms. The answer is 48.
+
+"
+645,shared,48,48,boundary,291,59,803260c8d570a1047bab2a31f12e91faa3e05abcc60b6b285c42d450c51b9d8e,63857c0010475f8a6318a1245c918e4ccf9096cb24ef4ebc66d4b46640b7599a,0.09190728515386581,5.012643035501242,457703424,100663296,0,0," Each bag of flour is divided into 8 portions of 2 kilograms each. So each bag has 8 * 2 = 16 kilograms of flour. Three bags have 3 * 16 = 48 kilograms of flour. The answer is 48.
+
+"
+257,full,5600,5600,boundary,306,125,a0055b6c9a4f19ef1e02e12cb04060bebdce7c274911491b70b5bb746e868527,c34623a32fd2a4d1b7acfb5e0db71df21ffe6d8beb1d711be2c1b2a21ac267f0,0.09137772023677826,11.046780750155449,481296384,402653184,0,0," The redwood is 200 feet tall, so it has 200 / 10 = 20 sections. Each section weighs 400 pounds, so the redwood weighs 20 * 400 = 8000 pounds. Termites ate 30% of the wood, so they ate 0.3 * 8000 = 2400 pounds. The redwood now weighs 8000 - 2400 = 5600 pounds. The answer is 5600.
+
+"
+257,shared,5600,5600,boundary,306,125,a0055b6c9a4f19ef1e02e12cb04060bebdce7c274911491b70b5bb746e868527,c34623a32fd2a4d1b7acfb5e0db71df21ffe6d8beb1d711be2c1b2a21ac267f0,0.09150563180446625,10.689525075256824,481296384,100663296,0,0," The redwood is 200 feet tall, so it has 200 / 10 = 20 sections. Each section weighs 400 pounds, so the redwood weighs 20 * 400 = 8000 pounds. Termites ate 30% of the wood, so they ate 0.3 * 8000 = 2400 pounds. The redwood now weighs 8000 - 2400 = 5600 pounds. The answer is 5600.
+
+"
+257,joint,5600,5600,boundary,306,125,a0055b6c9a4f19ef1e02e12cb04060bebdce7c274911491b70b5bb746e868527,c34623a32fd2a4d1b7acfb5e0db71df21ffe6d8beb1d711be2c1b2a21ac267f0,0.09096813574433327,6.186156544834375,481296384,100663296,123,124," The redwood is 200 feet tall, so it has 200 / 10 = 20 sections. Each section weighs 400 pounds, so the redwood weighs 20 * 400 = 8000 pounds. Termites ate 30% of the wood, so they ate 0.3 * 8000 = 2400 pounds. The redwood now weighs 8000 - 2400 = 5600 pounds. The answer is 5600.
+
+"
+508,shared,120,120,boundary,308,71,92d8c11aa8de4659eefcb522b9149ad4b774dc6a3d557c60ee4fbc6ce92b0867,d57ddc462d5015b4f46a54f7e726eadf6a158f40066dd329c9f13955377e38ad,0.09219477325677872,5.998368836939335,484442112,100663296,0,0," The farm has 30 cows and 20 sheep. The zoo has 20 sheep and 2 * 30 = 60 cows. The farm and zoo have 30 + 20 + 60 + 20 = 120 animals combined. The answer is 120.
+
+"
+508,joint,120,120,boundary,308,71,92d8c11aa8de4659eefcb522b9149ad4b774dc6a3d557c60ee4fbc6ce92b0867,d57ddc462d5015b4f46a54f7e726eadf6a158f40066dd329c9f13955377e38ad,0.09091637283563614,3.475760817527771,484442112,100663296,70,70," The farm has 30 cows and 20 sheep. The zoo has 20 sheep and 2 * 30 = 60 cows. The farm and zoo have 30 + 20 + 60 + 20 = 120 animals combined. The answer is 120.
+
+"
+508,full,120,100,boundary,308,65,92d8c11aa8de4659eefcb522b9149ad4b774dc6a3d557c60ee4fbc6ce92b0867,a813633fa1aab6a1cd2afeb8d7f0f22ed646a9d5dc3be3dde6e1e66f347d01ed,0.09113621339201927,5.659494441002607,484442112,402653184,0,0," The farm has 30 cows and 10 sheep. The zoo has 40 cows and 20 sheep. So the farm and zoo have 30 + 10 + 40 + 20 = 100 animals combined. The answer is 100.
+
+"
+428,joint,26,26,boundary,327,118,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,ef2c44e21cebee44e1bae62c1f6e249821ea3037c89db5d6bae026f562b613c5,0.09375685825943947,5.912212509661913,514326528,100663296,115,117," The caterer prepared enough hotdogs for 36 guests to have one hotdog and for 18 guests to have two hotdogs. This means he prepared enough for 36 + 18 = 54 hotdogs. Since 40 guests showed up and everyone wanted a second hotdog, he would need 40 + 40 = 80 hotdogs. He only had 54, so 80 - 54 = 26 guests did not get a second hotdog. The answer is 26.
+
+"
+428,full,26,40,boundary,327,125,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,2dc7bdf2ad45beff258519db3106e8d2b2a9e50e17317f027062ee20f04657c8,0.09157729893922806,11.01092517003417,514326528,402653184,0,0," The caterer prepared enough hotdogs for 36 + 36/2 = 36 + 18 = 54 people. 40 guests showed up, and everyone wanted a second hotdog. So, 40 - 54 = -14, but since you can't have a negative number of guests, the caterer only had enough hotdogs for 54 - 40 = 14 guests to have a second hotdog. The answer is 40 - 14 = 26 guests did not get a second hotdog.
+
+"
+428,shared,26,26,boundary,327,118,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,ef2c44e21cebee44e1bae62c1f6e249821ea3037c89db5d6bae026f562b613c5,0.09076088294386864,10.07150099426508,514326528,100663296,0,0," The caterer prepared enough hotdogs for 36 guests to have one hotdog and for 18 guests to have two hotdogs. This means he prepared enough for 36 + 18 = 54 hotdogs. Since 40 guests showed up and everyone wanted a second hotdog, he would need 40 + 40 = 80 hotdogs. He only had 54, so 80 - 54 = 26 guests did not get a second hotdog. The answer is 26.
+
+"
+722,full,255,255,boundary,351,116,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,3dd0a04f1d07608f268bdbdd2235a6a36f0838f4b80a571dba04ed3b3331165a,0.09797481819987297,10.170704659074545,552075264,402653184,0,0," If Ron fixes the pothole, he will have to pay $120 for the fine and $25 * 3 = $75 for the asphalt. So he will have to pay $120 + $75 = $195. If he doesn't fix the pothole, he will have to pay $450 for the damage to his car. So he will save $450 - $195 = $255 by fixing the pothole. The answer is $255.
+
+"
+722,shared,255,255,boundary,351,85,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,8b066e85ad379fae9db88eb083148026ea0f0b4a50f0ff61265c0fe85967c7a8,0.09196410328149796,7.204974815249443,552075264,100663296,0,0," If Ron doesn't fix the pothole, he will have to pay $450. If he fixes it, he will have to pay $120 + 3 * $25 = $120 + $75 = $195. So he will save $450 - $195 = $255. The answer is 255.
+
+"
+722,joint,255,255,boundary,351,85,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,ee95f12686843421e4196959c274bc509a92ddb129f3497be0822d4b9dc73f94,0.0921102836728096,4.248828213661909,552075264,100663296,82,84," If Ron doesn't fix the pothole, he will have to pay $450. If he fixes it, he will have to pay $120 + 3 * $25 = $120 + $75 = $195. So he will save $450 - $195 = $255. The answer is $255.
+
+"
+294,shared,3,3,boundary,310,97,e32b714a0429da3271be86e85e674cd8f9766c3bd576fcc10a9289de2ef6ec15,fa426f31eb4b9e1ecd987e4a5bc2c6a31b1f6c5b5db371924e722df402e14c31,0.09286168217658997,8.275327783077955,487587840,100663296,0,0," The oldest son is 8 years old, so he washed 8 oranges. The youngest son is half as old as the oldest, so he is 8 / 2 = 4 years old. He washed 4 oranges. In total, the sons washed 8 + 4 = 12 oranges. There were 15 oranges, so there are 15 - 12 = 3 oranges left unwashed. The answer is 3.
+
+"
+294,joint,3,3,boundary,310,97,e32b714a0429da3271be86e85e674cd8f9766c3bd576fcc10a9289de2ef6ec15,fa426f31eb4b9e1ecd987e4a5bc2c6a31b1f6c5b5db371924e722df402e14c31,0.09106216207146645,4.8598497696220875,487587840,100663296,94,96," The oldest son is 8 years old, so he washed 8 oranges. The youngest son is half as old as the oldest, so he is 8 / 2 = 4 years old. He washed 4 oranges. In total, the sons washed 8 + 4 = 12 oranges. There were 15 oranges, so there are 15 - 12 = 3 oranges left unwashed. The answer is 3.
+
+"
+294,full,3,3,boundary,310,97,e32b714a0429da3271be86e85e674cd8f9766c3bd576fcc10a9289de2ef6ec15,fa426f31eb4b9e1ecd987e4a5bc2c6a31b1f6c5b5db371924e722df402e14c31,0.09129725396633148,8.499287530779839,487587840,402653184,0,0," The oldest son is 8 years old, so he washed 8 oranges. The youngest son is half as old as the oldest, so he is 8 / 2 = 4 years old. He washed 4 oranges. In total, the sons washed 8 + 4 = 12 oranges. There were 15 oranges, so there are 15 - 12 = 3 oranges left unwashed. The answer is 3.
+
+"
+17,joint,57500,57500,boundary,311,112,7f0d0cddfb51ad11385670fdcaffc9a009acaf8f137d712f0cdd905f8866fa99,bcf0dd3e3c02ec9ceb080430beadb421a65728d03cd6322d074a31eee0cbcbc7,0.09055383130908012,5.512345008552074,489160704,100663296,111,111," Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. She works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach. So her annual salary is $20 * 35 * 50 + $30 * 15 * 50 = $35000 + $22500 = $57500. The answer is $57500.
+
+"
+17,full,57500,57500,boundary,311,112,7f0d0cddfb51ad11385670fdcaffc9a009acaf8f137d712f0cdd905f8866fa99,bcf0dd3e3c02ec9ceb080430beadb421a65728d03cd6322d074a31eee0cbcbc7,0.09110509604215622,9.800720158964396,489160704,402653184,0,0," Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. She works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach. So her annual salary is $20 * 35 * 50 + $30 * 15 * 50 = $35000 + $22500 = $57500. The answer is $57500.
+
+"
+17,shared,57500,57500,boundary,311,112,7f0d0cddfb51ad11385670fdcaffc9a009acaf8f137d712f0cdd905f8866fa99,bcf0dd3e3c02ec9ceb080430beadb421a65728d03cd6322d074a31eee0cbcbc7,0.09117167815566063,9.553815554827452,489160704,100663296,0,0," Jill gets paid $20 per hour to teach and $30 to be a cheerleading coach. She works 50 weeks a year, 35 hours a week as a teacher and 15 hours a week as a coach. So her annual salary is $20 * 35 * 50 + $30 * 15 * 50 = $35000 + $22500 = $57500. The answer is $57500.
+
+"
+1095,full,270,270,boundary,300,112,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,732c242144604472a9f3ac4111fd855ca69222545ca5d9f7921713ec5f374010,0.09322555363178253,9.843576025217772,471859200,402653184,0,0," The first train is traveling 60 miles per hour. The second train is traveling half that distance per hour, which is 60 / 2 = 30 miles per hour. After 3 hours, the first train will have traveled 60 * 3 = 180 miles. The second train will have traveled 30 * 3 = 90 miles. The distance between them will be 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,shared,270,270,boundary,300,112,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,732c242144604472a9f3ac4111fd855ca69222545ca5d9f7921713ec5f374010,0.09083263203501701,9.543488122522831,471859200,100663296,0,0," The first train is traveling 60 miles per hour. The second train is traveling half that distance per hour, which is 60 / 2 = 30 miles per hour. After 3 hours, the first train will have traveled 60 * 3 = 180 miles. The second train will have traveled 30 * 3 = 90 miles. The distance between them will be 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,joint,270,270,boundary,300,112,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,732c242144604472a9f3ac4111fd855ca69222545ca5d9f7921713ec5f374010,0.09123813360929489,5.601886533200741,471859200,100663296,109,111," The first train is traveling 60 miles per hour. The second train is traveling half that distance per hour, which is 60 / 2 = 30 miles per hour. After 3 hours, the first train will have traveled 60 * 3 = 180 miles. The second train will have traveled 30 * 3 = 90 miles. The distance between them will be 180 + 90 = 270 miles. The answer is 270.
+
+"
+328,shared,2,2,boundary,301,88,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c472c6819ab8fd2b23ee098695de77d6d3e6be142c3d906eba3a6400f02fec71,0.09291601926088333,7.486986368894577,473432064,100663296,0,0," The phone is at 60% charged. It needs to charge 40% more. Since it charges 1% per 3 minutes, it will take 40 * 3 = 120 minutes to fully charge. There are 60 minutes in an hour, so 120 minutes is 120 / 60 = 2 hours. The answer is 2.
+
+"
+328,joint,2,2,boundary,301,88,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c472c6819ab8fd2b23ee098695de77d6d3e6be142c3d906eba3a6400f02fec71,0.09218528121709824,4.490994658321142,473432064,100663296,84,87," The phone is at 60% charged. It needs to charge 40% more. Since it charges 1% per 3 minutes, it will take 40 * 3 = 120 minutes to fully charge. There are 60 minutes in an hour, so 120 minutes is 120 / 60 = 2 hours. The answer is 2.
+
+"
+328,full,2,2,boundary,301,88,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,5f0008a4d08fc1ae3cc2af0348a98d39630ff115c864d72a5a18cd33d49a859d,0.0928550660610199,7.782287497073412,473432064,402653184,0,0," The phone is at 60% charged. It needs to charge 40% more. It charges 1% every 3 minutes. So it will take 40 * 3 = 120 minutes to fully charge. There are 60 minutes in an hour, so 120 minutes is 120 / 60 = 2 hours. The answer is 2.
+
+"
+405,joint,50,50,boundary,347,79,658665c4fcff341e273a74c02dbbef5266532768a1d97ac6b7b69a55d7979121,ec2307ed333ffe36f70a0c95b38134bf1d4bbac40b9393731fbf4e7df3a80fa6,0.09460272639989853,3.973531112074852,545783808,100663296,77,78," Tyson needs to make 20 / 4 = 5 sandwiches. Each sandwich requires 1 pound of meat and cheese, so he needs 5 pounds of meat and 5 pounds of cheese. The total cost is 5 * $7 + 5 * $3 = $35 + $15 = $50. The answer is $50.
+
+"
+405,full,50,50,boundary,347,79,658665c4fcff341e273a74c02dbbef5266532768a1d97ac6b7b69a55d7979121,ec2307ed333ffe36f70a0c95b38134bf1d4bbac40b9393731fbf4e7df3a80fa6,0.09356070309877396,6.94279108569026,545783808,402653184,0,0," Tyson needs to make 20 / 4 = 5 sandwiches. Each sandwich requires 1 pound of meat and cheese, so he needs 5 pounds of meat and 5 pounds of cheese. The total cost is 5 * $7 + 5 * $3 = $35 + $15 = $50. The answer is $50.
+
+"
+405,shared,50,50,boundary,347,79,658665c4fcff341e273a74c02dbbef5266532768a1d97ac6b7b69a55d7979121,ec2307ed333ffe36f70a0c95b38134bf1d4bbac40b9393731fbf4e7df3a80fa6,0.09263910353183746,6.736640144139528,545783808,100663296,0,0," Tyson needs to make 20 / 4 = 5 sandwiches. Each sandwich requires 1 pound of meat and cheese, so he needs 5 pounds of meat and 5 pounds of cheese. The total cost is 5 * $7 + 5 * $3 = $35 + $15 = $50. The answer is $50.
+
+"
+167,full,16,16,boundary,284,150,a48447428ffd3a8aa2a91d8ac9b0c785771a649982cafa231489583b392bde3c,05aafcab5e460c3b7285f4bd7b3fbb7a28083a7e268c85ffda526b72ec0788d8,0.09465265274047852,13.193432379513979,446693376,402653184,0,0," Let's say Brooke is x years old. Then Seth is 2x years old. In 2 years, Brooke will be x + 2 and Seth will be 2x + 2. The sum of their ages will be (x + 2) + (2x + 2) = 28. Combining like terms, we get 3x + 4 = 28. Subtracting 4 from both sides, we get 3x = 24. Dividing both sides by 3, we get x = 8. So Brooke is 8 years old and Seth is 2x = 16 years old. The answer is 16.
+
+"
+167,shared,16,16,boundary,284,142,a48447428ffd3a8aa2a91d8ac9b0c785771a649982cafa231489583b392bde3c,426226300359009b351ff158fc50bfd16d515fbc89b2b54a1227852c8a64f4a4,0.09149008616805077,12.034002684056759,446693376,100663296,0,0," Let's say Brooke is x years old. Seth is 2x years old. In 2 years, Brooke will be x + 2 and Seth will be 2x + 2. The sum of their ages will be (x + 2) + (2x + 2) = 28. This simplifies to 3x + 4 = 28. Subtracting 4 from both sides gives 3x = 24. Dividing both sides by 3 gives x = 8. So Brooke is 8 years old and Seth is 2x = 16 years old. The answer is 16.
+
+"
+167,joint,16,16,boundary,284,142,a48447428ffd3a8aa2a91d8ac9b0c785771a649982cafa231489583b392bde3c,426226300359009b351ff158fc50bfd16d515fbc89b2b54a1227852c8a64f4a4,0.09172478690743446,7.06008430570364,446693376,100663296,140,141," Let's say Brooke is x years old. Seth is 2x years old. In 2 years, Brooke will be x + 2 and Seth will be 2x + 2. The sum of their ages will be (x + 2) + (2x + 2) = 28. This simplifies to 3x + 4 = 28. Subtracting 4 from both sides gives 3x = 24. Dividing both sides by 3 gives x = 8. So Brooke is 8 years old and Seth is 2x = 16 years old. The answer is 16.
+
+"
+458,shared,35,35,boundary,295,94,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,208083eebc95ef91c053f07723b1282e08b14783223ee8613072cbd5f7ded2a1,0.09357088804244995,7.984651118516922,463994880,100663296,0,0," Jennifer's dog has 8 puppies, 3 of which have spots. Brandon's dog has 12 puppies, 4 of which have spots. So, 3 + 4 = 7 puppies have spots. There are 8 + 12 = 20 puppies in total. The percentage of puppies with spots is (7/20) * 100 = 35%. The answer is 35%.
+
+"
+458,joint,35,35,boundary,295,88,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,8e7b806464fa899fe131fb68a3977c80273e1fb0da67e534a7470af9ab9f2526,0.09106786921620369,4.418526250869036,463994880,100663296,84,87," Jennifer's dog has 8 puppies, 3 of which have spots. Brandon's dog has 12 puppies, 4 of which have spots. So there are 8 + 12 = 20 puppies in total. 3 + 4 = 7 of them have spots. So 7/20 = 35% of the puppies have spots. The answer is 35%.
+
+"
+458,full,35,35,boundary,295,101,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,84df3491f495b053a983e137439d96fdf0c57e8c6adc11c713efdd7b0053de34,0.09076593071222305,8.85590372979641,463994880,402653184,0,0," Jennifer's dog has 3 spotted puppies, and Brandon's dog has 4 spotted puppies. So, 3 + 4 = 7 puppies have spots. Jennifer's dog has 8 puppies, and Brandon's dog has 12 puppies. So, 8 + 12 = 20 puppies in total. The percentage of puppies with spots is (7/20) * 100 = 35%. The answer is 35%.
+
+"
+407,joint,2000,2000,boundary,346,165,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,1537068344fc5fbf4ae16434767f104fffa295684ddfc3d76ced6ce8cdb5e124,0.09567564353346825,8.282727438956499,544210944,100663296,160,164," Elliott finished half of his steps on his walks to and from school, which is 10,000 / 2 = 5,000 steps. He also did 1,000 steps going for a short walk with his friend. So he had 5,000 + 1,000 = 6,000 steps done. He had 2,000 steps left to take after his jog, so he took 10,000 - 2,000 = 8,000 steps in total. Therefore, he took 8,000 - 6,000 = 2,000 steps during his jog. The answer is 2,000.
+
+"
+407,full,2000,2000,boundary,346,170,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,93a775e736b7a7733c88b5821e53a0efb3b1350a1fb9c96d86cf4f2e13ece056,0.0922718271613121,14.993141926825047,544210944,402653184,0,0," Elliott finished half of his steps on his walks to and from school, which is 10,000 / 2 = 5,000 steps. He also did another 1,000 steps going for a short walk with his friend. So, he had taken 5,000 + 1,000 = 6,000 steps before his jog. After his jog, he had 2,000 steps left. So, he took 10,000 - 2,000 = 8,000 steps in total. Therefore, he took 8,000 - 6,000 = 2,000 steps during his jog. The answer is 2,000.
+
+"
+407,shared,2000,2000,boundary,346,165,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,1537068344fc5fbf4ae16434767f104fffa295684ddfc3d76ced6ce8cdb5e124,0.0918983444571495,14.09955970570445,544210944,100663296,0,0," Elliott finished half of his steps on his walks to and from school, which is 10,000 / 2 = 5,000 steps. He also did 1,000 steps going for a short walk with his friend. So he had 5,000 + 1,000 = 6,000 steps done. He had 2,000 steps left to take after his jog, so he took 10,000 - 2,000 = 8,000 steps in total. Therefore, he took 8,000 - 6,000 = 2,000 steps during his jog. The answer is 2,000.
+
+"

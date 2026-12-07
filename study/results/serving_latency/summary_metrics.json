@@ -1,0 +1,216 @@
+[
+  {
+    "model": "ouro-1.4b",
+    "comparison": "spec/full",
+    "peak_gain_pct": 3.2316828906355344,
+    "reference_peak_B": 222,
+    "reference_peak_rate": 1343.555054843406,
+    "spec_peak_B": 222,
+    "spec_peak_rate": 1386.9744936770492,
+    "last_matched_B": 222,
+    "last_throughput_ratio": 1.0323168289063553,
+    "last_tpot_speedup": 1.02387936795405,
+    "last_p95_speedup": 1.016156094533997,
+    "crossings": []
+  },
+  {
+    "model": "ouro-1.4b",
+    "comparison": "joint/shared",
+    "peak_gain_pct": 1.0165820854848295,
+    "reference_peak_B": 308,
+    "reference_peak_rate": 1408.3507099706094,
+    "spec_peak_B": 256,
+    "spec_peak_rate": 1422.6677509889691,
+    "last_matched_B": 308,
+    "last_throughput_ratio": 0.9998311866435428,
+    "last_tpot_speedup": 1.0125474983561407,
+    "last_p95_speedup": 1.0216603744909925,
+    "crossings": []
+  },
+  {
+    "model": "ouro-2.6b",
+    "comparison": "spec/full",
+    "peak_gain_pct": 7.082304876804413,
+    "reference_peak_B": 108,
+    "reference_peak_rate": 620.2822965019359,
+    "spec_peak_B": 108,
+    "spec_peak_rate": 664.2125798370469,
+    "last_matched_B": 108,
+    "last_throughput_ratio": 1.0708230487680441,
+    "last_tpot_speedup": 1.0668195912292529,
+    "last_p95_speedup": 1.0726328497659943,
+    "crossings": []
+  },
+  {
+    "model": "ouro-2.6b",
+    "comparison": "joint/shared",
+    "peak_gain_pct": 5.65434921300445,
+    "reference_peak_B": 149,
+    "reference_peak_rate": 655.9840673145469,
+    "spec_peak_B": 131,
+    "spec_peak_rate": 693.0756972621815,
+    "last_matched_B": 149,
+    "last_throughput_ratio": 1.0419762399375445,
+    "last_tpot_speedup": 1.0499943506436937,
+    "last_p95_speedup": 1.072299763968673,
+    "crossings": []
+  },
+  {
+    "model": "dory1.0-4b-bf16",
+    "comparison": "spec/full",
+    "peak_gain_pct": -5.817002625328382,
+    "reference_peak_B": 716,
+    "reference_peak_rate": 1271.1690821708053,
+    "spec_peak_B": 512,
+    "spec_peak_rate": 1197.2251432885669,
+    "last_matched_B": 716,
+    "last_throughput_ratio": 0.9372575190940367,
+    "last_tpot_speedup": 0.9307340042695867,
+    "last_p95_speedup": 0.9396677313496989,
+    "crossings": [
+      "128\u2013192"
+    ]
+  },
+  {
+    "model": "dory1.0-4b-bf16",
+    "comparison": "joint/shared",
+    "peak_gain_pct": -5.654530517517687,
+    "reference_peak_B": 827,
+    "reference_peak_rate": 1287.8486431984738,
+    "spec_peak_B": 768,
+    "spec_peak_rate": 1215.0268486493787,
+    "last_matched_B": 822,
+    "last_throughput_ratio": 0.9474199651069892,
+    "last_tpot_speedup": 0.9434019947168144,
+    "last_p95_speedup": 0.9487513500515246,
+    "crossings": [
+      "96\u2013128"
+    ]
+  },
+  {
+    "model": "huginn-0125",
+    "comparison": "spec/full",
+    "peak_gain_pct": 10.166151229400366,
+    "reference_peak_B": 66,
+    "reference_peak_rate": 333.5143541951769,
+    "spec_peak_B": 61,
+    "spec_peak_rate": 367.41992781441655,
+    "last_matched_B": 66,
+    "last_throughput_ratio": 1.1007121607332377,
+    "last_tpot_speedup": 1.091859324982857,
+    "last_p95_speedup": 1.0898978503773078,
+    "crossings": []
+  },
+  {
+    "model": "huginn-0125",
+    "comparison": "joint/shared",
+    "peak_gain_pct": 5.043217792970056,
+    "reference_peak_B": 106,
+    "reference_peak_rate": 379.8707674826781,
+    "spec_peak_B": 105,
+    "spec_peak_rate": 399.02847761865644,
+    "last_matched_B": 106,
+    "last_throughput_ratio": 1.050068208323139,
+    "last_tpot_speedup": 1.0516019676408621,
+    "last_p95_speedup": 1.0992273019839192,
+    "crossings": []
+  },
+  {
+    "model": "parcae-770m",
+    "comparison": "spec/full",
+    "peak_gain_pct": -2.835370387340952,
+    "reference_peak_B": 512,
+    "reference_peak_rate": 1878.0587269658151,
+    "spec_peak_B": 512,
+    "spec_peak_rate": 1824.808805964554,
+    "last_matched_B": 569,
+    "last_throughput_ratio": 0.965652160976378,
+    "last_tpot_speedup": 0.9477707559912615,
+    "last_p95_speedup": 1.00020884489091,
+    "crossings": [
+      "96\u201398",
+      "98\u2013128",
+      "128\u2013192"
+    ]
+  },
+  {
+    "model": "parcae-770m",
+    "comparison": "joint/shared",
+    "peak_gain_pct": -2.2119488455457192,
+    "reference_peak_B": 766,
+    "reference_peak_rate": 1637.4702477369287,
+    "spec_peak_B": 384,
+    "spec_peak_rate": 1601.2502434959572,
+    "last_matched_B": 766,
+    "last_throughput_ratio": 0.9756866283522723,
+    "last_tpot_speedup": 0.9851969954856266,
+    "last_p95_speedup": 1.002451310523933,
+    "crossings": [
+      "128\u2013130"
+    ]
+  },
+  {
+    "model": "inkling-2-mini",
+    "comparison": "spec/full",
+    "peak_gain_pct": -10.926703262790605,
+    "reference_peak_B": 483,
+    "reference_peak_rate": 549.3648751076664,
+    "spec_peak_B": 384,
+    "spec_peak_rate": 489.3374053746515,
+    "last_matched_B": 416,
+    "last_throughput_ratio": 0.8995753271879281,
+    "last_tpot_speedup": 0.8970843021412569,
+    "last_p95_speedup": 0.8846468919823279,
+    "crossings": [
+      "32\u201348"
+    ]
+  },
+  {
+    "model": "inkling-2-mini",
+    "comparison": "joint/shared",
+    "peak_gain_pct": -9.433007906574641,
+    "reference_peak_B": 577,
+    "reference_peak_rate": 576.3013991951943,
+    "spec_peak_B": 483,
+    "spec_peak_rate": 521.9388426434114,
+    "last_matched_B": 483,
+    "last_throughput_ratio": 0.9116336450954803,
+    "last_tpot_speedup": 0.9074150356319587,
+    "last_p95_speedup": 0.9126780081300495,
+    "crossings": [
+      "32\u201348"
+    ]
+  },
+  {
+    "model": "tml-d24-varloop-research",
+    "comparison": "spec/full",
+    "peak_gain_pct": -3.9349112648471074,
+    "reference_peak_B": 327,
+    "reference_peak_rate": 454.89326989924825,
+    "spec_peak_B": 287,
+    "spec_peak_rate": 436.9936233789514,
+    "last_matched_B": 287,
+    "last_throughput_ratio": 0.9608227538161748,
+    "last_tpot_speedup": 0.9654655833064184,
+    "last_p95_speedup": 0.9561045141919343,
+    "crossings": [
+      "64\u201396"
+    ]
+  },
+  {
+    "model": "tml-d24-varloop-research",
+    "comparison": "joint/shared",
+    "peak_gain_pct": -6.075566675990829,
+    "reference_peak_B": 421,
+    "reference_peak_rate": 457.20635979547995,
+    "spec_peak_B": 360,
+    "spec_peak_rate": 429.428482559235,
+    "last_matched_B": 360,
+    "last_throughput_ratio": 0.9467751429517343,
+    "last_tpot_speedup": 0.955700715292609,
+    "last_p95_speedup": 0.9480831154730046,
+    "crossings": [
+      "96\u2013128"
+    ]
+  }
+]

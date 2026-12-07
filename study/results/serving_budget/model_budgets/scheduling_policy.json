@@ -1,0 +1,16 @@
+{
+  "recorded_unix": 1796606708.1955054,
+  "previous_dispatcher": 7982,
+  "new_dispatcher": 83153,
+  "reason": "Start longer remaining checkpoints before shorter ones to reduce the scheduling tail; running benchmark children continue.",
+  "methodology_changed": false,
+  "checkpoint_order": [
+    "inkling-2-mini",
+    "tml-d24-varloop-research",
+    "huginn-0125",
+    "ouro-2.6b",
+    "dory1.0-4b-bf16",
+    "ouro-1.4b",
+    "parcae-770m"
+  ]
+}

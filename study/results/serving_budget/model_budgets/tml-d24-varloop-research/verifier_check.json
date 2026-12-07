@@ -1,0 +1,67 @@
+{
+  "spec": {
+    "verified": 90,
+    "equal": 89,
+    "hits": 81,
+    "misses": 9,
+    "forced_guesses": 8,
+    "slot_replacements": 2,
+    "disagreements": [
+      {
+        "item": 752,
+        "step": 30,
+        "picked": 149917,
+        "reference": 150397,
+        "speculative_top2_ids": [
+          150397,
+          149917
+        ],
+        "speculative_top2_scores": [
+          28.828874588012695,
+          28.828874588012695
+        ],
+        "reference_margin": 0.018983840942382812
+      }
+    ]
+  },
+  "joint": {
+    "verified": 90,
+    "equal": 88,
+    "hits": 80,
+    "misses": 10,
+    "forced_guesses": 8,
+    "slot_replacements": 2,
+    "disagreements": [
+      {
+        "item": 244,
+        "step": 1,
+        "picked": 150105,
+        "reference": 153253,
+        "speculative_top2_ids": [
+          150105,
+          153253
+        ],
+        "speculative_top2_scores": [
+          28.03077507019043,
+          27.998783111572266
+        ],
+        "reference_margin": 0.03199195861816406
+      },
+      {
+        "item": 752,
+        "step": 25,
+        "picked": 150318,
+        "reference": 152432,
+        "speculative_top2_ids": [
+          152432,
+          150318
+        ],
+        "speculative_top2_scores": [
+          28.687122344970703,
+          28.687122344970703
+        ],
+        "reference_margin": 0.021234512329101562
+      }
+    ]
+  }
+}

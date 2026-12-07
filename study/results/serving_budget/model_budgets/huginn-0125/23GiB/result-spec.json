@@ -1,0 +1,41 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 23,
+  "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+  "cap": 256,
+  "prompt_width": 384,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "spec",
+  "status": "measured",
+  "batch": 8,
+  "calibration_tokens_s": 163.93889669962982,
+  "finalists": [
+    {
+      "batch": 8,
+      "calibration_tokens_s": 163.93889669962982
+    },
+    {
+      "batch": 7,
+      "calibration_tokens_s": 158.19457175909562
+    },
+    {
+      "batch": 6,
+      "calibration_tokens_s": 142.14423801914114
+    }
+  ],
+  "largest_tested_feasible": 8,
+  "first_larger_failure": 9,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+  ],
+  "output_tokens_s": 175.66253341263504,
+  "min_tokens_s": 175.66253341263504,
+  "max_tokens_s": 175.66253341263504,
+  "confirmation_repeats": 1,
+  "completion_mode": "Stopped at completed first-evaluation boundary after user reduced repeats."
+}

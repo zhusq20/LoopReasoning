@@ -1,0 +1,7 @@
+% Designed at 7 inches wide; use the full two-column text width.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_budget/inkling_kv_optimized_v2/optimized_serving.pdf}
+  \caption{Sustained Inkling serving after directly packing attention inputs and reusing temporary storage. Top: fixed-depth Inkling at three loops; bottom: variable-depth Inkling at five loops. Left: output throughput; right: selected concurrency. Each method independently selects concurrency on the original calibration pool under the same total GPU memory budgets. Throughput counts emitted output tokens, including stop tokens and excluding prompts and rejected guesses. The output cap is 256 tokens. Each point uses one confirmation window; lines do not indicate uncertainty.}
+  \label{fig:inkling-reusable-kv-serving}
+\end{figure*}

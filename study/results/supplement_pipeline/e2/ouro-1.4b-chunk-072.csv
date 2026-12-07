@@ -1,0 +1,357 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1263,full,500,500,boundary,367,144,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,4d7be7a4edc510624a77ab3c78c0dedc9d8e4e54685a512fa2a52dee77f13e6b,0.05481238663196564,6.3977972231805325,288620544,201326592,0,0," On the first day, 50 people were at the beach. On the second day, 50 + 20 = 70 people were at the beach. On the third day, 2 * 70 = 140 people were at the beach. The average number of people per day for the rest of the week is 60, so for 4 days, it is 60 * 4 = 240 people. The total number of people Conor saw at the beach that week is 50 + 70 + 140 + 240 = 500. The answer is 500.
+
+"
+1263,shared,500,560,boundary,367,171,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,b09220494e33439054e88991dcaffb5d0613041fd71153e580d652c588d15ed0,0.047913115471601486,7.387929368764162,288620544,50331648,0,0," On the first day, 50 people were at the beach. The next day, 20 more people were present, so 50 + 20 = 70 people were at the beach. On the third day, the total number of people increased to twice the number that were there on the second day, so 2 * 70 = 140 people were at the beach. The average number of people Conor saw each day the rest of the week was 60, so for 5 days, 60 * 5 = 300 people. The total number of people Conor saw at the beach that week is 50 + 70 + 140 + 300 = 560. The answer is 560.
+
+"
+1263,pipe2,500,500,boundary,367,148,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,a602e94fb6e18e6c2ce583a7a9e6cd0a15040f058a73d99095941265272d9dec,0.04807208105921745,3.947383616119623,288620544,201326592,142,147," On the first day, 50 people were at the beach. On the second day, 50 + 20 = 70 people were at the beach. On the third day, 2 * 70 = 140 people were at the beach. The average number of people per day for the rest of the week is 60, so the total number of people for the rest of the week is 60 * 4 = 240. The total number of people Conor saw at the beach that week is 50 + 70 + 140 + 240 = 500. The answer is 500.
+
+"
+1263,pipe1,500,500,boundary,367,148,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,a602e94fb6e18e6c2ce583a7a9e6cd0a15040f058a73d99095941265272d9dec,0.04711759090423584,2.8300605192780495,288620544,201326592,139,147," On the first day, 50 people were at the beach. On the second day, 50 + 20 = 70 people were at the beach. On the third day, 2 * 70 = 140 people were at the beach. The average number of people per day for the rest of the week is 60, so the total number of people for the rest of the week is 60 * 4 = 240. The total number of people Conor saw at the beach that week is 50 + 70 + 140 + 240 = 500. The answer is 500.
+
+"
+1263,joint,500,560,boundary,367,171,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,b09220494e33439054e88991dcaffb5d0613041fd71153e580d652c588d15ed0,0.04773222655057907,4.358142714947462,288620544,50331648,164,170," On the first day, 50 people were at the beach. The next day, 20 more people were present, so 50 + 20 = 70 people were at the beach. On the third day, the total number of people increased to twice the number that were there on the second day, so 2 * 70 = 140 people were at the beach. The average number of people Conor saw each day the rest of the week was 60, so for 5 days, 60 * 5 = 300 people. The total number of people Conor saw at the beach that week is 50 + 70 + 140 + 300 = 560. The answer is 560.
+
+"
+242,shared,3,3,boundary,321,165,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,520bf9fac9758acf3e4a6ab28cd26a46801fef7bb7dd3e7f192e40b670341f44,0.052154965698719025,7.065820794552565,252444672,50331648,0,0," Mike had 5 pen pals. He stopped being pen pals with 2. So he has 5 - 2 = 3 pen pals. Each pen pal sends 2 letters a week. So Mike receives 3 * 2 = 6 letters a week. Each letter is 5 pages long. So Mike receives 6 * 5 = 30 pages a week. He responds in kind, so he writes 30 pages a week. He can write a page every 6 minutes. So he writes 30 pages in 30 * 6 = 180 minutes. There are 60 minutes in an hour. So he writes 180 minutes in 180 / 60 = 3 hours. The answer is 3.
+
+"
+242,pipe2,3,3,boundary,321,155,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,acc99ac1c4b13f17646337889c5041277f9f50e9fe21f5b5163999f0a7b88228,0.04738007113337517,4.121737167239189,252444672,201326592,149,154," Mike had 5 pen pals. He stopped being pen pals with 2 of them. So he has 5 - 2 = 3 pen pals. Each pen pal sends 2 letters a week. So Mike receives 3 * 2 = 6 letters a week. Each letter is 5 pages long. So Mike receives 6 * 5 = 30 pages a week. He responds in kind, so he writes 30 pages a week. He can write a page every 6 minutes. So he writes 30 pages in 30 * 6 = 180 minutes. 180 minutes is 180 / 60 = 3 hours. The answer is 3 hours.
+
+"
+242,pipe1,3,3,boundary,321,139,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,414c6b0709d28af6414e486ad8cb4e299707e3e0587b4e00ce4b7e39cee7b9eb,0.046481408178806305,3.2532737143337727,252444672,201326592,115,138," Mike had 5 pen pals. He stopped being pen pals with 2 of them. So he has 5 - 2 = 3 pen pals. Each pen pal sends 2 letters a week. So Mike receives 3 * 2 = 6 letters a week. Each letter is 5 pages long. So Mike receives 6 * 5 = 30 pages a week. He writes a page every 6 minutes. So he writes 30 pages in 30 * 6 = 180 minutes. 180 minutes is 180 / 60 = 3 hours. The answer is 3 hours.
+
+"
+242,joint,3,3,boundary,321,149,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,be1e56d35d91058b1ad95cde1125130545207c4c739dd01912694ecf3c5ad9b1,0.046406351029872894,3.773298505693674,252444672,50331648,144,148," Mike had 5 pen pals. He stopped being pen pals with 2. So he has 5 - 2 = 3 pen pals. Each pen pal sends 2 letters a week. So Mike receives 3 * 2 = 6 letters a week. Each letter is 5 pages long. So Mike receives 6 * 5 = 30 pages a week. He writes a page every 6 minutes. So he writes 30 pages in 30 * 6 = 180 minutes. There are 60 minutes in an hour. So he writes 180 minutes in 180 / 60 = 3 hours. The answer is 3.
+
+"
+242,full,3,3,boundary,321,156,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,b1b0ed8348177b7255ada58cefa37f91a932aa3f8dd843e10a528693d0df207b,0.04720523953437805,6.89640386775136,252444672,201326592,0,0," Mike had 5 pen pals. He stopped being pen pals with 2 of them. So he has 5 - 2 = 3 pen pals left. Each pen pal sends 2 letters a week. So Mike receives 3 * 2 = 6 letters a week. Each letter is 5 pages long. So Mike receives 6 * 5 = 30 pages a week. He responds in kind, so he writes 30 pages a week. He can write a page every 6 minutes. So he writes 30 pages in 30 * 6 = 180 minutes. 180 minutes is 180 / 60 = 3 hours. The answer is 3 hours.
+
+"
+272,joint,5,5,boundary,304,65,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,469344a30a72084c898875fcd7965a9e30e37077f4ab10fc6099af3e9192016b,0.05188700184226036,1.6462705954909325,239075328,50331648,62,64," The total cost of the items is $4.20 + $9.45 + $1.35 = $15.00. The cashier gives back $20 - $15.00 = $5.00. The answer is $5.00.
+
+"
+272,full,5,5,boundary,304,73,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,8bd048391cb83f1f579f1c533aaf2d1e9435d89cc8448eed161c1193e132dac8,0.046508096158504486,3.202929861843586,239075328,201326592,0,0," The total cost of the items is $4.20 + $9.45 + $1.35 = $15.00. The mother paid $20, so the cashier gives back $20 - $15.00 = $5.00. The answer is $5.00.
+
+"
+272,shared,5,5,boundary,304,65,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,469344a30a72084c898875fcd7965a9e30e37077f4ab10fc6099af3e9192016b,0.04657619446516037,2.7508569806814194,239075328,50331648,0,0," The total cost of the items is $4.20 + $9.45 + $1.35 = $15.00. The cashier gives back $20 - $15.00 = $5.00. The answer is $5.00.
+
+"
+272,pipe2,5,5,boundary,304,73,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,8bd048391cb83f1f579f1c533aaf2d1e9435d89cc8448eed161c1193e132dac8,0.046441879123449326,1.977334838360548,239075328,201326592,68,72," The total cost of the items is $4.20 + $9.45 + $1.35 = $15.00. The mother paid $20, so the cashier gives back $20 - $15.00 = $5.00. The answer is $5.00.
+
+"
+272,pipe1,5,5,boundary,304,73,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,8bd048391cb83f1f579f1c533aaf2d1e9435d89cc8448eed161c1193e132dac8,0.04691215232014656,1.5219903774559498,239075328,201326592,65,72," The total cost of the items is $4.20 + $9.45 + $1.35 = $15.00. The mother paid $20, so the cashier gives back $20 - $15.00 = $5.00. The answer is $5.00.
+
+"
+881,full,16,,boundary,284,142,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,65611688d6a84f14718723bb19d200b5ce97c56dd8106581bd698c0e4d13803a,0.05394084379076958,6.276732079684734,223346688,201326592,0,0," Melanie's present age is 18 - 10 = 8 years. In 10 years, her age will be 18. To find out how many years it will take for her age to be thrice her present age, we need to find the number of years it will take for her age to be 3 * 8 = 24. Since her age will be 18 in 10 years, it will take 24 - 18 = 6 years for her age to be 24. However, this is not the correct answer. The correct answer is 10 + 6 = 16 years.
+
+"
+881,shared,16,,limit,284,256,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,cdf18009593095e58d1cbc4313e1fe6b4fbef0167d70f228014d965e9d9bec23,0.04656209051609039,11.003504112362862,223346688,50331648,0,0," Melanie's present age is 18 - 10 = 8 years. In 8 years, her age will be 8 + 8 = 16 years. In 16 years, her age will be 16 + 8 = 24 years. In 24 years, her age will be 24 + 8 = 32 years. In 32 years, her age will be 32 + 8 = 40 years. In 40 years, her age will be 40 + 8 = 48 years. In 48 years, her age will be 48 + 8 = 56 years. In 56 years, her age will be 56 + 8 = 64 years. In 64 years, her age will be 64 + 8 = 72 years. In 72 years, her age will be 72 + 8 = 80 years. In 80 years, her age will be 80 + 8 = 88 years. In 88 years, her age will be 88 + 8 = 96"
+881,pipe2,16,6,boundary,284,124,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,076e8c91a54e1f041ba9874a02d9987443caaf241b3561fc9de0c2c2482404b7,0.04740196466445923,3.379753950983286,223346688,201326592,116,123," Melanie's present age is 18 - 10 = 8 years. In 10 years, her age will be 18. To find out how many years it will take for her age to be thrice her present age, we need to find the number of years it will take for her age to be 3 * 8 = 24. Since her age will be 18 in 10 years, it will take 24 - 18 = 6 more years for her age to be 24. The answer is 6.
+
+"
+881,pipe1,16,10,boundary,284,133,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,8afb725f70dba4f94a410802d8ddb61ddfd92fc87a48dbf959e636727b4015c2,0.04672938212752342,3.00469820946455,223346688,201326592,113,132," Melanie's present age is 18 - 10 = 8 years. In 10 years, her age will be 18. To find out how many years it will take for her age to be thrice her present age, we need to find the number of years it will take for her age to be 3 * 8 = 24. Since her age will be 18 in 10 years, it will take 24 - 18 = 6 more years for her age to be 24. The answer is 10 + 6 = 16 years.
+
+"
+881,joint,16,,limit,284,256,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,cdf18009593095e58d1cbc4313e1fe6b4fbef0167d70f228014d965e9d9bec23,0.04655120521783829,6.423352655023336,223346688,50331648,252,255," Melanie's present age is 18 - 10 = 8 years. In 8 years, her age will be 8 + 8 = 16 years. In 16 years, her age will be 16 + 8 = 24 years. In 24 years, her age will be 24 + 8 = 32 years. In 32 years, her age will be 32 + 8 = 40 years. In 40 years, her age will be 40 + 8 = 48 years. In 48 years, her age will be 48 + 8 = 56 years. In 56 years, her age will be 56 + 8 = 64 years. In 64 years, her age will be 64 + 8 = 72 years. In 72 years, her age will be 72 + 8 = 80 years. In 80 years, her age will be 80 + 8 = 88 years. In 88 years, her age will be 88 + 8 = 96"
+964,pipe1,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.04667707532644272,1.2774402312934399,239075328,201326592,63,66," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,joint,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.04663079231977463,1.6582219488918781,239075328,50331648,66,66," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,full,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.04648476839065552,2.9286141134798527,239075328,201326592,0,0," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,shared,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.0463482104241848,2.8422102704644203,239075328,50331648,0,0," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,pipe2,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.04660797864198685,1.7597960755228996,239075328,201326592,65,66," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+115,joint,90,90,boundary,347,141,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,dfcb44f2018e14d60a8b42e59f76ebc93d85fab81326ffd1d07b6c025cbedd8a,0.05526892840862274,3.545935731381178,272891904,50331648,137,140," Sasha has 10 boards that cost $10 each, so she has 10 * $10 = $100 worth of boards. She also has 5 boards that cost $16 each, so she has 5 * $16 = $80 worth of boards. In total, she has $100 + $80 = $180 worth of boards. Since the prices have gone up 50%, she can sell them for 1.5 * $180 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,full,90,90,boundary,347,140,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,628b5f110a5213a46e65afeb2c735406ac656aac2dc65d15655fe0545db23fd2,0.0491832010447979,6.168516829609871,272891904,201326592,0,0," Sasha has 10 boards that cost $10 each, so she has 10 * $10 = $100 worth of boards. She also has 5 boards that cost $16 each, so she has 5 * $16 = $80 worth of boards. In total, she has $100 + $80 = $180 worth of boards. Since prices have gone up 50%, she can sell them for 1.5 * $180 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,shared,90,90,boundary,347,141,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,dfcb44f2018e14d60a8b42e59f76ebc93d85fab81326ffd1d07b6c025cbedd8a,0.04742244631052017,6.034668359905481,272891904,50331648,0,0," Sasha has 10 boards that cost $10 each, so she has 10 * $10 = $100 worth of boards. She also has 5 boards that cost $16 each, so she has 5 * $16 = $80 worth of boards. In total, she has $100 + $80 = $180 worth of boards. Since the prices have gone up 50%, she can sell them for 1.5 * $180 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,pipe2,90,90,boundary,347,140,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,628b5f110a5213a46e65afeb2c735406ac656aac2dc65d15655fe0545db23fd2,0.04722735658288002,3.751489069312811,272891904,201326592,134,139," Sasha has 10 boards that cost $10 each, so she has 10 * $10 = $100 worth of boards. She also has 5 boards that cost $16 each, so she has 5 * $16 = $80 worth of boards. In total, she has $100 + $80 = $180 worth of boards. Since prices have gone up 50%, she can sell them for 1.5 * $180 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,pipe1,90,90,boundary,347,140,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,628b5f110a5213a46e65afeb2c735406ac656aac2dc65d15655fe0545db23fd2,0.0470784455537796,3.016384080052376,272891904,201326592,123,139," Sasha has 10 boards that cost $10 each, so she has 10 * $10 = $100 worth of boards. She also has 5 boards that cost $16 each, so she has 5 * $16 = $80 worth of boards. In total, she has $100 + $80 = $180 worth of boards. Since prices have gone up 50%, she can sell them for 1.5 * $180 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+741,pipe2,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,a7af3291fd020ad2093d7735a544d30eee7bc1152d2cf3d787c097c5d3a71337,0.05080471187829971,2.1576998084783554,239861760,201326592,78,80," Jeremy saw 12 birds. He scared away 1/3 of that number, which is 12 * 1/3 = 4 birds. So there were 12 - 4 = 8 birds left. Then 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+741,pipe1,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,8334eb0f4e29b0231a9bf436bdc665f4e76cde87bd2cf8add7bf84c1a8b4637d,0.046402692794799805,1.5039691850543022,239861760,201326592,77,80," Jeremy saw 12 birds. He scared away 1/3 of that number, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+741,joint,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,cddf206ce465ebbce7d9fe1a7ddf99287e831cd7d30122b1984de77e2a844795,0.046412594616413116,2.0102109871804714,239861760,50331648,80,80," Jeremy saw 12 birds. 1/3 of 12 is 12 / 3 = 4. So 4 birds were scared away. 12 - 4 = 8 birds remained. Then 20 more birds joined, so 8 + 20 = 28 birds are now in the backyard. The answer is 28.
+
+"
+741,full,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,8334eb0f4e29b0231a9bf436bdc665f4e76cde87bd2cf8add7bf84c1a8b4637d,0.04684845358133316,3.5622302405536175,239861760,201326592,0,0," Jeremy saw 12 birds. He scared away 1/3 of that number, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+741,shared,28,28,boundary,305,81,f75b2b67a50613b4a999dd286d77335b176e089e0699c28635309bee5a1a9ce6,8334eb0f4e29b0231a9bf436bdc665f4e76cde87bd2cf8add7bf84c1a8b4637d,0.047658100724220276,3.4593112990260124,239861760,50331648,0,0," Jeremy saw 12 birds. He scared away 1/3 of that number, which is 12 * 1/3 = 4 birds. So, 12 - 4 = 8 birds remained. Then, 20 more birds joined, making a total of 8 + 20 = 28 birds. The answer is 28.
+
+"
+336,pipe1,72,72,boundary,304,125,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,9deadeeaed4ce21df9990eb8ff63bb160e2119914a79e897c1563539761e3ec7,0.04646696895360947,2.6518982239067554,239075328,201326592,111,124," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50%, so the new price is $8 + ($8 * 0.5) = $8 + $4 = $12. Then the stock price decreased 25%, so the final price is $12 - ($12 * 0.25) = $12 - $3 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,joint,72,72,boundary,304,132,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,75d91d9b23a0f7228e5a676aab2cac7cba34847d5080207e563c074dcf591572,0.04669084772467613,3.3321867547929287,239075328,50331648,128,131," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50% the first year, so the new price is $8 + ($8 * 0.5) = $8 + $4 = $12. The stock price decreased 25% the second year, so the final price is $12 - ($12 * 0.25) = $12 - $3 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,full,72,72,boundary,304,97,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,61fc0e653ef9a8fadb9ccbf519781b0c89eac16a4a7b8463338988a32dc6000b,0.04639149457216263,4.291786015033722,239075328,201326592,0,0," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50%, so it became $8 * 1.5 = $12. Then it decreased 25%, so it became $12 * 0.75 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,shared,72,72,boundary,304,132,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,75d91d9b23a0f7228e5a676aab2cac7cba34847d5080207e563c074dcf591572,0.046492088586091995,5.673307087272406,239075328,50331648,0,0," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50% the first year, so the new price is $8 + ($8 * 0.5) = $8 + $4 = $12. The stock price decreased 25% the second year, so the final price is $12 - ($12 * 0.25) = $12 - $3 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+336,pipe2,72,72,boundary,304,97,fa4d6b56dc3e855a9bc40d6b5b02ba0c7666694beae91359e2632f9b11e714bb,61fc0e653ef9a8fadb9ccbf519781b0c89eac16a4a7b8463338988a32dc6000b,0.046528369188308716,2.577190760523081,239075328,201326592,94,96," Maria bought 8 shares for $8 each, so she spent 8 * $8 = $64. The stock price increased 50%, so it became $8 * 1.5 = $12. Then it decreased 25%, so it became $12 * 0.75 = $9. The final value of all Maria's shares is 8 * $9 = $72. The answer is $72.
+
+"
+1103,shared,90,90,boundary,319,91,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,d2d2d371b9e6bdbb7dc13953a084d418780b6674b470c60e59a615de7914ed12,0.04649297520518303,3.8968426138162613,250871808,50331648,0,0," Let's say there are x jellyfish in the tank. A fifth of the jellyfish are large, so (1/5)x are large. A third of the large jellyfish change color, so (1/3)(1/5)x = 6. This simplifies to (1/15)x = 6. Multiplying both sides by 15 gives x = 90. The answer is 90.
+
+"
+1103,pipe2,90,90,boundary,319,112,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,840e1f964319b8327dc81adaf9a62284d87b43b0923fc8156b20bcb390d91b4a,0.04657874256372452,2.9127657413482666,250871808,201326592,111,111," Let's denote the total number of jellyfish as x. A fifth of the jellyfish are large, so the number of large jellyfish is x/5. A third of the large jellyfish change color, so the number of large jellyfish that change color is (x/5) * (1/3) = x/15. We know that 6 jellyfish changed color, so x/15 = 6. Solving for x, we get x = 6 * 15 = 90. The answer is 90.
+
+"
+1103,pipe1,90,90,boundary,319,112,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,840e1f964319b8327dc81adaf9a62284d87b43b0923fc8156b20bcb390d91b4a,0.0465116910636425,2.1425862535834312,250871808,201326592,105,111," Let's denote the total number of jellyfish as x. A fifth of the jellyfish are large, so the number of large jellyfish is x/5. A third of the large jellyfish change color, so the number of large jellyfish that change color is (x/5) * (1/3) = x/15. We know that 6 jellyfish changed color, so x/15 = 6. Solving for x, we get x = 6 * 15 = 90. The answer is 90.
+
+"
+1103,joint,90,90,boundary,319,91,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,d2d2d371b9e6bdbb7dc13953a084d418780b6674b470c60e59a615de7914ed12,0.046299051493406296,2.2721881717443466,250871808,50331648,89,90," Let's say there are x jellyfish in the tank. A fifth of the jellyfish are large, so (1/5)x are large. A third of the large jellyfish change color, so (1/3)(1/5)x = 6. This simplifies to (1/15)x = 6. Multiplying both sides by 15 gives x = 90. The answer is 90.
+
+"
+1103,full,90,90,boundary,319,112,bdbb97814dde526b3bc4fcd28f6102486837cfbad7bcef77d821da0f1be163c5,840e1f964319b8327dc81adaf9a62284d87b43b0923fc8156b20bcb390d91b4a,0.047161225229501724,4.9273520819842815,250871808,201326592,0,0," Let's denote the total number of jellyfish as x. A fifth of the jellyfish are large, so the number of large jellyfish is x/5. A third of the large jellyfish change color, so the number of large jellyfish that change color is (x/5) * (1/3) = x/15. We know that 6 jellyfish changed color, so x/15 = 6. Solving for x, we get x = 6 * 15 = 90. The answer is 90.
+
+"
+907,pipe2,16,16,boundary,287,49,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,9c8f23c7e725b03d51b868742e5be1c624531858e2f128c0c8eab68c23281fb0,0.050014108419418335,1.2714409902691841,225705984,201326592,48,48," Sarah has 9 books. Joseph had 2 * 9 = 18 books. Joseph lost 2 books, so he has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,pipe1,16,16,boundary,287,61,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,89477e363a6a9bdf96a31ee3a3ed03372cff3c9b7c362904a9abe22368ae5e02,0.046667177230119705,1.1655779592692852,225705984,201326592,57,60," Sarah has 9 books. Joseph had twice the number of Sarah’s books, so he had 2 * 9 = 18 books. Joseph lost 2 books, so he has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,joint,16,16,boundary,287,61,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,89477e363a6a9bdf96a31ee3a3ed03372cff3c9b7c362904a9abe22368ae5e02,0.04659965634346008,1.5230900757014751,225705984,50331648,59,60," Sarah has 9 books. Joseph had twice the number of Sarah’s books, so he had 2 * 9 = 18 books. Joseph lost 2 books, so he has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,full,16,16,boundary,287,49,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,9c8f23c7e725b03d51b868742e5be1c624531858e2f128c0c8eab68c23281fb0,0.04647112265229225,2.1318061016499996,225705984,201326592,0,0," Sarah has 9 books. Joseph had 2 * 9 = 18 books. Joseph lost 2 books, so he has 18 - 2 = 16 books. The answer is 16.
+
+"
+907,shared,16,16,boundary,287,61,6a92d362ca416a62268cb6fb3dea1b280b1b5afb6a42b50f2a2d1917c3ce3972,89477e363a6a9bdf96a31ee3a3ed03372cff3c9b7c362904a9abe22368ae5e02,0.04661452770233154,2.592167440801859,225705984,50331648,0,0," Sarah has 9 books. Joseph had twice the number of Sarah’s books, so he had 2 * 9 = 18 books. Joseph lost 2 books, so he has 18 - 2 = 16 books. The answer is 16.
+
+"
+172,full,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.04883555695414543,3.3510651029646397,250085376,201326592,0,0," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+172,shared,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.046367187052965164,3.2307112589478493,250085376,50331648,0,0," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+172,pipe2,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.0463206022977829,1.9761624708771706,250085376,201326592,75,75," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+172,pipe1,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.04643416404724121,1.4546190164983273,250085376,201326592,71,75," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+172,joint,51,51,boundary,318,76,a46d37a7aa68446263bfbf1a9d1a7e01ee6baaab31a02598fecf139769478d6c,dd71777c55ad07433e8ba982b776d14e5b8f1b9af5158fa6e5381a77ac239afe,0.04658672213554382,1.8755131252110004,250085376,50331648,75,75," Sally Four is 8 years old. Granny Red is 2 * 8 = 16 years old. Sally Two is 16 + 3 = 19 years old. The total age of the four birds is 8 + 16 + 19 + 8 = 51 years. The answer is 51.
+
+"
+262,shared,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.04879162088036537,3.026850573718548,227278848,50331648,0,0," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,pipe2,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.04623609408736229,1.8574133440852165,227278848,201326592,69,70," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,pipe1,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.046409741044044495,1.4208321571350098,227278848,201326592,65,70," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,joint,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.04650527238845825,1.7746716365218163,227278848,50331648,69,70," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+262,full,270,270,boundary,289,71,bfde0bd70bdd7c21a9c96a9357900add579b1840e084b0d17c54b356cf6ca0e8,0380dea72a3d8dd3daf54c91c4db6043303d0042b939c864c1954fc7ddebf928,0.04647690802812576,3.1251150630414486,227278848,201326592,0,0," Maddison has 5 boxes with 50 marbles in each box. So she has 5 * 50 = 250 marbles. Then she gets 20 marbles from her friend. So she has 250 + 20 = 270 marbles. The answer is 270.
+
+"
+1026,joint,43200,28800,boundary,328,93,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,236e694aafe92e4198b8e269ec72edb482bdbe789d438f56f132b04feb1fc529,0.04975900799036026,2.3966067135334015,257949696,50331648,88,92," One dwarf with a steel pickaxe can mine 2 * 12 = 24 pounds of ore per day. 40 dwarves can mine 40 * 24 = 960 pounds of ore per day. In 30 days, they can mine 960 * 30 = 28,800 pounds of ore. The answer is 28,800.
+
+"
+1026,full,43200,43200,boundary,328,134,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,bd3d323bddf00296be516939c4686fc299d78663bfe1c5e355e0f47ed7af09f9,0.04703296720981598,5.932634305208921,257949696,201326592,0,0," One dwarf can mine 12 pounds of ore per day with his bare hands. With an iron pickaxe, he can mine 12 * 2 = 24 pounds per day. With a steel pickaxe, he can mine 24 * 1.5 = 36 pounds per day. 40 dwarves with steel pickaxes can mine 40 * 36 = 1440 pounds per day. In 30 days, they can mine 1440 * 30 = 43200 pounds. The answer is 43200.
+
+"
+1026,shared,43200,28800,boundary,328,93,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,236e694aafe92e4198b8e269ec72edb482bdbe789d438f56f132b04feb1fc529,0.046190809458494186,3.9773317240178585,257949696,50331648,0,0," One dwarf with a steel pickaxe can mine 2 * 12 = 24 pounds of ore per day. 40 dwarves can mine 40 * 24 = 960 pounds of ore per day. In 30 days, they can mine 960 * 30 = 28,800 pounds of ore. The answer is 28,800.
+
+"
+1026,pipe2,43200,43200,boundary,328,134,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,bd3d323bddf00296be516939c4686fc299d78663bfe1c5e355e0f47ed7af09f9,0.04693574458360672,3.5375302508473396,257949696,201326592,131,133," One dwarf can mine 12 pounds of ore per day with his bare hands. With an iron pickaxe, he can mine 12 * 2 = 24 pounds per day. With a steel pickaxe, he can mine 24 * 1.5 = 36 pounds per day. 40 dwarves with steel pickaxes can mine 40 * 36 = 1440 pounds per day. In 30 days, they can mine 1440 * 30 = 43200 pounds. The answer is 43200.
+
+"
+1026,pipe1,43200,43200,boundary,328,134,cdb82ccd0a9690fd204f7293344866e0cae030a18a13e0cda62908bf3b8cf763,bd3d323bddf00296be516939c4686fc299d78663bfe1c5e355e0f47ed7af09f9,0.046336956322193146,2.520850997418165,257949696,201326592,127,133," One dwarf can mine 12 pounds of ore per day with his bare hands. With an iron pickaxe, he can mine 12 * 2 = 24 pounds per day. With a steel pickaxe, he can mine 24 * 1.5 = 36 pounds per day. 40 dwarves with steel pickaxes can mine 40 * 36 = 1440 pounds per day. In 30 days, they can mine 1440 * 30 = 43200 pounds. The answer is 43200.
+
+"
+292,full,75,90,boundary,308,61,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,63d36ca9de4c23d9526be44c02e282c05c2aeffaf52a2c8d2a0fccad0360e278,0.048436980694532394,2.6702217049896717,242221056,201326592,0,0," Susan works for 3 hours, which is 3 * 60 = 180 minutes. She earns $5 every 10 minutes, so she earns 180 / 10 * 5 = 90 dollars. The answer is 90.
+
+"
+292,shared,75,90,boundary,308,61,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,0e04779e6b5e70feca50c6ec34c77543f230f8a1118d7abfb73b1032a621d74b,0.04633527249097824,2.5980046838521957,242221056,50331648,0,0," Susan works for 3 hours, which is 3 * 60 = 180 minutes. She earns $5 for every 10 minutes, so she earns 180 / 10 * 5 = $90. The answer is $90.
+
+"
+292,pipe2,75,90,boundary,308,61,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,63d36ca9de4c23d9526be44c02e282c05c2aeffaf52a2c8d2a0fccad0360e278,0.046593859791755676,1.6231761015951633,242221056,201326592,58,60," Susan works for 3 hours, which is 3 * 60 = 180 minutes. She earns $5 every 10 minutes, so she earns 180 / 10 * 5 = 90 dollars. The answer is 90.
+
+"
+292,pipe1,75,90,boundary,308,64,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,3a22f230007873d4b7793dacac30feca68063d2626bed082630eee80e0733ee5,0.046666666865348816,1.2956746779382229,242221056,201326592,58,63," Susan works for 3 hours, which is 3 * 60 = 180 minutes. She earns $5 every 10 minutes, so she earns 180 / 10 = 18 * $5 = $90. The answer is $90.
+
+"
+292,joint,75,90,boundary,308,61,0bad8e44d1712104ed4c48a3c9c82bcf3f160e62ff65da4f3b92061831f54f89,0e04779e6b5e70feca50c6ec34c77543f230f8a1118d7abfb73b1032a621d74b,0.04641593620181084,1.5138553529977798,242221056,50331648,60,60," Susan works for 3 hours, which is 3 * 60 = 180 minutes. She earns $5 for every 10 minutes, so she earns 180 / 10 * 5 = $90. The answer is $90.
+
+"
+357,pipe1,2,3,boundary,341,208,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,354f7be1a028151232ec360c4b48f6291316ce6f0b13645ad43e3f986a60ebc9,0.04920225962996483,5.217490378767252,268173312,201326592,164,207," The total cost for one person is $5 + $5 + $10 * 2 = $25. To find out how many people can go, we divide the budget by the cost per person: $90 / $25 = 3.6. Since we can't have a fraction of a person, we round down to 3. However, considering the context, it seems the question might be aiming towards a different approach, focusing on the total cost per person and the budget, which would actually lead to a different calculation. The correct approach should consider the total cost for each person and how many people can be accommodated within the budget. The total cost for one person is $5 (mini-golf) + $5 (arcade tokens) + $20 (go-karts twice) = $30. With a $90 budget, we can calculate the number of people as $90 / $30 = 3. The answer is 3.
+
+"
+357,joint,2,3,boundary,341,51,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,bdf873ad6e650a5dfd2037673a237a643051dce5c60be6355d4573ba3e63a9dd,0.04662038013339043,1.2883137948811054,268173312,50331648,49,50," The total cost for one person is $5 + $5 + $10 * 2 = $30. The number of people she can invite is $90 / $30 = 3. The answer is 3.
+
+"
+357,full,2,3,boundary,341,208,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,354f7be1a028151232ec360c4b48f6291316ce6f0b13645ad43e3f986a60ebc9,0.046515338122844696,9.233215913176537,268173312,201326592,0,0," The total cost for one person is $5 + $5 + $10 * 2 = $25. To find out how many people can go, we divide the budget by the cost per person: $90 / $25 = 3.6. Since we can't have a fraction of a person, we round down to 3. However, considering the context, it seems the question might be aiming towards a different approach, focusing on the total cost per person and the budget, which would actually lead to a different calculation. The correct approach should consider the total cost for each person and how many people can be accommodated within the budget. The total cost for one person is $5 (mini-golf) + $5 (arcade tokens) + $20 (go-karts twice) = $30. With a $90 budget, we can calculate the number of people as $90 / $30 = 3. The answer is 3.
+
+"
+357,shared,2,3,boundary,341,51,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,bdf873ad6e650a5dfd2037673a237a643051dce5c60be6355d4573ba3e63a9dd,0.04653399437665939,2.1627763472497463,268173312,50331648,0,0," The total cost for one person is $5 + $5 + $10 * 2 = $30. The number of people she can invite is $90 / $30 = 3. The answer is 3.
+
+"
+357,pipe2,2,3,boundary,341,208,7144ff5ac647254a621ac96a9f1d7ba20bd188b40c8d79c306a60669d676dc07,354f7be1a028151232ec360c4b48f6291316ce6f0b13645ad43e3f986a60ebc9,0.046412356197834015,5.773828957229853,268173312,201326592,190,207," The total cost for one person is $5 + $5 + $10 * 2 = $25. To find out how many people can go, we divide the budget by the cost per person: $90 / $25 = 3.6. Since we can't have a fraction of a person, we round down to 3. However, considering the context, it seems the question might be aiming towards a different approach, focusing on the total cost per person and the budget, which would actually lead to a different calculation. The correct approach should consider the total cost for each person and how many people can be accommodated within the budget. The total cost for one person is $5 (mini-golf) + $5 (arcade tokens) + $20 (go-karts twice) = $30. With a $90 budget, we can calculate the number of people as $90 / $30 = 3. The answer is 3.
+
+"
+536,joint,8,8,boundary,291,69,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,bfa35a5f53e743928d518c376a6460cb8225634481bc13876582741e59f9cb57,0.04894130304455757,1.6923372633755207,228851712,50331648,68,68," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so she is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so she is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,full,8,8,boundary,291,71,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,965debf9b34f292744b7141aef1c059daf3b2be455913e11f1c37886e2517420,0.0464145801961422,3.0997208282351494,228851712,201326592,0,0," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so Alyana is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so Anne is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,shared,8,8,boundary,291,69,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,bfa35a5f53e743928d518c376a6460cb8225634481bc13876582741e59f9cb57,0.04632695019245148,2.9206940792500973,228851712,50331648,0,0," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so she is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so she is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,pipe2,8,8,boundary,291,71,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,965debf9b34f292744b7141aef1c059daf3b2be455913e11f1c37886e2517420,0.04643992707133293,1.863327018916607,228851712,201326592,69,70," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so Alyana is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so Anne is 6 + 2 = 8 years old. The answer is 8.
+
+"
+536,pipe1,8,8,boundary,291,71,b6f32ccffeea5035650913a538085bcdd9f362b503de004f49b4a6633789295c,965debf9b34f292744b7141aef1c059daf3b2be455913e11f1c37886e2517420,0.046357475221157074,1.251558043062687,228851712,201326592,69,70," Chenny is 10 years old. Alyana is 4 years younger than Chenny, so Alyana is 10 - 4 = 6 years old. Anne is 2 years older than Alyana, so Anne is 6 + 2 = 8 years old. The answer is 8.
+
+"
+232,pipe2,75,75,boundary,294,61,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,ce105721f1517ec5168d8d7d46e89dc41089884436d958aa27b8d81e952d5492,0.048818785697221756,1.592467200011015,231211008,201326592,59,60," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects in the garden is 50 + 25 = 75. The answer is 75.
+
+"
+232,pipe1,75,75,boundary,294,61,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,ce105721f1517ec5168d8d7d46e89dc41089884436d958aa27b8d81e952d5492,0.046356283128261566,1.2432060912251472,231211008,201326592,55,60," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects in the garden is 50 + 25 = 75. The answer is 75.
+
+"
+232,joint,75,75,boundary,294,58,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,a430371a0016493839505ef07e4a06aa5eefa904370377dd6cc2bcaec36b9f3d,0.046266935765743256,1.4519716873764992,231211008,50331648,56,57," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects is 50 + 25 = 75. The answer is 75.
+
+"
+232,full,75,75,boundary,294,61,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,ce105721f1517ec5168d8d7d46e89dc41089884436d958aa27b8d81e952d5492,0.04614685848355293,2.647870920598507,231211008,201326592,0,0," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects in the garden is 50 + 25 = 75. The answer is 75.
+
+"
+232,shared,75,75,boundary,294,58,1cc0b4178733ccca0aa12562398fef3048b04740d51e79492ea57ed150d15ddd,a430371a0016493839505ef07e4a06aa5eefa904370377dd6cc2bcaec36b9f3d,0.04633946344256401,2.432465348392725,231211008,50331648,0,0," There were 50 ants. There were half as many bugs as ants, so there were 50 / 2 = 25 bugs. The total number of insects is 50 + 25 = 75. The answer is 75.
+
+"
+1119,pipe1,18,,boundary,364,92,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,53e1be5cac258934ad90013acf720e13456b9f377304139d134c740f4acf3579,0.04999299719929695,1.9941419661045074,286261248,201326592,80,91," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took well over 4 hours longer than Amalia, so she took more than 4 + 4 = 8 hours. The total time they took is 4 + 6 + (more than 8) = more than 18 hours.
+
+"
+1119,joint,18,,boundary,364,92,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,53e1be5cac258934ad90013acf720e13456b9f377304139d134c740f4acf3579,0.0470849983394146,2.3317465223371983,286261248,50331648,88,91," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took well over 4 hours longer than Amalia, so she took more than 4 + 4 = 8 hours. The total time they took is 4 + 6 + (more than 8) = more than 18 hours.
+
+"
+1119,full,18,,boundary,364,92,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,53e1be5cac258934ad90013acf720e13456b9f377304139d134c740f4acf3579,0.04686770215630531,4.0147940292954445,286261248,201326592,0,0," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took well over 4 hours longer than Amalia, so she took more than 4 + 4 = 8 hours. The total time they took is 4 + 6 + (more than 8) = more than 18 hours.
+
+"
+1119,shared,18,,boundary,364,92,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,53e1be5cac258934ad90013acf720e13456b9f377304139d134c740f4acf3579,0.04708433151245117,3.918724972754717,286261248,50331648,0,0," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took well over 4 hours longer than Amalia, so she took more than 4 + 4 = 8 hours. The total time they took is 4 + 6 + (more than 8) = more than 18 hours.
+
+"
+1119,pipe2,18,,boundary,364,92,859c040af290052bca80e2c8f07a4497ae34642a8ffa5d3d65591ab8d395af36,53e1be5cac258934ad90013acf720e13456b9f377304139d134c740f4acf3579,0.047047823667526245,2.4011426754295826,286261248,201326592,90,91," Amalia took 4 hours to mow the lawn. Megan took 2 hours longer than Amalia, so she took 4 + 2 = 6 hours. Dior took well over 4 hours longer than Amalia, so she took more than 4 + 4 = 8 hours. The total time they took is 4 + 6 + (more than 8) = more than 18 hours.
+
+"
+739,shared,98,98,boundary,314,96,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,fac34b1a59d2fe1330c809c7861597b3f0137fce30de0d10352d64e45e852208,0.04873870313167572,4.0758085288107395,246939648,50331648,0,0," A gallon jar costs $5. A half-gallon jar costs $5 - $2 = $3. The total cost of 10-gallon jars is 10 * $5 = $50. The total cost of 16 half-gallon jars is 16 * $3 = $48. The total amount spent is $50 + $48 = $98. The answer is $98.
+
+"
+739,pipe2,98,98,boundary,314,96,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,a1f6d4d5576500e29fe23067ea63645525ec54a0388fa7809cee477f0ee93e18,0.04627657309174538,2.5504959151148796,246939648,201326592,92,95," A gallon jar costs $5. A half-gallon jar costs $5 - $2 = $3. The total cost for 10-gallon jars is 10 * $5 = $50. The total cost for 16 half-gallon jars is 16 * $3 = $48. The total amount spent is $50 + $48 = $98. The answer is $98.
+
+"
+739,pipe1,98,98,boundary,314,96,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,a1f6d4d5576500e29fe23067ea63645525ec54a0388fa7809cee477f0ee93e18,0.046137548983097076,1.7992974780499935,246939648,201326592,91,95," A gallon jar costs $5. A half-gallon jar costs $5 - $2 = $3. The total cost for 10-gallon jars is 10 * $5 = $50. The total cost for 16 half-gallon jars is 16 * $3 = $48. The total amount spent is $50 + $48 = $98. The answer is $98.
+
+"
+739,joint,98,98,boundary,314,98,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,e7a281a72c373f93f33b24b8b7b530c6619bdb888de0717c5cc2d8bec328d9ee,0.0463118776679039,2.433097630739212,246939648,50331648,96,97," A gallon jar costs $5. A half-gallon jar costs $5 - $2 = $3. The total cost of 10-gallon jars is 10 * $5 = $50. The total cost of 16 half-gallon jars is 16 * $3 = $48. The total amount of money spent is $50 + $48 = $98. The answer is $98.
+
+"
+739,full,98,98,boundary,314,96,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,a1f6d4d5576500e29fe23067ea63645525ec54a0388fa7809cee477f0ee93e18,0.046105556190013885,4.214656863361597,246939648,201326592,0,0," A gallon jar costs $5. A half-gallon jar costs $5 - $2 = $3. The total cost for 10-gallon jars is 10 * $5 = $50. The total cost for 16 half-gallon jars is 16 * $3 = $48. The total amount spent is $50 + $48 = $98. The answer is $98.
+
+"
+1234,pipe2,12,12,boundary,289,59,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,219c5df9b839f32b8e394e5d60607d3c8fd0cbf59bd114a7c1a1447d6938c42e,0.046158965677022934,1.5646943002939224,227278848,201326592,56,58," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, the number of novels she has written this year is 9 * 4 / 3 = 12. The answer is 12.
+
+"
+1234,pipe1,12,12,boundary,289,59,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,219c5df9b839f32b8e394e5d60607d3c8fd0cbf59bd114a7c1a1447d6938c42e,0.04631020501255989,1.2263921536505222,227278848,201326592,53,58," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, the number of novels she has written this year is 9 * 4 / 3 = 12. The answer is 12.
+
+"
+1234,joint,12,12,boundary,289,100,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,9e6a7c0297e8777653c45a7b3775b03619c40a56c1ee7316df19de60af838d1e,0.046180855482816696,2.529117062687874,227278848,50331648,97,99," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, 9 is 3/4 of the total. To find the total, we can set up the equation: 9 = (3/4) * x, where x is the total number of novels. Solving for x, we get x = 9 * (4/3) = 12. The answer is 12.
+
+"
+1234,full,12,12,boundary,289,59,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,219c5df9b839f32b8e394e5d60607d3c8fd0cbf59bd114a7c1a1447d6938c42e,0.04627470299601555,2.568795043975115,227278848,201326592,0,0," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, the number of novels she has written this year is 9 * 4 / 3 = 12. The answer is 12.
+
+"
+1234,shared,12,12,boundary,289,100,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,9e6a7c0297e8777653c45a7b3775b03619c40a56c1ee7316df19de60af838d1e,0.046440768986940384,4.25545709207654,227278848,50331648,0,0," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So, 9 is 3/4 of the total. To find the total, we can set up the equation: 9 = (3/4) * x, where x is the total number of novels. Solving for x, we get x = 9 * (4/3) = 12. The answer is 12.
+
+"
+1257,full,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.04786724969744682,3.152596190571785,241434624,201326592,0,0," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,shared,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.04633428528904915,3.0561795607209206,241434624,50331648,0,0," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,pipe2,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.04667152836918831,1.8853758685290813,241434624,201326592,70,71," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,pipe1,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.046206116676330566,1.4702870063483715,241434624,201326592,65,71," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,joint,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.046155087649822235,1.813964556902647,241434624,50331648,69,71," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+581,shared,215,3,boundary,303,72,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,a7f5f5911a77589aa4a433e219ef79e2aa33ab27698f418503721ff55792322d,0.04873531684279442,3.044017817825079,238288896,50331648,0,0," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. The answer is 3 hours and 35 minutes.
+
+"
+581,pipe2,215,215,boundary,303,116,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,3d8e2bd86b84190c4ddafd86a4cbccb7ce14497859112460bddcc8bcb1fce993,0.04640711843967438,3.0407137013971806,238288896,201326592,113,115," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. Since there are 60 minutes in an hour, 3 hours and 35 minutes is equal to 3 * 60 + 35 = 180 + 35 = 215 minutes. The answer is 215.
+
+"
+581,pipe1,215,215,boundary,303,116,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,3d8e2bd86b84190c4ddafd86a4cbccb7ce14497859112460bddcc8bcb1fce993,0.04639808088541031,2.323255233466625,238288896,201326592,106,115," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. Since there are 60 minutes in an hour, 3 hours and 35 minutes is equal to 3 * 60 + 35 = 180 + 35 = 215 minutes. The answer is 215.
+
+"
+581,joint,215,3,boundary,303,72,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,a7f5f5911a77589aa4a433e219ef79e2aa33ab27698f418503721ff55792322d,0.04631622135639191,1.7942505776882172,238288896,50331648,70,71," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. The answer is 3 hours and 35 minutes.
+
+"
+581,full,215,215,boundary,303,116,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,3d8e2bd86b84190c4ddafd86a4cbccb7ce14497859112460bddcc8bcb1fce993,0.046420276165008545,5.113364942371845,238288896,201326592,0,0," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. Since there are 60 minutes in an hour, 3 hours and 35 minutes is equal to 3 * 60 + 35 = 180 + 35 = 215 minutes. The answer is 215.
+
+"
+384,joint,32,32,boundary,285,73,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,8c636e60fb1f8f52aaaba26e5f2ff91f50d3f9b1a5257de1c815f58d7f0b8bf0,0.04998018220067024,1.8650103025138378,224133120,50331648,69,72," Let's denote the total land as x. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x gives x = 12.8 * (5/2) = 32. The answer is 32.
+
+"
+384,full,32,32,boundary,285,74,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,69c9b19eee8a2e784f75e4be0ecb79b8eb1cf8dffb1712082f9712647e81f91d,0.04624602943658829,3.24411042034626,224133120,201326592,0,0," Let's denote the total land as x. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x gives x = 12.8 * 5 / 2 = 32. The answer is 32 hectares.
+
+"
+384,shared,32,32,boundary,285,73,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,8c636e60fb1f8f52aaaba26e5f2ff91f50d3f9b1a5257de1c815f58d7f0b8bf0,0.046667423099279404,3.1050214879214764,224133120,50331648,0,0," Let's denote the total land as x. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x gives x = 12.8 * (5/2) = 32. The answer is 32.
+
+"
+384,pipe2,32,32,boundary,285,74,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,69c9b19eee8a2e784f75e4be0ecb79b8eb1cf8dffb1712082f9712647e81f91d,0.04643065482378006,1.9842187277972698,224133120,201326592,70,73," Let's denote the total land as x. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x gives x = 12.8 * 5 / 2 = 32. The answer is 32 hectares.
+
+"
+384,pipe1,32,32,boundary,285,74,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,69c9b19eee8a2e784f75e4be0ecb79b8eb1cf8dffb1712082f9712647e81f91d,0.04661419615149498,1.7404466979205608,224133120,201326592,61,73," Let's denote the total land as x. He sold 3/5 of it, so he had 2/5 of it left. 2/5 * x = 12.8. Solving for x gives x = 12.8 * 5 / 2 = 32. The answer is 32 hectares.
+
+"
+905,full,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,6cb9d633488c33cae21b1308364c8caf80dd63808b6ef240183cd8faf6680137,0.04881330206990242,4.673154596239328,235929600,201326592,0,0," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so Harold has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+905,shared,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,22330189abb0adb10198d7aa90e59b34b361575f05c84783729537f3e8e0dd65,0.046440478414297104,4.5656748265028,235929600,50331648,0,0," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so he has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+905,pipe2,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,6cb9d633488c33cae21b1308364c8caf80dd63808b6ef240183cd8faf6680137,0.046307358890771866,2.910044491291046,235929600,201326592,100,105," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so Harold has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+905,pipe1,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,6cb9d633488c33cae21b1308364c8caf80dd63808b6ef240183cd8faf6680137,0.046275023370981216,2.206622865051031,235929600,201326592,95,105," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so Harold has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"
+905,joint,5,5,boundary,300,106,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,22330189abb0adb10198d7aa90e59b34b361575f05c84783729537f3e8e0dd65,0.04808594286441803,2.6538533605635166,235929600,50331648,104,105," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he spends 10 + 8 + 1 = 19 hours on sleep, work, and walking the dog. There are 24 hours in a day, so he has 24 - 19 = 5 hours of free time. The answer is 5.
+
+"

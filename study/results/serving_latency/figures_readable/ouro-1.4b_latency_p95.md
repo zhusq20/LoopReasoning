@@ -1,0 +1,9 @@
+# Ouro-1.4B: request tail latency versus throughput
+
+The four methods occupy separate panels with identical axis limits and ticks. The horizontal axis is linear; the vertical axis is logarithmic. Lines connect measured points in increasing concurrency; filled markers identify one request. Each panel contains one curve, so coincident methods cannot hide each other.
+
+Seven released checkpoints use a 120 GiB single-GPU memory allowance. Each point is one closed-loop concurrency measurement with immediate request replacement, a 256-output-token cap and the same 128 evaluation questions for latency, all followed to completion under continuing load. The variable-loop Inkling checkpoint runs a fixed five loops. A token is one piece of text processed by the model, sometimes a digit or part of a word. Output throughput counts all committed output in the timing window, including first and emitted stop tokens; it excludes prompts, rejected guesses and padding. Warm requests already active at the timer boundary contribute to throughput but not to the latency cohort. Request latency includes internal admission waiting and prefill. Per-request TPOT is (last-token time minus first-token time)/(output length minus one); single-token answers are excluded from TPOT. Output lengths and accuracy can differ, so these curves are not quality-normalized goodput. There are no repeated-run confidence intervals. See the [full protocol and measurement conditions](../README.md) and [interpretation](../INTERPRETATION.md).
+
+Figures are exported at 6.75 inches wide, with 9-point axis labels and 8.5-point ticks. No observations are offset, smoothed or dropped to separate curves.
+
+[PDF](ouro-1.4b_latency_p95.pdf) · [LaTeX](ouro-1.4b_latency_p95.tex) · [Plot index](README.md) · [Measurements](../metrics.csv) · [Matched comparisons](../paired.csv)

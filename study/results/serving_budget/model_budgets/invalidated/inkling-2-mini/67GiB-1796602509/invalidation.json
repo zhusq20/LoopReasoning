@@ -1,0 +1,46 @@
+{
+  "reason": "NVML observed overlapping GPU processes during this previously unmonitored run. Retain clean earlier calibration and rerun later measurements with the ownership guard.",
+  "cutoff_unix": 1796602195.1177437,
+  "first_conflict": {
+    "gpu": 6,
+    "unix": 1796602255.1177437,
+    "device_used_bytes": 57583468544,
+    "own_used_bytes": 0,
+    "foreign": [
+      {
+        "pid": 478459,
+        "used_bytes": 56920899584
+      },
+      {
+        "pid": 510328,
+        "used_bytes": 14680064
+      }
+    ]
+  },
+  "last_conflict": {
+    "gpu": 6,
+    "unix": 1796602499.789282,
+    "device_used_bytes": 75208720384,
+    "own_used_bytes": 0,
+    "foreign": [
+      {
+        "pid": 478459,
+        "used_bytes": 69501714432
+      },
+      {
+        "pid": 520115,
+        "used_bytes": 5058330624
+      }
+    ]
+  },
+  "moved_files": [
+    "search-spec-1.json",
+    "search-spec-11.json",
+    "search-spec-2.json",
+    "search-spec-23.json",
+    "search-spec-48.json",
+    "search-spec-5.json",
+    "search-spec-71.json",
+    "selection-full.json"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 120,
+  "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "shared",
+  "batch": 406,
+  "feasible": true,
+  "peak_bytes": 106783244288,
+  "slot_bytes": 113246208,
+  "started_unix": 1796624053.8190305,
+  "finished_unix": 1796624057.4031372,
+  "gpu_activity": {
+    "pid": 453,
+    "interval_seconds": 0.25,
+    "samples": 15,
+    "peak_device_used_bytes": 107416780800,
+    "peak_own_used_bytes": 106224943104,
+    "foreign_samples": [
+      {
+        "unix": 1796624054.5080397,
+        "device_used_bytes": 80589225984,
+        "own_used_bytes": 79926657024,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 14680064
+          }
+        ]
+      },
+      {
+        "unix": 1796624054.7588882,
+        "device_used_bytes": 102587039744,
+        "own_used_bytes": 101888032768,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 31457280
+          }
+        ]
+      },
+      {
+        "unix": 1796624055.0098479,
+        "device_used_bytes": 107104305152,
+        "own_used_bytes": 105912467456,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624055.2603714,
+        "device_used_bytes": 107163025408,
+        "own_used_bytes": 105971187712,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624055.5108523,
+        "device_used_bytes": 107163025408,
+        "own_used_bytes": 105971187712,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624055.7613735,
+        "device_used_bytes": 107062362112,
+        "own_used_bytes": 105870524416,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624056.0119796,
+        "device_used_bytes": 107370643456,
+        "own_used_bytes": 106178805760,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624056.262413,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624056.512761,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624056.763144,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624057.0135684,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624057.2679942,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      },
+      {
+        "unix": 1796624057.4035485,
+        "device_used_bytes": 107416780800,
+        "own_used_bytes": 106224943104,
+        "foreign": [
+          {
+            "pid": 1716,
+            "used_bytes": 543162368
+          }
+        ]
+      }
+    ]
+  }
+}

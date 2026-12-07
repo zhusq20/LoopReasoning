@@ -1,0 +1,39 @@
+{
+  "item": 900,
+  "trace": {
+    "pipeline": {
+      "width": 3,
+      "rounds": [
+        2,
+        1,
+        0
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "span": 1,
+      "device_kernels": 9057,
+      "copies_and_memsets": 111,
+      "runtime_launches": 9057
+    },
+    "grouped_layers": {
+      "width": 3,
+      "rounds": [
+        2,
+        1,
+        0
+      ],
+      "positions": [
+        0,
+        1,
+        2
+      ],
+      "span": 1,
+      "device_kernels": 6070,
+      "copies_and_memsets": 111,
+      "runtime_launches": 6070
+    }
+  }
+}

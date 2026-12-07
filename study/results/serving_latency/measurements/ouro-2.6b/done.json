@@ -1,0 +1,83 @@
+{
+  "model": "ouro-2.6b",
+  "budget_gib": 120,
+  "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "grids": {
+    "full": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      108
+    ],
+    "spec": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      108
+    ],
+    "shared": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      128,
+      131,
+      149
+    ],
+    "joint": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      128,
+      131,
+      149
+    ]
+  },
+  "capacities": {
+    "full": {
+      "feasible": 108,
+      "first_failure": 109,
+      "largest_stream_feasible": 108
+    },
+    "spec": {
+      "feasible": 108,
+      "first_failure": 109,
+      "largest_stream_feasible": 108
+    },
+    "shared": {
+      "feasible": 149,
+      "first_failure": 151,
+      "largest_stream_feasible": 149
+    },
+    "joint": {
+      "feasible": 149,
+      "first_failure": 151,
+      "largest_stream_feasible": 149
+    }
+  }
+}

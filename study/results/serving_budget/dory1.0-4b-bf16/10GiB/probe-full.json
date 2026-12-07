@@ -1,0 +1,1 @@
+{"model":"dory1.0-4b-bf16","budget_gib":10,"gpu":"d0a25a0c-14f4-c617-15f3-1193f0cf7bcd","arm":"full","batch":1,"order":[],"peak_bytes":9784131584,"slot_bytes":117440512,"reserved_bytes":8908701696,"outside_bytes":875429888,"feasible":true}

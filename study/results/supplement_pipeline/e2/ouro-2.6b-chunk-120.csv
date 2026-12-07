@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+139,full,70,70,boundary,300,89,73ba68efa0c28796fd8a18fd63a19c05327d18ca429e54fa13cee8a79c77eb57,1ce3c1f6b4f1bb43801f3932289b8cac95a9381413c86e01907b9f7ac417f606,0.09319267049431801,7.508515149354935,471859200,402653184,0,0," There are 12 blue gumballs. There are 4 times as many pink gumballs as blue gumballs, so there are 4 * 12 = 48 pink gumballs. There are 22 more pink gumballs than blue gumballs, so there are 48 + 22 = 70 pink gumballs. The answer is 70.
+
+"
+139,shared,70,60,boundary,300,61,73ba68efa0c28796fd8a18fd63a19c05327d18ca429e54fa13cee8a79c77eb57,7fdc9a6e91d8ee7fefe6f06b3ab1f64a0daf1f94e44b5d6c4a41c8f41fc34846,0.0876399353146553,4.976995795965195,471859200,100663296,0,0," There are 12 blue gumballs. There are 4 * 12 = 48 more pink gumballs than blue gumballs. So there are 12 + 48 = 60 pink gumballs. The answer is 60.
+
+"
+139,joint,70,60,boundary,300,61,73ba68efa0c28796fd8a18fd63a19c05327d18ca429e54fa13cee8a79c77eb57,7fdc9a6e91d8ee7fefe6f06b3ab1f64a0daf1f94e44b5d6c4a41c8f41fc34846,0.08706437796354294,2.975248269736767,471859200,100663296,58,60," There are 12 blue gumballs. There are 4 * 12 = 48 more pink gumballs than blue gumballs. So there are 12 + 48 = 60 pink gumballs. The answer is 60.
+
+"
+1185,shared,6,6,boundary,309,136,541b2be28aedc1689b71ba98d804d412d61e7a618dae1bb2cd6e1426d2bdb0e0,43e8c69f59126f141e1f83fa838aec5fd5642a6e8a887885987b0cfc8720fbe6,0.08983831480145454,11.188768047839403,486014976,100663296,0,0," Kate’s 6 friends each eat 6 cheese pizza slices and 4 pepperoni pizza slices. So they eat 6 * 6 = 36 cheese pizza slices and 6 * 4 = 24 pepperoni pizza slices. Since there are 12 cheese pizza slices in a pizza, they eat 36 / 12 = 3 cheese pizzas. Since there are 8 pepperoni pizza slices in a pizza, they eat 24 / 8 = 3 pepperoni pizzas. So Kate needs to buy 3 + 3 = 6 pizzas. The answer is 6.
+
+"
+1185,joint,6,6,boundary,309,136,541b2be28aedc1689b71ba98d804d412d61e7a618dae1bb2cd6e1426d2bdb0e0,43e8c69f59126f141e1f83fa838aec5fd5642a6e8a887885987b0cfc8720fbe6,0.08747763931751251,6.718615964055061,486014976,100663296,133,135," Kate’s 6 friends each eat 6 cheese pizza slices and 4 pepperoni pizza slices. So they eat 6 * 6 = 36 cheese pizza slices and 6 * 4 = 24 pepperoni pizza slices. Since there are 12 cheese pizza slices in a pizza, they eat 36 / 12 = 3 cheese pizzas. Since there are 8 pepperoni pizza slices in a pizza, they eat 24 / 8 = 3 pepperoni pizzas. So Kate needs to buy 3 + 3 = 6 pizzas. The answer is 6.
+
+"
+1185,full,6,6,boundary,309,130,541b2be28aedc1689b71ba98d804d412d61e7a618dae1bb2cd6e1426d2bdb0e0,5ba90ac2e9ab356caa623bd294410d7c1fb9b05d4d6f417093fd5013b1bb8f46,0.08786964043974876,10.968559198081493,486014976,402653184,0,0," Kate’s 6 friends each eat 6 cheese pizza slices and 4 pepperoni pizza slices. So they eat 6 * 6 = 36 cheese pizza slices and 6 * 4 = 24 pepperoni pizza slices. Since each cheese pizza has 12 slices, they eat 36 / 12 = 3 cheese pizzas. Since each pepperoni pizza has 8 slices, they eat 24 / 8 = 3 pepperoni pizzas. So Kate needs to buy 3 + 3 = 6 pizzas. The answer is 6.
+
+"
+1126,joint,50,50,boundary,310,71,9e6d5f0ef814df51c0a2120664ccf0b419c62ce05f38eaaeab14377dbb8c63f4,9af3f5eb97a629e11f93fd6dae34ae523634542706cf5a9bfd636a14c336269d,0.09039125591516495,3.374889273196459,487587840,100663296,69,70," Half of the way around the earth is 40,000 / 2 = 20,000 kilometers. Alfie flies 400 kilometers every day. So it will take him 20,000 / 400 = 50 days. The answer is 50.
+
+"
+1126,full,50,50,boundary,310,80,9e6d5f0ef814df51c0a2120664ccf0b419c62ce05f38eaaeab14377dbb8c63f4,19c44d38cbcc544ad8a39f0846189ba11d562486906819bb8a2fb2ef857cf532,0.08655514195561409,6.805887203663588,487587840,402653184,0,0," Half of the way around the earth is 40,000 / 2 = 20,000 kilometers. Alfie flies 400 kilometers every day. So it will take him 20,000 / 400 = 50 days to fly half of the way around the earth. The answer is 50.
+
+"
+1126,shared,50,50,boundary,310,71,9e6d5f0ef814df51c0a2120664ccf0b419c62ce05f38eaaeab14377dbb8c63f4,9af3f5eb97a629e11f93fd6dae34ae523634542706cf5a9bfd636a14c336269d,0.08641738817095757,5.736284360289574,487587840,100663296,0,0," Half of the way around the earth is 40,000 / 2 = 20,000 kilometers. Alfie flies 400 kilometers every day. So it will take him 20,000 / 400 = 50 days. The answer is 50.
+
+"
+192,full,91,91,boundary,310,119,8117b4926c20b7805f09d379eb410d05006214d7e601ee8a074c875836205d67,3c0a2dbe3f51aa9b66e492b200cc2cf918d514c51c6e34dfdbf5c5134cce66d6,0.08628185838460922,9.995221097022295,487587840,402653184,0,0," Tom starts with 50 trees. Every year he plants 10 trees and chops down 2 trees. So every year he has 10 - 2 = 8 more trees. After 10 years, he has 50 + 8 * 10 = 130 trees. 30% of the trees die, so 70% of the trees are left. 70% of 130 is 0.7 * 130 = 91. The answer is 91.
+
+"
+192,shared,91,91,boundary,310,119,8117b4926c20b7805f09d379eb410d05006214d7e601ee8a074c875836205d67,3c0a2dbe3f51aa9b66e492b200cc2cf918d514c51c6e34dfdbf5c5134cce66d6,0.0874682366847992,9.626565240323544,487587840,100663296,0,0," Tom starts with 50 trees. Every year he plants 10 trees and chops down 2 trees. So every year he has 10 - 2 = 8 more trees. After 10 years, he has 50 + 8 * 10 = 130 trees. 30% of the trees die, so 70% of the trees are left. 70% of 130 is 0.7 * 130 = 91. The answer is 91.
+
+"
+192,joint,91,91,boundary,310,119,8117b4926c20b7805f09d379eb410d05006214d7e601ee8a074c875836205d67,3c0a2dbe3f51aa9b66e492b200cc2cf918d514c51c6e34dfdbf5c5134cce66d6,0.08638685569167137,5.65854512527585,487587840,100663296,116,118," Tom starts with 50 trees. Every year he plants 10 trees and chops down 2 trees. So every year he has 10 - 2 = 8 more trees. After 10 years, he has 50 + 8 * 10 = 130 trees. 30% of the trees die, so 70% of the trees are left. 70% of 130 is 0.7 * 130 = 91. The answer is 91.
+
+"
+354,shared,45,45,boundary,341,90,63cbd9aa2a01a2196ecbac66b1b4ac068646ba7363ad9466bbb4733c6e95dc2b,2d0d57b72df71df35d5e7aedbd19f347769cb7b998675a10170c36f4bf6cb389,0.09453471750020981,7.334953863173723,536346624,100663296,0,0," Annabelle already has $80. She earns $10 * 20 = $200 from her first job and $5 * 15 = $75 from her second job. So she has $80 + $200 + $75 = $355. She needs $400 - $355 = $45 more. The answer is 45.
+
+"
+354,joint,45,45,boundary,341,90,63cbd9aa2a01a2196ecbac66b1b4ac068646ba7363ad9466bbb4733c6e95dc2b,2d0d57b72df71df35d5e7aedbd19f347769cb7b998675a10170c36f4bf6cb389,0.09670404717326164,4.380247697234154,536346624,100663296,89,89," Annabelle already has $80. She earns $10 * 20 = $200 from her first job and $5 * 15 = $75 from her second job. So she has $80 + $200 + $75 = $355. She needs $400 - $355 = $45 more. The answer is 45.
+
+"
+354,full,45,45,boundary,341,90,63cbd9aa2a01a2196ecbac66b1b4ac068646ba7363ad9466bbb4733c6e95dc2b,2d0d57b72df71df35d5e7aedbd19f347769cb7b998675a10170c36f4bf6cb389,0.0866921991109848,7.506804618984461,536346624,402653184,0,0," Annabelle already has $80. She earns $10 * 20 = $200 from her first job and $5 * 15 = $75 from her second job. So she has $80 + $200 + $75 = $355. She needs $400 - $355 = $45 more. The answer is 45.
+
+"
+1308,joint,30,30,boundary,287,68,35d5438a8fac6c0e34422793dbf88e6e20c1d4c709054db3a51191728330f60a,90bc6432764960427e30496c335847910c8d179b5fbd95906f8857cdd80dbd46,0.09433445706963539,3.233427796512842,451411968,100663296,66,67," There are 10 eggs in the first basket. There are twice as many eggs in the second basket, so there are 2 * 10 = 20 eggs in the second basket. In total, there are 10 + 20 = 30 eggs. The answer is 30.
+
+"
+1308,full,30,30,boundary,287,71,35d5438a8fac6c0e34422793dbf88e6e20c1d4c709054db3a51191728330f60a,5b05e0e62c85b34043ad7ef64046256e3ddb8bb8a054251d7141c742393eb018,0.08658576756715775,5.895791307091713,451411968,402653184,0,0," There are 10 eggs in the first basket. There are twice as many eggs in the second basket, so there are 2 * 10 = 20 eggs in the second basket. In total, there are 10 + 20 = 30 eggs in both baskets. The answer is 30.
+
+"
+1308,shared,30,30,boundary,287,68,35d5438a8fac6c0e34422793dbf88e6e20c1d4c709054db3a51191728330f60a,90bc6432764960427e30496c335847910c8d179b5fbd95906f8857cdd80dbd46,0.08684607222676277,5.488757576793432,451411968,100663296,0,0," There are 10 eggs in the first basket. There are twice as many eggs in the second basket, so there are 2 * 10 = 20 eggs in the second basket. In total, there are 10 + 20 = 30 eggs. The answer is 30.
+
+"
+291,full,2,2,boundary,306,117,48112bc432e04a740ff886f59de41a71622ffe689d8d9df72d478e354dd2ffec,a67b52514585d2e6265e8eb5b5430af97f3c7b47a16dd0042e0e8921042de375,0.08885756880044937,9.803205400705338,481296384,402653184,0,0," There are 8 packets of chocolate bars, each containing 5 chocolate bars, so there are 8 * 5 = 40 chocolate bars in total. Each adult gets 6 chocolate bars, so 4 adults get 4 * 6 = 24 chocolate bars. The rest of the chocolate bars are 40 - 24 = 16. These 16 chocolate bars are to be shared equally among 8 children, so each child gets 16 / 8 = 2 chocolate bars. The answer is 2.
+
+"
+291,shared,2,2,boundary,306,108,48112bc432e04a740ff886f59de41a71622ffe689d8d9df72d478e354dd2ffec,c67e3c71fe4819e96d59405f2e795d843c25be0976942fbd600cde851ef6eb71,0.08665725961327553,8.808258168399334,481296384,100663296,0,0," There are 8 packets of chocolate bars, each containing 5 chocolate bars, so there are 8 * 5 = 40 chocolate bars. 4 adults get 6 chocolate bars each, so they get 4 * 6 = 24 chocolate bars. The remaining chocolate bars are 40 - 24 = 16. These are to be shared equally among 8 children, so each child gets 16 / 8 = 2 chocolate bars. The answer is 2.
+
+"
+291,joint,2,2,boundary,306,108,48112bc432e04a740ff886f59de41a71622ffe689d8d9df72d478e354dd2ffec,c67e3c71fe4819e96d59405f2e795d843c25be0976942fbd600cde851ef6eb71,0.08846720308065414,5.200262915343046,481296384,100663296,104,107," There are 8 packets of chocolate bars, each containing 5 chocolate bars, so there are 8 * 5 = 40 chocolate bars. 4 adults get 6 chocolate bars each, so they get 4 * 6 = 24 chocolate bars. The remaining chocolate bars are 40 - 24 = 16. These are to be shared equally among 8 children, so each child gets 16 / 8 = 2 chocolate bars. The answer is 2.
+
+"
+1108,shared,38,38,boundary,308,52,f4eb081d4f44cd0f40fdfecd4e1817cc0d071cba96f2962950dcc96a9261834c,83d1621097578ed531558cdfa7e434b502d9aae647923a780193118177e4ae80,0.08827793225646019,4.1783264465630054,484442112,100663296,0,0," My mom spent $19 + $26 = $45 on pots and soil. She used a coupon for $7 off, so she spent $45 - $7 = $38. The answer is $38.
+
+"
+1108,joint,38,38,boundary,308,52,f4eb081d4f44cd0f40fdfecd4e1817cc0d071cba96f2962950dcc96a9261834c,83d1621097578ed531558cdfa7e434b502d9aae647923a780193118177e4ae80,0.08696124330163002,2.571551762521267,484442112,100663296,48,51," My mom spent $19 + $26 = $45 on pots and soil. She used a coupon for $7 off, so she spent $45 - $7 = $38. The answer is $38.
+
+"
+1108,full,38,38,boundary,308,52,f4eb081d4f44cd0f40fdfecd4e1817cc0d071cba96f2962950dcc96a9261834c,83d1621097578ed531558cdfa7e434b502d9aae647923a780193118177e4ae80,0.08656512200832367,4.327113639563322,484442112,402653184,0,0," My mom spent $19 + $26 = $45 on pots and soil. She used a coupon for $7 off, so she spent $45 - $7 = $38. The answer is $38.
+
+"
+984,joint,342,162,boundary,340,163,ad4008e38a433cb309f2ec1282dd790f77e36b14018b17c95718c4d1c703bb9e,79babe01f404a9717b3c8362a0d39fcd15d1af7f60c4c46eb3165f42d7ccbadc,0.09031993895769119,8.16386078670621,534773760,100663296,155,162," Pat's flower bed is 111 feet long.  Pat needs to leave 1.5 feet between every plant.  Pat's flowers grow 12 inches wide, which is 1 foot.  So, Pat can plant 111 / (1 + 1.5) = 111 / 2.5 = 44.4 plants.  Since Pat can't plant a fraction of a plant, she can plant 44 plants.  Pat already owns 17 flowers, so she needs to buy 44 - 17 = 27 plants.  Each plant costs $6, so Pat will spend 27 * 6 = $162 at the store. The answer is 162.
+
+"
+984,full,342,342,boundary,340,100,ad4008e38a433cb309f2ec1282dd790f77e36b14018b17c95718c4d1c703bb9e,87a7a948b7a3a3a94bab0ebe62737b39178961d2f63bad42002d585a0cbe5f4b,0.08674304932355881,8.395365715026855,534773760,402653184,0,0," Pat's flower bed is 111 feet long. Each plant needs 1.5 feet of space. So Pat can plant 111 / 1.5 = 74 plants. Pat already owns 17 flowers, so she needs to buy 74 - 17 = 57 more. Each plant costs $6, so Pat will spend 57 * 6 = $342. The answer is $342.
+
+"
+984,shared,342,342,boundary,340,100,ad4008e38a433cb309f2ec1282dd790f77e36b14018b17c95718c4d1c703bb9e,c02bc19118451e10db9c60a196713adb3cd417c37c0f9354117ba8e40b7c3709,0.08666477352380753,8.094299003481865,534773760,100663296,0,0," Pat's flower bed is 111 feet long. Each plant needs 1.5 feet of space. So Pat can plant 111 / 1.5 = 74 plants. Pat already owns 17 flowers, so she needs to buy 74 - 17 = 57 plants. Each plant costs $6, so Pat will spend 57 * 6 = $342. The answer is 342.
+
+"
+1186,full,19,19,boundary,288,77,5001644691649b508246e725b96b479e9e688684928c852d5c177a371554000c,eb25401dd8a4bb39423b67a6ac2fe482a9cd4685adf6ab5cc7588b563ebef7af,0.0957430936396122,6.4196945652365685,452984832,402653184,0,0," Sam ran 3 miles on Monday, Wednesday and Friday. That's 3 + 3 + 3 = 9 miles. On Tuesday and Thursday, Sam ran 5 miles. That's 5 + 5 = 10 miles. In total, Sam ran 9 + 10 = 19 miles. The answer is 19.
+
+"
+1186,shared,19,19,boundary,288,76,5001644691649b508246e725b96b479e9e688684928c852d5c177a371554000c,5fac7631197cd28a8f0754303e14b879a16a9ce36013997d536c28265ac9d673,0.08696932345628738,6.122195914387703,452984832,100663296,0,0," Sam ran 3 miles on Monday, Wednesday and Friday. That's 3 + 3 + 3 = 9 miles. Sam ran 5 miles on Tuesday and Thursday. That's 5 + 5 = 10 miles. So Sam ran 9 + 10 = 19 miles this week. The answer is 19.
+
+"
+1186,joint,19,19,boundary,288,76,5001644691649b508246e725b96b479e9e688684928c852d5c177a371554000c,5fac7631197cd28a8f0754303e14b879a16a9ce36013997d536c28265ac9d673,0.08715946599841118,3.5650336667895317,452984832,100663296,74,75," Sam ran 3 miles on Monday, Wednesday and Friday. That's 3 + 3 + 3 = 9 miles. Sam ran 5 miles on Tuesday and Thursday. That's 5 + 5 = 10 miles. So Sam ran 9 + 10 = 19 miles this week. The answer is 19.
+
+"
+660,shared,15,,boundary,299,70,c50ce08a3deaaa0667540e4de67ffe6ae95e91583b4c3bedc098b06974f140da,3e7a5c4f5e8ab9030baba6a9a266c582612b7e181c83f3b0bbab13c8b2fc0954,0.08878110721707344,5.660721406340599,470286336,100663296,0,0," Let's say there are x sheep and y geese. We know that x + y = 20 (since each animal has one head) and 4x + 2y = 70 (since each sheep has 4 legs and each goose has 2 legs). We can solve this system of equations to find x.
+
+"
+660,joint,15,,boundary,299,70,c50ce08a3deaaa0667540e4de67ffe6ae95e91583b4c3bedc098b06974f140da,3e7a5c4f5e8ab9030baba6a9a266c582612b7e181c83f3b0bbab13c8b2fc0954,0.08617928996682167,3.3590307123959064,470286336,100663296,67,69," Let's say there are x sheep and y geese. We know that x + y = 20 (since each animal has one head) and 4x + 2y = 70 (since each sheep has 4 legs and each goose has 2 legs). We can solve this system of equations to find x.
+
+"
+660,full,15,,boundary,299,61,c50ce08a3deaaa0667540e4de67ffe6ae95e91583b4c3bedc098b06974f140da,7f3011eba3fd8391be3dae73b61a3fcbcb993fb2ebfaedba12f4842a1a325a05,0.08798560500144958,5.057005159556866,470286336,402653184,0,0," Let's say there are x sheep and y geese. We know that x + y = 20 (total number of heads) and 4x + 2y = 70 (total number of legs). We can solve this system of equations to find the number of sheep.
+
+"
+897,joint,1,14,boundary,295,51,dd3dd990df686c5309ce8c028975bde4fac3cb8ed1c4162a6781cca7610518b6,f0dc75c3c3ec3c8bb54df39ebadd9cea8cf23a98cc47793ad4e0c7ba0e70eda2,0.08932942897081375,2.4715316258370876,463994880,100663296,48,50," Joseph had 3 times as many notebooks as Martha. So Joseph had 3 * 7 = 21 notebooks. Joseph has 21 - 7 = 14 more notebooks than Martha. The answer is 14.
+
+"
+897,full,1,14,boundary,295,58,dd3dd990df686c5309ce8c028975bde4fac3cb8ed1c4162a6781cca7610518b6,68052fd602498bbf03da07c4f936a5970164e35ac0dff14b391a9624c6d70e67,0.08965323120355606,4.781926147639751,463994880,402653184,0,0," Joseph had 3 times as many notebooks as Martha. So Joseph had 3 * 7 = 21 notebooks. Martha now has 7 notebooks. Joseph has 21 - 7 = 14 more notebooks than Martha. The answer is 14.
+
+"
+897,shared,1,14,boundary,295,51,dd3dd990df686c5309ce8c028975bde4fac3cb8ed1c4162a6781cca7610518b6,f0dc75c3c3ec3c8bb54df39ebadd9cea8cf23a98cc47793ad4e0c7ba0e70eda2,0.08656643331050873,4.301573436707258,463994880,100663296,0,0," Joseph had 3 times as many notebooks as Martha. So Joseph had 3 * 7 = 21 notebooks. Joseph has 21 - 7 = 14 more notebooks than Martha. The answer is 14.
+
+"
+933,full,15,15,boundary,319,80,f70474220fbb9bc7e85ef83da93b199f9f9c8db74b3b4c92d0a73d20189dff5b,d643f7dd885bf0c3bdcc65551284f8b952a6a59f4a4c9115c01dbc59bdb1f3a5,0.08602037653326988,6.66922315210104,501743616,402653184,0,0," The charity group has 10 * 5 + 10 = 60 boxes of stuff. They can fit 2 boxes per table, so they need 60 / 2 = 30 tables. They already own 15 tables, so they need 30 - 15 = 15 new tables. The answer is 15.
+
+"
+933,shared,15,15,boundary,319,80,f70474220fbb9bc7e85ef83da93b199f9f9c8db74b3b4c92d0a73d20189dff5b,d643f7dd885bf0c3bdcc65551284f8b952a6a59f4a4c9115c01dbc59bdb1f3a5,0.08637555688619614,6.4355754517018795,501743616,100663296,0,0," The charity group has 10 * 5 + 10 = 60 boxes of stuff. They can fit 2 boxes per table, so they need 60 / 2 = 30 tables. They already own 15 tables, so they need 30 - 15 = 15 new tables. The answer is 15.
+
+"
+933,joint,15,15,boundary,319,80,f70474220fbb9bc7e85ef83da93b199f9f9c8db74b3b4c92d0a73d20189dff5b,d643f7dd885bf0c3bdcc65551284f8b952a6a59f4a4c9115c01dbc59bdb1f3a5,0.08642053604125977,3.7452124916017056,501743616,100663296,79,79," The charity group has 10 * 5 + 10 = 60 boxes of stuff. They can fit 2 boxes per table, so they need 60 / 2 = 30 tables. They already own 15 tables, so they need 30 - 15 = 15 new tables. The answer is 15.
+
+"
+1307,shared,8,8,boundary,295,49,9e5cc31da661ea1f3ee527b8b370372d446ee92f8e12c65e83641e0824c5370a,a21e5af0d4a59e483ab1ea4bca3218d197a6d0a2f893de57b087ef66adbbdbbd,0.08638397976756096,3.9010947830975056,463994880,100663296,0,0," James needs 4 * 4 * 2 = 32 screws. He has 40 screws. So he will have 40 - 32 = 8 screws left over. The answer is 8.
+
+"
+1307,joint,8,8,boundary,295,49,9e5cc31da661ea1f3ee527b8b370372d446ee92f8e12c65e83641e0824c5370a,a21e5af0d4a59e483ab1ea4bca3218d197a6d0a2f893de57b087ef66adbbdbbd,0.08643592521548271,2.2819499149918556,463994880,100663296,48,48," James needs 4 * 4 * 2 = 32 screws. He has 40 screws. So he will have 40 - 32 = 8 screws left over. The answer is 8.
+
+"
+1307,full,8,8,boundary,295,49,9e5cc31da661ea1f3ee527b8b370372d446ee92f8e12c65e83641e0824c5370a,a21e5af0d4a59e483ab1ea4bca3218d197a6d0a2f893de57b087ef66adbbdbbd,0.08932049944996834,4.065379697829485,463994880,402653184,0,0," James needs 4 * 4 * 2 = 32 screws. He has 40 screws. So he will have 40 - 32 = 8 screws left over. The answer is 8.
+
+"
+209,joint,145,16.67,boundary,291,103,0d607a29a1487ec47b63b4e77b80e83e4a52ee55f8887f612e7371865873228f,0396318ff00849adbf8eeebb888f9966ed0c05821ceb9219a2e31af98b1e912e,0.08849366009235382,5.016566604375839,457703424,100663296,97,102," Twenty-four dozen cups cost $1200 less than the total cost of half a dozen plates sold at $6000 each. So, 24 dozen cups cost $6000 - $1200 = $4800. The cost of each cup is $4800 / 24 dozen = $4800 / 288 = $16.67. The answer is $16.67.
+
+"
+209,full,145,75,boundary,291,102,0d607a29a1487ec47b63b4e77b80e83e4a52ee55f8887f612e7371865873228f,5b5a7bc553eb36b2662c3dd2ed6662e5027f6f26bc55079411939401b5805f40,0.08678142353892326,8.552834492176771,457703424,402653184,0,0," Twenty-four dozen cups cost $1200 less than the total cost of half a dozen plates sold at $6000 each. So, 24 dozen cups cost $6000 * 0.5 - $1200 = $3000 - $1200 = $1800. The cost of each cup is $1800 / 24 = $75. The answer is $75.
+
+"
+209,shared,145,16.67,boundary,291,103,0d607a29a1487ec47b63b4e77b80e83e4a52ee55f8887f612e7371865873228f,0396318ff00849adbf8eeebb888f9966ed0c05821ceb9219a2e31af98b1e912e,0.08697951957583427,8.308119047433138,457703424,100663296,0,0," Twenty-four dozen cups cost $1200 less than the total cost of half a dozen plates sold at $6000 each. So, 24 dozen cups cost $6000 - $1200 = $4800. The cost of each cup is $4800 / 24 dozen = $4800 / 288 = $16.67. The answer is $16.67.
+
+"
+398,full,168,168,boundary,311,77,7d36920e49d5278ac16bc743d919f2ebca8c9e636db15931a1c2b3a1b59ccf13,6be9ab9ac97bf16629b2caa52f739b4213f078c5e2d98ce7aa415aaf9cb7d876,0.08858045563101768,6.387092638760805,489160704,402653184,0,0," Nancy saw 90 spiders. She saw 1/3 * 90 = 30 millipedes. She saw 2 * 30 - 12 = 48 stink bugs. In total, she saw 90 + 30 + 48 = 168 bugs. The answer is 168.
+
+"
+398,shared,168,168,boundary,311,77,7d36920e49d5278ac16bc743d919f2ebca8c9e636db15931a1c2b3a1b59ccf13,6be9ab9ac97bf16629b2caa52f739b4213f078c5e2d98ce7aa415aaf9cb7d876,0.08665886521339417,6.422378834336996,489160704,100663296,0,0," Nancy saw 90 spiders. She saw 1/3 * 90 = 30 millipedes. She saw 2 * 30 - 12 = 48 stink bugs. In total, she saw 90 + 30 + 48 = 168 bugs. The answer is 168.
+
+"
+398,joint,168,168,boundary,311,77,7d36920e49d5278ac16bc743d919f2ebca8c9e636db15931a1c2b3a1b59ccf13,6be9ab9ac97bf16629b2caa52f739b4213f078c5e2d98ce7aa415aaf9cb7d876,0.09478633850812912,3.7045942693948746,489160704,100663296,74,76," Nancy saw 90 spiders. She saw 1/3 * 90 = 30 millipedes. She saw 2 * 30 - 12 = 48 stink bugs. In total, she saw 90 + 30 + 48 = 168 bugs. The answer is 168.
+
+"
+327,shared,31,31,boundary,332,165,f37cfc8ad7c174967ad5ca35491ac16b154b0ada37fff79fa02b987a212e3c0f,e72b16b797a4e93222b9e3702c349a4fb4291146534aa125c73ba162a2ef2c5e,0.091118723154068,13.391045227646828,522190848,100663296,0,0," Oscar started with 24 lollipops. He ate 2, so he had 24 - 2 = 22 lollipops. He gave 14 to his friends, so he had 22 - 14 = 8 lollipops. He bought twice as many as he gave to his friends, so he bought 2 * 14 = 28 lollipops. He had 8 + 28 = 36 lollipops. He ate 3 more, so he had 36 - 3 = 33 lollipops. He ate 2 more, so he had 33 - 2 = 31 lollipops. The answer is 31.
+
+"
+327,joint,31,31,boundary,332,165,f37cfc8ad7c174967ad5ca35491ac16b154b0ada37fff79fa02b987a212e3c0f,e72b16b797a4e93222b9e3702c349a4fb4291146534aa125c73ba162a2ef2c5e,0.08647001162171364,7.797283351421356,522190848,100663296,162,164," Oscar started with 24 lollipops. He ate 2, so he had 24 - 2 = 22 lollipops. He gave 14 to his friends, so he had 22 - 14 = 8 lollipops. He bought twice as many as he gave to his friends, so he bought 2 * 14 = 28 lollipops. He had 8 + 28 = 36 lollipops. He ate 3 more, so he had 36 - 3 = 33 lollipops. He ate 2 more, so he had 33 - 2 = 31 lollipops. The answer is 31.
+
+"
+327,full,31,31,boundary,332,170,f37cfc8ad7c174967ad5ca35491ac16b154b0ada37fff79fa02b987a212e3c0f,06299d0dc321039360a80584d2221130bf6c7a86fabd2e6e911a0d3fde546e26,0.0865800678730011,14.346339222043753,522190848,402653184,0,0," Oscar started with 24 lollipops. He ate 2, so he had 24 - 2 = 22 lollipops. He gave 14 to his friends, so he had 22 - 14 = 8 lollipops. He bought twice as many as he gave to his friends, which is 2 * 14 = 28 lollipops. So he had 8 + 28 = 36 lollipops. He ate 3 more that night, so he had 36 - 3 = 33 lollipops. He ate 2 more in the morning, so he had 33 - 2 = 31 lollipops. The answer is 31.
+
+"
+494,joint,21,53,boundary,340,143,e124334747ba3f7319c5d7ba6705121d803419ec65b93e837f42ab9f53a6d408,07f56bec763934a937517be6091cef0dc962f86615ccc480bf644abf1b908c87,0.08738294988870621,6.883828718215227,534773760,100663296,139,142," The 4 girls on the bottom are 64"" tall. The 3 girls on top of them are also 64"" tall. The 2 girls on top of them are 64"" tall. The shortest girl is 60"" tall. So the total height of the pyramid is 4 * 64 + 3 * 64 + 2 * 64 + 60 = 256 + 192 + 128 + 60 = 636"". Converting this to feet, we get 636 / 12 = 53 feet. The answer is 53.
+
+"
+494,full,21,21,boundary,340,122,e124334747ba3f7319c5d7ba6705121d803419ec65b93e837f42ab9f53a6d408,8b005cae83e2273d1733f3fa85cc1d7f25ece09c6c6d33b4a7d10373af03633e,0.08783313632011414,10.232964634895325,534773760,402653184,0,0," The 4 girls on the bottom are 64"" tall. The 3 girls on top of them are 64"" tall. The 2 girls on top of them are 64"" tall. The shortest girl is 60"" tall. The total height of the pyramid is 64 + 64 + 64 + 60 = 252"". There are 12 inches in a foot, so the height of the pyramid is 252 / 12 = 21 feet. The answer is 21.
+
+"
+494,shared,21,53,boundary,340,147,e124334747ba3f7319c5d7ba6705121d803419ec65b93e837f42ab9f53a6d408,d43836a179c13ed8b1f74ec8b34110789be315d32e33f4c6e7f626c9c0ba75cb,0.08646976575255394,12.180571015924215,534773760,100663296,0,0," The 4 girls on the bottom are 64"" tall. The 3 girls on top of them are also 64"" tall. The 2 girls on top of them are 64"" tall. The shortest girl is 60"" tall. So the total height of the pyramid is 4 * 64 + 3 * 64 + 2 * 64 + 60 = 256 + 192 + 128 + 60 = 636"". To convert this to feet, we divide by 12: 636 / 12 = 53. The answer is 53.
+
+"
+750,full,4000,4000,boundary,315,99,bc4fc3046e304bc10b4a773431f63bc5d2d4db87152375aeb89e2371cbdbf8dc,792b362ca1f0b153ebea182651a0f0dd0c7fd223ce1c76879d3e0d85040eaa99,0.08955182135105133,8.381500963121653,495452160,402653184,0,0," In a week, 60 chairs are rented on weekdays and 100 chairs are rented on weekends. So, 60 * 5 + 100 * 2 = 300 + 200 = 500 chairs are rented in a week. In two 4-week months, 500 * 8 = 4000 chairs will be rented. The answer is 4000.
+
+"
+750,shared,4000,4000,boundary,315,129,bc4fc3046e304bc10b4a773431f63bc5d2d4db87152375aeb89e2371cbdbf8dc,29ff46878d68a4fee4f90c52a2e6f8bfdfc20aad750b22653eb23417dfc1eef7,0.0869755893945694,10.623190693557262,495452160,100663296,0,0," In a week, 60 chairs are rented each day for 5 days, and 100 chairs are rented each day for 2 days. So, 60 * 5 + 100 * 2 = 300 + 200 = 500 chairs are rented in a week. In 4 weeks, 500 * 4 = 2000 chairs are rented. In two 4-week months, 2000 * 2 = 4000 chairs are rented. The answer is 4000.
+
+"
+750,joint,4000,4000,boundary,315,129,bc4fc3046e304bc10b4a773431f63bc5d2d4db87152375aeb89e2371cbdbf8dc,29ff46878d68a4fee4f90c52a2e6f8bfdfc20aad750b22653eb23417dfc1eef7,0.0938611701130867,6.199817888438702,495452160,100663296,125,128," In a week, 60 chairs are rented each day for 5 days, and 100 chairs are rented each day for 2 days. So, 60 * 5 + 100 * 2 = 300 + 200 = 500 chairs are rented in a week. In 4 weeks, 500 * 4 = 2000 chairs are rented. In two 4-week months, 2000 * 2 = 4000 chairs are rented. The answer is 4000.
+
+"
+773,shared,10,10,boundary,301,108,22d367daf4bb2fe6796fd6cfa7880ed52172b8cde624495ea71175e3d9c2a8c7,f09efb4c2c576f9b168deadd9402e0eec8461ef464d6d1e384e344e0eaadecbd,0.08937164768576622,8.843327153474092,473432064,100663296,0,0," Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 50 * 1/2 = 25 pencils. So he had 50 - 25 = 25 pencils left. He gave 3/5 of the remaining pencils to Charlie, which is 25 * 3/5 = 15 pencils. So he had 25 - 15 = 10 pencils left. The answer is 10.
+
+"
+773,joint,10,10,boundary,301,108,22d367daf4bb2fe6796fd6cfa7880ed52172b8cde624495ea71175e3d9c2a8c7,f09efb4c2c576f9b168deadd9402e0eec8461ef464d6d1e384e344e0eaadecbd,0.08650128170847893,5.151506416499615,473432064,100663296,105,107," Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 50 * 1/2 = 25 pencils. So he had 50 - 25 = 25 pencils left. He gave 3/5 of the remaining pencils to Charlie, which is 25 * 3/5 = 15 pencils. So he had 25 - 15 = 10 pencils left. The answer is 10.
+
+"
+773,full,10,10,boundary,301,105,22d367daf4bb2fe6796fd6cfa7880ed52172b8cde624495ea71175e3d9c2a8c7,dbaa0812348fd478d39faeb3268c65c54d7b4264e0aa63d084bbdf3342906858,0.08642938360571861,8.795634470880032,473432064,402653184,0,0," Anthony had 50 pencils. He gave 1/2 of his pencils to Brandon, which is 50 * 1/2 = 25 pencils. He had 50 - 25 = 25 pencils left. He gave 3/5 of the remaining pencils to Charlie, which is 25 * 3/5 = 15 pencils. He kept 25 - 15 = 10 pencils. The answer is 10.
+
+"
+1036,joint,10,10,boundary,300,73,62bed216c44c60977870aad1de9e5b4d9582a1da13269fd9bed9265a785dd8be,9b2e1601208a69c5bcc4916d5c038761d9e1dd3a324b588e901260949d39bdb1,0.08663314580917358,3.5095229856669903,471859200,100663296,70,72," There are 40 apples in one box. Uncle Franky ordered two boxes, so he has 40 * 2 = 80 apples. He is planning to pack the apples with eight apples in one pack. So he can make 80 / 8 = 10 packs of apples. The answer is 10.
+
+"
+1036,full,10,10,boundary,300,73,62bed216c44c60977870aad1de9e5b4d9582a1da13269fd9bed9265a785dd8be,9b2e1601208a69c5bcc4916d5c038761d9e1dd3a324b588e901260949d39bdb1,0.08681786805391312,6.291765626519918,471859200,402653184,0,0," There are 40 apples in one box. Uncle Franky ordered two boxes, so he has 40 * 2 = 80 apples. He is planning to pack the apples with eight apples in one pack. So he can make 80 / 8 = 10 packs of apples. The answer is 10.
+
+"
+1036,shared,10,10,boundary,300,73,62bed216c44c60977870aad1de9e5b4d9582a1da13269fd9bed9265a785dd8be,9b2e1601208a69c5bcc4916d5c038761d9e1dd3a324b588e901260949d39bdb1,0.08626963943243027,5.847752120345831,471859200,100663296,0,0," There are 40 apples in one box. Uncle Franky ordered two boxes, so he has 40 * 2 = 80 apples. He is planning to pack the apples with eight apples in one pack. So he can make 80 / 8 = 10 packs of apples. The answer is 10.
+
+"
+1261,full,235,235,boundary,336,101,3209fb7638af0695db9e062bd1650319cb5d0260f303284a6855f7b6b45cabfa,388e04efb788b760f2ec4c06ba6309304566c468514392e4a9189420efb5f3a2,0.08957213535904884,8.442987065762281,528482304,402653184,0,0," Alicia's weekly drop-off costs 5 * $5.00 + 1 * $6.00 + 2 * $8.00 = $25.00 + $6.00 + $16.00 = $47.00. In 5 weeks, she spends 5 * $47.00 = $235.00. The answer is $235.00.
+
+"
+1261,shared,235,235,boundary,336,101,3209fb7638af0695db9e062bd1650319cb5d0260f303284a6855f7b6b45cabfa,388e04efb788b760f2ec4c06ba6309304566c468514392e4a9189420efb5f3a2,0.08683114871382713,8.179894972592592,528482304,100663296,0,0," Alicia's weekly drop-off costs 5 * $5.00 + 1 * $6.00 + 2 * $8.00 = $25.00 + $6.00 + $16.00 = $47.00. In 5 weeks, she spends 5 * $47.00 = $235.00. The answer is $235.00.
+
+"
+1261,joint,235,235,boundary,336,101,3209fb7638af0695db9e062bd1650319cb5d0260f303284a6855f7b6b45cabfa,388e04efb788b760f2ec4c06ba6309304566c468514392e4a9189420efb5f3a2,0.08743598312139511,4.860006358474493,528482304,100663296,98,100," Alicia's weekly drop-off costs 5 * $5.00 + 1 * $6.00 + 2 * $8.00 = $25.00 + $6.00 + $16.00 = $47.00. In 5 weeks, she spends 5 * $47.00 = $235.00. The answer is $235.00.
+
+"
+1058,shared,250,250,boundary,308,74,0f3a42380d9cb1dd75544e0a5afc96942fc8ea93d973e45d5a74391263f0f9c8,6f622d2ae3aa83c3d68d7a47824a375661432d4971dfa7d3da44c157adeabd21,0.08689962327480316,5.944223038852215,484442112,100663296,0,0," Two years ago, Leo had 100 stickers. Last year, he collected 50 stickers. This year, he collected 2 * 50 = 100 stickers. So, Leo has 100 + 50 + 100 = 250 stickers. The answer is 250.
+
+"
+1058,joint,250,250,boundary,308,74,0f3a42380d9cb1dd75544e0a5afc96942fc8ea93d973e45d5a74391263f0f9c8,6f622d2ae3aa83c3d68d7a47824a375661432d4971dfa7d3da44c157adeabd21,0.08647629618644714,3.479325093328953,484442112,100663296,73,73," Two years ago, Leo had 100 stickers. Last year, he collected 50 stickers. This year, he collected 2 * 50 = 100 stickers. So, Leo has 100 + 50 + 100 = 250 stickers. The answer is 250.
+
+"
+1058,full,250,250,boundary,308,103,0f3a42380d9cb1dd75544e0a5afc96942fc8ea93d973e45d5a74391263f0f9c8,0ff12092d81ae21cdcae974bf331768b08df4047a6d31f96cdffe83b18f3b115,0.08779479935765266,8.612303636968136,484442112,402653184,0,0," Two years ago, Leo had 100 stickers. Last year, he collected 50 stickers, so he had 100 + 50 = 150 stickers. This year, he collected twice the number of stickers as the previous year, which is 2 * 50 = 100 stickers. So, Leo has 150 + 100 = 250 stickers in his collection. The answer is 250.
+
+"
+202,joint,100,100,boundary,304,71,35c995f052facb8f2f4cad97ecf88ab53d5cb20855c5d9556142a6e46764e0a4,f7bbaf5028f6cdf334457b635be24361f2a1097b6c5bc2a6f74222eaa08806d4,0.08966389670968056,3.3748932890594006,478150656,100663296,69,70," Josie's farm produces 10 acres * 5 tons/acre = 50 tons of grapes per year. Since each ton of grapes makes 2 barrels of wine, the farm produces 50 tons * 2 barrels/ton = 100 barrels of wine per year. The answer is 100.
+
+"
+202,full,100,100,boundary,304,71,35c995f052facb8f2f4cad97ecf88ab53d5cb20855c5d9556142a6e46764e0a4,f7bbaf5028f6cdf334457b635be24361f2a1097b6c5bc2a6f74222eaa08806d4,0.08656774088740349,5.974305044859648,478150656,402653184,0,0," Josie's farm produces 10 acres * 5 tons/acre = 50 tons of grapes per year. Since each ton of grapes makes 2 barrels of wine, the farm produces 50 tons * 2 barrels/ton = 100 barrels of wine per year. The answer is 100.
+
+"
+202,shared,100,100,boundary,304,71,35c995f052facb8f2f4cad97ecf88ab53d5cb20855c5d9556142a6e46764e0a4,bea4b511c520ca4c6d482c9ae8ca8656b4f9e7c1161e034822e3eb39e905321d,0.08618925139307976,5.884250123053789,478150656,100663296,0,0," Josie's farm produces 10 acres * 5 tons/acre = 50 tons of grapes per year. Since each ton of grapes makes 2 barrels of wine, her farm produces 50 tons * 2 barrels/ton = 100 barrels of wine per year. The answer is 100.
+
+"

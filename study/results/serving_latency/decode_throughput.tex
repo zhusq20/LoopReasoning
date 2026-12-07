@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_latency/decode_throughput.pdf}
+  \caption{Per-request average time per output token versus simultaneously measured output throughput. Left and right panels show the median and 95th percentile across requests, excluding the first token from the interval denominator. Each point uses a 120 GiB GPU memory allowance and one measurement under fixed closed-loop concurrency with immediate request replacement. Latency quantiles use the same 128 evaluation questions, all followed to completion under continuing load, with a 256-output-token cap.}
+  \label{fig:decode-throughput}
+\end{figure*}

@@ -1,0 +1,316 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+937,full,159,159,boundary,308,79,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,fc4eb1c4eb61d691ef1fdf204e4aeec356e1c2b328d2fdf2141fb8f3db9e55f4,0.05192308872938156,3.600812952965498,242221056,201326592,0,0," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. There are 15 goats and 12 sheep. So Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,shared,159,159,boundary,308,79,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,02669aed50a8494cd19d234ab7c71564a170d36889e43554faf450a80385cbcf,0.04772455245256424,3.5044267997145653,242221056,50331648,0,0," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. There are 15 goats and 12 sheep, so Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,pipe2,159,159,boundary,308,79,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,fc4eb1c4eb61d691ef1fdf204e4aeec356e1c2b328d2fdf2141fb8f3db9e55f4,0.048877157270908356,2.204405754804611,242221056,201326592,75,78," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. There are 15 goats and 12 sheep. So Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,pipe1,159,159,boundary,308,79,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,fc4eb1c4eb61d691ef1fdf204e4aeec356e1c2b328d2fdf2141fb8f3db9e55f4,0.04763149842619896,1.6508552357554436,242221056,201326592,72,78," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. There are 15 goats and 12 sheep. So Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,joint,159,159,boundary,308,79,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,02669aed50a8494cd19d234ab7c71564a170d36889e43554faf450a80385cbcf,0.04775485396385193,2.0690031088888645,242221056,50331648,76,78," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. There are 15 goats and 12 sheep, so Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+692,shared,32,32,boundary,350,108,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,78cec76dd6491d455fdca38e04057991a37cb38bbaea138cfc8a47e12e960847,0.05507172644138336,4.790141843259335,275251200,50331648,0,0," One apple costs $0.5. One banana costs twice as much, so it costs 2 * $0.5 = $1. Oranges are the most expensive and cost three times as much as a banana, so they cost 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,pipe2,32,32,boundary,350,103,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,ed702ff7e424fe9ea40201e5f7bf845b305740493ed5071ee9d670a054d31079,0.04993903636932373,2.9019134044647217,275251200,201326592,97,102," One apple costs $0.5. One banana costs twice as much, so it costs 2 * $0.5 = $1. Oranges cost three times as much as a banana, so they cost 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,pipe1,32,32,boundary,350,103,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,ed702ff7e424fe9ea40201e5f7bf845b305740493ed5071ee9d670a054d31079,0.048955220729112625,2.179026424884796,275251200,201326592,93,102," One apple costs $0.5. One banana costs twice as much, so it costs 2 * $0.5 = $1. Oranges cost three times as much as a banana, so they cost 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,joint,32,32,boundary,350,108,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,78cec76dd6491d455fdca38e04057991a37cb38bbaea138cfc8a47e12e960847,0.04870941489934921,2.9439315758645535,275251200,50331648,100,107," One apple costs $0.5. One banana costs twice as much, so it costs 2 * $0.5 = $1. Oranges are the most expensive and cost three times as much as a banana, so they cost 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,full,32,32,boundary,350,103,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,ed702ff7e424fe9ea40201e5f7bf845b305740493ed5071ee9d670a054d31079,0.048252008855342865,4.703155092895031,275251200,201326592,0,0," One apple costs $0.5. One banana costs twice as much, so it costs 2 * $0.5 = $1. Oranges cost three times as much as a banana, so they cost 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+1180,pipe2,5600,5600,boundary,340,76,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,5a216a5a83acd8b91f89332db65687ad10925facf8b5aefa2e2d1290ed3183a2,0.0502755232155323,2.184402111917734,267386880,201326592,70,75," The company sold 4000 gallons of milk. 2/5 of the amount of milk was sour, which is 2/5 * 4000 = 1600 gallons. The refund amount is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1180,pipe1,5600,5600,boundary,340,76,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,5a216a5a83acd8b91f89332db65687ad10925facf8b5aefa2e2d1290ed3183a2,0.047662265598773956,1.796389240771532,267386880,201326592,67,75," The company sold 4000 gallons of milk. 2/5 of the amount of milk was sour, which is 2/5 * 4000 = 1600 gallons. The refund amount is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1180,joint,5600,5600,boundary,340,105,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,bcf591a83bdfaf950265d43a5ea8489464876f0cba85211ab23466881716d154,0.056028418242931366,2.8787073865532875,267386880,50331648,100,104," The company sold 4000 gallons of milk at $3.5 per gallon. So the total cost was 4000 * $3.5 = $14,000. 2/5 of the milk was sour, so 2/5 * 4000 = 1600 gallons were returned. The refund is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1180,full,5600,5600,boundary,340,76,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,5a216a5a83acd8b91f89332db65687ad10925facf8b5aefa2e2d1290ed3183a2,0.048803217709064484,3.5057765915989876,267386880,201326592,0,0," The company sold 4000 gallons of milk. 2/5 of the amount of milk was sour, which is 2/5 * 4000 = 1600 gallons. The refund amount is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1180,shared,5600,5600,boundary,340,105,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,bcf591a83bdfaf950265d43a5ea8489464876f0cba85211ab23466881716d154,0.049046099185943604,4.684209518134594,267386880,50331648,0,0," The company sold 4000 gallons of milk at $3.5 per gallon. So the total cost was 4000 * $3.5 = $14,000. 2/5 of the milk was sour, so 2/5 * 4000 = 1600 gallons were returned. The refund is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1099,pipe1,2,2,boundary,330,117,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,46c7e6df0456141dfacfc49a1cf6be390be84461d29a52d5c82f5877895ecd1e,0.052825190126895905,2.2388668283820152,259522560,201326592,112,116," The biggest slide is 300 feet long, and people slide down at 60 feet/minute. It takes 300 / 60 = 5 minutes to ride the biggest slide. The second biggest slide is 240 feet long, and people slide down at 80 feet/minute. It takes 240 / 80 = 3 minutes to ride the second biggest slide. The biggest slide takes 5 - 3 = 2 minutes longer than the second biggest slide. The answer is 2 minutes.
+
+"
+1099,joint,2,2,boundary,330,57,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,d592b5c6401811a83bf72000fbececc27a6aa83109156cff0c4312b364e017f4,0.047468412667512894,1.4711015969514847,259522560,50331648,55,56," The biggest slide takes 300 / 60 = 5 minutes. The second biggest slide takes 240 / 80 = 3 minutes. The difference is 5 - 3 = 2 minutes. The answer is 2 minutes.
+
+"
+1099,full,2,2,boundary,330,117,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,46c7e6df0456141dfacfc49a1cf6be390be84461d29a52d5c82f5877895ecd1e,0.04761179909110069,5.3305698446929455,259522560,201326592,0,0," The biggest slide is 300 feet long, and people slide down at 60 feet/minute. It takes 300 / 60 = 5 minutes to ride the biggest slide. The second biggest slide is 240 feet long, and people slide down at 80 feet/minute. It takes 240 / 80 = 3 minutes to ride the second biggest slide. The biggest slide takes 5 - 3 = 2 minutes longer than the second biggest slide. The answer is 2 minutes.
+
+"
+1099,shared,2,2,boundary,330,57,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,d592b5c6401811a83bf72000fbececc27a6aa83109156cff0c4312b364e017f4,0.04749015346169472,2.4773124381899834,259522560,50331648,0,0," The biggest slide takes 300 / 60 = 5 minutes. The second biggest slide takes 240 / 80 = 3 minutes. The difference is 5 - 3 = 2 minutes. The answer is 2 minutes.
+
+"
+1099,pipe2,2,2,boundary,330,116,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,d0345852d20314e163eeb739072e0b7d9ac5af36ccbcb50175cb7fbecac2b3bf,0.0477677620947361,3.25525514036417,259522560,201326592,109,115," The biggest slide is 300 feet long, and people slide down at 60 feet/minute. It takes 300 / 60 = 5 minutes to ride the biggest slide. The second biggest slide is 240 feet long, and people slide down at 80 feet/minute. It takes 240 / 80 = 3 minutes to ride the second biggest slide. The biggest slide takes 5 - 3 = 2 minutes longer than the second biggest slide. The answer is 2.
+
+"
+324,joint,14,3,boundary,313,63,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,3580fee1f0a90e74bcea3acdfc60faa9fbb3e8fcfe1785476a130223312bccd4,0.051157284528017044,1.736894603818655,246153216,50331648,58,62," Each person traded 2 old records for 1 new one. So 5 people traded 2 * 5 = 10 old records. They left with 7 new records, so they must have traded 10 - 7 = 3 old records. The answer is 3.
+
+"
+324,full,14,10,boundary,313,39,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,b8d8ead0ab3843284d853dd41ecf6fa6f1fbf8b913000be5008a9c5f453a8141,0.04894673451781273,1.8372768685221672,246153216,201326592,0,0," Each person traded 2 old records for 1 new one. So 5 people traded 5 * 2 = 10 old records. The answer is 10.
+
+"
+324,shared,14,3,boundary,313,63,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,3580fee1f0a90e74bcea3acdfc60faa9fbb3e8fcfe1785476a130223312bccd4,0.050064146518707275,2.8967748768627644,246153216,50331648,0,0," Each person traded 2 old records for 1 new one. So 5 people traded 2 * 5 = 10 old records. They left with 7 new records, so they must have traded 10 - 7 = 3 old records. The answer is 3.
+
+"
+324,pipe2,14,10,boundary,313,39,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,b8d8ead0ab3843284d853dd41ecf6fa6f1fbf8b913000be5008a9c5f453a8141,0.04796433076262474,1.1136085651814938,246153216,201326592,35,38," Each person traded 2 old records for 1 new one. So 5 people traded 5 * 2 = 10 old records. The answer is 10.
+
+"
+324,pipe1,14,10,boundary,313,39,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,b8d8ead0ab3843284d853dd41ecf6fa6f1fbf8b913000be5008a9c5f453a8141,0.047090742737054825,0.8203922770917416,246153216,201326592,35,38," Each person traded 2 old records for 1 new one. So 5 people traded 5 * 2 = 10 old records. The answer is 10.
+
+"
+159,full,15,7,boundary,309,52,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,37be936884df8b87f2800b1bf3be688dbf5c6f9770a82bf4e45fe1975442e6be,0.04848209023475647,2.3320759013295174,243007488,201326592,0,0," Finn saw 11 tadpoles in the pond. 6 came out of hiding. 2 hid under a rock. So now there are 11 - 6 + 2 = 7 tadpoles. The answer is 7.
+
+"
+159,shared,15,7,boundary,309,52,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,37be936884df8b87f2800b1bf3be688dbf5c6f9770a82bf4e45fe1975442e6be,0.04753494635224342,2.2693825848400593,243007488,50331648,0,0," Finn saw 11 tadpoles in the pond. 6 came out of hiding. 2 hid under a rock. So now there are 11 - 6 + 2 = 7 tadpoles. The answer is 7.
+
+"
+159,pipe2,15,7,boundary,309,52,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,37be936884df8b87f2800b1bf3be688dbf5c6f9770a82bf4e45fe1975442e6be,0.04744775965809822,1.4437923431396484,243007488,201326592,49,51," Finn saw 11 tadpoles in the pond. 6 came out of hiding. 2 hid under a rock. So now there are 11 - 6 + 2 = 7 tadpoles. The answer is 7.
+
+"
+159,pipe1,15,7,boundary,309,52,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,37be936884df8b87f2800b1bf3be688dbf5c6f9770a82bf4e45fe1975442e6be,0.04744982346892357,1.3384538739919662,243007488,201326592,41,51," Finn saw 11 tadpoles in the pond. 6 came out of hiding. 2 hid under a rock. So now there are 11 - 6 + 2 = 7 tadpoles. The answer is 7.
+
+"
+159,joint,15,7,boundary,309,52,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,37be936884df8b87f2800b1bf3be688dbf5c6f9770a82bf4e45fe1975442e6be,0.047433070838451385,1.362463865429163,243007488,50331648,49,51," Finn saw 11 tadpoles in the pond. 6 came out of hiding. 2 hid under a rock. So now there are 11 - 6 + 2 = 7 tadpoles. The answer is 7.
+
+"
+463,shared,18,18,boundary,296,62,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,d6567f3c87407ba229d03c791def9f748d06d3d36115b0223cb9cf27fd568251,0.05234634876251221,2.7327017299830914,232783872,50331648,0,0," The amount Ashley ordered is $15. The tip is 1/5 of $15, which is $15 * 1/5 = $3. The total amount Ashley should give is $15 + $3 = $18. The answer is $18.
+
+"
+463,pipe2,18,18,boundary,296,62,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,d6567f3c87407ba229d03c791def9f748d06d3d36115b0223cb9cf27fd568251,0.04835546389222145,1.7369161695241928,232783872,201326592,59,61," The amount Ashley ordered is $15. The tip is 1/5 of $15, which is $15 * 1/5 = $3. The total amount Ashley should give is $15 + $3 = $18. The answer is $18.
+
+"
+463,pipe1,18,18,boundary,296,62,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,d6567f3c87407ba229d03c791def9f748d06d3d36115b0223cb9cf27fd568251,0.04860496520996094,1.321156743913889,232783872,201326592,56,61," The amount Ashley ordered is $15. The tip is 1/5 of $15, which is $15 * 1/5 = $3. The total amount Ashley should give is $15 + $3 = $18. The answer is $18.
+
+"
+463,joint,18,18,boundary,296,62,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,d6567f3c87407ba229d03c791def9f748d06d3d36115b0223cb9cf27fd568251,0.04824911803007126,1.6641148626804352,232783872,50331648,58,61," The amount Ashley ordered is $15. The tip is 1/5 of $15, which is $15 * 1/5 = $3. The total amount Ashley should give is $15 + $3 = $18. The answer is $18.
+
+"
+463,full,18,18,boundary,296,62,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,d6567f3c87407ba229d03c791def9f748d06d3d36115b0223cb9cf27fd568251,0.04863816872239113,2.800636127591133,232783872,201326592,0,0," The amount Ashley ordered is $15. The tip is 1/5 of $15, which is $15 * 1/5 = $3. The total amount Ashley should give is $15 + $3 = $18. The answer is $18.
+
+"
+982,pipe2,12,12,boundary,329,107,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,d7a218564d9b2f0b75eb2a4f15dff21e800d0186e97b3c73d65ea0c46f8a308d,0.050499171018600464,2.930016253143549,258736128,201326592,103,106," 20% of 30 is 0.20 * 30 = 6. So 6 students are football players. The remaining students are 30 - 6 = 24. 25% of 24 is 0.25 * 24 = 6. So 6 students are cheerleaders or part of band. The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+982,pipe1,12,12,boundary,329,107,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,d7a218564d9b2f0b75eb2a4f15dff21e800d0186e97b3c73d65ea0c46f8a308d,0.04757110774517059,2.3881073333323,258736128,201326592,94,106," 20% of 30 is 0.20 * 30 = 6. So 6 students are football players. The remaining students are 30 - 6 = 24. 25% of 24 is 0.25 * 24 = 6. So 6 students are cheerleaders or part of band. The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+982,joint,12,12,boundary,329,119,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,671c0bb64f6ad775e614d7cda42f5717303d741088c730f1eb3ac81d156d0420,0.047940727323293686,3.31042692437768,258736128,50331648,112,118," 20% of 30 is 0.20 * 30 = 6.  So 6 students are football players.  The remaining students are 30 - 6 = 24.  Out of these 24 students, 25% are cheerleaders or in band.  So 0.25 * 24 = 6 students are cheerleaders or in band.  The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+982,full,12,12,boundary,329,106,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,9687917cbcc8ed402a430d8320dc814f19e5234e934b8a614fe7cea6239f7d5a,0.0475042499601841,4.9568623676896095,258736128,201326592,0,0," 20% of 30 is 0.2 * 30 = 6. So 6 students are football players. The remaining students are 30 - 6 = 24. 25% of 24 is 0.25 * 24 = 6. So 6 students are cheerleaders or part of band. The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+982,shared,12,12,boundary,329,119,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,671c0bb64f6ad775e614d7cda42f5717303d741088c730f1eb3ac81d156d0420,0.04754815250635147,5.2630430571734905,258736128,50331648,0,0," 20% of 30 is 0.20 * 30 = 6.  So 6 students are football players.  The remaining students are 30 - 6 = 24.  Out of these 24 students, 25% are cheerleaders or in band.  So 0.25 * 24 = 6 students are cheerleaders or in band.  The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+1189,pipe1,6,6,boundary,301,79,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,2b320684b62eb4c2cf5dd09cb5b80cb1a172bc04b67a2568378ee4dc1e7e8691,0.0501522459089756,1.5152009576559067,236716032,201326592,75,78," Doxa ate 1 slice. Her sister ate 1 more than her, so she ate 1 + 1 = 2 slices. Her brother ate 1 more than her sister, so he ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,joint,6,6,boundary,301,60,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,25f3d1e41f0e1dace90d0adeabf69709c606de89a7a8b662563c3651190aa49e,0.04755204916000366,1.5256126523017883,236716032,50331648,59,59," Doxa ate 1 slice. Her sister ate 1 + 1 = 2 slices. Her brother ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,full,6,6,boundary,301,79,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,2b320684b62eb4c2cf5dd09cb5b80cb1a172bc04b67a2568378ee4dc1e7e8691,0.04737478867173195,3.568808641284704,236716032,201326592,0,0," Doxa ate 1 slice. Her sister ate 1 more than her, so she ate 1 + 1 = 2 slices. Her brother ate 1 more than her sister, so he ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,shared,6,6,boundary,301,60,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,25f3d1e41f0e1dace90d0adeabf69709c606de89a7a8b662563c3651190aa49e,0.04735896736383438,2.62648681178689,236716032,50331648,0,0," Doxa ate 1 slice. Her sister ate 1 + 1 = 2 slices. Her brother ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,pipe2,6,6,boundary,301,79,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,2b320684b62eb4c2cf5dd09cb5b80cb1a172bc04b67a2568378ee4dc1e7e8691,0.047464270144701004,2.140493221580982,236716032,201326592,77,78," Doxa ate 1 slice. Her sister ate 1 more than her, so she ate 1 + 1 = 2 slices. Her brother ate 1 more than her sister, so he ate 2 + 1 = 3 slices. In total, they ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+920,joint,47,47,boundary,337,153,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,423844c3aaa2266aaaa81d5174e36a15d6c5b97aa2ad9e817a911d13ab06c9bc,0.04998089373111725,3.9074618741869926,265027584,50331648,152,152," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,full,47,47,boundary,337,154,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,2a7db9ab93462526cc2170d3153372030312f6e1ae7a65e95011a0e9650e3537,0.048476945608854294,7.0602370128035545,265027584,201326592,0,0," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He also has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,shared,47,47,boundary,337,153,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,423844c3aaa2266aaaa81d5174e36a15d6c5b97aa2ad9e817a911d13ab06c9bc,0.04934963583946228,6.781145516782999,265027584,50331648,0,0," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,pipe2,47,47,boundary,337,154,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,2a7db9ab93462526cc2170d3153372030312f6e1ae7a65e95011a0e9650e3537,0.04768887162208557,4.1727261282503605,265027584,201326592,152,153," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He also has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,pipe1,47,47,boundary,337,154,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,2a7db9ab93462526cc2170d3153372030312f6e1ae7a65e95011a0e9650e3537,0.048110902309417725,2.8763308078050613,265027584,201326592,149,153," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He also has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+843,full,19,19,boundary,297,81,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,d9c8e933c02a6db2fb011e4fe7e3b695cff14e419e83d78df7f9eb922a2cbd2b,0.05032847076654434,3.6922260895371437,233570304,201326592,0,0," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. He spends a total of $12 + $9 = $21. He has $40 - $21 = $19 left. The answer is $19.
+
+"
+843,shared,19,19,boundary,297,79,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,63ab3128ee2d4f015150b3906032c2e890104b1f7e43da92eea719d1c1eaae08,0.047854237258434296,3.497700873762369,233570304,50331648,0,0," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons packs. He spends $12 + $9 = $21. He has $40 - $21 = $19 left. The answer is $19.
+
+"
+843,pipe2,19,19,boundary,297,81,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,d9c8e933c02a6db2fb011e4fe7e3b695cff14e419e83d78df7f9eb922a2cbd2b,0.0478188581764698,2.2210427783429623,233570304,201326592,78,80," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. He spends a total of $12 + $9 = $21. He has $40 - $21 = $19 left. The answer is $19.
+
+"
+843,pipe1,19,19,boundary,297,81,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,d9c8e933c02a6db2fb011e4fe7e3b695cff14e419e83d78df7f9eb922a2cbd2b,0.04781557619571686,1.678103081882,233570304,201326592,74,80," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. He spends a total of $12 + $9 = $21. He has $40 - $21 = $19 left. The answer is $19.
+
+"
+843,joint,19,19,boundary,297,68,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,2e19cb8f31643fc87f876643076be794f7c3126d37d38a9077393cbe92e807b4,0.04762126877903938,1.7255945727229118,233570304,50331648,67,67," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. He has $40 - $12 - $9 = $19 left. The answer is $19.
+
+"
+781,shared,17,17,boundary,302,82,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,3f7830ac4d26732f0b19de03ae3201c574765ee963847a77a6abbe278af0b5b9,0.05004278942942619,3.7734760865569115,237502464,50331648,0,0," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two cost 64 - 30 = 34 dollars. Since the other two pizzas cost the same amount, each of them cost 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,pipe2,17,17,boundary,302,85,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,cbec2fc27425ef5586d9b0df940ad4afd8a0ecc7de6e82f6e18d15a0ec76cabd,0.05202426761388779,2.3714876659214497,237502464,201326592,84,84," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two pizzas cost 64 - 30 = 34 dollars. Since the other two pizzas cost the same amount, each of them cost 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,pipe1,17,17,boundary,302,85,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,cbec2fc27425ef5586d9b0df940ad4afd8a0ecc7de6e82f6e18d15a0ec76cabd,0.0476248525083065,1.707734104245901,237502464,201326592,79,84," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two pizzas cost 64 - 30 = 34 dollars. Since the other two pizzas cost the same amount, each of them cost 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,joint,17,17,boundary,302,82,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,3f7830ac4d26732f0b19de03ae3201c574765ee963847a77a6abbe278af0b5b9,0.047631680965423584,2.0984452925622463,237502464,50331648,81,81," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two cost 64 - 30 = 34 dollars. Since the other two pizzas cost the same amount, each of them cost 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,full,17,17,boundary,302,85,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,cbec2fc27425ef5586d9b0df940ad4afd8a0ecc7de6e82f6e18d15a0ec76cabd,0.04745180159807205,3.8587072379887104,237502464,201326592,0,0," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two pizzas cost 64 - 30 = 34 dollars. Since the other two pizzas cost the same amount, each of them cost 34 / 2 = 17 dollars. The answer is 17.
+
+"
+137,pipe2,29,30,boundary,330,138,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,41df54c357b7f595143b32cbcd2f241480b8477d5f024227698d6e8c5f5203da,0.04792816564440727,3.7863664142787457,259522560,201326592,133,137," The cost of the subs is 2 * $7.50 = $15. The cost of the chips is 2 * $1.50 = $3. The cost of the cookies is 2 * $1.00 = $2. The total cost before delivery fee and tip is $15 + $3 + $2 = $20. The delivery fee is 20% of $20, which is 0.20 * $20 = $4. The total cost including delivery fee and tip is $20 + $4 + $5 = $30. The answer is $30.
+
+"
+137,pipe1,29,30,boundary,330,138,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,41df54c357b7f595143b32cbcd2f241480b8477d5f024227698d6e8c5f5203da,0.04756055027246475,3.0372194834053516,259522560,201326592,122,137," The cost of the subs is 2 * $7.50 = $15. The cost of the chips is 2 * $1.50 = $3. The cost of the cookies is 2 * $1.00 = $2. The total cost before delivery fee and tip is $15 + $3 + $2 = $20. The delivery fee is 20% of $20, which is 0.20 * $20 = $4. The total cost including delivery fee and tip is $20 + $4 + $5 = $30. The answer is $30.
+
+"
+137,joint,29,29,boundary,330,208,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,005fb60e55354caf2b6bc8b26a913f8ceeaeccc5a939ebf9f90d9ae4bcef1035,0.04790502041578293,5.336265049874783,259522560,50331648,206,207," The cost of the subs is 2 * $7.50 = $15.00. The cost of the chips is 2 * $1.50 = $3.00. The cost of the cookies is 2 * $1.00 = $2.00. The total cost before delivery fee and tip is $15.00 + $3.00 + $2.00 = $20.00. The delivery fee is 20% of $20.00, which is 0.20 * $20.00 = $4.00. The total cost including delivery fee is $20.00 + $4.00 = $24.00. Adding the $5.00 tip, the total cost is $24.00 + $5.00 = $29.00. The answer is $29.00.
+
+"
+137,full,29,30,boundary,330,138,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,41df54c357b7f595143b32cbcd2f241480b8477d5f024227698d6e8c5f5203da,0.04758871719241142,6.284673918038607,259522560,201326592,0,0," The cost of the subs is 2 * $7.50 = $15. The cost of the chips is 2 * $1.50 = $3. The cost of the cookies is 2 * $1.00 = $2. The total cost before delivery fee and tip is $15 + $3 + $2 = $20. The delivery fee is 20% of $20, which is 0.20 * $20 = $4. The total cost including delivery fee and tip is $20 + $4 + $5 = $30. The answer is $30.
+
+"
+137,shared,29,29,boundary,330,183,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,8f2e5daf25df02912b55a4a532b61ff35653174cbd2cecd399431e117306456c,0.04756997898221016,8.095808312296867,259522560,50331648,0,0," The cost of the subs is 2 * $7.50 = $15.00. The cost of the chips is 2 * $1.50 = $3.00. The cost of the cookies is 2 * $1.00 = $2.00. The total cost before delivery fee and tip is $15.00 + $3.00 + $2.00 = $20.00. The delivery fee is 20% of $20.00, which is 0.20 * $20.00 = $4.00. The total cost including delivery fee and tip is $20.00 + $4.00 + $5.00 = $29.00. The answer is $29.00.
+
+"
+793,pipe1,250,250,boundary,323,142,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,fce2d09535070996f2e0645d6b509d5045268757f4198377a0bc0c7610421d6e,0.050524502992630005,3.177037302404642,254017536,201326592,124,141," Jamie earns $20 per hour for 8 hours of work each day. So she earned 8 * $20 = $160 for the first 8 hours. She worked 11 hours, so she worked 11 - 8 = 3 hours at the special rate. The special rate is 150% of her regular rate, which is 1.5 * $20 = $30 per hour. So she earned 3 * $30 = $90 for the additional 3 hours. In total, she earned $160 + $90 = $250. The answer is $250.
+
+"
+793,joint,250,250,boundary,323,128,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,4afe039ac2c594f73df747977f23e4ba3c1bee90c7997e2ab1d73246547b165b,0.047705575823783875,3.3965529836714268,254017536,50331648,121,127," Jamie earns $20 per hour for 8 hours. So she earns 8 * $20 = $160. She worked 11 hours, so she worked 11 - 8 = 3 additional hours. She is paid 150% of her regular rate for these hours, which is 1.5 * $20 = $30 per hour. So she earns 3 * $30 = $90 for the additional hours. Her total earnings are $160 + $90 = $250. The answer is $250.
+
+"
+793,full,250,250,boundary,323,140,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,c4651e7c5913499510a03dc966c90a6f7fbf3e339de7e7ccb930d4462f0eba86,0.047631826251745224,6.401124864816666,254017536,201326592,0,0," Jamie earns $20 per hour for 8 hours of work each day. So she earns 8 * $20 = $160 for 8 hours of work. She worked 11 hours, so she worked 11 - 8 = 3 hours at the special rate. The special rate is 150% of her regular rate, which is 1.5 * $20 = $30 per hour. So she earned 3 * $30 = $90 for the additional hours. In total, she earned $160 + $90 = $250. The answer is $250.
+
+"
+793,shared,250,250,boundary,323,128,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,4afe039ac2c594f73df747977f23e4ba3c1bee90c7997e2ab1d73246547b165b,0.048670608550310135,5.657118357717991,254017536,50331648,0,0," Jamie earns $20 per hour for 8 hours. So she earns 8 * $20 = $160. She worked 11 hours, so she worked 11 - 8 = 3 additional hours. She is paid 150% of her regular rate for these hours, which is 1.5 * $20 = $30 per hour. So she earns 3 * $30 = $90 for the additional hours. Her total earnings are $160 + $90 = $250. The answer is $250.
+
+"
+793,pipe2,250,250,boundary,323,142,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,fce2d09535070996f2e0645d6b509d5045268757f4198377a0bc0c7610421d6e,0.047775860875844955,3.9472663924098015,254017536,201326592,135,141," Jamie earns $20 per hour for 8 hours of work each day. So she earned 8 * $20 = $160 for the first 8 hours. She worked 11 hours, so she worked 11 - 8 = 3 hours at the special rate. The special rate is 150% of her regular rate, which is 1.5 * $20 = $30 per hour. So she earned 3 * $30 = $90 for the additional 3 hours. In total, she earned $160 + $90 = $250. The answer is $250.
+
+"
+908,joint,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,9eaa7d0bab733ba8c149683bec1af86c263417b11b373775fba43639c5ac356f,0.05714866891503334,2.5980317518115044,226492416,50331648,98,98," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 * 1/5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. So he gives away 6 + 10 = 16 marbles. He has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,full,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,9eaa7d0bab733ba8c149683bec1af86c263417b11b373775fba43639c5ac356f,0.05096776783466339,4.747177090495825,226492416,201326592,0,0," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 * 1/5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. So he gives away 6 + 10 = 16 marbles. He has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,shared,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,9eaa7d0bab733ba8c149683bec1af86c263417b11b373775fba43639c5ac356f,0.047643329948186874,4.3548264764249325,226492416,50331648,0,0," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 * 1/5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. So he gives away 6 + 10 = 16 marbles. He has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,pipe2,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,9eaa7d0bab733ba8c149683bec1af86c263417b11b373775fba43639c5ac356f,0.047693535685539246,2.706443391740322,226492416,201326592,95,98," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 * 1/5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. So he gives away 6 + 10 = 16 marbles. He has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,pipe1,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,9eaa7d0bab733ba8c149683bec1af86c263417b11b373775fba43639c5ac356f,0.04776852950453758,2.07302013784647,226492416,201326592,90,98," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 * 1/5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. So he gives away 6 + 10 = 16 marbles. He has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+1138,full,700,700,boundary,319,127,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,daa514336dbde1138ad80b573a9772e871d72071de4feb5e16fa30a35b55b90e,0.049010686576366425,5.780979957431555,250871808,201326592,0,0," Melanie's father started with 50 cows and 20 chickens. Milkie Cows Limited brought him 20 cows per day for 3 weeks, which is 20 * 21 = 420 cows. Broilers Limited brought him 10 chickens per day for 3 weeks, which is 10 * 21 = 210 chickens. The total number of animals on the farm after three weeks is 50 + 20 + 420 + 210 = 700. The answer is 700.
+
+"
+1138,shared,700,700,boundary,319,138,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,38eb19ebe94de98cd5d9601f5614361ad60c634e5c965b99b24932a02a84ad81,0.047392021864652634,6.0775843150913715,250871808,50331648,0,0," Melanie's father started with 50 cows and 20 chickens, for a total of 50 + 20 = 70 animals. Milkie Cows Limited brought 20 cows per day for 3 weeks, which is 20 * 21 = 420 cows. Broilers Limited brought 10 chickens per day for 3 weeks, which is 10 * 21 = 210 chickens. The total number of animals on the farm after three weeks is 70 + 420 + 210 = 700. The answer is 700.
+
+"
+1138,pipe2,700,700,boundary,319,127,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,daa514336dbde1138ad80b573a9772e871d72071de4feb5e16fa30a35b55b90e,0.04767026752233505,3.454892762005329,250871808,201326592,123,126," Melanie's father started with 50 cows and 20 chickens. Milkie Cows Limited brought him 20 cows per day for 3 weeks, which is 20 * 21 = 420 cows. Broilers Limited brought him 10 chickens per day for 3 weeks, which is 10 * 21 = 210 chickens. The total number of animals on the farm after three weeks is 50 + 20 + 420 + 210 = 700. The answer is 700.
+
+"
+1138,pipe1,700,700,boundary,319,123,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,b82a649d3f5abee2856eaafe37e530d80149c381959a2ecb79404560da2085d7,0.04764823243021965,2.5639387480914593,250871808,201326592,112,122," Melanie's father started with 50 cows and 20 chickens. Milkie Cows Limited brought 20 cows per day for 21 days, so they brought 20 * 21 = 420 cows. Broilers Limited brought 10 chickens per day for 21 days, so they brought 10 * 21 = 210 chickens. The total number of animals is 50 + 20 + 420 + 210 = 700. The answer is 700.
+
+"
+1138,joint,700,700,boundary,319,138,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,38eb19ebe94de98cd5d9601f5614361ad60c634e5c965b99b24932a02a84ad81,0.047554560005664825,3.5581658743321896,250871808,50331648,135,137," Melanie's father started with 50 cows and 20 chickens, for a total of 50 + 20 = 70 animals. Milkie Cows Limited brought 20 cows per day for 3 weeks, which is 20 * 21 = 420 cows. Broilers Limited brought 10 chickens per day for 3 weeks, which is 10 * 21 = 210 chickens. The total number of animals on the farm after three weeks is 70 + 420 + 210 = 700. The answer is 700.
+
+"
+1122,shared,18,2,boundary,352,161,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,b7a16da06604199bf2d6875cbed21131be405fd15a371a4571c9dbaee26e51e8,0.05454820394515991,7.093453664332628,276824064,50331648,0,0," The first 2 workers produce 6 * 10 = 60 toys. The second 2 workers produce 4 * 10 = 40 toys. The total number of toys produced by the first 4 workers is 60 + 40 = 100 toys. The manufacturer still needs 20 more toys, so the total number of toys needed is 100 + 20 = 120 toys. The fifth worker needs to produce 120 - 100 = 20 toys. Since the fifth worker works for 10 hours, the number of toys per hour the fifth worker produces is 20 / 10 = 2 toys per hour. The answer is 2.
+
+"
+1122,pipe2,18,2,boundary,352,112,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,8fb0e76a5bc1d78a5e4fc80d31a81b8fe879ba176ace1deb38692a47e4619b71,0.047898631542921066,3.1894948966801167,276824064,201326592,104,111," The first 2 workers produce 6 * 10 = 60 toys. The next 2 workers produce 4 * 10 = 40 toys. The 5th worker produces 20 toys. The total number of toys produced is 60 + 40 + 20 = 120. The 5th worker produced 20 toys in 10 hours, so they produce 20 / 10 = 2 toys per hour. The answer is 2.
+
+"
+1122,pipe1,18,2,boundary,352,112,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,8fb0e76a5bc1d78a5e4fc80d31a81b8fe879ba176ace1deb38692a47e4619b71,0.0486995093524456,2.4510861225426197,276824064,201326592,99,111," The first 2 workers produce 6 * 10 = 60 toys. The next 2 workers produce 4 * 10 = 40 toys. The 5th worker produces 20 toys. The total number of toys produced is 60 + 40 + 20 = 120. The 5th worker produced 20 toys in 10 hours, so they produce 20 / 10 = 2 toys per hour. The answer is 2.
+
+"
+1122,joint,18,2,boundary,352,161,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,b7a16da06604199bf2d6875cbed21131be405fd15a371a4571c9dbaee26e51e8,0.04826707765460014,4.226547837257385,276824064,50331648,156,160," The first 2 workers produce 6 * 10 = 60 toys. The second 2 workers produce 4 * 10 = 40 toys. The total number of toys produced by the first 4 workers is 60 + 40 = 100 toys. The manufacturer still needs 20 more toys, so the total number of toys needed is 100 + 20 = 120 toys. The fifth worker needs to produce 120 - 100 = 20 toys. Since the fifth worker works for 10 hours, the number of toys per hour the fifth worker produces is 20 / 10 = 2 toys per hour. The answer is 2.
+
+"
+1122,full,18,2,boundary,352,112,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,8fb0e76a5bc1d78a5e4fc80d31a81b8fe879ba176ace1deb38692a47e4619b71,0.04840623214840889,5.100345250219107,276824064,201326592,0,0," The first 2 workers produce 6 * 10 = 60 toys. The next 2 workers produce 4 * 10 = 40 toys. The 5th worker produces 20 toys. The total number of toys produced is 60 + 40 + 20 = 120. The 5th worker produced 20 toys in 10 hours, so they produce 20 / 10 = 2 toys per hour. The answer is 2.
+
+"
+1144,pipe2,34,34,boundary,307,91,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,af97ba36a314c56605e5fc3410856a5f9c31d4e37b38b8367665f783d5f645f1,0.04943187162280083,2.4687636084854603,241434624,201326592,88,90," The ratio of men to women is 5:9. The total number of passengers is 84. The number of men is 5/14 * 84 = 30. The number of women is 9/14 * 84 = 54. 20 women alight, so 54 - 20 = 34 women remain. The answer is 34.
+
+"
+1144,pipe1,34,34,boundary,307,91,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,af97ba36a314c56605e5fc3410856a5f9c31d4e37b38b8367665f783d5f645f1,0.047356978058815,1.9603401683270931,241434624,201326592,81,90," The ratio of men to women is 5:9. The total number of passengers is 84. The number of men is 5/14 * 84 = 30. The number of women is 9/14 * 84 = 54. 20 women alight, so 54 - 20 = 34 women remain. The answer is 34.
+
+"
+1144,joint,34,34,boundary,307,94,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,aaf5fb1ffb35fe9bf7cebf67daa954e0dfdf8794be7b9a52dd8a140c5f79927f,0.04725611209869385,2.480807561427355,241434624,50331648,90,93," The ratio of men to women is 5:9. The total number of passengers is 84. So the number of men is 5/14 * 84 = 30, and the number of women is 9/14 * 84 = 54. If 20 women alight, then 54 - 20 = 34 women remain. The answer is 34.
+
+"
+1144,full,34,34,boundary,307,91,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,af97ba36a314c56605e5fc3410856a5f9c31d4e37b38b8367665f783d5f645f1,0.047371506690979004,4.374322935938835,241434624,201326592,0,0," The ratio of men to women is 5:9. The total number of passengers is 84. The number of men is 5/14 * 84 = 30. The number of women is 9/14 * 84 = 54. 20 women alight, so 54 - 20 = 34 women remain. The answer is 34.
+
+"
+1144,shared,34,34,boundary,307,94,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,aaf5fb1ffb35fe9bf7cebf67daa954e0dfdf8794be7b9a52dd8a140c5f79927f,0.0472799651324749,4.119421374052763,241434624,50331648,0,0," The ratio of men to women is 5:9. The total number of passengers is 84. So the number of men is 5/14 * 84 = 30, and the number of women is 9/14 * 84 = 54. If 20 women alight, then 54 - 20 = 34 women remain. The answer is 34.
+
+"
+940,pipe1,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,c9edec66a4dc6e429b2e8e04f10c821d1cf5bacb4a3fd26f2dc04ab6fe740f15,0.047625329345464706,1.4936722442507744,241434624,201326592,54,63," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in one school. There are 5 schools, so there are 5 * 56 = 280 children in total. The answer is 280.
+
+"
+940,joint,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,bbab82f01994ec2a2f0d52d9e835db1cd951659aa17da22e92b7ecb4f277f0af,0.0468805730342865,1.6744614392518997,241434624,50331648,61,63," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in one school. There are 5 schools, so there are 56 * 5 = 280 children in total. The answer is 280.
+
+"
+940,full,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,bbab82f01994ec2a2f0d52d9e835db1cd951659aa17da22e92b7ecb4f277f0af,0.047336384654045105,2.8798865601420403,241434624,201326592,0,0," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in one school. There are 5 schools, so there are 56 * 5 = 280 children in total. The answer is 280.
+
+"
+940,shared,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,bbab82f01994ec2a2f0d52d9e835db1cd951659aa17da22e92b7ecb4f277f0af,0.04727374389767647,2.782880838960409,241434624,50331648,0,0," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in one school. There are 5 schools, so there are 56 * 5 = 280 children in total. The answer is 280.
+
+"
+940,pipe2,280,280,boundary,307,64,ff8f392315cbf02b6d7f63ade37feb0d39280345ebaff0559268702dfd5072f7,c9edec66a4dc6e429b2e8e04f10c821d1cf5bacb4a3fd26f2dc04ab6fe740f15,0.04718463122844696,1.7773269638419151,241434624,201326592,60,63," There are 8 children in a row and 7 rows. So there are 8 * 7 = 56 children in one school. There are 5 schools, so there are 5 * 56 = 280 children in total. The answer is 280.
+
+"
+55,joint,14,14,boundary,304,56,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,c142331759e6389ea4949036848392f54c088ee59e20f438d865a55f535b5771,0.050162266939878464,1.4346570298075676,239075328,50331648,54,55," Jean has 30 - 2 = 28 lollipops. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,full,14,14,boundary,304,73,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,2e53e1d576056f5830659e7e5d69a88633df78b34f512db9432b5951b125a017,0.04694894701242447,3.284077651798725,239075328,201326592,0,0," Jean has 30 lollipops. She eats 2, so she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,shared,14,14,boundary,304,56,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,c142331759e6389ea4949036848392f54c088ee59e20f438d865a55f535b5771,0.04788186773657799,2.4307258017361164,239075328,50331648,0,0," Jean has 30 - 2 = 28 lollipops. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,pipe2,14,14,boundary,304,73,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,2e53e1d576056f5830659e7e5d69a88633df78b34f512db9432b5951b125a017,0.047238774597644806,1.9616684541106224,239075328,201326592,71,72," Jean has 30 lollipops. She eats 2, so she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+55,pipe1,14,14,boundary,304,73,37b82cd87ac77ba6ecdc79f77414779113c81b129ff338bca28e999d2bf4485c,2e53e1d576056f5830659e7e5d69a88633df78b34f512db9432b5951b125a017,0.04712685942649841,1.3227187059819698,239075328,201326592,71,72," Jean has 30 lollipops. She eats 2, so she has 30 - 2 = 28 lollipops left. She wants to package 2 lollipops in one bag. So she can fill 28 / 2 = 14 bags. The answer is 14.
+
+"
+235,full,10,10,boundary,314,70,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,987464289fa992a773f8eda1b3cfac335593fbec6fd7265a2a4b35350032f081,0.04943229630589485,3.140624139457941,246939648,201326592,0,0," John has 20 friends. He wants to make sure each friend gets 4 slices. So he needs 20 * 4 = 80 slices. Pizzas are sliced into 8 portions. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,shared,10,10,boundary,314,70,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,cfb7c8cd391af7e929d5e1185c609d6af674240404ef6a4a68959b6412934c50,0.04732279106974602,3.116842083632946,246939648,50331648,0,0," John has 20 friends. He wants to make sure each friend gets 4 slices. So he needs 20 * 4 = 80 slices. Pizzas are sold in 8 slices. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,pipe2,10,10,boundary,314,70,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,987464289fa992a773f8eda1b3cfac335593fbec6fd7265a2a4b35350032f081,0.04841865599155426,1.9799572601914406,246939648,201326592,65,69," John has 20 friends. He wants to make sure each friend gets 4 slices. So he needs 20 * 4 = 80 slices. Pizzas are sliced into 8 portions. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,pipe1,10,10,boundary,314,70,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,987464289fa992a773f8eda1b3cfac335593fbec6fd7265a2a4b35350032f081,0.04729289561510086,1.6490647494792938,246939648,201326592,59,69," John has 20 friends. He wants to make sure each friend gets 4 slices. So he needs 20 * 4 = 80 slices. Pizzas are sliced into 8 portions. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"
+235,joint,10,10,boundary,314,70,966e9f9d6b16c030bb80e3b3f59f6fc52468a0a7e7c5a8b978d8e691e97b06d4,cfb7c8cd391af7e929d5e1185c609d6af674240404ef6a4a68959b6412934c50,0.04716864228248596,1.8811238966882229,246939648,50331648,67,69," John has 20 friends. He wants to make sure each friend gets 4 slices. So he needs 20 * 4 = 80 slices. Pizzas are sold in 8 slices. So he needs 80 / 8 = 10 pizzas. The answer is 10.
+
+"

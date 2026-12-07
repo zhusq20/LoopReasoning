@@ -1,0 +1,93 @@
+{
+  "complete": true,
+  "measured_points": 393,
+  "paired_points": 186,
+  "inputs": {
+    "metrics.csv": "e4b378dd1a8899308541498c98a33288e5810bdd1d7e92e899b466de8da53384",
+    "paired.csv": "9ff9e06246fb5eecde921dbd5425f0f7c3c36c58f6d9745d685459125fed5f5c",
+    "across_loads.csv": "57d7b3d1bfb90ba21ac22095d103067f156db482bc874b226e97f260a2e2b04d",
+    "audit.json": "ae875c5c103d62df962154c628ab0561f81bdbae6e59b04a087e9a5c80fa98a4",
+    "report_complete.json": "21787df9a8d0802ee72f07b2e3ab9b67cd7217c0a17e0ec61443deb601d4a568"
+  },
+  "renderer_sha256": "dfbcc48557e6e02b9813983915aa7bd19330c4cd7bf345b9b980b46a2955fe6e",
+  "figures": {
+    "latency_median": {
+      "png": "a62b687371c2829ab902b775ad84bce9b9d049d56bc334034d23b2e9c1352ffd",
+      "pdf": "57d8dd389292b269940479fcdffdf62b1ac63a620e587def8e1bd9d54b200cc2",
+      "md": "de9e6dc9f98fbc55ac3f45b2289d99e04742e4b544b0752b925502ba516a4382",
+      "tex": "0392094dc98fbf50e934250dfaed17506ce6710548b5610abcf47a5284c4a7fd"
+    },
+    "latency_p95": {
+      "png": "6447d69c797661051a6e1ed1857354b2739b30622a729510bba41f54fa7559b1",
+      "pdf": "6c811eca70ce0ff4b3f9fbb88ef2cac27754fa7d44d866bf0d20ecae4f86fa15",
+      "md": "08870697cefa2935158fc2e6f08ab5405add5eca2fbaea2bb96e65e9e03ae1dd",
+      "tex": "82c9ff3c690540b8810aea5f73a4b6b253f3d684f3b42f500f3b8b31cbb453db"
+    },
+    "decode_median": {
+      "png": "0e4ec2eb50b1f1b4f89d9bcb993643dd64fe52e71538049673862ab262eff7ff",
+      "pdf": "afa694d1c390f2200ddca278d8c2f8e5c6d58e40acf29d958891691157df5da3",
+      "md": "83febb21358d473bb2c4d0252f6a21ce5375b4d9813acc1fe607d110de67e222",
+      "tex": "294b0e9ec75cca489c16b1b930b031aff0f8c43c7eb4565fa8e5345df198b276"
+    },
+    "ouro-1.4b_latency_p95": {
+      "png": "7cee20c9938e4ae02058d74f6675b79157e198a6e31fcd6338e9cd3cc885a15b",
+      "pdf": "64844f4205d152413eef3e5b08568a79f13fa7a1319c65d28a4438565addc2a6",
+      "md": "868888efa7da59528841153205d70da0bec96b5f4ddbd72c4acaf42b9d3ec71e",
+      "tex": "2ec179e2c1b183c780ca0787e4ee9dfdbfcd1d2a524930b15144a8a58bf01d38"
+    },
+    "ouro-2.6b_latency_p95": {
+      "png": "b98401869818bbf95240a8378e84486fbaa83f3190d3c7f15cbe4d1a81087105",
+      "pdf": "1d40b1115f8553bc523658a98715fac69784ba282767ad70dcd70176e0c70918",
+      "md": "87c1ecf58bdec87f1826b40ed6bd7c9abbb7154b6c57b3d138f7fa847ffe4c4f",
+      "tex": "463fe5bd34909a65324a4225972483ccaa7b9769b4290b72e4623fdf8727768e"
+    },
+    "dory1.0-4b-bf16_latency_p95": {
+      "png": "499cf4d98c671cf9d1afc286188918f2f77a860f6ec6b774df21aaaa1a648eaf",
+      "pdf": "e568ffb66cfaef9f69e7f22ac88d51a399d3cf624ecfd9a3206e4f917e27f869",
+      "md": "d13ff030c5313bfea29a882f6edd0054e32ecd69af7a8bc788c4ceb06fc3b260",
+      "tex": "b53ea11aba63a15e4853c6765f8327b82a83d876e891f803314b8ae9822e29c5"
+    },
+    "huginn-0125_latency_p95": {
+      "png": "bb45cef0e544a6569c327a2d3b5853a59cc40191cac5cb519b43083b0a668afc",
+      "pdf": "fac148e08ea8002bdbb651753ae41bb274b2a5245f5639fe10c298ff1014be7a",
+      "md": "79f9169ad24d7af026b03940f337aed5234eadb49ee849fc509770502086ae8d",
+      "tex": "d1d83be9fb08551e6ab80410d2a949dc96319ac2c4d288fb50ea8710722b46b7"
+    },
+    "parcae-770m_latency_p95": {
+      "png": "2e0fb64417df954b7051d8d423548081ed9bf9c91cbc92bcbb2dcdab399944bc",
+      "pdf": "a9f013481007c76ddfa8b39c46007dcd64b50be729ebf817b430ddb2957b44e7",
+      "md": "f0e183882a0ae3d22d568d7a720d6f0bda3d575d54ab3ac8a7d436adcfedf950",
+      "tex": "37902be3d599e03c07bfdee2a36a5ce3573ff66e24383b6b3f4e9bfc735cacad"
+    },
+    "inkling-2-mini_latency_p95": {
+      "png": "0575e93ddcc084ec802735d70483ac74269db2ca18138bb649b22399c2f389dc",
+      "pdf": "a6ae7d2e03cf453d54aa23c78fa4b2d84660ae45bc1fd9b193ae5f4f0589e95a",
+      "md": "f42aeda152e181ed492d238ec28ff7f831b8cf18f062cf483eef2bbe19db3536",
+      "tex": "2beba4399e37571e1a246d2e76d3c116090be97bb918734f3edcd83f49c864a2"
+    },
+    "tml-d24-varloop-research_latency_p95": {
+      "png": "035c5cdd0a37508f976696d71e0f5d60a6a84d9669b0d2e4961dd0abb82fd338",
+      "pdf": "a30175d9af4f871d29dcb7231b022ff775da6ba9b5af8642da7a83e02bebaa25",
+      "md": "5d2b3aa3f7c699b10d1474e2a03c35bd50ebe09cf1952953062944974d5d0288",
+      "tex": "8cca4951875e4e4e2b2633449d76e75f6fc32247d4bd808fb06663da46fc50ad"
+    },
+    "spec_gains_full": {
+      "png": "a394a430db7338862bfbf18fe7b384c10d1b72845c63c3d36d7f17979ef1eb3c",
+      "pdf": "ad2091272bd30d9874664a0c78c8a876de45dd939eb3a45a65d3b76cf9c47928",
+      "md": "69c12fef4cdf7d98ab660f250b96570242b7274950a6d5ecdaed1637eb77a0c1",
+      "tex": "d377b7ff38aed91a92dcd9f4f117ab134eb32ad2e961ddf49f4e1c55a491275e"
+    },
+    "spec_gains_shared": {
+      "png": "a415f87e25f4fd947c1b6c4cdd5fe5fcfb1848dc5567b3cdae6d351b4776799b",
+      "pdf": "be40e16daac55df11b59b398cc6ce00304681fb943e71ae84d681b1c7b14af33",
+      "md": "2177e9bf06f3913abc899f2b535ada722edcfa67a8891809c317102204769165",
+      "tex": "3fe46dc39f00bc05fefe5e128e4ef5b2e8b9eef0d11c9594af0ba10863c95151"
+    }
+  },
+  "gains_sha256": "7e3c0b5b079dcc12b36848cb146c607ee00f3806cfa32ddee628b5a597652042",
+  "numpy": "2.4.6",
+  "matplotlib": "3.11.2",
+  "width_inches": 6.75,
+  "axis_label_points": 9,
+  "tick_label_points": 8.5
+}

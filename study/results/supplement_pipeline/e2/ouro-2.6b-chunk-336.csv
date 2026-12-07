@@ -1,0 +1,215 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1179,full,50,50,boundary,289,82,251b6497f6a78de520120229edd470c8530ff2417679aa9b5abfe5dc52c43b3b,983009df217961bcaa562f59a4fc5d268762abbecc3fda5f7306be62da3f1e57,0.09481314569711685,7.05333436280489,454557696,402653184,0,0," James has 30 teeth. The dentist drills 4 teeth and caps 7 more than he drills, which is 4 + 7 = 11 teeth. The dentist fixes 4 + 11 = 15 teeth. The percentage of teeth fixed is (15/30) * 100 = 50%. The answer is 50%.
+
+"
+1179,shared,50,50,boundary,289,82,251b6497f6a78de520120229edd470c8530ff2417679aa9b5abfe5dc52c43b3b,7b2258ff2720fd2da462cc0ea3fe404ca6a38859e95fd730949a9f108c417569,0.09088597446680069,6.756089176982641,454557696,100663296,0,0," James has 30 teeth. The dentist drills 4 and caps 7 more than he drills, so he caps 4 + 7 = 11 teeth. The dentist fixes 4 + 11 = 15 teeth. The percentage of teeth fixed is (15/30) * 100 = 50%. The answer is 50%.
+
+"
+1179,joint,50,50,boundary,289,82,251b6497f6a78de520120229edd470c8530ff2417679aa9b5abfe5dc52c43b3b,7b2258ff2720fd2da462cc0ea3fe404ca6a38859e95fd730949a9f108c417569,0.08944670855998993,3.930486064404249,454557696,100663296,81,81," James has 30 teeth. The dentist drills 4 and caps 7 more than he drills, so he caps 4 + 7 = 11 teeth. The dentist fixes 4 + 11 = 15 teeth. The percentage of teeth fixed is (15/30) * 100 = 50%. The answer is 50%.
+
+"
+1030,shared,24,70,boundary,366,118,c97ead33bb2de3f48f1d091fed7714666e4dadf687de0d362ef34346b214ea7e,12543d5e29adf322a729b8102b11eece9856dcd31e5520753f484d85cb46a19d,0.09833024069666862,9.814296804368496,575668224,100663296,0,0," There's a 50% chance the substitute teacher will be there, and Marcus won't have to do his homework. There's a 40% chance the normal teacher will be there and Marcus will have to do his homework. There's a 20% chance the normal teacher will be there and Marcus will get an extension. So the chance Marcus will have to do his homework is 50% + (40% * 50%) = 50% + 20% = 70%. The answer is 70%.
+
+"
+1030,joint,24,70,boundary,366,118,c97ead33bb2de3f48f1d091fed7714666e4dadf687de0d362ef34346b214ea7e,12543d5e29adf322a729b8102b11eece9856dcd31e5520753f484d85cb46a19d,0.0907643660902977,5.9626177698373795,575668224,100663296,110,117," There's a 50% chance the substitute teacher will be there, and Marcus won't have to do his homework. There's a 40% chance the normal teacher will be there and Marcus will have to do his homework. There's a 20% chance the normal teacher will be there and Marcus will get an extension. So the chance Marcus will have to do his homework is 50% + (40% * 50%) = 50% + 20% = 70%. The answer is 70%.
+
+"
+1030,full,24,24,boundary,366,144,c97ead33bb2de3f48f1d091fed7714666e4dadf687de0d362ef34346b214ea7e,60beb789dcf36adc1af19dc425844bda93bae7b9fdcbe29ec3a34bce4a5095d9,0.09002858027815819,12.3682217374444,575668224,402653184,0,0," There's a 50% chance Marcus won't have to do his homework. If he does have to do it, there's a 40% chance he won't have to turn it in. If he has to turn it in, there's a 20% chance he can get an extension. So the chance he'll have to turn it in is 100% - 50% - (50% * 40%) - (50% * 60% * 20%) = 100% - 50% - 20% - 6% = 24%. The answer is 24%.
+
+"
+608,joint,8,5,boundary,327,172,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,ced8bdd448e445c15cce71936d1db954c1759a7aaf58e783d04a1434d2f1373b,0.09654095023870468,8.479997284710407,514326528,100663296,168,171," The shirt is 30% off, so it costs 25 * 0.7 = $17.50. The shorts are not on sale, so they cost $35. The total cost is $17.50 + $35 = $52.50. However, since the shirt is 30% off, the total cost is actually $17.50 + $35 = $52.50, but the shirt's discount is $25 * 0.3 = $7.50, so the total cost is $52.50 - $7.50 = $45. Joe has $50, so he will have $50 - $45 = $5 left. The answer is $5.
+
+"
+608,full,8,8,boundary,327,109,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,4d6ff8433973f020f3f2d75cdbc686dfba07cca3e3421155d7d8ebbf715ba21f,0.08884908258914948,9.426728431135416,514326528,402653184,0,0," The shirt is 30% off, so it costs 25 * 0.7 = $17.50. The shorts are also 30% off, so they cost 35 * 0.7 = $24.50. The total cost is 17.50 + 24.50 = $42. Joe has $50, so he will have 50 - 42 = $8 left. The answer is 8.
+
+"
+608,shared,8,,limit,327,256,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,63f87bd2a274dbf3c192c9279c3add6fca36e8b95e055af4761314c1e6a251c6,0.0910467728972435,21.443441722542048,514326528,100663296,0,0," The shirt is 30% off, so it costs 25 * 0.7 = $17.50. The shorts are not on sale, so they cost $35. The total cost is 17.50 + 35 = $52.50. However, since the shirt is 30% off, the total cost is actually 25 * 0.7 + 35 = 17.50 + 35 = $52.50. But the shirt is 30% off, so the total cost is 25 * 0.7 + 35 = 17.50 + 35 = $52.50. Since the shirt is 30% off, the total cost is 25 * 0.7 + 35 = 17.50 + 35 = $52.50. The total cost is $52.50, but the shirt is 30% off, so the total cost is 25 * 0.7 + 35 = 17.50 + 35 = $52"
+473,full,10,10,boundary,293,75,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,44a5f8f5e99e91502649063dc4bb544413455ede0a1ae87dd6e354a191ee1d05,0.09296304732561111,6.478979479521513,460849152,402653184,0,0," The combined length of the remoras is 2 * 6 = 12 inches. The shark is 10 feet long, which is 10 * 12 = 120 inches. The percentage is (12 / 120) * 100 = 10%. The answer is 10%.
+
+"
+473,shared,10,10,boundary,293,88,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,8ba8c41dc011fc224d240fed84b3e5a55fdb79c5525c36dfb3aeb3414b49f029,0.09205639362335205,7.335467629134655,460849152,100663296,0,0," The combined length of the remoras is 2 * 6 = 12 inches. The length of the shark is 10 feet, which is 10 * 12 = 120 inches. The percentage of the shark's body length that the remoras occupy is (12 / 120) * 100 = 10%. The answer is 10%.
+
+"
+473,joint,10,10,boundary,293,83,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,138b7664533d27c7a6ebf9fb54235deb2e065efdc922ca20037296fa31f570ea,0.09027931094169617,4.114991683512926,460849152,100663296,79,82," The combined length of the remoras is 2 * 6 = 12 inches. The length of the shark is 10 feet, which is 10 * 12 = 120 inches. The percentage of the shark's body length is (12 / 120) * 100 = 10%. The answer is 10%.
+
+"
+1127,shared,750,750,boundary,340,99,c8a7cf8016682ca1e2729e5b0d902aa1b56764a836d633bd05ce730e0c45144e,871be5b0b93f737d939f400aa69d37f6a2609b8e7a0791662405c7edc08469a9,0.09694742038846016,8.226000539958477,534773760,100663296,0,0," The average car can go 120 miles per hour. The 2nd fastest car can go 5 times faster, so it can go 120 * 5 = 600 miles per hour. The fastest car can go 1.25 times faster than the 2nd fastest car, so it can go 600 * 1.25 = 750 miles per hour. The answer is 750.
+
+"
+1127,joint,750,750,boundary,340,99,c8a7cf8016682ca1e2729e5b0d902aa1b56764a836d633bd05ce730e0c45144e,871be5b0b93f737d939f400aa69d37f6a2609b8e7a0791662405c7edc08469a9,0.0892755314707756,4.867958579212427,534773760,100663296,97,98," The average car can go 120 miles per hour. The 2nd fastest car can go 5 times faster, so it can go 120 * 5 = 600 miles per hour. The fastest car can go 1.25 times faster than the 2nd fastest car, so it can go 600 * 1.25 = 750 miles per hour. The answer is 750.
+
+"
+1127,full,750,750,boundary,340,97,c8a7cf8016682ca1e2729e5b0d902aa1b56764a836d633bd05ce730e0c45144e,23d6547237b76fe85d5c35da486d136ab78cbdd3e790a2e67f441f71d34965a5,0.08937336131930351,8.301989883184433,534773760,402653184,0,0," The average car can go 120 miles per hour. The 2nd fastest car is 5 times faster, so it can go 120 * 5 = 600 miles per hour. The fastest car is 1.25 times faster than the 2nd fastest car, so it can go 600 * 1.25 = 750 miles per hour. The answer is 750.
+
+"
+699,joint,8,8,boundary,287,56,c15cf655fa29521e489b19fc7f3d1286ddf3c238e6b0f3cd951ab8dd4cd2f8ea,4361777f0805d5210531c0fbf438e2c105e4bb5af0a662918908db794a7ea6f6,0.09602545946836472,2.682869791984558,451411968,100663296,55,55," There are 20 pencils in the box. 4 are missing, so there are 20 - 4 = 16 pencils in the box. There are 16 / 2 = 8 pairs of pencils. The answer is 8.
+
+"
+699,full,8,8,boundary,287,59,c15cf655fa29521e489b19fc7f3d1286ddf3c238e6b0f3cd951ab8dd4cd2f8ea,0f7772f8922a6ab914668d5500e1e4229bb155f2d524fa0eb19033adf23fe49b,0.08902131393551826,5.151349350810051,451411968,402653184,0,0," There are 20 pencils in the box. 4 are missing, so there are 20 - 4 = 16 pencils in the box. There are 16 / 2 = 8 pairs of pencils in the box. The answer is 8.
+
+"
+699,shared,8,8,boundary,287,56,c15cf655fa29521e489b19fc7f3d1286ddf3c238e6b0f3cd951ab8dd4cd2f8ea,4361777f0805d5210531c0fbf438e2c105e4bb5af0a662918908db794a7ea6f6,0.09090778976678848,4.972966376692057,451411968,100663296,0,0," There are 20 pencils in the box. 4 are missing, so there are 20 - 4 = 16 pencils in the box. There are 16 / 2 = 8 pairs of pencils. The answer is 8.
+
+"
+124,full,10,10,boundary,326,70,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,12e09e6b0ae0049d181d7daad8e026fd28e6f943d25c1650634dd6b313f73f09,0.1064331904053688,6.2658534944057465,512753664,402653184,0,0," Jennie put stamps on one-third of the 60 letters needing stamps, which is 60 / 3 = 20 letters. So, there were 30 - 20 = 10 letters in the pile of already-stamped letters when Jennie began. The answer is 10.
+
+"
+124,shared,10,50,boundary,326,112,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,c80745902539d09d8bb433d9db281554e22dde70c590af404a2452b0141ce06f,0.08819648995995522,9.161478467285633,512753664,100663296,0,0," Jennie put stamps on 1/3 of the 60 letters needing stamps, which is 60 / 3 = 20 letters. So, there are 60 - 20 = 40 letters needing stamps left. Since there are now 30 letters in the pile of already-stamped letters, and Jennie put stamps on 20 letters, there were 30 + 20 = 50 letters in the pile when Jennie began. The answer is 50.
+
+"
+124,joint,10,70,boundary,326,88,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,2812ccb02f393452ba6089dc8fb004d03af165bc831191b152503f0978477a4b,0.08859949558973312,4.316512756049633,512753664,100663296,84,87," Jennie put stamps on 1/3 of 60 letters, which is 20 letters. So there are 60 - 20 = 40 letters left needing stamps. There are 30 letters already stamped. So there were 30 + 40 = 70 letters in the pile of already-stamped letters when Jennie began. The answer is 70.
+
+"
+1243,shared,50,50,boundary,312,66,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,49826e60ca205d86b3deda35551079a443f464517c0a7f13ab6cf29844c091fc,0.09214668720960617,5.408833913505077,490733568,100663296,0,0," The bag of jerky costs $18.00 - $3.00 = $15.00. There are 30 sticks in the bag. So each stick costs $15.00 / 30 = $0.50. The answer is 50.
+
+"
+1243,joint,50,50,boundary,312,66,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,49826e60ca205d86b3deda35551079a443f464517c0a7f13ab6cf29844c091fc,0.0883752703666687,3.374745763838291,490733568,100663296,62,65," The bag of jerky costs $18.00 - $3.00 = $15.00. There are 30 sticks in the bag. So each stick costs $15.00 / 30 = $0.50. The answer is 50.
+
+"
+1243,full,50,50,boundary,312,118,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,ad74cb0d2d8047f6b38e181dbc649673ff2b96a593876604947e8582b4d07977,0.08854514360427856,10.080166406929493,490733568,402653184,0,0," The bag of beef jerky costs $18.00, but it's $3.00 off, so it costs $18.00 - $3.00 = $15.00. There are 30 sticks in the bag, so each stick costs $15.00 / 30 = $0.50. Since there are 100 cents in a dollar, each stick costs 0.50 * 100 = 50 cents. The answer is 50.
+
+"
+389,joint,6,6,boundary,334,56,959a6a78398485c4a1be379b656b0c7bd56ff5ec855dc7dec0b3d4357dad3f6c,bffb19b52139e0880fb1299426e3b0eaf5d0d6d47067a14cffc8cb1cdaa2e7e9,0.09114540740847588,2.6636069267988205,525336576,100663296,55,55," David buys a ride bracelet for $30. Dasha buys tickets for 9 rides, which costs 9 * 2 * $2 = $36. David saves $36 - $30 = $6. The answer is 6.
+
+"
+389,full,6,6,boundary,334,63,959a6a78398485c4a1be379b656b0c7bd56ff5ec855dc7dec0b3d4357dad3f6c,0e1fab0326c2baa6cf8c6dfa4d01102a2462f50ab5a3f8c45558bf6b02f315cc,0.08966531604528427,5.4778548292815685,525336576,402653184,0,0," David buys a ride bracelet for $30, which gives him 9 rides. Dasha buys tickets for 9 rides, which costs 9 * 2 * $2 = $36. David saves $36 - $30 = $6. The answer is 6.
+
+"
+389,shared,6,6,boundary,334,56,959a6a78398485c4a1be379b656b0c7bd56ff5ec855dc7dec0b3d4357dad3f6c,bffb19b52139e0880fb1299426e3b0eaf5d0d6d47067a14cffc8cb1cdaa2e7e9,0.11069530621170998,4.632592566311359,525336576,100663296,0,0," David buys a ride bracelet for $30. Dasha buys tickets for 9 rides, which costs 9 * 2 * $2 = $36. David saves $36 - $30 = $6. The answer is 6.
+
+"
+902,full,8,8,boundary,296,70,92fc15cb0c620e0f54c72b6bdc9c06a4b28017f9203b129dd4dc9317c9fdc87c,a7e86c8ccc6c84584420cf8fddf2648ba9c2b017626f9e1524a4b9a6214fba9a,0.09522145241498947,5.9065099731087685,465567744,402653184,0,0," The cost of 5 notebooks is 5 * $1.50 = $7.50. The cost of a ballpen is $0.50. So, William spent $7.50 + $0.50 = $8.00 in all. The answer is $8.00.
+
+"
+902,shared,8,8,boundary,296,70,92fc15cb0c620e0f54c72b6bdc9c06a4b28017f9203b129dd4dc9317c9fdc87c,a7e86c8ccc6c84584420cf8fddf2648ba9c2b017626f9e1524a4b9a6214fba9a,0.08844563364982605,5.750765919685364,465567744,100663296,0,0," The cost of 5 notebooks is 5 * $1.50 = $7.50. The cost of a ballpen is $0.50. So, William spent $7.50 + $0.50 = $8.00 in all. The answer is $8.00.
+
+"
+902,joint,8,8,boundary,296,70,92fc15cb0c620e0f54c72b6bdc9c06a4b28017f9203b129dd4dc9317c9fdc87c,a7e86c8ccc6c84584420cf8fddf2648ba9c2b017626f9e1524a4b9a6214fba9a,0.08875858038663864,3.387964129447937,465567744,100663296,68,69," The cost of 5 notebooks is 5 * $1.50 = $7.50. The cost of a ballpen is $0.50. So, William spent $7.50 + $0.50 = $8.00 in all. The answer is $8.00.
+
+"
+308,shared,6,6,boundary,308,105,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,1e7214a2864e2f33a38aa49b59f4975946c9a6a314663990f38180e70ebeb95c,0.09014686569571495,8.684187415987253,484442112,100663296,0,0," The ice cream tub is now sold at $11. So you save $13 - $11 = $2 on each tub. The packet of milk is sold at a discount of $0.5. So you save $0.5 on each packet. If you buy 2 tubs of ice cream and 4 packets of milk, you save 2 * $2 + 4 * $0.5 = $4 + $2 = $6. The answer is $6.
+
+"
+308,joint,6,6,boundary,308,99,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,8cb2f8d8bf12f4e3a16653a19815dce7ce0ba1b276aef34dd66a06967fdd0c6a,0.09006813541054726,4.878039300441742,484442112,100663296,94,98," The ice cream tub is now sold at $11. So you save $13 - $11 = $2 on each tub. You save $2 * 2 = $4 on 2 tubs. The packet of milk is sold at a discount of $0.5. So you save $0.5 * 4 = $2 on 4 packets. You save $4 + $2 = $6 in total. The answer is $6.
+
+"
+308,full,6,6,boundary,308,101,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e88d84df9705e5e8367049e0fb3d90014f6d39d1dc9c4a298dd5752c5c6f7063,0.0891956090927124,8.684722859412432,484442112,402653184,0,0," The ice cream tub is now sold at $11, so you save $13 - $11 = $2 per tub. For 2 tubs, you save 2 * $2 = $4. The packet of milk is sold at a discount of $0.5, so for 4 packets, you save 4 * $0.5 = $2. In total, you save $4 + $2 = $6. The answer is $6.
+
+"
+237,joint,90,90,boundary,298,46,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,a45034fd344c4b0558a882c129dd15d4891be21b0271ce938acd1448bcb16b11,0.09133278951048851,2.264991160482168,468713472,100663296,44,45," Johnny had $20 + $10 = $30. This sum of money tripled in a year, so he had $30 * 3 = $90. The answer is $90.
+
+"
+237,full,90,90,boundary,298,44,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,6507a00fa2bd03eb2aeffb773af7759d570b6fa4afd6186c944805668f656212,0.08825727552175522,3.6816412955522537,468713472,402653184,0,0," Johnny had $20 + $10 = $30. This amount tripled, so he had $30 * 3 = $90 after a year. The answer is $90.
+
+"
+237,shared,90,90,boundary,298,38,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,7e4e9cc7c0b622a5a85ba47b1b7ea59816b8fdeade36df4096795a0e8bd2b7f6,0.09122411161661148,3.0826548412442207,468713472,100663296,0,0," Johnny had $20 + $10 = $30. This amount tripled to $30 * 3 = $90. The answer is $90.
+
+"
+476,full,5,5,boundary,301,70,54aa9248cf984c7c1e49951e544a3dfd97f4c15e97617c85454bdd343b666df3,e2d362839c33177163f4b9c4c3e20f026fbb4dfed0f12cdaef1acd4e15bfd7f0,0.09271084889769554,5.921845957636833,473432064,402653184,0,0," Sarah spent $300 on books, and each book was $15. So she bought 300 / 15 = 20 books. She gave an equal number of books to her 4 kids, so each child got 20 / 4 = 5 books. The answer is 5.
+
+"
+476,shared,5,5,boundary,301,70,54aa9248cf984c7c1e49951e544a3dfd97f4c15e97617c85454bdd343b666df3,e2d362839c33177163f4b9c4c3e20f026fbb4dfed0f12cdaef1acd4e15bfd7f0,0.08894151076674461,5.752113953232765,473432064,100663296,0,0," Sarah spent $300 on books, and each book was $15. So she bought 300 / 15 = 20 books. She gave an equal number of books to her 4 kids, so each child got 20 / 4 = 5 books. The answer is 5.
+
+"
+476,joint,5,5,boundary,301,70,54aa9248cf984c7c1e49951e544a3dfd97f4c15e97617c85454bdd343b666df3,e2d362839c33177163f4b9c4c3e20f026fbb4dfed0f12cdaef1acd4e15bfd7f0,0.0885775163769722,3.335450742393732,473432064,100663296,69,69," Sarah spent $300 on books, and each book was $15. So she bought 300 / 15 = 20 books. She gave an equal number of books to her 4 kids, so each child got 20 / 4 = 5 books. The answer is 5.
+
+"
+1225,shared,3,3,boundary,311,114,076cd75a4d98eb2f1df3a346b5061ba4fdf066fc3a4a344f4e436c70d3b5c625,662940421a6e37229873ffd259f8bbd990bff5fd4b4015047d7adfe3dd64b35d,0.09001841768622398,9.43819835782051,489160704,100663296,0,0," Carly's class has 5 people, and each person gets 2 treats. So, Carly made 5 * 2 = 10 treats. Let's say Carly made x cupcakes. Then she made 3x - 2 brownies. The total number of treats is x + (3x - 2) = 10. So, 4x - 2 = 10. Then, 4x = 12. And, x = 3. The answer is 3.
+
+"
+1225,joint,3,3,boundary,311,122,076cd75a4d98eb2f1df3a346b5061ba4fdf066fc3a4a344f4e436c70d3b5c625,a8d2479597991def7326d80599c00bc7d3568822ed4fbd434f26d3ff166716c7,0.08807097747921944,5.863940067589283,489160704,100663296,120,121," Carly's class has 5 people, and each person gets 2 treats. So, Carly made 5 * 2 = 10 treats. Let's say Carly made x cupcakes. Then she made 3x - 2 brownies. The total number of treats is x + 3x - 2 = 10. So, 4x - 2 = 10. Then, 4x = 12. And, x = 3. Carly made 3 cupcakes. The answer is 3.
+
+"
+1225,full,3,3,boundary,311,143,076cd75a4d98eb2f1df3a346b5061ba4fdf066fc3a4a344f4e436c70d3b5c625,da4cd02f3016dec4e503f81396b67da5c05301e4a6bb50be3a83b477d339dda4,0.08850593119859695,12.198665898293257,489160704,402653184,0,0," Carly's class has 5 people, and each person gets 2 treats, so there are 5 * 2 = 10 treats in total. Let's say Carly made x cupcakes. Then she made 3x - 2 brownies. The total number of treats is x + (3x - 2) = 10. Combining like terms, we get 4x - 2 = 10. Adding 2 to both sides, we get 4x = 12. Dividing both sides by 4, we get x = 3. So Carly made 3 cupcakes. The answer is 3.
+
+"
+400,joint,48,48,boundary,290,63,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,54663dd2c66cb9bf705f0e8d8ef2708dbc79df90fca709ead86f86c0a989f590,0.09166020900011063,3.081466320902109,456130560,100663296,60,62," John drinks 2 glasses of milk. Each glass is 8 ounces. So he drinks 2 * 8 = 16 ounces of milk. Milk has 3 calories per ounce. So John consumes 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,full,48,48,boundary,290,63,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,54663dd2c66cb9bf705f0e8d8ef2708dbc79df90fca709ead86f86c0a989f590,0.0922987274825573,5.348513998091221,456130560,402653184,0,0," John drinks 2 glasses of milk. Each glass is 8 ounces. So he drinks 2 * 8 = 16 ounces of milk. Milk has 3 calories per ounce. So John consumes 16 * 3 = 48 calories. The answer is 48.
+
+"
+400,shared,48,48,boundary,290,63,760cb62599c2123878454623295a8d63caa3d511ede70d0f3d3c7dd7e6e4951a,54663dd2c66cb9bf705f0e8d8ef2708dbc79df90fca709ead86f86c0a989f590,0.08825428038835526,5.156259968876839,456130560,100663296,0,0," John drinks 2 glasses of milk. Each glass is 8 ounces. So he drinks 2 * 8 = 16 ounces of milk. Milk has 3 calories per ounce. So John consumes 16 * 3 = 48 calories. The answer is 48.
+
+"
+1116,full,60,60,boundary,294,75,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,9578eb49ef82e9acc7a5752ddc1fdf27bb5ea46e90b774f6ec801953b13f3696,0.09312031045556068,6.386856112629175,462422016,402653184,0,0," Last year, there were 50 students. This year, there was a 20% increase. So, 20% of 50 is 0.2 * 50 = 10. Therefore, there are 50 + 10 = 60 students enrolled this year. The answer is 60.
+
+"
+1116,shared,60,60,boundary,294,64,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,047e3de6382fa473d3aca77461b9c0e2d13bbeb81559e1cf91fe5974df94d444,0.09496916458010674,5.714267913252115,462422016,100663296,0,0," Last year, there were 50 students. This year, there was a 20% increase. So, this year, there are 50 + 50 * 20% = 50 + 10 = 60 students. The answer is 60.
+
+"
+1116,joint,60,60,boundary,294,64,95cf4154fc46ef07649b01dae220cf4c4541e060e5f9584827810d67a9220452,047e3de6382fa473d3aca77461b9c0e2d13bbeb81559e1cf91fe5974df94d444,0.10184601694345474,3.400036107748747,462422016,100663296,62,63," Last year, there were 50 students. This year, there was a 20% increase. So, this year, there are 50 + 50 * 20% = 50 + 10 = 60 students. The answer is 60.
+
+"
+588,shared,52,54,boundary,323,49,112266874d9bb066bf4a52fb1ed5ca0de3116da60976d6f539a0e7e71367000c,cd09368052987dc76aa41b72f8d58c0b8582067b8bbd07b73c7aa25ce06a0fc1,0.09945568814873695,4.3944909907877445,508035072,100663296,0,0," The three measurements are 47, 52, and 57. The average is (47 + 52 + 57) / 3 = 54. The answer is 54.
+
+"
+588,joint,52,52,boundary,323,57,112266874d9bb066bf4a52fb1ed5ca0de3116da60976d6f539a0e7e71367000c,b8649a9f9210521879a7887fa2659b70f7265cef19039459af1b8d93fbe0aebe,0.09566612541675568,3.0433046594262123,508035072,100663296,55,56," The three measurements are 47, 52, and 57. The average is (47 + 52 + 57) / 3 = 156 / 3 = 52. The answer is 52.
+
+"
+588,full,52,52,boundary,323,57,112266874d9bb066bf4a52fb1ed5ca0de3116da60976d6f539a0e7e71367000c,b8649a9f9210521879a7887fa2659b70f7265cef19039459af1b8d93fbe0aebe,0.10230061411857605,5.236026708036661,508035072,402653184,0,0," The three measurements are 47, 52, and 57. The average is (47 + 52 + 57) / 3 = 156 / 3 = 52. The answer is 52.
+
+"
+574,joint,37,37,boundary,328,116,cf8fc44c3459b31732ee700980b1d8f702869998b2441d9a99ccc4e1b8e80b90,e922b9125af7f221cdd9e4ecf462fc8f8894e065179d75c2d4d453bed39e0cfb,0.09985022619366646,6.277573525905609,515899392,100663296,113,115," The cost of the bread is $3.00. The cost of the cheeses and condiments is $30.00. The total cost is $3.00 + $30.00 = $33.00. The revenue from selling 10 sandwiches is $7.00 x 10 = $70.00. The net profit is $70.00 - $33.00 = $37.00. The answer is $37.00.
+
+"
+574,full,37,37,boundary,328,191,cf8fc44c3459b31732ee700980b1d8f702869998b2441d9a99ccc4e1b8e80b90,b5dcb8318a8976c88ee850fdfb2e0dfe0e39f8b8d185472cec0578f7c38166e5,0.09951488673686981,17.967169549316168,515899392,402653184,0,0," The cost of the bread is $3.00 per loaf, and each loaf makes 10 sandwiches. So the cost of the bread per sandwich is $3.00 / 10 = $0.30. The cost of the cheeses and condiments per 10 sandwiches is $30.00, so the cost per sandwich is $30.00 / 10 = $3.00. The total cost per sandwich is $0.30 + $3.00 = $3.30. The selling price per sandwich is $7.00. The net profit per sandwich is $7.00 - $3.30 = $3.70. The net profit for 10 sandwiches is $3.70 * 10 = $37.00. The answer is $37.00.
+
+"
+574,shared,37,37,boundary,328,116,cf8fc44c3459b31732ee700980b1d8f702869998b2441d9a99ccc4e1b8e80b90,e922b9125af7f221cdd9e4ecf462fc8f8894e065179d75c2d4d453bed39e0cfb,0.1009296178817749,10.519156992435455,515899392,100663296,0,0," The cost of the bread is $3.00. The cost of the cheeses and condiments is $30.00. The total cost is $3.00 + $30.00 = $33.00. The revenue from selling 10 sandwiches is $7.00 x 10 = $70.00. The net profit is $70.00 - $33.00 = $37.00. The answer is $37.00.
+
+"
+795,full,20,20,boundary,317,74,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,303962b8f908628ba4b02b6ca2146f891dde24a87d236581d9758ed2bd79802d,0.09845589473843575,6.8606842420995235,498597888,402653184,0,0," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he will have $50 - $30 = $20 left over. The answer is $20.
+
+"
+795,shared,20,20,boundary,317,74,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,303962b8f908628ba4b02b6ca2146f891dde24a87d236581d9758ed2bd79802d,0.09782058000564575,6.680026989430189,498597888,100663296,0,0," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he will have $50 - $30 = $20 left over. The answer is $20.
+
+"
+795,joint,20,20,boundary,317,74,c1d486c62bd43c0ca540179782aae751631db5dfcb2bb3effa0f031981456035,303962b8f908628ba4b02b6ca2146f891dde24a87d236581d9758ed2bd79802d,0.09637805819511414,3.9404602646827698,498597888,100663296,71,73," The jeans are 25% off. 25% of $40 is $10. So the jeans are $40 - $10 = $30. Mike pays with a $50 bill, so he will have $50 - $30 = $20 left over. The answer is $20.
+
+"
+323,shared,75,75,boundary,334,96,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,cebcd2ba2e3e0da14b717710fc36b781c1ec6a2d7208dc9aab522e71c60cd864,0.09789251536130905,8.416163135319948,525336576,100663296,0,0," Each ice cube cools the coffee by 13 degrees and makes it 12 milliliters weaker. 65 degrees / 13 degrees per cube = 5 cubes. 5 cubes * 12 milliliters weaker per cube = 60 milliliters weaker. Adding 15 milliliters of cream makes it 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+323,joint,75,75,boundary,334,96,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,cebcd2ba2e3e0da14b717710fc36b781c1ec6a2d7208dc9aab522e71c60cd864,0.09063484519720078,4.754051420837641,525336576,100663296,93,95," Each ice cube cools the coffee by 13 degrees and makes it 12 milliliters weaker. 65 degrees / 13 degrees per cube = 5 cubes. 5 cubes * 12 milliliters weaker per cube = 60 milliliters weaker. Adding 15 milliliters of cream makes it 60 + 15 = 75 milliliters weaker. The answer is 75.
+
+"
+323,full,75,75,boundary,334,116,eb772730aa099519224a8ccfaec690aa10d11694115837783ce8bb93af548bd8,8bfca896b8f178286d7546e5fef72f048bc1b6c6e78b2f2c6591a2cb2119bf3b,0.0891302339732647,9.97184830531478,525336576,402653184,0,0," Each ice cube cools the coffee by 13 degrees. To cool the coffee by 65 degrees, Shannon needs 65 / 13 = 5 ice cubes. Each ice cube makes the coffee 12 milliliters weaker, so 5 ice cubes make the coffee 5 * 12 = 60 milliliters weaker. Adding 15 milliliters of cream also weakens the coffee. The total weakening is 60 + 15 = 75 milliliters. The answer is 75.
+
+"
+851,joint,110,110,boundary,291,65,b5624b6a4e300b9b0226fd9c4406642046f716bc59af9e3b02fee3d7ccd12518,140e919900fd7f6428c53f76806e109d1454020f97a051ba9b549f5cfd1a09c1,0.09244599938392639,3.1034999266266823,457703424,100663296,64,64," James buys 2 * 12 = 24 pairs of shoes a year. He spends $2640 on shoes each year. So he pays $2640 / 24 = $110 on average for each pair of shoes. The answer is $110.
+
+"
+851,full,110,110,boundary,291,78,b5624b6a4e300b9b0226fd9c4406642046f716bc59af9e3b02fee3d7ccd12518,1877af6f055ca680237cc18b03912e7207fabdc93cb2cddd6f021f14b74cedca,0.0883352980017662,6.648508910089731,457703424,402653184,0,0," James buys 2 pairs of shoes a month. In a year, he buys 2 * 12 = 24 pairs of shoes. He spends $2640 on shoes each year. So, he pays $2640 / 24 = $110 on average for each pair of shoes. The answer is $110.
+
+"
+851,shared,110,110,boundary,291,65,b5624b6a4e300b9b0226fd9c4406642046f716bc59af9e3b02fee3d7ccd12518,140e919900fd7f6428c53f76806e109d1454020f97a051ba9b549f5cfd1a09c1,0.09068989008665085,5.340558048337698,457703424,100663296,0,0," James buys 2 * 12 = 24 pairs of shoes a year. He spends $2640 on shoes each year. So he pays $2640 / 24 = $110 on average for each pair of shoes. The answer is $110.
+
+"
+681,full,298,298,boundary,309,93,cff4ba15cbf5b80e7ba423fe5bc041993aebe3ddfd2c9601a3491f46651f00aa,e978194831af503b4b4af930c12d32cb8df791242a81115b70562fa29e3943c9,0.08980913460254669,8.196467485278845,486014976,402653184,0,0," Katarina has 68 cookies. Max has 68 + 5 = 73 cookies. The Cookie Monster has 73 - 12 = 61 cookies. Summer has 73 + 23 = 96 cookies. In total, they have 68 + 73 + 61 + 96 = 298 cookies. The answer is 298.
+
+"
+681,shared,298,298,boundary,309,93,cff4ba15cbf5b80e7ba423fe5bc041993aebe3ddfd2c9601a3491f46651f00aa,e978194831af503b4b4af930c12d32cb8df791242a81115b70562fa29e3943c9,0.08865785226225853,7.6689720042049885,486014976,100663296,0,0," Katarina has 68 cookies. Max has 68 + 5 = 73 cookies. The Cookie Monster has 73 - 12 = 61 cookies. Summer has 73 + 23 = 96 cookies. In total, they have 68 + 73 + 61 + 96 = 298 cookies. The answer is 298.
+
+"
+681,joint,298,298,boundary,309,93,cff4ba15cbf5b80e7ba423fe5bc041993aebe3ddfd2c9601a3491f46651f00aa,e978194831af503b4b4af930c12d32cb8df791242a81115b70562fa29e3943c9,0.09422726929187775,4.5065256878733635,486014976,100663296,92,92," Katarina has 68 cookies. Max has 68 + 5 = 73 cookies. The Cookie Monster has 73 - 12 = 61 cookies. Summer has 73 + 23 = 96 cookies. In total, they have 68 + 73 + 61 + 96 = 298 cookies. The answer is 298.
+
+"
+152,shared,4,4,boundary,295,88,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,68344f9763045e6b89cc327d87fe5e1e8647b2b220af63379bb31f0d0efb2533,0.09180590510368347,7.262107774615288,463994880,100663296,0,0," Carl bought 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie costs $0.10. So he spent 60 * $0.10 = $6. He paid with a $10 bill. So he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+152,joint,4,4,boundary,295,88,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,68344f9763045e6b89cc327d87fe5e1e8647b2b220af63379bb31f0d0efb2533,0.08837807178497314,4.191348161548376,463994880,100663296,87,87," Carl bought 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie costs $0.10. So he spent 60 * $0.10 = $6. He paid with a $10 bill. So he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+152,full,4,4,boundary,295,90,b71025b531dbba2e5fdc3c0cbc41d5fa2eaff1c67789b68e86ca15c51b018e82,a4494534bb4043524ab04e16e88d4c2f1f0312d25f723d2ef12b33c2e891d940,0.08879304677248001,7.673639953136444,463994880,402653184,0,0," Carl bought 10 packs of cookies. Each pack has 6 cookies. So he bought 10 * 6 = 60 cookies. Each cookie costs $0.10. So the total cost is 60 * $0.10 = $6. Carl paid with a $10 bill. So he received $10 - $6 = $4 in change. The answer is $4.
+
+"
+527,joint,48,48,boundary,283,90,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,c14ce3b048dcfae3e29f2c1d8b7df306b15268839b0c89b48abc94b3c006f48b,0.09203525260090828,4.400648284703493,445120512,100663296,89,89," One person can paint half a house in 5 days. So, one person can paint a whole house in 5 * 2 = 10 days. Five people can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, 2 days is equal to 2 * 24 = 48 hours. The answer is 48.
+
+"
+527,full,48,48,boundary,283,90,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,c14ce3b048dcfae3e29f2c1d8b7df306b15268839b0c89b48abc94b3c006f48b,0.08862300217151642,7.704219404608011,445120512,402653184,0,0," One person can paint half a house in 5 days. So, one person can paint a whole house in 5 * 2 = 10 days. Five people can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, 2 days is equal to 2 * 24 = 48 hours. The answer is 48.
+
+"
+527,shared,48,48,boundary,283,90,183e94fc00a753818031d80e9ae7fa33acbd74ed63c06de0de42bf70eee37d5d,c14ce3b048dcfae3e29f2c1d8b7df306b15268839b0c89b48abc94b3c006f48b,0.09008880332112312,7.446474954485893,445120512,100663296,0,0," One person can paint half a house in 5 days. So, one person can paint a whole house in 5 * 2 = 10 days. Five people can paint a whole house in 10 / 5 = 2 days. Since there are 24 hours in a day, 2 days is equal to 2 * 24 = 48 hours. The answer is 48.
+
+"

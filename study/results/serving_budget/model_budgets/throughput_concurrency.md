@@ -1,0 +1,7 @@
+# Sustained serving throughput and selected concurrency
+
+Sustained output throughput at the best concurrency found by calibration under three model-specific GPU memory budgets. Four continuous-batching configurations use the same workload and per-point physical GPU. Every primary point uses the first prespecified 60-second-or-longer evaluation window. Concurrency is selected using separate calibration questions. Completed additional repeats are retained separately.
+
+The left column reports emitted output tokens/s; the right column gives the corresponding number of concurrent requests. A token is one piece of text handled by the model. Counts include emitted first and stop tokens, and exclude prompts and rejected guesses. Requests stop naturally or at 256 output tokens. The queue stays full, and replacement prompt processing is timed. The three budgets are chosen separately for each checkpoint from its measured fixed memory and KV cost. Each method uses 256 calibration questions and 512 independent evaluation questions. The selected concurrency is the best found by the recorded search, not an exhaustive maximum over all integers. Each primary point has one evaluation window, so small differences do not establish a repeat-stable ranking.
+
+The PDF is 7.2 by 8.2 inches. At a 6.75-inch paper width, axis labels are approximately 8.3 points and ticks and legends approximately 8 points. The shared legend sits above the panels. [Full conditions and results](README.md) · [CSV](peaks.csv) · [PDF](throughput_concurrency.pdf) · [LaTeX](throughput_concurrency.tex)

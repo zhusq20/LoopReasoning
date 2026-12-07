@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_budget/backlog.pdf}
+  \caption{Sustained output throughput with continuous batching under each single-GPU memory budget. Both Ouro checkpoints retain per-loop prompt KV. Shared output KV comes from loop 2, which also supplies the draft in speculative configurations. Points pool two continuously replenished question streams. Bars span their individual rates.}
+  \label{fig:ouro-backlog-memory}
+\end{figure*}

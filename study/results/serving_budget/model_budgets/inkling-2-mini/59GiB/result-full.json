@@ -1,0 +1,44 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 59,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "full",
+  "status": "measured",
+  "batch": 56,
+  "calibration_tokens_s": 359.8160033013215,
+  "finalists": [
+    {
+      "batch": 56,
+      "calibration_tokens_s": 359.8160033013215
+    },
+    {
+      "batch": 52,
+      "calibration_tokens_s": 345.35381586701993
+    },
+    {
+      "batch": 54,
+      "calibration_tokens_s": 341.2104441804487
+    }
+  ],
+  "largest_tested_feasible": 56,
+  "first_larger_failure": 57,
+  "sampled_batches": [
+    1,
+    3,
+    7,
+    14,
+    28,
+    48,
+    52,
+    54,
+    56
+  ],
+  "output_tokens_s": 361.93350807600297,
+  "min_tokens_s": 361.93350807600297,
+  "max_tokens_s": 361.93350807600297,
+  "confirmation_repeats": 1,
+  "completion_mode": "Stopped at completed first-evaluation boundary after user reduced repeats."
+}

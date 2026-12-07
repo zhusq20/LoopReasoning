@@ -1,0 +1,19 @@
+{
+  "model": "ouro-1.4b",
+  "budgets_gib": [
+    9,
+    22,
+    55
+  ],
+  "fixed_bound_gib": 3.9364013671875,
+  "full_slot_mib": 528.0,
+  "shared_slot_mib": 384.0,
+  "prompt_width": 448,
+  "cap": 256,
+  "target_slots": [
+    8,
+    32,
+    96
+  ],
+  "selection": "ceil(fixed bound + target slots * full KV slot bytes + 0.75 GiB), capped at 120 GiB"
+}

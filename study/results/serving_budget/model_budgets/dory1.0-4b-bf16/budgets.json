@@ -1,0 +1,19 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budgets_gib": [
+    12,
+    15,
+    25
+  ],
+  "fixed_bound_gib": 9.0906982421875,
+  "full_slot_mib": 154.0,
+  "shared_slot_mib": 134.0,
+  "prompt_width": 448,
+  "cap": 256,
+  "target_slots": [
+    8,
+    32,
+    96
+  ],
+  "selection": "ceil(fixed bound + target slots * full KV slot bytes + 0.75 GiB), capped at 120 GiB"
+}

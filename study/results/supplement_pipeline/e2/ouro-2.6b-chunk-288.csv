@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1005,full,1490,1490,boundary,314,104,7c2ecf21bd13a68080914dba6922bd0064b2d1e1934f40903ca44d7987d484d6,afa457f96899f8aefdd968bfce834f8836989eda94b9506fa81ed3ec9cee6ee1,0.09044697880744934,8.367778152227402,493879296,402653184,0,0," The number of female porcupines is 3/5 * 50 = 30. Each female gives birth to 4 babies, so 30 * 4 = 120 babies are born every month. After a year, 120 * 12 = 1440 babies are born. The total population after a year is 50 + 1440 = 1490. The answer is 1490.
+
+"
+1005,shared,1490,1490,boundary,314,110,7c2ecf21bd13a68080914dba6922bd0064b2d1e1934f40903ca44d7987d484d6,8eda5a11d594d6de398ed895aac301e2017ac60b41f371056663fcb5e00480b7,0.08499424532055855,8.584248654544353,493879296,100663296,0,0," The number of female porcupines is 3/5 * 50 = 30. Each female gives birth to 4 babies every month, so 30 * 4 = 120 babies are born every month. In a year, 120 * 12 = 1440 babies are born. The total number of porcupines after a year is 50 + 1440 = 1490. The answer is 1490.
+
+"
+1005,joint,1490,1490,boundary,314,110,7c2ecf21bd13a68080914dba6922bd0064b2d1e1934f40903ca44d7987d484d6,8eda5a11d594d6de398ed895aac301e2017ac60b41f371056663fcb5e00480b7,0.08473815768957138,4.984410390257835,493879296,100663296,109,109," The number of female porcupines is 3/5 * 50 = 30. Each female gives birth to 4 babies every month, so 30 * 4 = 120 babies are born every month. In a year, 120 * 12 = 1440 babies are born. The total number of porcupines after a year is 50 + 1440 = 1490. The answer is 1490.
+
+"
+904,shared,8,8,boundary,298,50,6902a21d57817c87964772136c930eda0b5b90c09ad19f415e217f355a18845d,bb6767aab6a514e8ad4cc5fcc01ca0ba65f09c40eced6b6395f632ec810f09b8,0.08887307345867157,3.8246489875018597,468713472,100663296,0,0," Deepa has seen 9 * 3 = 27 movies. She has spent $216. So the average price per ticket is $216 / 27 = $8. The answer is $8.
+
+"
+904,joint,8,8,boundary,298,62,6902a21d57817c87964772136c930eda0b5b90c09ad19f415e217f355a18845d,3f76844086acce4ba971179256f28e2df2a2ce08a1cb474f3390b8f728df1549,0.08354984223842621,2.9076429903507233,468713472,100663296,58,61," Deepa has seen 9 movies 3 times each, so she has seen 9 * 3 = 27 movies. She has spent $216, so the average price per ticket is $216 / 27 = $8. The answer is $8.
+
+"
+904,full,8,8,boundary,298,50,6902a21d57817c87964772136c930eda0b5b90c09ad19f415e217f355a18845d,4cc022799c0c28a58203514d77550b9f666ca44a9d123f9ad38dec1d1493f413,0.08364209532737732,3.9538237415254116,468713472,402653184,0,0," Deepa has seen 9 * 3 = 27 movies. She has spent $216, so the average price per ticket is $216 / 27 = $8. The answer is $8.
+
+"
+381,joint,67,67,boundary,293,59,72cf218ce394a7aef9739b71d08508081ce90b240ca96a4f542614984e17450f,1862c653914ca2b9cf98e595f104de61460a6f820f13593639ce90ab74759c3b,0.0895668976008892,2.668888259679079,460849152,100663296,58,58," Cho hiked 14 * 8 = 112 kilometers. Chloe hiked 9 * 5 = 45 kilometers. Cho hiked 112 - 45 = 67 kilometers farther. The answer is 67.
+
+"
+381,full,67,67,boundary,293,59,72cf218ce394a7aef9739b71d08508081ce90b240ca96a4f542614984e17450f,1862c653914ca2b9cf98e595f104de61460a6f820f13593639ce90ab74759c3b,0.08398354053497314,4.6964290253818035,460849152,402653184,0,0," Cho hiked 14 * 8 = 112 kilometers. Chloe hiked 9 * 5 = 45 kilometers. Cho hiked 112 - 45 = 67 kilometers farther. The answer is 67.
+
+"
+381,shared,67,67,boundary,293,59,72cf218ce394a7aef9739b71d08508081ce90b240ca96a4f542614984e17450f,1862c653914ca2b9cf98e595f104de61460a6f820f13593639ce90ab74759c3b,0.08348813652992249,4.552115544676781,460849152,100663296,0,0," Cho hiked 14 * 8 = 112 kilometers. Chloe hiked 9 * 5 = 45 kilometers. Cho hiked 112 - 45 = 67 kilometers farther. The answer is 67.
+
+"
+283,full,68,68,boundary,347,119,14578008d6c2fc566d29e87151f3a16917da1bd026919691e6e08a197edfc294,ecd664e43605bcd492c9e6f608c6b3a061803ff2139899cfc47c4b24396b78cb,0.09147236868739128,9.580019824206829,545783808,402653184,0,0," Each necklace has 8 topaz gemstones, each 1 inch long, so the total length of topaz gemstones is 8 * 1 = 8 inches. The total length of the necklace is 25 inches, so the length of sterling silver beads is 25 - 8 = 17 inches. Since each sterling silver bead is 1/4 inch long, the number of sterling silver beads is 17 / (1/4) = 17 * 4 = 68. The answer is 68.
+
+"
+283,shared,68,68,boundary,347,110,14578008d6c2fc566d29e87151f3a16917da1bd026919691e6e08a197edfc294,f96b8f36510f1881f020071b4d4da8cf8c4558ac7efc7b1f080f8d0de0eb75f1,0.08643040806055069,8.897430706769228,545783808,100663296,0,0," Each necklace has 8 topaz gemstones, each 1 inch long, so the gemstones take up 8 inches. The total length of the necklace is 25 inches, so the sterling silver beads take up 25 - 8 = 17 inches. Since each sterling silver bead is 1/4 inch long, Katerina uses 17 / (1/4) = 17 * 4 = 68 sterling silver beads per necklace. The answer is 68.
+
+"
+283,joint,68,68,boundary,347,112,14578008d6c2fc566d29e87151f3a16917da1bd026919691e6e08a197edfc294,ddcdd739699c23430493b2e60f53fc755ac7a923c13a2758fe21c48322a63e70,0.08490194007754326,5.1315895318984985,545783808,100663296,109,111," Each necklace has 8 topaz gemstones, each 1 inch long, so the topaz gemstones take up 8 inches. The total length of the necklace is 25 inches, so the sterling silver beads take up 25 - 8 = 17 inches. Since each sterling silver bead is 1/4 inch long, Katerina uses 17 / (1/4) = 17 * 4 = 68 sterling silver beads per necklace. The answer is 68.
+
+"
+274,shared,3200,3200,boundary,331,92,72d16fe621b7c0cdb719c8d9503045872b6a5b0a63d796feb2e4d3a2dd0082d0,141583b144c7b1ee665d712adc9dec0d683392301bdabd72fc190273ce4889d0,0.09005025774240494,7.182594284415245,520617984,100663296,0,0," Mrs. Rylan bought 20 packets of tomato seeds and 80 packets of celery seeds. The cost of tomato seeds is 20 * $40 = $800. The cost of celery seeds is 80 * $30 = $2400. The total cost is $800 + $2400 = $3200. The answer is $3200.
+
+"
+274,joint,3200,3200,boundary,331,92,72d16fe621b7c0cdb719c8d9503045872b6a5b0a63d796feb2e4d3a2dd0082d0,141583b144c7b1ee665d712adc9dec0d683392301bdabd72fc190273ce4889d0,0.0841662809252739,4.163854576647282,520617984,100663296,91,91," Mrs. Rylan bought 20 packets of tomato seeds and 80 packets of celery seeds. The cost of tomato seeds is 20 * $40 = $800. The cost of celery seeds is 80 * $30 = $2400. The total cost is $800 + $2400 = $3200. The answer is $3200.
+
+"
+274,full,3200,3200,boundary,331,108,72d16fe621b7c0cdb719c8d9503045872b6a5b0a63d796feb2e4d3a2dd0082d0,50fecddf8e3dc600757414e60237a4adeafb52358e4c25766d6e894d33071187,0.08390233665704727,8.677467424422503,520617984,402653184,0,0," Mrs. Rylan bought 20 packets of tomato seeds at $40 each, so she spent 20 * $40 = $800 on tomato seeds. She also bought 80 packets of celery seeds at $30 each, so she spent 80 * $30 = $2400 on celery seeds. In total, she spent $800 + $2400 = $3200 on seeds. The answer is $3200.
+
+"
+1310,joint,64,8,boundary,329,67,446cdcaf5f9c4181a45fc94da9dd87ce88eb21e865f0866d6f54c214f84f34b6,50dba037936381a3f58e27fe721244051c1f8de9b56732050145d05c97ecb663,0.08675814047455788,3.1458575539290905,517472256,100663296,63,66," Vanessa ran 4 miles. Aaron ran half as far, so he ran 2 miles. If Vanessa ran twice as fast as Aaron, then she ran 2 miles in half the time. So she ran 2 miles in 16 / 2 = 8 minutes. The answer is 8.
+
+"
+1310,full,64,32,boundary,329,69,446cdcaf5f9c4181a45fc94da9dd87ce88eb21e865f0866d6f54c214f84f34b6,5ffdf1a3633e52c2f6ac6cc2422cf01393032f66f555f5cc057614988b9f420e,0.08402137085795403,5.570515368133783,517472256,402653184,0,0," Vanessa ran 4 miles. Aaron ran half as far, so he ran 4 / 2 = 2 miles. Aaron ran twice as fast as Vanessa, so Vanessa took twice as long as Aaron. Vanessa took 16 * 2 = 32 minutes. The answer is 32.
+
+"
+1310,shared,64,8,boundary,329,67,446cdcaf5f9c4181a45fc94da9dd87ce88eb21e865f0866d6f54c214f84f34b6,50dba037936381a3f58e27fe721244051c1f8de9b56732050145d05c97ecb663,0.08528824895620346,5.188307572156191,517472256,100663296,0,0," Vanessa ran 4 miles. Aaron ran half as far, so he ran 2 miles. If Vanessa ran twice as fast as Aaron, then she ran 2 miles in half the time. So she ran 2 miles in 16 / 2 = 8 minutes. The answer is 8.
+
+"
+1043,full,130000,130000,boundary,305,93,c72890736076fa28ac84bb5b7f06bf668bf9b52b5ad274fa7e7f1d40b4e5b768,28783fcb31e541f78687894abd17c3b67fdb9f734f1ee0fc096e47a07cb4b43c,0.08529817685484886,7.4372091591358185,479723520,402653184,0,0," There are 26 countries in South America. In each country, there are 5 cities with 1000 people living in each city. So, in each country, there are 5 * 1000 = 5000 people. In South America, there are 26 * 5000 = 130000 people. The answer is 130000.
+
+"
+1043,shared,130000,130000,boundary,305,85,c72890736076fa28ac84bb5b7f06bf668bf9b52b5ad274fa7e7f1d40b4e5b768,a10fbae744aa311107c75d56bf6533a99f047904bdc582b18f3f62b9aea2ad38,0.08366954326629639,6.5996880158782005,479723520,100663296,0,0," There are 26 countries in South America. Each country has 5 cities. So there are 26 * 5 = 130 cities in South America. Each city has 1000 people. So there are 130 * 1000 = 130000 people in South America. The answer is 130000.
+
+"
+1043,joint,130000,130000,boundary,305,85,c72890736076fa28ac84bb5b7f06bf668bf9b52b5ad274fa7e7f1d40b4e5b768,a10fbae744aa311107c75d56bf6533a99f047904bdc582b18f3f62b9aea2ad38,0.08382197469472885,3.8283191360533237,479723520,100663296,84,84," There are 26 countries in South America. Each country has 5 cities. So there are 26 * 5 = 130 cities in South America. Each city has 1000 people. So there are 130 * 1000 = 130000 people in South America. The answer is 130000.
+
+"
+1076,shared,162,162,boundary,303,85,a46d5db4c513ace84d424f41bc861ddf778608cd504a9b35b619e341655a7f21,e16046630595add5cf44f6a01b60e53afa051a5888c6d3165374c05b73592e28,0.08636043593287468,6.804044678807259,476577792,100663296,0,0," Terry makes 6 * $5.50 = $33 from milkshakes, 9 * $11 = $99 from burger platters, and 20 * $1.50 = $30 from sodas. In total, he makes $33 + $99 + $30 = $162. The answer is $162.
+
+"
+1076,joint,162,162,boundary,303,85,a46d5db4c513ace84d424f41bc861ddf778608cd504a9b35b619e341655a7f21,e16046630595add5cf44f6a01b60e53afa051a5888c6d3165374c05b73592e28,0.08325279876589775,3.8568565621972084,476577792,100663296,84,84," Terry makes 6 * $5.50 = $33 from milkshakes, 9 * $11 = $99 from burger platters, and 20 * $1.50 = $30 from sodas. In total, he makes $33 + $99 + $30 = $162. The answer is $162.
+
+"
+1076,full,162,162,boundary,303,85,a46d5db4c513ace84d424f41bc861ddf778608cd504a9b35b619e341655a7f21,e16046630595add5cf44f6a01b60e53afa051a5888c6d3165374c05b73592e28,0.08470551297068596,6.828377518802881,476577792,402653184,0,0," Terry makes 6 * $5.50 = $33 from milkshakes, 9 * $11 = $99 from burger platters, and 20 * $1.50 = $30 from sodas. In total, he makes $33 + $99 + $30 = $162. The answer is $162.
+
+"
+829,joint,14000,14000,boundary,331,169,aa80b894ed5df8f2fa1bf5f359174fb7999997546a6d22fa5014d9cfcd473def,17e92ac5ea3d575b8679628f97095d1aa934a2769bc638993a47d10f671d4b20,0.08433309569954872,7.657898422330618,520617984,100663296,167,168," Boris produces 50,000 bars of chocolate each month. In the first week, he produces 8,000 bars. In the second week, he produces 8,000 / 2 = 4,000 bars. In the third week, he produces 8,000 * 3 = 24,000 bars. So, in the first three weeks, he produces 8,000 + 4,000 + 24,000 = 36,000 bars. Therefore, in the fourth week, he produces 50,000 - 36,000 = 14,000 bars. The answer is 14,000.
+
+"
+829,full,14000,14000,boundary,331,173,aa80b894ed5df8f2fa1bf5f359174fb7999997546a6d22fa5014d9cfcd473def,2c1af03f48b3f376ea469dabab6e4082461ab8c54d7ffb78b774d40225c5a36d,0.09306926280260086,13.990889690816402,520617984,402653184,0,0," Boris produces 50,000 bars of chocolate each month. He produces 8,000 bars the first week. He produces half as much the second week, which is 8,000 / 2 = 4,000 bars. He produces three times as much the third week, which is 8,000 * 3 = 24,000 bars. So, he produces 8,000 + 4,000 + 24,000 = 36,000 bars in the first three weeks. Therefore, he produces 50,000 - 36,000 = 14,000 bars the fourth week. The answer is 14,000.
+
+"
+829,shared,14000,14000,boundary,331,169,aa80b894ed5df8f2fa1bf5f359174fb7999997546a6d22fa5014d9cfcd473def,17e92ac5ea3d575b8679628f97095d1aa934a2769bc638993a47d10f671d4b20,0.08419595286250114,13.45867146924138,520617984,100663296,0,0," Boris produces 50,000 bars of chocolate each month. In the first week, he produces 8,000 bars. In the second week, he produces 8,000 / 2 = 4,000 bars. In the third week, he produces 8,000 * 3 = 24,000 bars. So, in the first three weeks, he produces 8,000 + 4,000 + 24,000 = 36,000 bars. Therefore, in the fourth week, he produces 50,000 - 36,000 = 14,000 bars. The answer is 14,000.
+
+"
+46,full,163,163,boundary,352,84,bffba9a36ea346658042a12226f94c3b17fd51925cdf2e827f8dd4d34ae6bc35,e1c3b0d89c95eefedc7194a1a1b0b87e8cfba193be041e8424b4e90e320f1e48,0.0962638109922409,6.88856853172183,553648128,402653184,0,0," Candice started with 80 post-it notes. She used 220, so she had 80 - 220 = -140 post-it notes. She had 23 post-it notes remaining, so she must have bought 23 + 140 = 163 post-it notes. The answer is 163.
+
+"
+46,shared,163,163,boundary,352,116,bffba9a36ea346658042a12226f94c3b17fd51925cdf2e827f8dd4d34ae6bc35,782e9ba45da4736300b1c283b6c297b551996413f484c70be8d32d5a278bcbd9,0.08763778209686279,9.477174505591393,553648128,100663296,0,0," Candice had 80 post-it notes before she went to the store. She bought a package of post-it notes. She used 220 post-it notes. She had 23 post-it notes remaining. So, 80 + x - 220 = 23, where x is the number of post-it notes in the package. Solving for x, we get x = 23 + 220 - 80 = 163. The answer is 163.
+
+"
+46,joint,163,163,boundary,352,116,bffba9a36ea346658042a12226f94c3b17fd51925cdf2e827f8dd4d34ae6bc35,782e9ba45da4736300b1c283b6c297b551996413f484c70be8d32d5a278bcbd9,0.0987672358751297,5.491186559200287,553648128,100663296,114,115," Candice had 80 post-it notes before she went to the store. She bought a package of post-it notes. She used 220 post-it notes. She had 23 post-it notes remaining. So, 80 + x - 220 = 23, where x is the number of post-it notes in the package. Solving for x, we get x = 23 + 220 - 80 = 163. The answer is 163.
+
+"
+830,shared,1128,1128,boundary,326,119,7eb118e64c19949d633edc6191f0f242830f1e6941823ba89c8ee2f41edc97cf,bea527b37d5a8eb7e7541413035f5029fc91a784b367c2ef67adaa87c14537f1,0.08812211081385612,9.48536603525281,512753664,100663296,0,0," Britany spends 18 * 4 = 72 minutes a week recording TikToks. She spends 2 * 60 = 120 minutes a week writing songs. She spends 15 * 6 = 90 minutes a week doing her makeup. So she spends 72 + 120 + 90 = 282 minutes a week on TikTok. In a month, she spends 282 * 4 = 1128 minutes. The answer is 1128.
+
+"
+830,joint,1128,1128,boundary,326,119,7eb118e64c19949d633edc6191f0f242830f1e6941823ba89c8ee2f41edc97cf,bea527b37d5a8eb7e7541413035f5029fc91a784b367c2ef67adaa87c14537f1,0.08485416695475578,5.562312353402376,512753664,100663296,115,118," Britany spends 18 * 4 = 72 minutes a week recording TikToks. She spends 2 * 60 = 120 minutes a week writing songs. She spends 15 * 6 = 90 minutes a week doing her makeup. So she spends 72 + 120 + 90 = 282 minutes a week on TikTok. In a month, she spends 282 * 4 = 1128 minutes. The answer is 1128.
+
+"
+830,full,1128,1128,boundary,326,125,7eb118e64c19949d633edc6191f0f242830f1e6941823ba89c8ee2f41edc97cf,f7caacece87d5e710c329730365e4b60607707e7f16356ad173255d45652d99e,0.08459744974970818,10.191860392689705,512753664,402653184,0,0," Britany spends 18 * 4 = 72 minutes a week recording TikTok videos. She spends 2 * 60 = 120 minutes a week writing songs. She spends 15 * 6 = 90 minutes a week doing her makeup. In total, she spends 72 + 120 + 90 = 282 minutes a week on TikTok. In a month with four weeks, she spends 282 * 4 = 1128 minutes. The answer is 1128.
+
+"
+966,joint,48,48,boundary,363,139,03604965ef3afacd55fb375109e0c45e425043815fa616fd7c9edf4dbe5841d3,4c18e4a5b873a5563cb5f26f0a1f257220f037fc92ed1bd08464f44de34b1081,0.09654156118631363,6.847150221467018,570949632,100663296,137,138," Greta made 1 dozen brownies for herself. At her office, they sent her home with 1/2 dozen brownies. Her friends had 4 dozen brownies waiting. So, she had 1 + 1/2 + 4 = 5 1/2 dozen brownies. During the party, 1 1/2 dozen brownies were eaten. So, she had 5 1/2 - 1 1/2 = 4 dozen brownies left. Since 1 dozen = 12, she had 4 * 12 = 48 individual brownies left. The answer is 48.
+
+"
+966,full,48,48,boundary,363,139,03604965ef3afacd55fb375109e0c45e425043815fa616fd7c9edf4dbe5841d3,cfaa53b20aebdbfbc6566953a412fde05983244be43621b0bc950b7cd1dbdcd4,0.08683902397751808,11.436818405985832,570949632,402653184,0,0," Greta made 1 dozen brownies for herself. At her office, they sent her home with 1/2 a dozen brownies. When she arrived home, her friends had 4 dozen brownies waiting. So, she had 1 + 1/2 + 4 = 5.5 dozen brownies. During the party, 1 1/2 dozen brownies were eaten. So, she had 5.5 - 1.5 = 4 dozen brownies left. Since 1 dozen = 12, she had 4 * 12 = 48 individual brownies left. The answer is 48.
+
+"
+966,shared,48,48,boundary,363,139,03604965ef3afacd55fb375109e0c45e425043815fa616fd7c9edf4dbe5841d3,4c18e4a5b873a5563cb5f26f0a1f257220f037fc92ed1bd08464f44de34b1081,0.08593808487057686,11.087085656821728,570949632,100663296,0,0," Greta made 1 dozen brownies for herself. At her office, they sent her home with 1/2 dozen brownies. Her friends had 4 dozen brownies waiting. So, she had 1 + 1/2 + 4 = 5 1/2 dozen brownies. During the party, 1 1/2 dozen brownies were eaten. So, she had 5 1/2 - 1 1/2 = 4 dozen brownies left. Since 1 dozen = 12, she had 4 * 12 = 48 individual brownies left. The answer is 48.
+
+"
+672,full,2,2,boundary,332,76,26e9c12ea1cfda38ce56e4a18cefee1c9079e3315d546e9120a66acd8c59c21b,b5275ab7cd7c6d46d65f445f9a76c54cd9219ae410a2c06cb8a63f264844da03,0.08882232010364532,6.362595587968826,522190848,402653184,0,0," Christina had 12 good days in total. She had 8 good days in the first 8 days, 1 good day in the next 3 days, and 1 good day in the last 3 days. So she had 12 - 8 - 1 - 1 = 2 good days left. The answer is 2.
+
+"
+672,shared,2,2,boundary,332,108,26e9c12ea1cfda38ce56e4a18cefee1c9079e3315d546e9120a66acd8c59c21b,5b8c22dcc4132fd3acdb0aca91e068320d9e0b120e631341292a4d2bb2aa7c6c,0.0848110169172287,8.51381504908204,522190848,100663296,0,0," Christina had 12 good days, 8 bad days, and 10 neutral days. She had 8 good days, 8 bad days, and 8 neutral days in the first 24 days. The next 3 days were good, neutral, and good. So, she had 8 + 2 = 10 good days in the first 27 days. She had 12 - 10 = 2 good days left in the month. The answer is 2.
+
+"
+672,joint,2,2,boundary,332,108,26e9c12ea1cfda38ce56e4a18cefee1c9079e3315d546e9120a66acd8c59c21b,5b8c22dcc4132fd3acdb0aca91e068320d9e0b120e631341292a4d2bb2aa7c6c,0.08451346307992935,4.996117226779461,522190848,100663296,105,107," Christina had 12 good days, 8 bad days, and 10 neutral days. She had 8 good days, 8 bad days, and 8 neutral days in the first 24 days. The next 3 days were good, neutral, and good. So, she had 8 + 2 = 10 good days in the first 27 days. She had 12 - 10 = 2 good days left in the month. The answer is 2.
+
+"
+27,shared,16,16,boundary,313,90,5358c946cd4d55ae3e2a4d2f1f9dde044ca9adedd9987f04593a16502f274210,c483b10924ba32e57402ad659791071168e02a02d0d058f7885d91532a1f2c5f,0.08723708987236023,7.120737515389919,492306432,100663296,0,0," Cynthia eats 1 serving of ice cream every night. She eats 60 servings in 60 days. Each carton has 15 servings. So she needs 60 / 15 = 4 cartons. Each carton costs $4.00. So she spends 4 * $4.00 = $16.00. The answer is $16.00.
+
+"
+27,joint,16,16,boundary,313,90,5358c946cd4d55ae3e2a4d2f1f9dde044ca9adedd9987f04593a16502f274210,c483b10924ba32e57402ad659791071168e02a02d0d058f7885d91532a1f2c5f,0.08433672413229942,4.118316996842623,492306432,100663296,88,89," Cynthia eats 1 serving of ice cream every night. She eats 60 servings in 60 days. Each carton has 15 servings. So she needs 60 / 15 = 4 cartons. Each carton costs $4.00. So she spends 4 * $4.00 = $16.00. The answer is $16.00.
+
+"
+27,full,16,16,boundary,313,79,5358c946cd4d55ae3e2a4d2f1f9dde044ca9adedd9987f04593a16502f274210,213b69bf23fe39b09470a21c817b976cea50d000d6be7ff6dc59da80f1813969,0.08455303683876991,6.415010068565607,492306432,402653184,0,0," Cynthia eats one serving of ice cream every night. She buys cartons of ice cream with 15 servings of ice cream per carton at a cost of $4.00 per carton. After 60 days, she will spend 60 / 15 * 4 = 16 dollars on ice cream. The answer is 16.
+
+"
+649,joint,162000,160000,boundary,322,95,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,eadb5ed93e3ca247f9b72f8a2c11e494eb168fa5edea1fbb4e99f1d7e905d618,0.08741909638047218,4.355066053569317,506462208,100663296,93,94," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She received 20000 more likes recently. So, the total number of likes is 140000 + 20000 = 160000. The answer is 160000.
+
+"
+649,full,162000,160000,boundary,322,96,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,b060c0330630778abb0668c6670cc5f245709211242e22412bc4953eb6fadae0,0.08466534689068794,7.858933590352535,506462208,402653184,0,0," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. Recently, she received 20000 more likes. So, the total number of likes is 140000 + 20000 = 160000. The answer is 160000.
+
+"
+649,shared,162000,160000,boundary,322,95,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,eadb5ed93e3ca247f9b72f8a2c11e494eb168fa5edea1fbb4e99f1d7e905d618,0.08584301918745041,7.488443665206432,506462208,100663296,0,0," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She received 20000 more likes recently. So, the total number of likes is 140000 + 20000 = 160000. The answer is 160000.
+
+"
+1276,full,70,70,boundary,312,66,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,e94ef48c923e8f8275519e26226966f95eb2ef1841bb0dfafd21487a1e74dfe7,0.08753767982125282,5.359071020036936,490733568,402653184,0,0," The perimeter of a rectangle is the sum of all its sides. So, the perimeter of James' backyard fence is 20 + 15 + 20 + 15 = 70 feet. James needs to buy 70 feet of crepe paper. The answer is 70.
+
+"
+1276,shared,70,70,boundary,312,65,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,1f928de152643a14efa348ec89d80d4679fca45707deb72e9b9f0d93b895f30e,0.09027790278196335,5.368301995098591,490733568,100663296,0,0," The perimeter of a rectangle is the sum of all its sides. Since the long side is 20 feet and the short side is 15 feet, the perimeter is 20 + 15 + 20 + 15 = 70 feet. The answer is 70.
+
+"
+1276,joint,70,70,boundary,312,65,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,1f928de152643a14efa348ec89d80d4679fca45707deb72e9b9f0d93b895f30e,0.08507886156439781,3.1596201211214066,490733568,100663296,59,64," The perimeter of a rectangle is the sum of all its sides. Since the long side is 20 feet and the short side is 15 feet, the perimeter is 20 + 15 + 20 + 15 = 70 feet. The answer is 70.
+
+"
+406,shared,200,160,boundary,327,100,83d47eb1f0a7867fdbc6b56206337468fc2b513bd2220262f37fa6b61fab700e,f7180efbe2d040a7f59d3f296f6e8fc06b0f8d6fe5c080263fe549cc1ce44163,0.08848121389746666,7.859394162893295,514326528,100663296,0,0," Allan has 40 cannolis in his house. He bought 60 more, so he has 40 + 60 = 100 cannolis. He bought 40 fewer corns than cannolis, so he bought 100 - 40 = 60 corns. The total number of corns and cannolis is 100 + 60 = 160. The answer is 160.
+
+"
+406,joint,200,160,boundary,327,100,83d47eb1f0a7867fdbc6b56206337468fc2b513bd2220262f37fa6b61fab700e,f7180efbe2d040a7f59d3f296f6e8fc06b0f8d6fe5c080263fe549cc1ce44163,0.08490730449557304,4.6766339763998985,514326528,100663296,96,99," Allan has 40 cannolis in his house. He bought 60 more, so he has 40 + 60 = 100 cannolis. He bought 40 fewer corns than cannolis, so he bought 100 - 40 = 60 corns. The total number of corns and cannolis is 100 + 60 = 160. The answer is 160.
+
+"
+406,full,200,160,boundary,327,105,83d47eb1f0a7867fdbc6b56206337468fc2b513bd2220262f37fa6b61fab700e,2aec4d3d2b75a646bf0617439125ff09bd57ce0237808a115b21f00f01abce90,0.08484930172562599,8.618150617927313,514326528,402653184,0,0," Allan has 40 cannolis in his house. He bought 60 more cannolis, so he has 40 + 60 = 100 cannolis. He bought 40 fewer corns than the number of cannolis, so he bought 100 - 40 = 60 corns. The combined total of corns and cannolis is 100 + 60 = 160. The answer is 160.
+
+"
+334,joint,6,6,boundary,310,56,40f61fac616060c959dd142ad891d70b73b7aba6112733922a95fa4fe3b58b5a,acf269b482e5c8eb8273130dfa7f65611d14fe800d93b35c4932f896c4983458,0.08689571544528008,2.5888086445629597,487587840,100663296,54,55," DJ, Nick, RJ and Richard have 8 + 10 + 1 + 5 = 24 guns. If they share them equally, each of them will have 24 / 4 = 6 guns. The answer is 6.
+
+"
+334,full,6,6,boundary,310,56,40f61fac616060c959dd142ad891d70b73b7aba6112733922a95fa4fe3b58b5a,acf269b482e5c8eb8273130dfa7f65611d14fe800d93b35c4932f896c4983458,0.08483583107590675,4.51534079015255,487587840,402653184,0,0," DJ, Nick, RJ and Richard have 8 + 10 + 1 + 5 = 24 guns. If they share them equally, each of them will have 24 / 4 = 6 guns. The answer is 6.
+
+"
+334,shared,6,6,boundary,310,56,40f61fac616060c959dd142ad891d70b73b7aba6112733922a95fa4fe3b58b5a,acf269b482e5c8eb8273130dfa7f65611d14fe800d93b35c4932f896c4983458,0.08490826934576035,4.340370450168848,487587840,100663296,0,0," DJ, Nick, RJ and Richard have 8 + 10 + 1 + 5 = 24 guns. If they share them equally, each of them will have 24 / 4 = 6 guns. The answer is 6.
+
+"
+726,full,10,10,boundary,330,115,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,dacbac815fd58210210dd4fdc8c082f673703088754bab7a4affead63691d113,0.08791849762201309,9.403493102639914,519045120,402653184,0,0," First, convert 8-feet and 4-inches to inches: 8 * 12 + 4 = 96 + 4 = 100 inches. Let x be the length of one of Bobby’s shoes. Then, 10 + 9x = 100. Solve for x: 9x = 100 - 10, 9x = 90, x = 90 / 9, x = 10. The answer is 10.
+
+"
+726,shared,10,10,boundary,330,115,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,defabaabe01644e91a19ee0090f70d8419d77b850de79b969e8cb2a68fe2e9d1,0.08538124710321426,9.05421045422554,519045120,100663296,0,0," First, convert 8-feet and 4-inches to inches: 8 * 12 + 4 = 96 + 4 = 100 inches. Let x be the length of one of Bobby’s shoes. Then, 100 = 9x + 10. Solve for x: 9x = 100 - 10, 9x = 90, x = 90 / 9, x = 10. The answer is 10.
+
+"
+726,joint,10,10,boundary,330,115,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,defabaabe01644e91a19ee0090f70d8419d77b850de79b969e8cb2a68fe2e9d1,0.08532015234231949,5.46242393553257,519045120,100663296,112,114," First, convert 8-feet and 4-inches to inches: 8 * 12 + 4 = 96 + 4 = 100 inches. Let x be the length of one of Bobby’s shoes. Then, 100 = 9x + 10. Solve for x: 9x = 100 - 10, 9x = 90, x = 90 / 9, x = 10. The answer is 10.
+
+"
+57,shared,83,83,boundary,331,92,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,41b374c62710f81c2e71fd5221ac36962991b8898caca9a16ea23460e7bc8002,0.09298303350806236,7.293702036142349,520617984,100663296,0,0," The total weight limit is 5000 pounds. The weight of the empty truck and driver is 3755 pounds. So, the maximum weight of boxes is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. The maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+57,joint,83,83,boundary,331,92,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,41b374c62710f81c2e71fd5221ac36962991b8898caca9a16ea23460e7bc8002,0.08478740975260735,4.271483730524778,520617984,100663296,89,91," The total weight limit is 5000 pounds. The weight of the empty truck and driver is 3755 pounds. So, the maximum weight of boxes is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. The maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+57,full,83,83,boundary,331,96,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,9496f97e6295d3f517e4ce7f545c392a0f246c7f3086008ae220e8ab899e35fb,0.0865091010928154,7.801375154405832,520617984,402653184,0,0," The total weight of the truck and the boxes must be less than or equal to 5000 pounds. Let x be the number of boxes. Then 3755 + 15x ≤ 5000. Subtracting 3755 from both sides gives 15x ≤ 1245. Dividing both sides by 15 gives x ≤ 83. The answer is 83.
+
+"
+774,joint,10,10,boundary,298,90,b2f171faa88b79cc7097936de191960b8d24fc0eb047d5d62827c0fefba83468,034afc473699bce050a774520e85af069893cae7c03b7c1577873a20b9afcbde,0.09660204499959946,4.205805718898773,468713472,100663296,87,89," Jack drives 150 miles to the museum and 150 miles back. He drives at 75 mph, so it takes him 150 / 75 = 2 hours to get there and 2 hours to get back. He spends 6 hours at the museum. So he is gone for 2 + 6 + 2 = 10 hours. The answer is 10.
+
+"
+774,full,10,10,boundary,298,93,b2f171faa88b79cc7097936de191960b8d24fc0eb047d5d62827c0fefba83468,4457398c8b9ead584923f2994e66ff77ffbe5a20696923143d5c587be03c23c6,0.08534716814756393,7.5148931965231895,468713472,402653184,0,0," Jack drives 150 miles to the museum and 150 miles back. So he drives 150 + 150 = 300 miles. He drives 75 mph, so he drives 300 / 75 = 4 hours. He spends 6 hours at the museum. So he is gone 4 + 6 = 10 hours. The answer is 10.
+
+"
+774,shared,10,10,boundary,298,90,b2f171faa88b79cc7097936de191960b8d24fc0eb047d5d62827c0fefba83468,034afc473699bce050a774520e85af069893cae7c03b7c1577873a20b9afcbde,0.08489353209733963,7.162430472671986,468713472,100663296,0,0," Jack drives 150 miles to the museum and 150 miles back. He drives at 75 mph, so it takes him 150 / 75 = 2 hours to get there and 2 hours to get back. He spends 6 hours at the museum. So he is gone for 2 + 6 + 2 = 10 hours. The answer is 10.
+
+"
+1282,full,12,12,boundary,318,71,76042ac1e93c34357db71bd7974b5b91130ae1841d1137f280238c4d638df24d,67223d0dbc6124845408276e7680e80cfcd687228b2b145819aa67a19135d823,0.08884282037615776,5.816551856696606,500170752,402653184,0,0," John needs 20 * 2 = 40 hot dogs. He already has 4, so he needs 40 - 4 = 36 more. He needs 36 / 6 = 6 packs. The cost is 6 * $2 = $12. The answer is $12.
+
+"
+1282,shared,12,12,boundary,318,72,76042ac1e93c34357db71bd7974b5b91130ae1841d1137f280238c4d638df24d,00d3d1dff6e25ad80a7ac74c1cb3d3a40cbf1e7a88a048cb8bfa54eb756b3258,0.08507290109992027,5.644468996673822,500170752,100663296,0,0," John needs 20 * 2 = 40 hot dogs. He already has 4, so he needs 40 - 4 = 36 hot dogs. He needs 36 / 6 = 6 packs. The cost is 6 * 2 = 12. The answer is 12.
+
+"
+1282,joint,12,12,boundary,318,72,76042ac1e93c34357db71bd7974b5b91130ae1841d1137f280238c4d638df24d,00d3d1dff6e25ad80a7ac74c1cb3d3a40cbf1e7a88a048cb8bfa54eb756b3258,0.08480259776115417,3.3283580653369427,500170752,100663296,70,71," John needs 20 * 2 = 40 hot dogs. He already has 4, so he needs 40 - 4 = 36 hot dogs. He needs 36 / 6 = 6 packs. The cost is 6 * 2 = 12. The answer is 12.
+
+"
+915,shared,23,23,boundary,303,69,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,4937a899e2df3599d32898c633a62891d9c6ab2a6b39f38028f48f8f9dd4f598,0.08506659790873528,5.400722872465849,476577792,100663296,0,0," Bruce works 5 hours on Tuesday. On Wednesday, he works 2 * 5 = 10 hours. On Thursday, he works 10 - 2 = 8 hours. In total, he works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,joint,23,23,boundary,303,69,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,4937a899e2df3599d32898c633a62891d9c6ab2a6b39f38028f48f8f9dd4f598,0.08460579067468643,3.2312795370817184,476577792,100663296,68,68," Bruce works 5 hours on Tuesday. On Wednesday, he works 2 * 5 = 10 hours. On Thursday, he works 10 - 2 = 8 hours. In total, he works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,full,23,23,boundary,303,69,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,4937a899e2df3599d32898c633a62891d9c6ab2a6b39f38028f48f8f9dd4f598,0.09320506080985069,5.7604063749313354,476577792,402653184,0,0," Bruce works 5 hours on Tuesday. On Wednesday, he works 2 * 5 = 10 hours. On Thursday, he works 10 - 2 = 8 hours. In total, he works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+1177,joint,17,17,boundary,298,93,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,42c02fa976d57d14812cb81f61d88d84c57c78c11fcc53e78720e4f1f4d04a63,0.08522412553429604,4.275406640022993,468713472,100663296,91,92," There are 12 boys and 12 girls. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The number of students not on varsity is 24 - 7 = 17. The answer is 17.
+
+"
+1177,full,17,17,boundary,298,109,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,70be3f187a2a6ffd662d195df3b3399a58634230c2e2acd9f6a26575e274bf99,0.08512646332383156,8.836661089211702,468713472,402653184,0,0," There are 12 boys and 12 girls. One-third of the girls are on varsity, which is 12 / 3 = 4 girls. One-fourth of the boys are on varsity, which is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The number of students not on varsity is 12 + 12 - 7 = 17. The answer is 17.
+
+"
+1177,shared,17,17,boundary,298,93,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,42c02fa976d57d14812cb81f61d88d84c57c78c11fcc53e78720e4f1f4d04a63,0.0851094014942646,7.289687607437372,468713472,100663296,0,0," There are 12 boys and 12 girls. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The number of students not on varsity is 24 - 7 = 17. The answer is 17.
+
+"

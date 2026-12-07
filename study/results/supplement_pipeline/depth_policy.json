@@ -1,0 +1,9 @@
+{
+  "fixed_pipeline_depths": {
+    "huginn-0125": 4,
+    "inkling-2-mini": 1,
+    "tml-d24-varloop-research": 1
+  },
+  "other_pipeline_depths": "Minimize total post-prefill decode time on the 16 frozen GSM8K calibration questions.",
+  "non_pipeline_depths": "Use the original single-candidate decode selections for every checkpoint."
+}

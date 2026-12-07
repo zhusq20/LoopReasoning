@@ -1,0 +1,15 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 56,
+  "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "full",
+  "batch": 54,
+  "order": [],
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796594013.083667,
+  "finished_unix": 1796594013.2469883
+}

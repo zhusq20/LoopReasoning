@@ -1,0 +1,15 @@
+{
+  "model": "ouro-1.4b",
+  "budget_gib": 9,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "spec",
+  "batch": 9,
+  "order": [],
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796594141.0327857,
+  "finished_unix": 1796594141.3345325
+}

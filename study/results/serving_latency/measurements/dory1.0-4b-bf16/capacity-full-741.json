@@ -1,0 +1,21 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budget_gib": 120,
+  "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "full",
+  "batch": 741,
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796629279.5706108,
+  "finished_unix": 1796629279.9859276,
+  "gpu_activity": {
+    "pid": 269082,
+    "interval_seconds": 0.25,
+    "samples": 2,
+    "peak_device_used_bytes": 128984350720,
+    "peak_own_used_bytes": 128341508096,
+    "foreign_samples": []
+  }
+}

@@ -1,0 +1,13 @@
+% Include from the repository root with the graphicx package.
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{study/results/supplement_pipeline/figure9c.pdf}
+  \caption{Greedy decoding with one shallow proposal per position on GSM8K
+    and MATH-500. Bars show the packed pipeline's speedup over serial decoding and whiskers
+    give paired 95\% question-bootstrap intervals. Open circles show the
+    non-pipelined arm at its original frozen depth, remeasured on the same question and GPU. Each gray tick marks
+    the pipeline's sequential-step ceiling $T/d$. Row labels give the tested
+    pipeline draft depth $d$ and full depth $T$, with $d=4$ for Huginn and $d=1$ for both Inkling checkpoints. Each benchmark contains 32
+    questions with 23 timed output tokens per question after prefill.}
+  \label{fig:seven-model-pipeline-speed}
+\end{figure*}

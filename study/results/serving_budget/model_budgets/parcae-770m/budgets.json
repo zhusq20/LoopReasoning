@@ -1,0 +1,19 @@
+{
+  "model": "parcae-770m",
+  "budgets_gib": [
+    5,
+    10,
+    23
+  ],
+  "fixed_bound_gib": 2.6099853515625,
+  "full_slot_mib": 206.25,
+  "shared_slot_mib": 153.75,
+  "prompt_width": 448,
+  "cap": 256,
+  "target_slots": [
+    8,
+    32,
+    96
+  ],
+  "selection": "ceil(fixed bound + target slots * full KV slot bytes + 0.75 GiB), capped at 120 GiB"
+}

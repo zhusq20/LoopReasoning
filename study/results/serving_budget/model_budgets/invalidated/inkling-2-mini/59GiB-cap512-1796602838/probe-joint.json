@@ -1,0 +1,19 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 59,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 512,
+  "prompt_width": 448,
+  "protocol_hash": "6e71e922717436fefb42e6119899c9da663bf8e16ea8102d4241a3cea1969518",
+  "arm": "joint",
+  "batch": 1,
+  "order": [],
+  "peak_bytes": 91209793536,
+  "slot_bytes": 138412032,
+  "tail_slot_bytes": 50331648,
+  "reserved_bytes": 55991861248,
+  "outside_bytes": 35217932288,
+  "feasible": false,
+  "started_unix": 1796602740.6558576,
+  "finished_unix": 1796602741.6502352
+}

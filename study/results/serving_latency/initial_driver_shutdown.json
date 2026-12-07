@@ -1,0 +1,8 @@
+{
+  "pid": 193100,
+  "command": "/tmp/lr-supp/e1/bin/python -u study/run_latency_serving.py",
+  "stopped_unix": 1796642525.7958176,
+  "children": [],
+  "reason": "The original driver has no measurement children. Its remaining in-memory queue entries were completed by the supplemental driver on GPUs 0 and 1. Fixed Inkling continues under its separate recovery driver.",
+  "resolved_preflight_failure": "Fixed Inkling indexing limit; archived preflight and separately frozen amendment retained."
+}

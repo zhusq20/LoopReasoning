@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+925,full,2000,2000,boundary,338,113,bce9e85225d86a885c39d3fd5c3f4e195ec084456a365fbcd03e8b5e711f8b54,2fd9de1ce8952fa9ff444b1b18907f730aa8482f95cbcc4213f5481a2f1d9216,0.10289323329925537,9.165660731494427,531628032,402653184,0,0," The tank is filled with half the amount of water in the pool, which is 10000 / 2 = 5000 gallons. The tank is emptied at a rate of 500 gallons per day, so after 6 days, 500 * 6 = 3000 gallons will be emptied. The amount of water remaining in the tank will be 5000 - 3000 = 2000 gallons. The answer is 2000.
+
+"
+925,shared,2000,2000,boundary,338,111,bce9e85225d86a885c39d3fd5c3f4e195ec084456a365fbcd03e8b5e711f8b54,8f43620e4b0a5b3c51a23453a649a18baef1bb333008cc4c1451b894864877e2,0.08454777300357819,8.717186857014894,531628032,100663296,0,0," The tank is filled with half the amount of water in the pool, which is 10000 / 2 = 5000 gallons. The tank is emptied at a rate of 500 gallons per day, so in 6 days, 500 * 6 = 3000 gallons are emptied. The amount of water remaining in the tank is 5000 - 3000 = 2000 gallons. The answer is 2000.
+
+"
+925,joint,2000,2000,boundary,338,111,bce9e85225d86a885c39d3fd5c3f4e195ec084456a365fbcd03e8b5e711f8b54,8f43620e4b0a5b3c51a23453a649a18baef1bb333008cc4c1451b894864877e2,0.08767098560929298,5.067841976881027,531628032,100663296,109,110," The tank is filled with half the amount of water in the pool, which is 10000 / 2 = 5000 gallons. The tank is emptied at a rate of 500 gallons per day, so in 6 days, 500 * 6 = 3000 gallons are emptied. The amount of water remaining in the tank is 5000 - 3000 = 2000 gallons. The answer is 2000.
+
+"
+544,shared,80,80,boundary,287,87,db799c3be05a9155b2e372e0eed388e275ba70b656b3b131bbcbb4936e34fdef,d0c71fcc4429da632c4f494bc5776b118cd534642e2f1099b58c119be0b72c92,0.09226591885089874,6.742251440882683,451411968,100663296,0,0," Let Brad get x dollars. Then Jeff gets 4x dollars. Since they are dividing 100 dollars, x + 4x = 100. So 5x = 100, and x = 20. Brad gets 20 dollars, and Jeff gets 4x = 4 * 20 = 80 dollars. The answer is 80.
+
+"
+544,joint,80,80,boundary,287,87,db799c3be05a9155b2e372e0eed388e275ba70b656b3b131bbcbb4936e34fdef,d0c71fcc4429da632c4f494bc5776b118cd534642e2f1099b58c119be0b72c92,0.08740837499499321,3.968289714306593,451411968,100663296,86,86," Let Brad get x dollars. Then Jeff gets 4x dollars. Since they are dividing 100 dollars, x + 4x = 100. So 5x = 100, and x = 20. Brad gets 20 dollars, and Jeff gets 4x = 4 * 20 = 80 dollars. The answer is 80.
+
+"
+544,full,80,80,boundary,287,89,db799c3be05a9155b2e372e0eed388e275ba70b656b3b131bbcbb4936e34fdef,fd42c7560827c09230a7722d7ec7481e5bf625860238c1bfc133bb7e2c8536f0,0.08349989727139473,7.332337640225887,451411968,402653184,0,0," Let Brad get x dollars. Then Jeff gets 4x dollars. Together, they get x + 4x = 5x dollars. Since they get 100 dollars, 5x = 100. So x = 20. Brad gets 20 dollars, and Jeff gets 4x = 4 * 20 = 80 dollars. The answer is 80.
+
+"
+739,joint,98,98,boundary,314,63,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,12605a2c96c0c34652da62f83ca7f85cdea21bba0d8d630681f3d1d8c35e1a8c,0.08597730472683907,2.9478415697813034,493879296,100663296,59,62," A gallon jar costs $5, and a half-gallon jar costs $5 - $2 = $3. The total cost is 10 * $5 + 16 * $3 = $50 + $48 = $98. The answer is $98.
+
+"
+739,full,98,98,boundary,314,97,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,fd7bd6ef6537e952837f13ed79c24d64afac9d17ac51e2ab75598fc4f842f80e,0.08351878076791763,7.845007359981537,493879296,402653184,0,0," A gallon jar costs $5, and a half-gallon jar costs $5 - $2 = $3. The total cost of 10-gallon jars is 10 * $5 = $50. The total cost of 16 half-gallon jars is 16 * $3 = $48. The total amount spent is $50 + $48 = $98. The answer is $98.
+
+"
+739,shared,98,98,boundary,314,63,ac6b66f6d5bc33444dfc6b09bba0ae5ca862f6b2e93f95f93b201390e842c5e1,12605a2c96c0c34652da62f83ca7f85cdea21bba0d8d630681f3d1d8c35e1a8c,0.08386851474642754,4.901007879525423,493879296,100663296,0,0," A gallon jar costs $5, and a half-gallon jar costs $5 - $2 = $3. The total cost is 10 * $5 + 16 * $3 = $50 + $48 = $98. The answer is $98.
+
+"
+1234,full,12,12,boundary,289,119,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,39918989d725be83caa7712c4b28ebe94778a0117ad702dd7fd31190c6739575,0.08895185589790344,9.530390851199627,454557696,402653184,0,0," Regina wrote 9 novels last year, which is 3 quarters of the number of novels she has written this year. So, 9 is 3/4 of the total number of novels she has written this year. To find the total number of novels, we can set up the equation: 9 = (3/4)x, where x is the total number of novels. Solving for x, we get x = 9 / (3/4) = 9 * (4/3) = 12. The answer is 12.
+
+"
+1234,shared,12,12,boundary,289,54,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,16b68080c9239d338da1d99bc6138d81092bcdd19847ec3cbf5b9b799e0d8246,0.08512462303042412,4.1698081865906715,454557696,100663296,0,0," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So she has written 9 * 4 / 3 = 12 novels this year. The answer is 12.
+
+"
+1234,joint,12,12,boundary,289,54,c1d74133745a14586346080762f15c7567646392cf565f22f5dfa4e0309ece19,16b68080c9239d338da1d99bc6138d81092bcdd19847ec3cbf5b9b799e0d8246,0.08441172912716866,2.487180270254612,454557696,100663296,53,53," Regina wrote 9 novels last year. This is 3 quarters of the number of novels she has written this year. So she has written 9 * 4 / 3 = 12 novels this year. The answer is 12.
+
+"
+453,shared,6400,6400,boundary,307,76,ac8e13043f6bff0d3ce031a3a603600733643524045789d80e592ae7c08dac16,d0110ec8799cd496c99efde1918f54bb65f0f1f910e331ed38bfd168d195f466,0.08578424528241158,5.947655446827412,482869248,100663296,0,0," Jenna has 8 - 3 = 5 sapphires left. She has 2 rubies. The total value of her jewels is 5 * $800 + 2 * $1200 = $4000 + $2400 = $6400. The answer is $6400.
+
+"
+453,joint,6400,6400,boundary,307,76,ac8e13043f6bff0d3ce031a3a603600733643524045789d80e592ae7c08dac16,d0110ec8799cd496c99efde1918f54bb65f0f1f910e331ed38bfd168d195f466,0.08382494002580643,3.4840338490903378,482869248,100663296,74,75," Jenna has 8 - 3 = 5 sapphires left. She has 2 rubies. The total value of her jewels is 5 * $800 + 2 * $1200 = $4000 + $2400 = $6400. The answer is $6400.
+
+"
+453,full,6400,6400,boundary,307,118,ac8e13043f6bff0d3ce031a3a603600733643524045789d80e592ae7c08dac16,73ed8506780aba960b2fa427ebddf54ce41a17384983af42ed01c69a1ab2d8c1,0.08622390404343605,9.555378511548042,482869248,402653184,0,0," Jenna starts with 8 sapphires, which are worth 8 * $800 = $6400. She trades 3 sapphires for 2 rubies, so she loses 3 * $800 = $2400 in value. She gains 2 * $1200 = $2400 in value. So her total value is $6400 - $2400 + $2400 = $6400. The answer is $6400.
+
+"
+1266,joint,147,147,boundary,309,110,d55439fa79ec545b7f4b9ea5cef54c2711d9e0ef60dba2a21edfe38cc3d625bf,61e2092c478676bcf04d29bceb30f5e43c3c57a66c37f22e7788c1618a2c391e,0.08540461957454681,4.974249083548784,486014976,100663296,109,109," The Kennel house keeps 3 German Shepherds and 2 Bulldogs. A German Shepherd consumes 5 kilograms of dog food and a Bulldog consumes 3 kilograms of dog food per day. So, the Kennel house needs 3 * 5 + 2 * 3 = 15 + 6 = 21 kilograms of dog food per day. In a week, they need 21 * 7 = 147 kilograms of dog food. The answer is 147.
+
+"
+1266,full,147,147,boundary,309,109,d55439fa79ec545b7f4b9ea5cef54c2711d9e0ef60dba2a21edfe38cc3d625bf,ba5c47188cfc74d1ceb0ad6abcd48c6de06e9e496ee552281298f9ed60a223ec,0.08445963263511658,9.06855744868517,486014976,402653184,0,0," The Kennel house keeps 3 German Shepherds and 2 Bulldogs. A German Shepherd consumes 5 kilograms of dog food and a bulldog consumes 3 kilograms of dog food per day. So, the Kennel house needs 3 * 5 + 2 * 3 = 15 + 6 = 21 kilograms of dog food per day. In a week, they need 21 * 7 = 147 kilograms of dog food. The answer is 147.
+
+"
+1266,shared,147,147,boundary,309,110,d55439fa79ec545b7f4b9ea5cef54c2711d9e0ef60dba2a21edfe38cc3d625bf,61e2092c478676bcf04d29bceb30f5e43c3c57a66c37f22e7788c1618a2c391e,0.08417331054806709,8.589771166443825,486014976,100663296,0,0," The Kennel house keeps 3 German Shepherds and 2 Bulldogs. A German Shepherd consumes 5 kilograms of dog food and a Bulldog consumes 3 kilograms of dog food per day. So, the Kennel house needs 3 * 5 + 2 * 3 = 15 + 6 = 21 kilograms of dog food per day. In a week, they need 21 * 7 = 147 kilograms of dog food. The answer is 147.
+
+"
+1257,full,14,14,boundary,307,74,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,7ce8b5eb0f1414d62448885b837f3aaf87080afc65c0e519c9129a38569c0b3b,0.08394921571016312,5.940911028534174,482869248,402653184,0,0," Bob needs 56 popsicle sticks. Each box has 8 popsicle sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,shared,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.08465014398097992,5.630531173199415,482869248,100663296,0,0," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+1257,joint,14,14,boundary,307,72,16fa55340cb5484c0a3d17bf4b1d97b97b988d5a1ac42ed743a2a05884257f75,83d5dfc80e14208b7c6bc1501218a6973ca3aa3ee0c13c1fa4997140acff3b31,0.08431834354996681,3.277438096702099,482869248,100663296,71,71," Bob needs 56 popsicle sticks. Each box has 8 sticks. So he needs 56 / 8 = 7 boxes. Each box costs $2.00. So the total cost is 7 * $2.00 = $14.00. The answer is $14.00.
+
+"
+581,shared,215,3,boundary,303,72,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,a7f5f5911a77589aa4a433e219ef79e2aa33ab27698f418503721ff55792322d,0.09377412870526314,5.6859584748744965,476577792,100663296,0,0," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. The answer is 3 hours and 35 minutes.
+
+"
+581,joint,215,3,boundary,303,72,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,a7f5f5911a77589aa4a433e219ef79e2aa33ab27698f418503721ff55792322d,0.08419307693839073,3.297376189380884,476577792,100663296,70,71," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. The answer is 3 hours and 35 minutes.
+
+"
+581,full,215,3,boundary,303,72,47af72235953b1e9501384b38656c0d2327294b912e8c278e2168c2c7bac08e9,a7f5f5911a77589aa4a433e219ef79e2aa33ab27698f418503721ff55792322d,0.08459845557808876,5.784639026969671,476577792,402653184,0,0," The first movie is 1 hour and 30 minutes long. The second movie is 2 hours and 5 minutes long. So the total time is 1 hour and 30 minutes + 2 hours and 5 minutes = 3 hours and 35 minutes. The answer is 3 hours and 35 minutes.
+
+"
+788,joint,100,100,boundary,305,65,9c9599098be8dec87a2004a6ab34b9a938509c56e14f8621de30e9144ff4f443,3d644bac421e444330edca925b1484ef65f526864058ccfb8ebd526bd7bc6ef9,0.08610730618238449,2.9507141783833504,479723520,100663296,64,64," The school will cover half the cost of the trip, which is $300 / 2 = $150. John has $50, so he needs $300 - $150 - $50 = $100 more. The answer is $100.
+
+"
+788,full,100,100,boundary,305,65,9c9599098be8dec87a2004a6ab34b9a938509c56e14f8621de30e9144ff4f443,3d644bac421e444330edca925b1484ef65f526864058ccfb8ebd526bd7bc6ef9,0.08366376906633377,5.242405883967876,479723520,402653184,0,0," The school will cover half the cost of the trip, which is $300 / 2 = $150. John has $50, so he needs $300 - $150 - $50 = $100 more. The answer is $100.
+
+"
+788,shared,100,100,boundary,305,65,9c9599098be8dec87a2004a6ab34b9a938509c56e14f8621de30e9144ff4f443,3d644bac421e444330edca925b1484ef65f526864058ccfb8ebd526bd7bc6ef9,0.08419976755976677,5.076821591705084,479723520,100663296,0,0," The school will cover half the cost of the trip, which is $300 / 2 = $150. John has $50, so he needs $300 - $150 - $50 = $100 more. The answer is $100.
+
+"
+885,full,500,500,boundary,310,103,48eb504b8003aafc3ccaabb1b85dae24de80189a9f88de879aa2945c7ee273aa,8816c8f64d6d769c664bf058c4d1bed719ac853db763737eba3df2d638f184c8,0.08576314523816109,8.640943467617035,487587840,402653184,0,0," The Ben and Aggie Burrito Shop makes 125 chimichangas on Tuesdays and 125 chimichangas on Wednesdays. On Friday, they make twice as many, which is 2 * 125 = 250 chimichangas. In total, they make 125 + 125 + 250 = 500 chimichangas. The answer is 500.
+
+"
+885,shared,500,500,boundary,310,97,48eb504b8003aafc3ccaabb1b85dae24de80189a9f88de879aa2945c7ee273aa,d29b4a97bf77a7271d5297eb117c30bfa8a326b6095ef33b8d2f8c346a41d185,0.08446335420012474,7.612673602998257,487587840,100663296,0,0," The Ben and Aggie Burrito Shop makes 125 chimichangas on Tuesdays and 125 chimichangas on Wednesas. On Friday, they make 2 * 125 = 250 chimichangas. In total, they make 125 + 125 + 250 = 500 chimichangas. The answer is 500.
+
+"
+885,joint,500,500,boundary,310,97,48eb504b8003aafc3ccaabb1b85dae24de80189a9f88de879aa2945c7ee273aa,d29b4a97bf77a7271d5297eb117c30bfa8a326b6095ef33b8d2f8c346a41d185,0.08478442952036858,4.511761229485273,487587840,100663296,94,96," The Ben and Aggie Burrito Shop makes 125 chimichangas on Tuesdays and 125 chimichangas on Wednesas. On Friday, they make 2 * 125 = 250 chimichangas. In total, they make 125 + 125 + 250 = 500 chimichangas. The answer is 500.
+
+"
+384,shared,32,32,boundary,285,73,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,09e38035fe2471d807023292663410b6b3a92439c738655cb5f4231d61384596,0.08732585608959198,5.69944079965353,448266240,100663296,0,0," Let's say Mr. Ruther had x hectares of land. He sold 3/5 of it, so he had 2/5 of it left. 2/5 of x is 12.8. So x = 12.8 * 5/2 = 32. The answer is 32.
+
+"
+384,joint,32,32,boundary,285,73,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,09e38035fe2471d807023292663410b6b3a92439c738655cb5f4231d61384596,0.08434266224503517,3.3020557053387165,448266240,100663296,72,72," Let's say Mr. Ruther had x hectares of land. He sold 3/5 of it, so he had 2/5 of it left. 2/5 of x is 12.8. So x = 12.8 * 5/2 = 32. The answer is 32.
+
+"
+384,full,32,32,boundary,285,87,8a5f7edfe184b36d02446d4595a45a40812be1383b9e19f2f1e78b29acb53ea3,e2d4c7ee49e5c4f8dec5334a791838f688241218666f6237fe6c6f0463b6658c,0.10033587738871574,7.019067540764809,448266240,402653184,0,0," Let's say Mr. Ruther had x hectares of land. He sold 3/5 of it, so he had 2/5 of it left. 2/5 of x is 12.8. To find x, we can multiply both sides by 5/2. x = 12.8 * 5/2 = 32. The answer is 32.
+
+"
+905,joint,5,5,boundary,300,75,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,d46ae83633ff84e4a55c312eb1484f3fccdd0aaebcd1dac384fa28f7281d0490,0.08671087399125099,3.42146797478199,471859200,100663296,73,74," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he has 24 - 10 - 8 - 1 = 5 hours of free time. The answer is 5.
+
+"
+905,full,5,5,boundary,300,75,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,d46ae83633ff84e4a55c312eb1484f3fccdd0aaebcd1dac384fa28f7281d0490,0.08401377871632576,6.006931386888027,471859200,402653184,0,0," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he has 24 - 10 - 8 - 1 = 5 hours of free time. The answer is 5.
+
+"
+905,shared,5,5,boundary,300,75,7b617a43925848094013fc90254a4bcf9f06a6727c28dc11b8e30517978c2d7d,d46ae83633ff84e4a55c312eb1484f3fccdd0aaebcd1dac384fa28f7281d0490,0.08393759652972221,5.902615088969469,471859200,100663296,0,0," Harold sleeps for 10 hours. He works 2 hours less than he sleeps, so he works 10 - 2 = 8 hours. He walks his dog for 1 hour. So he has 24 - 10 - 8 - 1 = 5 hours of free time. The answer is 5.
+
+"
+785,full,155,155,boundary,303,110,c05842645b6b6f611360c768a942d84d5183ee2bfc5b46bed85333d775d44d93,fe0ba6aec122fc282d0893f40de67ed37336f078417c5a69deb71571aa317564,0.08382605761289597,8.901489105075598,476577792,402653184,0,0," Carrie had 10 twenties, which is 10 * 20 = 200 dollars. She spent 3/5 of the twenties, which is 3/5 * 200 = 120 dollars. She also spent all the quarters, which is 140 * 0.25 = 35 dollars. The total amount she paid is 120 + 35 = 155 dollars. The answer is 155.
+
+"
+785,shared,155,155,boundary,303,101,c05842645b6b6f611360c768a942d84d5183ee2bfc5b46bed85333d775d44d93,baddfdbb1f8550fbf32d1ffd3121b7800bb7a825a17c6381ff5488c29b4249eb,0.08394961431622505,8.17850236967206,476577792,100663296,0,0," Carrie spent 140 quarters, which is 140 * 0.25 = 35 dollars. She spent 3/5 of the twenties, which is 3/5 * 10 = 6 twenties. So she spent 6 * 20 = 120 dollars. The total amount she paid is 35 + 120 = 155 dollars. The answer is 155.
+
+"
+785,joint,155,155,boundary,303,101,c05842645b6b6f611360c768a942d84d5183ee2bfc5b46bed85333d775d44d93,baddfdbb1f8550fbf32d1ffd3121b7800bb7a825a17c6381ff5488c29b4249eb,0.08415714651346207,4.741569839417934,476577792,100663296,97,100," Carrie spent 140 quarters, which is 140 * 0.25 = 35 dollars. She spent 3/5 of the twenties, which is 3/5 * 10 = 6 twenties. So she spent 6 * 20 = 120 dollars. The total amount she paid is 35 + 120 = 155 dollars. The answer is 155.
+
+"
+460,shared,84,84,boundary,315,98,6cc4c0cc8a9221feae8a6e976c5965fa9890fcf090b5dcef264277db1a948bd6,1fe7f97a92e70b8fd06f24d5526419b670f7520af099cae1d6762709a3e53f17,0.08663241192698479,7.724890824407339,495452160,100663296,0,0," Grayson drinks 3 cans and 5 bottles a week. So she recycles 3 * 2 = 6 cents worth of cans and 5 * 3 = 15 cents worth of bottles. In total, she recycles 6 + 15 = 21 cents a week. In a four-week month, she recycles 21 * 4 = 84 cents. The answer is 84.
+
+"
+460,joint,84,84,boundary,315,95,6cc4c0cc8a9221feae8a6e976c5965fa9890fcf090b5dcef264277db1a948bd6,ec49b9caf561b8d62e1de23a45bb315fb2cf55675a10c6a3ecd34f1b888f2c9a,0.08368508517742157,4.411141458898783,495452160,100663296,91,94," Grayson drinks 3 cans and 5 bottles a week. So she recycles 3 * 2 = 6 cents worth of cans and 5 * 3 = 15 cents worth of bottles. She recycles 6 + 15 = 21 cents a week. In a four-week month, she recycles 21 * 4 = 84 cents. The answer is 84.
+
+"
+460,full,84,84,boundary,315,89,6cc4c0cc8a9221feae8a6e976c5965fa9890fcf090b5dcef264277db1a948bd6,e09a2244d023f813c48d6a1193b39b60f9c80b5dd52563842b3a03b8c6a85638,0.08343029394745827,7.148529522120953,495452160,402653184,0,0," Grayson recycles 3 cans and 5 bottles each week. She earns 3 * 2 = 6 cents from cans and 5 * 3 = 15 cents from bottles. So she earns 6 + 15 = 21 cents each week. In a four-week month, she earns 21 * 4 = 84 cents. The answer is 84.
+
+"
+374,joint,45,45,boundary,294,91,638fdef6948bdc3a2e1896d87ba177767946187ba69e6e52e8f639601e10d537,cc66b25f995385eff00e7735f94561cf7698060192ef04d7deb861f0bc06b0c0,0.08637119829654694,4.1647687293589115,462422016,100663296,89,90," Mary has 30 sheep. Half of them is 30 / 2 = 15. She gets 1 kg of milk from 15 sheep and 2 kg of milk from the other 15 sheep. So she collects 15 * 1 + 15 * 2 = 15 + 30 = 45 kg of milk every day. The answer is 45.
+
+"
+374,full,45,45,boundary,294,91,638fdef6948bdc3a2e1896d87ba177767946187ba69e6e52e8f639601e10d537,cc66b25f995385eff00e7735f94561cf7698060192ef04d7deb861f0bc06b0c0,0.0847727432847023,7.305978666990995,462422016,402653184,0,0," Mary has 30 sheep. Half of them is 30 / 2 = 15. She gets 1 kg of milk from 15 sheep and 2 kg of milk from the other 15 sheep. So she collects 15 * 1 + 15 * 2 = 15 + 30 = 45 kg of milk every day. The answer is 45.
+
+"
+374,shared,45,45,boundary,294,91,638fdef6948bdc3a2e1896d87ba177767946187ba69e6e52e8f639601e10d537,cc66b25f995385eff00e7735f94561cf7698060192ef04d7deb861f0bc06b0c0,0.08415835723280907,7.088708877563477,462422016,100663296,0,0," Mary has 30 sheep. Half of them is 30 / 2 = 15. She gets 1 kg of milk from 15 sheep and 2 kg of milk from the other 15 sheep. So she collects 15 * 1 + 15 * 2 = 15 + 30 = 45 kg of milk every day. The answer is 45.
+
+"
+446,full,2,2,boundary,322,102,dc6c0c491af0f7cf09c3a5fb2e155f730fdf29b2c7264b3b6de752a4fc03fc1d,ed660d6bda4b29e0229fa48f0a349c78ff12e9e047997539429318717f993f36,0.08933168277144432,8.176084369421005,506462208,402653184,0,0," Rozanne has 4 dozen eggs, which is 4 * 12 = 48 eggs. She also has 2 loose eggs, so she has 48 + 2 = 50 eggs. Each tray holds 5 glasses, and each glass needs 5 eggs, so each tray needs 5 * 5 = 25 eggs. Rozanne can put out 50 / 25 = 2 trays. The answer is 2.
+
+"
+446,shared,2,2,boundary,322,102,dc6c0c491af0f7cf09c3a5fb2e155f730fdf29b2c7264b3b6de752a4fc03fc1d,ed660d6bda4b29e0229fa48f0a349c78ff12e9e047997539429318717f993f36,0.08506565541028976,8.001092679798603,506462208,100663296,0,0," Rozanne has 4 dozen eggs, which is 4 * 12 = 48 eggs. She also has 2 loose eggs, so she has 48 + 2 = 50 eggs. Each tray holds 5 glasses, and each glass needs 5 eggs, so each tray needs 5 * 5 = 25 eggs. Rozanne can put out 50 / 25 = 2 trays. The answer is 2.
+
+"
+446,joint,2,2,boundary,322,102,dc6c0c491af0f7cf09c3a5fb2e155f730fdf29b2c7264b3b6de752a4fc03fc1d,ed660d6bda4b29e0229fa48f0a349c78ff12e9e047997539429318717f993f36,0.08718976378440857,4.903158564120531,506462208,100663296,99,101," Rozanne has 4 dozen eggs, which is 4 * 12 = 48 eggs. She also has 2 loose eggs, so she has 48 + 2 = 50 eggs. Each tray holds 5 glasses, and each glass needs 5 eggs, so each tray needs 5 * 5 = 25 eggs. Rozanne can put out 50 / 25 = 2 trays. The answer is 2.
+
+"
+1071,shared,251,251,boundary,337,129,35237002df2c39ff6aa9782482ac03eff329e41bd2edd1865c4c8a249b6b5e41,34b8dc583172914045e58c57438fa30110057f1fae5f1040468cf51af1f71ef7,0.08695374801754951,10.066646706312895,530055168,100663296,0,0," Kayla invited 25 + 7 + 13 = 45 people. 4 people said they could not come, so 45 - 4 = 41 people will attend. The fee to rent the theater is $125 for a party of 20, plus $6 for each additional guest. So the total cost is $125 + $6 * (41 - 20) = $125 + $6 * 21 = $125 + $126 = $251. The answer is $251.
+
+"
+1071,joint,251,251,boundary,337,129,35237002df2c39ff6aa9782482ac03eff329e41bd2edd1865c4c8a249b6b5e41,34b8dc583172914045e58c57438fa30110057f1fae5f1040468cf51af1f71ef7,0.08414192870259285,5.817226678133011,530055168,100663296,128,128," Kayla invited 25 + 7 + 13 = 45 people. 4 people said they could not come, so 45 - 4 = 41 people will attend. The fee to rent the theater is $125 for a party of 20, plus $6 for each additional guest. So the total cost is $125 + $6 * (41 - 20) = $125 + $6 * 21 = $125 + $126 = $251. The answer is $251.
+
+"
+1071,full,251,251,boundary,337,108,35237002df2c39ff6aa9782482ac03eff329e41bd2edd1865c4c8a249b6b5e41,2e2af8c06c239b95217531a72d34edc3abfa275684d78109765f8f2d1f55428f,0.08418518304824829,8.679565895348787,530055168,402653184,0,0," Kayla invited 25 + 7 + 13 = 45 people. 4 people said they could not come, so 45 - 4 = 41 people will attend. The fee for 20 people is $125. For the additional 21 people, the fee is 21 * $6 = $126. The total cost is $125 + $126 = $251. The answer is $251.
+
+"
+238,joint,68,68,boundary,293,95,5013ea50c1d223ef48ed15b7bab150c22bc6c9d2b1fb97607abdca474d30ec4a,92d4d8d2ca22dbee80e8a827d49c1b06edd66c26d7ccae86c1965460c8ba98c5,0.08663874119520187,4.425697389990091,460849152,100663296,92,94," Jessa is 20 years old. Joan is 5 years older than Jessa, so Joan is 20 + 5 = 25 years old. Mary is 2 years younger than Joan, so Mary is 25 - 2 = 23 years old. The sum of the ages of the three girls is 20 + 25 + 23 = 68. The answer is 68.
+
+"
+238,full,68,68,boundary,293,91,5013ea50c1d223ef48ed15b7bab150c22bc6c9d2b1fb97607abdca474d30ec4a,39330c70295341b58ce583c6948500f5e0acefa2d8906b30e97709ce1dc5e658,0.08509813621640205,7.3617849834263325,460849152,402653184,0,0," Jessa is 20 years old. Joan is 5 years older than Jessa, so Joan is 20 + 5 = 25 years old. Mary is 2 years younger than Joan, so Mary is 25 - 2 = 23 years old. The sum of their ages is 20 + 25 + 23 = 68. The answer is 68.
+
+"
+238,shared,68,68,boundary,293,95,5013ea50c1d223ef48ed15b7bab150c22bc6c9d2b1fb97607abdca474d30ec4a,92d4d8d2ca22dbee80e8a827d49c1b06edd66c26d7ccae86c1965460c8ba98c5,0.08396157622337341,7.379970461130142,460849152,100663296,0,0," Jessa is 20 years old. Joan is 5 years older than Jessa, so Joan is 20 + 5 = 25 years old. Mary is 2 years younger than Joan, so Mary is 25 - 2 = 23 years old. The sum of the ages of the three girls is 20 + 25 + 23 = 68. The answer is 68.
+
+"
+77,full,100,100,boundary,299,75,516df9f013e12adedb65f848e8ded1703d80db7c19222ecd997299c318515165,71d1a795d3f7907fe03f6bac5de0fb5dd2afc22587d48728116eb52b6002c713,0.0871533751487732,6.0360190868377686,470286336,402653184,0,0," Sarah does 400 pounds of laundry. David does 400 / 4 = 100 pounds of laundry. Raymond does 400 / 2 = 200 pounds of laundry. The difference is 200 - 100 = 100 pounds. The answer is 100.
+
+"
+77,shared,100,100,boundary,299,75,516df9f013e12adedb65f848e8ded1703d80db7c19222ecd997299c318515165,71d1a795d3f7907fe03f6bac5de0fb5dd2afc22587d48728116eb52b6002c713,0.08389336243271828,5.834488980472088,470286336,100663296,0,0," Sarah does 400 pounds of laundry. David does 400 / 4 = 100 pounds of laundry. Raymond does 400 / 2 = 200 pounds of laundry. The difference is 200 - 100 = 100 pounds. The answer is 100.
+
+"
+77,joint,100,100,boundary,299,75,516df9f013e12adedb65f848e8ded1703d80db7c19222ecd997299c318515165,71d1a795d3f7907fe03f6bac5de0fb5dd2afc22587d48728116eb52b6002c713,0.08442006260156631,3.476936224848032,470286336,100663296,73,74," Sarah does 400 pounds of laundry. David does 400 / 4 = 100 pounds of laundry. Raymond does 400 / 2 = 200 pounds of laundry. The difference is 200 - 100 = 100 pounds. The answer is 100.
+
+"
+206,shared,860,860,boundary,333,83,1979318a6b5731c5e5825a88e00b35e3307f5ef146cafb9903ec02e9ea06744e,a3f638159862f651ca7903a0b4fc89a59bbb5966dc762bc277ecb13caba9d391,0.08662600070238113,6.748254757374525,523763712,100663296,0,0," In the first 4 weeks, Micheal rode 5 * 25 * 4 = 500 kilometers. In the next 3 weeks, he rode 2 * 60 * 3 = 360 kilometers. In total, he rode 500 + 360 = 860 kilometers. The answer is 860.
+
+"
+206,joint,860,860,boundary,333,83,1979318a6b5731c5e5825a88e00b35e3307f5ef146cafb9903ec02e9ea06744e,a3f638159862f651ca7903a0b4fc89a59bbb5966dc762bc277ecb13caba9d391,0.08375826850533485,3.7857145480811596,523763712,100663296,81,82," In the first 4 weeks, Micheal rode 5 * 25 * 4 = 500 kilometers. In the next 3 weeks, he rode 2 * 60 * 3 = 360 kilometers. In total, he rode 500 + 360 = 860 kilometers. The answer is 860.
+
+"
+206,full,860,860,boundary,333,83,1979318a6b5731c5e5825a88e00b35e3307f5ef146cafb9903ec02e9ea06744e,a3f638159862f651ca7903a0b4fc89a59bbb5966dc762bc277ecb13caba9d391,0.08444157242774963,6.6651352271437645,523763712,402653184,0,0," In the first 4 weeks, Micheal rode 5 * 25 * 4 = 500 kilometers. In the next 3 weeks, he rode 2 * 60 * 3 = 360 kilometers. In total, he rode 500 + 360 = 860 kilometers. The answer is 860.
+
+"
+662,joint,7,7,boundary,316,89,d6c33843cbd3f2fb921bae9bb00d5a67b9ee1e12d0022cf8d30a4cf61d41c601,885d2e45c80b87604ee6988424b6678fdc349ba286d731a9ba7b09656f2e051a,0.08638980239629745,4.0952088534832,497025024,100663296,87,88," Gus spent $2.00 + $2.00 + $8.00 + $1.00 = $13.00 on chips, fried chicken, and soda. He spent $20.00 in total, so the apple pie cost $20.00 - $13.00 = $7.00. The answer is $7.00.
+
+"
+662,full,7,7,boundary,316,136,d6c33843cbd3f2fb921bae9bb00d5a67b9ee1e12d0022cf8d30a4cf61d41c601,91f47d740285668345066ea242314f2e34b70164286bdece69529a147720d2bd,0.08421578258275986,11.068199142813683,497025024,402653184,0,0," Gus spent $2.00 on each bag of chips, so he spent 2 * $2.00 = $4.00 on chips. He spent $8.00 on fried chicken and $1.00 on soda. So he spent $4.00 + $8.00 + $1.00 = $13.00 on chips, fried chicken, and soda. He spent $20.00 in total, so the apple pie cost $20.00 - $13.00 = $7.00. The answer is $7.00.
+
+"
+662,shared,7,7,boundary,316,89,d6c33843cbd3f2fb921bae9bb00d5a67b9ee1e12d0022cf8d30a4cf61d41c601,885d2e45c80b87604ee6988424b6678fdc349ba286d731a9ba7b09656f2e051a,0.08526506274938583,6.965986631810665,497025024,100663296,0,0," Gus spent $2.00 + $2.00 + $8.00 + $1.00 = $13.00 on chips, fried chicken, and soda. He spent $20.00 in total, so the apple pie cost $20.00 - $13.00 = $7.00. The answer is $7.00.
+
+"
+240,full,21,21,boundary,290,82,3522f0446e2201fa9064a8d2338feda5239897e6bd8794a3da2d0daaced11878,1c5ae83ddd5286f84dcc001642343eeb08fd162b686552c568c1b1b348efa0ae,0.09005678445100784,6.533896695822477,456130560,402653184,0,0," John has 54 candies. Since John has twice as many candies as Robert, Robert has 54 / 2 = 27 candies. James has 6 more candies than Robert, so James has 27 + 6 = 33 candies. John has 54 - 33 = 21 more candies than James. The answer is 21.
+
+"
+240,shared,21,21,boundary,290,80,3522f0446e2201fa9064a8d2338feda5239897e6bd8794a3da2d0daaced11878,911f1f63f6e6cc4c6ccd9c293248482dc208f092a20026eeac5d94d7d459d64a,0.08389302343130112,6.178244139999151,456130560,100663296,0,0," John has 54 candies. He has twice as many as Robert, so Robert has 54 / 2 = 27 candies. James has 6 more than Robert, so he has 27 + 6 = 33 candies. John has 54 - 33 = 21 more candies than James. The answer is 21.
+
+"
+240,joint,21,21,boundary,290,80,3522f0446e2201fa9064a8d2338feda5239897e6bd8794a3da2d0daaced11878,911f1f63f6e6cc4c6ccd9c293248482dc208f092a20026eeac5d94d7d459d64a,0.08381786569952965,3.680435188114643,456130560,100663296,77,79," John has 54 candies. He has twice as many as Robert, so Robert has 54 / 2 = 27 candies. James has 6 more than Robert, so he has 27 + 6 = 33 candies. John has 54 - 33 = 21 more candies than James. The answer is 21.
+
+"
+138,shared,105,105,boundary,327,115,bd577444188f3191b3147f5f49907cb5845c8761f65a9cc131ad56a0152b26b3,5f433453f8101d4b4ef6a76938654056549ffcaad015688456f32c6c84b980fe,0.09053041413426399,8.982652053236961,514326528,100663296,0,0," Mark completed the first test in 8 hours at a rate of 5 questions per hour, so he completed 8 * 5 = 40 questions. He had 75 - 40 = 35 questions left incomplete. For the second test, he completed 6 * 5 = 30 questions and had 100 - 30 = 70 questions left incomplete. In total, he left 35 + 70 = 105 questions incomplete. The answer is 105.
+
+"
+138,joint,105,105,boundary,327,115,bd577444188f3191b3147f5f49907cb5845c8761f65a9cc131ad56a0152b26b3,5f433453f8101d4b4ef6a76938654056549ffcaad015688456f32c6c84b980fe,0.08433177694678307,5.54149854183197,514326528,100663296,111,114," Mark completed the first test in 8 hours at a rate of 5 questions per hour, so he completed 8 * 5 = 40 questions. He had 75 - 40 = 35 questions left incomplete. For the second test, he completed 6 * 5 = 30 questions and had 100 - 30 = 70 questions left incomplete. In total, he left 35 + 70 = 105 questions incomplete. The answer is 105.
+
+"
+138,full,105,105,boundary,327,113,bd577444188f3191b3147f5f49907cb5845c8761f65a9cc131ad56a0152b26b3,e145a6cd1e23b0af0e04403de741e7b1cfc9f37d1bc80bb98a1fd514c7ae52b9,0.08422000333666801,9.117691528052092,514326528,402653184,0,0," Mark completed the first test in 8 hours at a rate of 5 questions per hour, so he completed 8 * 5 = 40 questions. He left 75 - 40 = 35 questions incomplete. For the second test, he completed 6 * 5 = 30 questions and left 100 - 30 = 70 questions incomplete. In total, he left 35 + 70 = 105 questions incomplete. The answer is 105.
+
+"
+998,joint,50,50,boundary,334,106,dc0aaf82531cd7ce1b65d15573b2c29119f52ff2cd5b84643078ba9d19170420,9dc22071eaaac6e57802eba99548eaccb2254c1f2029ef0a3ebb93b4d5de7fc7,0.08709153532981873,4.944356609135866,525336576,100663296,102,105," There were 100 guests, each bringing 15 cookies, so there were 100 * 15 = 1500 cookies. The bride gave 1/2 of the cookies to the church, which is 1500 / 2 = 750 cookies. If each person in the church got 15 cookies, then there were 750 / 15 = 50 people in the church. The answer is 50.
+
+"
+998,full,50,50,boundary,334,105,dc0aaf82531cd7ce1b65d15573b2c29119f52ff2cd5b84643078ba9d19170420,90f46a51def18025dccd30a14327959708f2985530273662b4564ffc82aa3aa1,0.08639200776815414,8.446000296622515,525336576,402653184,0,0," There were 100 guests, each bringing 15 cookies, so there were 100 * 15 = 1500 cookies. The bride gave 1/2 of the cookies to the church, which is 1500 / 2 = 750 cookies. If each person in the church got 15 cookies, there were 750 / 15 = 50 people in the church. The answer is 50.
+
+"
+998,shared,50,50,boundary,334,106,dc0aaf82531cd7ce1b65d15573b2c29119f52ff2cd5b84643078ba9d19170420,9dc22071eaaac6e57802eba99548eaccb2254c1f2029ef0a3ebb93b4d5de7fc7,0.08405569568276405,8.325849328190088,525336576,100663296,0,0," There were 100 guests, each bringing 15 cookies, so there were 100 * 15 = 1500 cookies. The bride gave 1/2 of the cookies to the church, which is 1500 / 2 = 750 cookies. If each person in the church got 15 cookies, then there were 750 / 15 = 50 people in the church. The answer is 50.
+
+"

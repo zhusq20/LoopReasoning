@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_latency/first_token_latency.pdf}
+  \caption{Median and 95th-percentile time to the first output token versus concurrency. The measurements include serialized prompt-admission waiting after a slot becomes available. Each point uses a 120 GiB GPU memory allowance and one measurement under fixed closed-loop concurrency with immediate request replacement. Latency quantiles use the same 128 evaluation questions, all followed to completion under continuing load, with a 256-output-token cap.}
+  \label{fig:first-token-latency}
+\end{figure*}

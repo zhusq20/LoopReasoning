@@ -1,0 +1,38 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 59,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 512,
+  "prompt_width": 448,
+  "protocol_hash": "6e71e922717436fefb42e6119899c9da663bf8e16ea8102d4241a3cea1969518",
+  "arm": "joint",
+  "status": "selected",
+  "batch": 46,
+  "calibration_tokens_s": 313.6850566420531,
+  "finalists": [
+    {
+      "batch": 46,
+      "calibration_tokens_s": 313.6850566420531
+    },
+    {
+      "batch": 40,
+      "calibration_tokens_s": 301.8842406233552
+    },
+    {
+      "batch": 34,
+      "calibration_tokens_s": 288.18407469819743
+    }
+  ],
+  "largest_tested_feasible": 46,
+  "first_larger_failure": 47,
+  "sampled_batches": [
+    1,
+    2,
+    5,
+    11,
+    23,
+    34,
+    40,
+    46
+  ]
+}

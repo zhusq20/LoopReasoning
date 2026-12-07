@@ -1,0 +1,18 @@
+{
+  "full": {
+    "feasible": 66,
+    "first_failure": 67
+  },
+  "spec": {
+    "feasible": 66,
+    "first_failure": 67
+  },
+  "shared": {
+    "feasible": 106,
+    "first_failure": 108
+  },
+  "joint": {
+    "feasible": 106,
+    "first_failure": 108
+  }
+}

@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_latency/spec_load_benefit.pdf}
+  \caption{The effect of enabling speculation at matched concurrency under full KV and shared generated-history KV. Ratios above one favor speculation: throughput is speculative divided by reference; time speedups are reference divided by speculative. The dotted reference line is one. Each point uses a 120 GiB GPU memory allowance and one measurement under fixed closed-loop concurrency with immediate request replacement. Latency quantiles use the same 128 evaluation questions, all followed to completion under continuing load, with a 256-output-token cap.}
+  \label{fig:spec-load-benefit}
+\end{figure*}

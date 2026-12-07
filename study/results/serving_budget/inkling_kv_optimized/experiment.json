@@ -1,0 +1,18 @@
+{
+  "baseline": "../model_budgets",
+  "methods": [
+    "full",
+    "spec",
+    "shared",
+    "joint"
+  ],
+  "budgets": "Frozen original budgets, not recalculated after optimization",
+  "device": "Same physical GPU for every matched model/budget; exclusive per-card locks",
+  "workload": "Original protocol.json and measurement_policy.json copied verbatim",
+  "validation": "Exact old/new tokens, hit flags and admissions for 100 ticks, 3 slots, four methods per checkpoint; forced guesses and cap-driven recycling",
+  "changes": [
+    "One reusable attention KV scratch allocation across sequential layers",
+    "Pack verifier and draft directly into disjoint slices; preserve ordered launches",
+    "Reusable convolution gather buffer; no per-visit intermediate concatenation"
+  ]
+}

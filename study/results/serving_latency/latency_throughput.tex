@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/serving_latency/latency_throughput.pdf}
+  \caption{Request latency versus simultaneously measured output throughput. Left and right panels show median and 95th-percentile request latency. Curves connect increasing concurrency, which need not increase throughput monotonically. Each point uses a 120 GiB GPU memory allowance and one measurement under fixed closed-loop concurrency with immediate request replacement. Latency quantiles use the same 128 evaluation questions, all followed to completion under continuing load, with a 256-output-token cap.}
+  \label{fig:latency-throughput}
+\end{figure*}

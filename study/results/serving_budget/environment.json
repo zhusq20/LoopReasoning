@@ -1,0 +1,106 @@
+{
+  "runtime": {
+    "python": "3.11.18",
+    "torch": "2.8.0+cu126",
+    "cuda": "12.6",
+    "triton": "3.4.0",
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.3"
+  },
+  "backend_commit": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+  "weights": {
+    "ouro-1.4b": {
+      "repo": "ByteDance/Ouro-1.4B",
+      "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+      "sha256": {
+        "model.safetensors": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+      }
+    },
+    "ouro-2.6b": {
+      "repo": "ByteDance/Ouro-2.6B",
+      "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+      "sha256": {
+        "model.safetensors": "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+      }
+    }
+  },
+  "dataset_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+  "devices": [
+    {
+      "checkpoint": "ouro-1.4b",
+      "budget_GiB": 10,
+      "gpu_uuid": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    },
+    {
+      "checkpoint": "ouro-1.4b",
+      "budget_GiB": 14,
+      "gpu_uuid": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    },
+    {
+      "checkpoint": "ouro-1.4b",
+      "budget_GiB": 18,
+      "gpu_uuid": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    },
+    {
+      "checkpoint": "ouro-2.6b",
+      "budget_GiB": 10,
+      "gpu_uuid": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    },
+    {
+      "checkpoint": "ouro-2.6b",
+      "budget_GiB": 14,
+      "gpu_uuid": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    },
+    {
+      "checkpoint": "ouro-2.6b",
+      "budget_GiB": 18,
+      "gpu_uuid": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "name": "NVIDIA L20X",
+      "total_MiB": 143771,
+      "driver": "570.148.08"
+    }
+  ],
+  "decoding": {
+    "precision": "BF16",
+    "loops": 4,
+    "draft_pass": 2,
+    "proposals_in_flight_per_request": 1,
+    "generated_KV_donor": 2,
+    "prompt_KV": "per-pass",
+    "selection": "greedy",
+    "prompt_slot_width": 384,
+    "output_cap": 128,
+    "caching_allocator_external_headroom_GiB": 0.5
+  },
+  "question_streams": {
+    "tune_seed": 61200,
+    "calibration_questions": 48,
+    "held_questions": 64,
+    "matched_queue_seeds": [
+      61201,
+      61202,
+      61203
+    ],
+    "backlog_seeds": [
+      61201,
+      61202
+    ],
+    "backlog_min_ticks": 256,
+    "backlog_min_completions": 16
+  }
+}

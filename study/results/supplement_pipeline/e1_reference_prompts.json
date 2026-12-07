@@ -1,0 +1,37 @@
+{
+  "dory1.0-4b-bf16": {
+    "math": "2428e1d504c4bbb376aa0c73f4391ad6ffc4994e6ba8214b9089e0894911f908",
+    "solutions": "54924bc3b04020f5fb41adfdd75e7a16a959bb4d7aebeceb4c3967b68dc312b5",
+    "test": "37355cff107aa05e894c7654d34fc553e3ce9c856c8464d1fe2ea2cc036fbff4"
+  },
+  "huginn-0125": {
+    "math": "20b6f84b61100bb86e89144f41081522c8673d0848857cb3e79cb271e6d4eb5e",
+    "solutions": "368ed1c1ed903ce13c024e5a7dfa1d638b5bd8805253c3b850dda7182299957e",
+    "test": "71ee2875e43e9ef2a3fea8ad4086f327ca397e7507ad22d52ab5d1a6a7127cac"
+  },
+  "inkling-2-mini": {
+    "math": "c498328fb61b4bf34ae70633b55c80597d1f5b7a66b0ab9faa0bebb7228e3242",
+    "solutions": "e5b44c7a2bec38cb0cadef7958a453627d87cbe1d4f3e67a324e1470c79f1a09",
+    "test": "7762b55bd8e55a9f59b89f5dadd3b1e6ece4d2e36afaef06c2a4fd0052f7d12d"
+  },
+  "ouro-1.4b": {
+    "math": "62100c94703c2b05d78c9ff3d434d94ada024c9f5cf348d8672549ed4c5daed7",
+    "solutions": "324d7a0786fa4c120e156837db19bab61e20d4adbcdb318bd968f41042aa468f",
+    "test": "9d710a46b264de5a71a38218981ccd4a326a7d5adc90f70a02b7b2f4512dbaf3"
+  },
+  "ouro-2.6b": {
+    "math": "62100c94703c2b05d78c9ff3d434d94ada024c9f5cf348d8672549ed4c5daed7",
+    "solutions": "324d7a0786fa4c120e156837db19bab61e20d4adbcdb318bd968f41042aa468f",
+    "test": "9d710a46b264de5a71a38218981ccd4a326a7d5adc90f70a02b7b2f4512dbaf3"
+  },
+  "parcae-770m": {
+    "math": "863b8541dbfca5847f279fff0b5d54c15d99a2b50620f530092d0a234976a2cb",
+    "solutions": "3c1f5c490e313def8b4576b34dbc7140e7df8320547cba5f65db584f59085735",
+    "test": "330f471f41cbf43d70fba52ec5c69baa086bf01da68cb9af3fdc7f60b207c14f"
+  },
+  "tml-d24-varloop-research": {
+    "math": "c498328fb61b4bf34ae70633b55c80597d1f5b7a66b0ab9faa0bebb7228e3242",
+    "solutions": "e5b44c7a2bec38cb0cadef7958a453627d87cbe1d4f3e67a324e1470c79f1a09",
+    "test": "7762b55bd8e55a9f59b89f5dadd3b1e6ece4d2e36afaef06c2a4fd0052f7d12d"
+  }
+}

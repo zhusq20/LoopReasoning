@@ -1,0 +1,1 @@
+{"model":"ouro-1.4b","budget_gib":72,"gpu":"05f98f26-9390-6bde-0db8-5593ba4c1b1f","arm":"full","batch":181,"order":[],"feasible":false,"reason":"allocator OOM"}

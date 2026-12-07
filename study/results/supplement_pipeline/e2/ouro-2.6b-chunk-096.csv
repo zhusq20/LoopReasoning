@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+486,full,6,6,boundary,288,66,5e1a6f5dba063abbc02369ba6d44e44b08af398df40e827946a592983d760b90,eee3ad96bd2302d0704213e532f974cdc2d0a6ef80737f398e445eec243fc0bf,0.11614548042416573,6.199085656553507,452984832,402653184,0,0," James runs 12 miles a day for 5 days a week. So he runs 12 * 5 = 60 miles a week. He runs 10 miles an hour, so he runs 60 / 10 = 6 hours a week. The answer is 6.
+
+"
+486,shared,6,6,boundary,288,66,5e1a6f5dba063abbc02369ba6d44e44b08af398df40e827946a592983d760b90,eee3ad96bd2302d0704213e532f974cdc2d0a6ef80737f398e445eec243fc0bf,0.09973124042153358,6.117016837000847,452984832,100663296,0,0," James runs 12 miles a day for 5 days a week. So he runs 12 * 5 = 60 miles a week. He runs 10 miles an hour, so he runs 60 / 10 = 6 hours a week. The answer is 6.
+
+"
+486,joint,6,6,boundary,288,66,5e1a6f5dba063abbc02369ba6d44e44b08af398df40e827946a592983d760b90,eee3ad96bd2302d0704213e532f974cdc2d0a6ef80737f398e445eec243fc0bf,0.10077602043747902,3.4824669547379017,452984832,100663296,65,65," James runs 12 miles a day for 5 days a week. So he runs 12 * 5 = 60 miles a week. He runs 10 miles an hour, so he runs 60 / 10 = 6 hours a week. The answer is 6.
+
+"
+1283,shared,60,60,boundary,301,103,e0723bf72c20b7eb7ef54951b4be1d3020e33221720f1fc627eed49e01f99c31,26f05d44d6661ff0111ac65090c9b3202c4a7061efd1d2e4a5c92f47a39346fa,0.10569622740149498,9.527435325086117,473432064,100663296,0,0," Frances sells 20 cupcakes for $2 each, so she makes 20 * 2 = $40. She sells 40 cookies for $1 each, so she makes 40 * 1 = $40. She buys 5 trays for $4 each, so she spends 5 * 4 = $20. She has $40 + $40 - $20 = $60 left. The answer is 60.
+
+"
+1283,joint,60,60,boundary,301,103,e0723bf72c20b7eb7ef54951b4be1d3020e33221720f1fc627eed49e01f99c31,df7fb70570e3d6842d47bbe45c9f5216ddf2a316bac94296054ecb0eeeb36bc2,0.09851429611444473,5.610487803816795,473432064,100663296,102,102," Frances sells 20 cupcakes for $2 each, so she makes 20 * 2 = $40. She sells 40 cookies for $1 each, so she makes 40 * 1 = $40. She buys 5 trays for $4 each, so she spends 5 * 4 = $20. She has $40 + $40 - $20 = $60 left. The answer is $60.
+
+"
+1283,full,60,60,boundary,301,105,e0723bf72c20b7eb7ef54951b4be1d3020e33221720f1fc627eed49e01f99c31,afe632c1ece0f1262c7e1b4c2af32d62a28e475dc3ced16ec487af18caa2f1dc,0.10013556852936745,9.933446388691664,473432064,402653184,0,0," Frances sells 20 cupcakes for $2 for each cupcake and 40 cookies at $1 each. She earns 20 * 2 + 40 * 1 = 40 + 40 = 80 dollars. She buys five trays at $4 for each tray. She spends 5 * 4 = 20 dollars. So she has 80 - 20 = 60 dollars left. The answer is 60.
+
+"
+990,joint,14,14,boundary,340,85,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,9d598c81c46ed8c9958f35dd492213dba49056b9c8c9a7a51595723830307497,0.11482267454266548,4.563422296196222,534773760,100663296,83,84," The air conditioner cooled the room 2 * 3 = 6 degrees on low. Then it cooled the room 3 * 4 = 12 degrees on high. The room warmed up 2 * 2 = 4 degrees with no air conditioner running. The net change in temperature is 6 + 12 - 4 = 14 degrees. The answer is 14.
+
+"
+990,full,14,14,boundary,340,108,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,6448b9938d3cc678dbfdc55b355fdfd98257c2f173f7710fb2abadd687a89167,0.09888627752661705,10.363315671682358,534773760,402653184,0,0," The air conditioner ran on low for 3 hours, cooling the room by 2 * 3 = 6 degrees. Then it ran on high for 4 hours, cooling the room by 3 * 4 = 12 degrees. After that, it was turned off for 2 hours, and the room warmed up by 2 * 2 = 4 degrees. The total change in temperature is 6 + 12 - 4 = 14 degrees. The answer is 14.
+
+"
+990,shared,14,14,boundary,340,85,783f3cbed07a8e83055a0a7b43109262683c8fc89e65b699cafe5ead87fac44e,b7fbedd1fc22048affc4e6a8409cf41d82efc5a9d751728161e58436059dd95c,0.09919161722064018,7.927578486502171,534773760,100663296,0,0," The air conditioner cooled the room 2 * 3 = 6 degrees on low. Then it cooled the room 3 * 4 = 12 degrees on high. The room warmed up 2 * 2 = 4 degrees with no air conditioner running. The total change in temperature is 6 + 12 - 4 = 14 degrees. The answer is 14.
+
+"
+778,full,38,38,boundary,332,90,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,57e6e17d94c4f26f60ca0658dda7dcd57f5dc6f7b864a19b3657a730cde24304,0.10248353332281113,8.242255624383688,522190848,402653184,0,0," Winston picked 6 pounds of peaches, 8 pounds of plums and 6 pounds of apricots. The peaches cost 6 * $2 = $12. The plums cost 8 * $1 = $8. The apricots cost 6 * $3 = $18. The total cost is $12 + $8 + $18 = $38. The answer is $38.
+
+"
+778,shared,38,38,boundary,332,89,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,c33bcca8c2278a4b4abcc00123ed202803953b9224e22345f486c1fd9ed6d8eb,0.09333964064717293,7.65024359151721,522190848,100663296,0,0," Winston picked 6 pounds of peaches, 8 pounds of plums and 6 pounds of apricots. The peaches cost 6 * $2 = $12. The plums cost 8 * $1 = $8. The apricots cost 6 * $3 = $18. So he spent $12 + $8 + $18 = $38. The answer is $38.
+
+"
+778,joint,38,38,boundary,332,90,c9dae3bc47a2aed6b6a4ed904bc6dd2b754bb3cc97a2c32081b8beafc960788a,57e6e17d94c4f26f60ca0658dda7dcd57f5dc6f7b864a19b3657a730cde24304,0.09176437556743622,4.463136684149504,522190848,100663296,89,89," Winston picked 6 pounds of peaches, 8 pounds of plums and 6 pounds of apricots. The peaches cost 6 * $2 = $12. The plums cost 8 * $1 = $8. The apricots cost 6 * $3 = $18. The total cost is $12 + $8 + $18 = $38. The answer is $38.
+
+"
+1016,shared,138,139,boundary,320,116,6864afc0b9c995e69c3033fc125ded3d24cc95ae90cff0c0f238f09fe0e08e37,6f240b89943791563522315454121d80018656f15568b700b7c7a84f1177f55a,0.10313545539975166,10.03423074632883,503316480,100663296,0,0," The price of carrots increases by 5% every year. So, the price after the first year is 120 * 1.05 = 126. The price after the second year is 126 * 1.05 = 132.3. The price after the third year is 132.3 * 1.05 = 138.915. Rounded to the nearest integer, the price is 139. The answer is 139.
+
+"
+1016,joint,138,139,boundary,320,116,6864afc0b9c995e69c3033fc125ded3d24cc95ae90cff0c0f238f09fe0e08e37,6f240b89943791563522315454121d80018656f15568b700b7c7a84f1177f55a,0.09268565475940704,5.869253825396299,503316480,100663296,114,115," The price of carrots increases by 5% every year. So, the price after the first year is 120 * 1.05 = 126. The price after the second year is 126 * 1.05 = 132.3. The price after the third year is 132.3 * 1.05 = 138.915. Rounded to the nearest integer, the price is 139. The answer is 139.
+
+"
+1016,full,138,139,boundary,320,174,6864afc0b9c995e69c3033fc125ded3d24cc95ae90cff0c0f238f09fe0e08e37,60d0f074c0ccd04b67cc49f6add519ccd738c96fdaa4ad488db804a5d71c0d12,0.09348151087760925,15.47708846628666,503316480,402653184,0,0," The price of carrots increases by 5% every year. After the first year, the price will be $120 + 5% of $120 = $120 + $6 = $126. After the second year, the price will be $126 + 5% of $126 = $126 + $6.30 = $132.30. After the third year, the price will be $132.30 + 5% of $132.30 = $132.30 + $6.615 = $138.915. Rounded to the nearest integer, the price of carrots after three years will be $139. The answer is 139.
+
+"
+114,joint,6,6,boundary,340,100,e0ba31b7e68f4ee9975264f9ba35a3b4517e4ce79251cfc3376c4f8d48e3839f,d32161e0e6f8669f1461512ff566be28300de8332780e630f617e5583a81aa4a,0.09213156625628471,4.997519325464964,534773760,100663296,98,99," Jamal's phone can hold 1800 photographs. Brittany's phone can hold 1800 / 6 = 300 photographs. Brittany's phone can hold 50 times more photographs than the number of birds in Jamal's photograph of the ducks at the zoo. So the number of birds in Jamal's photograph of the ducks at the zoo is 300 / 50 = 6. The answer is 6.
+
+"
+114,full,6,6,boundary,340,70,e0ba31b7e68f4ee9975264f9ba35a3b4517e4ce79251cfc3376c4f8d48e3839f,864c2c27cefc6c8c9db82055092c8ebc35229df1c625dcb736dd8fed51b666b5,0.09344298765063286,6.15426767244935,534773760,402653184,0,0," Jamal's phone can hold 1800 photographs. Brittany's phone can hold 1800 / 6 = 300 photographs. The number of birds in Jamal's photograph of the ducks at the zoo is 300 / 50 = 6. The answer is 6.
+
+"
+114,shared,6,6,boundary,340,101,e0ba31b7e68f4ee9975264f9ba35a3b4517e4ce79251cfc3376c4f8d48e3839f,9183ae7f30f20c238f0047c46944a77c6fab9f1cdfb3fb511b9c6a6a17b7e6b2,0.09191013872623444,8.66098204255104,534773760,100663296,0,0," Jamal's phone can hold 1800 photographs. Brittany's phone can hold 1800 / 6 = 300 photographs. Brittany's phone can hold 50 times more photographs than the number of birds in Jamal's photograph of the ducks at the zoo. So, the number of birds in Jamal's photograph of the ducks at the zoo is 300 / 50 = 6. The answer is 6.
+
+"
+14,full,60,60,boundary,308,125,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,d99dbb688d07bd6e0b616aef610463d48ca590ec1d50afc86d4ebb879288e85d,0.09334465116262436,11.068539503961802,484442112,402653184,0,0," 20% of 20 students enrolled in contemporary dance, which is 0.2 * 20 = 4 students. 25% of the remaining 16 students enrolled in jazz dance, which is 0.25 * 16 = 4 students. The rest enrolled in hip-hop dance, which is 20 - 4 - 4 = 12 students. The percentage of students enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+14,shared,60,60,boundary,308,124,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,01def2bfc5b1341db46d2d9c93349ee0a33c29a1939ab08821a176303846f785,0.09266035631299019,10.655010361224413,484442112,100663296,0,0," 20% of 20 students enrolled in contemporary dance, which is 0.2 * 20 = 4 students. 25% of the remaining 16 students enrolled in jazz dance, which is 0.25 * 16 = 4 students. The rest, 20 - 4 - 4 = 12 students, enrolled in hip-hop dance. The percentage of students enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+14,joint,60,60,boundary,308,124,a0cfccae7d54a3da92907b692e994463837107bb5e87ed2e338e58198c0d63f5,01def2bfc5b1341db46d2d9c93349ee0a33c29a1939ab08821a176303846f785,0.09356149286031723,6.259637735784054,484442112,100663296,121,123," 20% of 20 students enrolled in contemporary dance, which is 0.2 * 20 = 4 students. 25% of the remaining 16 students enrolled in jazz dance, which is 0.25 * 16 = 4 students. The rest, 20 - 4 - 4 = 12 students, enrolled in hip-hop dance. The percentage of students enrolled in hip-hop dance is (12 / 20) * 100 = 60%. The answer is 60%.
+
+"
+541,shared,50,50,boundary,315,129,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,52fed0a00546eff6c9a2e9c442e27d5dc1c315e864d3fc39edb4271c247de33b,0.09435408934950829,11.089882958680391,495452160,100663296,0,0," Elvis wants to save $1125 in April. He wants to save twice as much in the second half as he saves in the first half. So he needs to save $1125 / 3 = $375 in the first half. He needs to save $375 * 2 = $750 in the second half. There are 15 days in the first half and 15 days in the second half. So he needs to save $750 / 15 = $50 per day in the second half. The answer is 50.
+
+"
+541,joint,50,50,boundary,315,125,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,b6c82b60bab23c84ead1a33bb6f52888e89c004d7bc58b392103837496e8216a,0.09177860617637634,6.355015896260738,495452160,100663296,121,124," Elvis wants to save $1125 in April. He wants to save twice as much in the second half as he saves in the first half. So he needs to save $1125 / 3 = $375 in the first half and $375 * 2 = $750 in the second half. There are 15 days in the first half and 15 days in the second half. So he needs to save $750 / 15 = $50 per day in the second half. The answer is 50.
+
+"
+541,full,50,50,boundary,315,153,4a8b4f4781cc709aff9c236c3976d5b7d36a39416aa295da8add5b94726010bd,f3134b7779d22863ec66da548e79a5a9fa3c916a27636e269c1f7ad009b15afd,0.09151608869433403,13.595710407942533,495452160,402653184,0,0," Elvis wants to save $1125 in April. He wants to save twice as much in the second half as he saves in the first half. So he needs to save $1125 / 3 = $375 in the first half and $375 * 2 = $750 in the second half. There are 30 days in April, so there are 15 days in the first half and 15 days in the second half. He needs to save $375 / 15 = $25 per day in the first half and $750 / 15 = $50 per day in the second half. The answer is $50.
+
+"
+216,joint,220,220,boundary,308,130,321f3189dfceffe5d518303401dcb6664e5850a94850e613d4dfd3f29bb51f4c,7c3f7abda6060bfef89ee8578e530f4bc053efdc5e7aecaf035a926bb249ecc9,0.09247102215886116,6.5287999883294106,484442112,100663296,128,129," Janeth borrowed $2000 and promised to return it with an additional 10% of the amount. So she will pay $2000 + 10% of $2000 = $2000 + $200 = $2200. She is going to pay $165 a month for 12 months. So she will pay $165 * 12 = $1980. Her remaining balance will be $2200 - $1980 = $220. The answer is $220.
+
+"
+216,full,220,220,boundary,308,130,321f3189dfceffe5d518303401dcb6664e5850a94850e613d4dfd3f29bb51f4c,4ca5270b4d46929763674fd40c4feff034feff6e6f265801f866e1a339df8b09,0.0929180309176445,11.525148209184408,484442112,402653184,0,0," Janeth borrowed $2000 and promised to return it with an additional 10% of the amount. So she will pay $2000 + 10% of $2000 = $2000 + $200 = $2200. She is going to pay $165 a month for 12 months, so she will pay $165 * 12 = $1980. Her remaining balance will be $2200 - $1980 = $220. The answer is $220.
+
+"
+216,shared,220,220,boundary,308,130,321f3189dfceffe5d518303401dcb6664e5850a94850e613d4dfd3f29bb51f4c,7c3f7abda6060bfef89ee8578e530f4bc053efdc5e7aecaf035a926bb249ecc9,0.09233427047729492,11.233827859163284,484442112,100663296,0,0," Janeth borrowed $2000 and promised to return it with an additional 10% of the amount. So she will pay $2000 + 10% of $2000 = $2000 + $200 = $2200. She is going to pay $165 a month for 12 months. So she will pay $165 * 12 = $1980. Her remaining balance will be $2200 - $1980 = $220. The answer is $220.
+
+"
+707,full,8,8,boundary,302,81,4757c72e2c240dd35b9d53d7f5e0752caf06edbf94136c1a30db688f38d7791e,6bc4377feb263459bc2f742f2005196f9f205f52139084bfba1c9b61f6925df3,0.09490238502621651,7.172668736428022,475004928,402653184,0,0," 40% of the water is used by the city. 80% of that is used for industrial purposes, so 20% of the city's water is used for non-industrial purposes. 20% of 40% is 0.2 * 0.4 = 0.08, or 8%. The answer is 8%.
+
+"
+707,shared,8,8,boundary,302,80,4757c72e2c240dd35b9d53d7f5e0752caf06edbf94136c1a30db688f38d7791e,7bf1795c1db3facc0ce34b39c59a17f22cb23374716c343c1d977186d713e2d8,0.09213907271623611,6.839882668107748,475004928,100663296,0,0," 40% of the water is used by the city. 80% of that is used for industrial purposes, so 20% of the city's water is used for non-industrial purposes. 20% of 40% is 0.2 * 0.4 = 0.08 or 8%. The answer is 8%.
+
+"
+707,joint,8,8,boundary,302,80,4757c72e2c240dd35b9d53d7f5e0752caf06edbf94136c1a30db688f38d7791e,7bf1795c1db3facc0ce34b39c59a17f22cb23374716c343c1d977186d713e2d8,0.09157075360417366,3.976471919566393,475004928,100663296,79,79," 40% of the water is used by the city. 80% of that is used for industrial purposes, so 20% of the city's water is used for non-industrial purposes. 20% of 40% is 0.2 * 0.4 = 0.08 or 8%. The answer is 8%.
+
+"
+1022,shared,12,12,boundary,309,168,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,63ca502918615d3747bbb9ba6917199abb9006d9cad17b54a5c4a48afd5de49b,0.0929793044924736,14.511880602687597,486014976,100663296,0,0," Teresa sold twice as many small stuffed animals as large ones. Let's say she sold x large stuffed animals. Then she sold 2x small stuffed animals. The price of a large stuffed animal is 3 * $4 = $12. The total earnings from large stuffed animals is x * $12, and the total earnings from small stuffed animals is 2x * $4. The total earnings is $120, so x * $12 + 2x * $4 = $120. Simplifying, $12x + $8x = $120, $20x = $120, x = 6. She sold 2x = 2 * 6 = 12 small stuffed animals. The answer is 12.
+
+"
+1022,joint,12,12,boundary,309,177,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,f6424d2dccb01540501070fde64981612187ea57c42e88794a10de445f4f16c7,0.09303934127092361,9.004588156938553,486014976,100663296,171,176," Teresa sold twice as many small stuffed animals as large ones. Let's say she sold x large stuffed animals. Then she sold 2x small stuffed animals. The price of a large stuffed animal is 3 * $4 = $12. The total earnings from large stuffed animals is x * $12, and the total earnings from small stuffed animals is 2x * $4. The total earnings is $120, so x * $12 + 2x * $4 = $120. Simplifying, $12x + $8x = $120, $20x = $120, x = $120 / $20 = 6. She sold 2x = 2 * 6 = 12 small stuffed animals. The answer is 12.
+
+"
+1022,full,12,12,boundary,309,203,e1ad42256c49a4c20b436bb7547798e5dfbf2c4fab5b56257523cd5e77efa41a,fd69e6bfc9e6ff3526cc16a5eb55610eb4230278f600201b9fab1a7dc73de272,0.09210372343659401,18.11150734126568,486014976,402653184,0,0," Teresa sold twice as many small stuffed animals as large ones. Let's say she sold x large stuffed animals. Then she sold 2x small stuffed animals. The price of a large stuffed animal is 3 times the price of a small one, so it's 3 * $4 = $12. The total earnings from large stuffed animals is x * $12, and the total earnings from small stuffed animals is 2x * $4. The total earnings is $120, so x * $12 + 2x * $4 = $120. Simplifying the equation, we get 12x + 8x = 120, which gives us 20x = 120. Solving for x, we get x = 6. Since she sold twice as many small stuffed animals as large ones, she sold 2 * 6 = 12 small stuffed animals. The answer is 12.
+
+"
+1221,joint,10,10,boundary,328,80,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,ae3dfa5a743f0e2194cae14f64a763402a108a5b961ea7d5b8524d71c26b9255,0.09622463956475258,4.080648925155401,515899392,100663296,77,79," Aiden makes 16 meatballs from 1 pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He uses 2 tablespoons of seasoning for each pound of meat. So he needs 2 * 5 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,full,10,10,boundary,328,79,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,71947130616f18f1cd6c6873fcbed3322d1c9a22b4b366a70927be158272ea32,0.09261684492230415,7.001755569130182,515899392,402653184,0,0," Aiden gets 16 meatballs from each pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He adds 2 tablespoons of seasoning for each pound of meat. So he needs 5 * 2 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1221,shared,10,10,boundary,328,80,7bbdf9b5cbd03dcbac92fd7a0dbba79283b17fc4f10893b3f22a525345efa6fa,ae3dfa5a743f0e2194cae14f64a763402a108a5b961ea7d5b8524d71c26b9255,0.0918671190738678,6.850921995937824,515899392,100663296,0,0," Aiden makes 16 meatballs from 1 pound of meat. He wants to make 80 meatballs. So he needs 80 / 16 = 5 pounds of meat. He uses 2 tablespoons of seasoning for each pound of meat. So he needs 2 * 5 = 10 tablespoons of seasoning. The answer is 10.
+
+"
+1032,full,450,450,boundary,336,91,83bf185ae289cd53118ebcf15f29dce0c6772b905d2ae9341e152f74ba6d7459,841575377f82df95fa1bbf647d5edbe939645a714b06c2e14c205090586ff7c0,0.0956093892455101,8.063767082989216,528482304,402653184,0,0," Grandpa can eat 75 large jelly beans. He can eat twice as many medium-sized beans as large beans, so he can eat 2 * 75 = 150 medium-sized beans. Eating 3 small beans is the same as eating 1 medium-sized bean, so he can eat 150 * 3 = 450 small beans. The answer is 450.
+
+"
+1032,shared,450,450,boundary,336,65,83bf185ae289cd53118ebcf15f29dce0c6772b905d2ae9341e152f74ba6d7459,dbda5f61a96a23145ba0f3c45ead09d776c1ad6fa232ebe4065e86dbb3a08df6,0.09290403872728348,5.565509922802448,528482304,100663296,0,0," Grandpa can eat 2 * 75 = 150 medium-sized beans. 3 small beans are the same as 1 medium-sized bean. So Grandpa can eat 150 * 3 = 450 small beans. The answer is 450.
+
+"
+1032,joint,450,450,boundary,336,65,83bf185ae289cd53118ebcf15f29dce0c6772b905d2ae9341e152f74ba6d7459,dbda5f61a96a23145ba0f3c45ead09d776c1ad6fa232ebe4065e86dbb3a08df6,0.09252632409334183,3.2472320944070816,528482304,100663296,64,64," Grandpa can eat 2 * 75 = 150 medium-sized beans. 3 small beans are the same as 1 medium-sized bean. So Grandpa can eat 150 * 3 = 450 small beans. The answer is 450.
+
+"
+833,shared,40,40,boundary,331,149,8bcac99f5f0a653d0c689dde3ef12af92110f79b6a47539d660dc14e08dfa486,5ca0f62ceed7b33e9e3dc86fe744a87750de669aa0df10ae133e89a9fea74f9b,0.09631332010030746,12.867890134453773,520617984,100663296,0,0," Pompei can lift a mountain 1 inch. Saskay can lift a mountain 12 times higher, so Saskay can lift a mountain 12 inches. Kagiyami can lift a mountain 4 times higher than Saskay, so Kagiyami can lift a mountain 4 * 12 = 48 inches. Naruto can lift a mountain 10 times higher than Kagiyami, so Naruto can lift a mountain 10 * 48 = 480 inches. Since there are 12 inches in a foot, Naruto can lift a mountain 480 / 12 = 40 feet. The answer is 40.
+
+"
+833,joint,40,40,boundary,331,149,8bcac99f5f0a653d0c689dde3ef12af92110f79b6a47539d660dc14e08dfa486,5ca0f62ceed7b33e9e3dc86fe744a87750de669aa0df10ae133e89a9fea74f9b,0.09251536428928375,7.460886925458908,520617984,100663296,147,148," Pompei can lift a mountain 1 inch. Saskay can lift a mountain 12 times higher, so Saskay can lift a mountain 12 inches. Kagiyami can lift a mountain 4 times higher than Saskay, so Kagiyami can lift a mountain 4 * 12 = 48 inches. Naruto can lift a mountain 10 times higher than Kagiyami, so Naruto can lift a mountain 10 * 48 = 480 inches. Since there are 12 inches in a foot, Naruto can lift a mountain 480 / 12 = 40 feet. The answer is 40.
+
+"
+833,full,40,40,boundary,331,126,8bcac99f5f0a653d0c689dde3ef12af92110f79b6a47539d660dc14e08dfa486,88b2a0c974e4c3445d5af6ee1743e4813da21c663adc3f5cb62cd603dd3521db,0.09174127504229546,11.223434124141932,520617984,402653184,0,0," Pompei can lift a mountain 1 inch. Saskay can lift a mountain 12 times higher, so Saskay can lift a mountain 12 inches. Kagiyami can lift a mountain 4 times higher, so Kagiyami can lift a mountain 48 inches. Naruto can lift a mountain 10 times higher, so Naruto can lift a mountain 480 inches. Since there are 12 inches in a foot, Naruto can lift a mountain 480 / 12 = 40 feet. The answer is 40.
+
+"
+659,joint,3,3,boundary,313,110,46c0c06fb00c2e65e958edeb166057ff9c9a4cc9e909d88a210a00334c774374,4829b4665de4c8d6815c87e82d5cafcc0db8098b9079d762352148cb19ca6b52,0.0944807156920433,5.471293020993471,492306432,100663296,109,109," The cost of 1/2 pound almonds and 1/3 pound walnuts is 1/2 * 10 + 1/3 * 15 = 5 + 5 = 10. The cost of 1/5 pound almonds and 1/3 pound walnuts is 1/5 * 10 + 1/3 * 15 = 2 + 5 = 7. The difference is 10 - 7 = 3. The answer is 3.
+
+"
+659,full,3,3,boundary,313,110,46c0c06fb00c2e65e958edeb166057ff9c9a4cc9e909d88a210a00334c774374,de8824c1fb3f57d5836725fc5ce194ae388f56c417a4f4cdcfb18fc142cf792d,0.09251677617430687,9.754309352487326,492306432,402653184,0,0," The cost of 1/2 pound almonds and 1/3 pound walnuts is 1/2 * $10 + 1/3 * $15 = $5 + $5 = $10. The cost of 1/5 pound almonds and 1/3 pound walnuts is 1/5 * $10 + 1/3 * $15 = $2 + $5 = $7. The difference is $10 - $7 = $3. The answer is $3.
+
+"
+659,shared,3,3,boundary,313,110,46c0c06fb00c2e65e958edeb166057ff9c9a4cc9e909d88a210a00334c774374,4829b4665de4c8d6815c87e82d5cafcc0db8098b9079d762352148cb19ca6b52,0.09213404357433319,9.474373519420624,492306432,100663296,0,0," The cost of 1/2 pound almonds and 1/3 pound walnuts is 1/2 * 10 + 1/3 * 15 = 5 + 5 = 10. The cost of 1/5 pound almonds and 1/3 pound walnuts is 1/5 * 10 + 1/3 * 15 = 2 + 5 = 7. The difference is 10 - 7 = 3. The answer is 3.
+
+"
+1159,full,50,50,boundary,318,138,78625fb49c442a139eaf650b35b08c38503e05c4b10ec3f7a82bb5a4cb3a36f3,a7f4f39ab05ebf46327f5140515ff3843c3bf182f91e4baf84a0b8aca30a1ddd,0.09658534824848175,12.205041661858559,500170752,402653184,0,0," There are 8 babies. 3/4 of them are dressed in purple, which is 3/4 * 8 = 6 babies. 1/4 of them are dressed in blue, which is 1/4 * 8 = 2 babies. All the blue-wearers and 1/3 of the purple wearers also wear bows. So, 2 + 1/3 * 6 = 2 + 2 = 4 babies wear bows. The percentage chance a baby wearing a bow is wearing purple is (2/4) * 100% = 50%. The answer is 50%.
+
+"
+1159,shared,50,50,boundary,318,104,78625fb49c442a139eaf650b35b08c38503e05c4b10ec3f7a82bb5a4cb3a36f3,88ab51a52d26a68f3a7bd3d32d840d1d05489e1efec421bcad15363634f88b51,0.09176737070083618,8.916836120188236,500170752,100663296,0,0," There are 8 babies. 3/4 of them, or 6, are dressed in purple. 1/4, or 2, are dressed in blue. 1/3 of the purple wearers, or 2, also wear bows. So, 2 + 2 = 4 babies wear bows. The percentage chance a baby wearing a bow is wearing purple is (2/4) * 100 = 50%. The answer is 50%.
+
+"
+1159,joint,50,50,boundary,318,104,78625fb49c442a139eaf650b35b08c38503e05c4b10ec3f7a82bb5a4cb3a36f3,88ab51a52d26a68f3a7bd3d32d840d1d05489e1efec421bcad15363634f88b51,0.09327493980526924,5.20282444357872,500170752,100663296,102,103," There are 8 babies. 3/4 of them, or 6, are dressed in purple. 1/4, or 2, are dressed in blue. 1/3 of the purple wearers, or 2, also wear bows. So, 2 + 2 = 4 babies wear bows. The percentage chance a baby wearing a bow is wearing purple is (2/4) * 100 = 50%. The answer is 50%.
+
+"
+864,shared,80,80,boundary,322,115,a30c5f3efde5edb90a2d33db5e19aec072251b9e036899053e2ddcb1e2dc59a0,b04ce22a7e3d67f9ccd4eb773e29ec08ea3437dd8cb8572f45f7ef70ee48f96c,0.09495219215750694,9.840460304170847,506462208,100663296,0,0," There were 50 students at the picnic, and each student was given ten burritos. So, 50 * 10 = 500 burritos were given to the students. Mr. George ate 20 burritos. So, 500 + 20 = 520 burritos were eaten. There were 600 burritos ordered, so 600 - 520 = 80 burritos were leftover. The answer is 80.
+
+"
+864,joint,80,80,boundary,322,115,a30c5f3efde5edb90a2d33db5e19aec072251b9e036899053e2ddcb1e2dc59a0,b04ce22a7e3d67f9ccd4eb773e29ec08ea3437dd8cb8572f45f7ef70ee48f96c,0.09348256140947342,5.841886837035418,506462208,100663296,111,114," There were 50 students at the picnic, and each student was given ten burritos. So, 50 * 10 = 500 burritos were given to the students. Mr. George ate 20 burritos. So, 500 + 20 = 520 burritos were eaten. There were 600 burritos ordered, so 600 - 520 = 80 burritos were leftover. The answer is 80.
+
+"
+864,full,80,80,boundary,322,114,a30c5f3efde5edb90a2d33db5e19aec072251b9e036899053e2ddcb1e2dc59a0,bab9026eeffe4bbaca587a28ecbf80638f8843287d3636a1eb05e6af720a9650,0.09215733408927917,10.09868759661913,506462208,402653184,0,0," There were 50 students, and each student was given 10 burritos. So, 50 * 10 = 500 burritos were given to the students. Mr. George ate 20 burritos. So, 500 + 20 = 520 burritos were eaten. There were 600 burritos ordered, so 600 - 520 = 80 burritos were leftover. The answer is 80.
+
+"
+1210,joint,288,288,boundary,314,81,1df8578ebd4611119e6c8fcb3ecf515a4467825455ad91341769e5e2da3354b0,664cb10251fc0a9a969705df4d2a94ea566b2f5cf54127731b3afdb7af083d7e,0.09394565597176552,4.045718185603619,493879296,100663296,79,80," Jolene and her friends filled up 10 packs of balloons, each with 30 balloons. So they had 10 * 30 = 300 balloons. By the end of the afternoon, 12 balloons were left. So they threw 300 - 12 = 288 balloons. The answer is 288.
+
+"
+1210,full,288,288,boundary,314,82,1df8578ebd4611119e6c8fcb3ecf515a4467825455ad91341769e5e2da3354b0,31aea3d71dbdf19a22292edd6603ab6de5aa4c02c69d208c05f99d0c7c5bff18,0.09281217306852341,7.252504989504814,493879296,402653184,0,0," Jolene and her friends filled up 10 packs of balloons that have 30 balloons per pack. So they had 10 * 30 = 300 balloons. By the end of the afternoon, 12 balloons are left. So they threw 300 - 12 = 288 balloons. The answer is 288.
+
+"
+1210,shared,288,288,boundary,314,81,1df8578ebd4611119e6c8fcb3ecf515a4467825455ad91341769e5e2da3354b0,664cb10251fc0a9a969705df4d2a94ea566b2f5cf54127731b3afdb7af083d7e,0.0920904316008091,6.91478668153286,493879296,100663296,0,0," Jolene and her friends filled up 10 packs of balloons, each with 30 balloons. So they had 10 * 30 = 300 balloons. By the end of the afternoon, 12 balloons were left. So they threw 300 - 12 = 288 balloons. The answer is 288.
+
+"
+620,full,1509,1509,boundary,314,80,ba07e077b070abe9706488a38da4482e0359aa512cb3077bdc634fe7b9644b32,2257df7e6bef0954e8ba5e12d53e89ffd5a0d974d5c5fef46e942b4cf295965b,0.09181209653615952,7.009713940322399,493879296,402653184,0,0," The first DVD can be played 1000 - 356 = 644 times. The second DVD can be played 1000 - 135 = 865 times. Together, they can be played 644 + 865 = 1509 times. The answer is 1509.
+
+"
+620,shared,1509,1509,boundary,314,80,ba07e077b070abe9706488a38da4482e0359aa512cb3077bdc634fe7b9644b32,2257df7e6bef0954e8ba5e12d53e89ffd5a0d974d5c5fef46e942b4cf295965b,0.09190176799893379,6.784912925213575,493879296,100663296,0,0," The first DVD can be played 1000 - 356 = 644 times. The second DVD can be played 1000 - 135 = 865 times. Together, they can be played 644 + 865 = 1509 times. The answer is 1509.
+
+"
+620,joint,1509,1509,boundary,314,80,ba07e077b070abe9706488a38da4482e0359aa512cb3077bdc634fe7b9644b32,2257df7e6bef0954e8ba5e12d53e89ffd5a0d974d5c5fef46e942b4cf295965b,0.09231721982359886,3.9631049297749996,493879296,100663296,79,79," The first DVD can be played 1000 - 356 = 644 times. The second DVD can be played 1000 - 135 = 865 times. Together, they can be played 644 + 865 = 1509 times. The answer is 1509.
+
+"
+875,shared,60,60,boundary,290,85,1f9032c32dad42855670d9a5b87f73047843cf2745c1b24f1c4d6703a22f2b7b,4b42ef6c25c778549d291970cbf8bf53afe578e960013d711417ea1a311155aa,0.09763878956437111,7.290986478328705,456130560,100663296,0,0," Paul had 52 marbles. His friend gave him 28 more, so he had 52 + 28 = 80 marbles. He lost 1/4 of his marbles, which is 80 * 1/4 = 20 marbles. So, he has 80 - 20 = 60 marbles left. The answer is 60.
+
+"
+875,joint,60,60,boundary,290,85,1f9032c32dad42855670d9a5b87f73047843cf2745c1b24f1c4d6703a22f2b7b,4b42ef6c25c778549d291970cbf8bf53afe578e960013d711417ea1a311155aa,0.09433178976178169,4.262870728969574,456130560,100663296,83,84," Paul had 52 marbles. His friend gave him 28 more, so he had 52 + 28 = 80 marbles. He lost 1/4 of his marbles, which is 80 * 1/4 = 20 marbles. So, he has 80 - 20 = 60 marbles left. The answer is 60.
+
+"
+875,full,60,60,boundary,290,85,1f9032c32dad42855670d9a5b87f73047843cf2745c1b24f1c4d6703a22f2b7b,1007ddb9380fa418c0b2e7529524383498e2048c39fd5667a592ec2534b1c684,0.09252357110381126,7.469055559486151,456130560,402653184,0,0," Paul had 52 marbles. His friend gave him 28 marbles. Now he has 52 + 28 = 80 marbles. He lost 1/4 of his marbles, which is 80 * 1/4 = 20 marbles. So, he has 80 - 20 = 60 marbles left. The answer is 60.
+
+"
+752,joint,240,300,boundary,294,71,94b6fc4c559a17cb753ef0bac4384954c0693e3d8afa048c668dc7752bb88994,1a35cb3aac920299eb735cda739057533a15f7e07ed6916a134440b3ff8df323,0.0939519815146923,3.511032622307539,462422016,100663296,70,70," The electricity bill is $100 per month. So the yearly bill is $100 * 12 = $1200. There are 4 roommates, so each roommate pays $1200 / 4 = $300 per year. The answer is $300.
+
+"
+752,full,240,240,boundary,294,70,94b6fc4c559a17cb753ef0bac4384954c0693e3d8afa048c668dc7752bb88994,f2e61e224da7dd4c2b3be3acab84ed6e706e79dcb77d809aeea55ca772710868,0.09134916216135025,6.136987786740065,462422016,402653184,0,0," The electricity bill is $100 per month. In a year, the bill is $100 * 12 = $1200. There are 5 roommates, so each pays $1200 / 5 = $240 per year. The answer is $240.
+
+"
+752,shared,240,300,boundary,294,71,94b6fc4c559a17cb753ef0bac4384954c0693e3d8afa048c668dc7752bb88994,1a35cb3aac920299eb735cda739057533a15f7e07ed6916a134440b3ff8df323,0.0923568420112133,6.002387046813965,462422016,100663296,0,0," The electricity bill is $100 per month. So the yearly bill is $100 * 12 = $1200. There are 4 roommates, so each roommate pays $1200 / 4 = $300 per year. The answer is $300.
+
+"
+317,full,12,12,boundary,293,68,c737d94ebd4b594887e03095af7cd9bbb690ae97cccae0fe38248f10e82de52f,17cc1569077c97c9b5dfb616c18516efc6db6becde13a5323d1a3d3d245f1e1f,0.09499785304069519,5.958788089454174,460849152,402653184,0,0," The pool is 6 feet by 4 feet by 5 feet. So it is 6 * 4 * 5 = 120 cubic feet. It costs $.1 per cubic foot, so it costs 120 * $.1 = $12. The answer is $12.
+
+"
+317,shared,12,12,boundary,293,75,c737d94ebd4b594887e03095af7cd9bbb690ae97cccae0fe38248f10e82de52f,ee31a2b24e389eb6306ef88f5306e042ae9f78d24a0f285a6377f2cbcdfde89a,0.09127983078360558,6.350658554583788,460849152,100663296,0,0," The pool is 6 feet by 4 feet by 5 feet. So the volume of the pool is 6 * 4 * 5 = 120 cubic feet. It costs $.1 per cubic foot, so it costs 120 * .1 = $12 to fill the pool. The answer is 12.
+
+"
+317,joint,12,12,boundary,293,75,c737d94ebd4b594887e03095af7cd9bbb690ae97cccae0fe38248f10e82de52f,ee31a2b24e389eb6306ef88f5306e042ae9f78d24a0f285a6377f2cbcdfde89a,0.09162811562418938,3.789350900799036,460849152,100663296,72,74," The pool is 6 feet by 4 feet by 5 feet. So the volume of the pool is 6 * 4 * 5 = 120 cubic feet. It costs $.1 per cubic foot, so it costs 120 * .1 = $12 to fill the pool. The answer is 12.
+
+"
+1163,shared,12,12,boundary,289,70,7d3e4e2066c3fd645e8961b7a2b0b89ecb3ef7ae4a8673058c1acb464a6ae4f6,1aa4a02b9f6d3258c73aa20f8e78aafe06eefb52d4c32994a5e421db8a58e3b6,0.09438478201627731,5.946305774152279,454557696,100663296,0,0," Tyrion changes his face mask two times every time he goes out. He goes out three times a day, so he changes his face mask 2 * 3 = 6 times a day. In 2 days, he changes his face mask 6 * 2 = 12 times. The answer is 12.
+
+"
+1163,joint,12,12,boundary,289,70,7d3e4e2066c3fd645e8961b7a2b0b89ecb3ef7ae4a8673058c1acb464a6ae4f6,1aa4a02b9f6d3258c73aa20f8e78aafe06eefb52d4c32994a5e421db8a58e3b6,0.09140202030539513,3.491129856556654,454557696,100663296,68,69," Tyrion changes his face mask two times every time he goes out. He goes out three times a day, so he changes his face mask 2 * 3 = 6 times a day. In 2 days, he changes his face mask 6 * 2 = 12 times. The answer is 12.
+
+"
+1163,full,12,12,boundary,289,70,7d3e4e2066c3fd645e8961b7a2b0b89ecb3ef7ae4a8673058c1acb464a6ae4f6,1aa4a02b9f6d3258c73aa20f8e78aafe06eefb52d4c32994a5e421db8a58e3b6,0.09214034676551819,6.14445697888732,454557696,402653184,0,0," Tyrion changes his face mask two times every time he goes out. He goes out three times a day, so he changes his face mask 2 * 3 = 6 times a day. In 2 days, he changes his face mask 6 * 2 = 12 times. The answer is 12.
+
+"
+996,joint,3,3,boundary,325,97,15b48fbf3d7074e6160401a7ec9c418decd9ca69b5294b9007e7d831699b999b,95e230b19133affcb27fedaf42dc98cbe361cf3e54fdffc4138941f476b60185,0.10154138505458832,4.980151582509279,511180800,100663296,95,96," The average age of the group is 20 / 4 = 5. Helene is twice as old as the average age, so she is 2 * 5 = 10 years old. The total age of Akbar, Alessandro, and Helene is 3 + 4 + 10 = 17. The age of Wilfred is 20 - 17 = 3. The answer is 3.
+
+"
+996,full,3,3,boundary,325,100,15b48fbf3d7074e6160401a7ec9c418decd9ca69b5294b9007e7d831699b999b,753b5d56e4618cb55ef4b849a59bf8c713607c686d0612f50208be867e9fbb9b,0.09861421212553978,8.88281636685133,511180800,402653184,0,0," The average age of the group is 20 / 4 = 5. Helene is twice as old as the average age, so she is 2 * 5 = 10 years old. The total age of the children is 20, and we know the ages of Akbar and Alessandro. So, the age of Wilfred is 20 - 3 - 4 - 10 = 3. The answer is 3.
+
+"
+996,shared,3,3,boundary,325,97,15b48fbf3d7074e6160401a7ec9c418decd9ca69b5294b9007e7d831699b999b,95e230b19133affcb27fedaf42dc98cbe361cf3e54fdffc4138941f476b60185,0.09281923621892929,8.367094907909632,511180800,100663296,0,0," The average age of the group is 20 / 4 = 5. Helene is twice as old as the average age, so she is 2 * 5 = 10 years old. The total age of Akbar, Alessandro, and Helene is 3 + 4 + 10 = 17. The age of Wilfred is 20 - 17 = 3. The answer is 3.
+
+"

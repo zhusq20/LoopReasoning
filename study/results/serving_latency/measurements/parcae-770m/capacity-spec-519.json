@@ -1,0 +1,22 @@
+{
+  "model": "parcae-770m",
+  "budget_gib": 120,
+  "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "spec",
+  "batch": 519,
+  "feasible": true,
+  "peak_bytes": 116092960768,
+  "slot_bytes": 216268800,
+  "started_unix": 1796633438.7758725,
+  "finished_unix": 1796633439.6863594,
+  "gpu_activity": {
+    "pid": 380138,
+    "interval_seconds": 0.25,
+    "samples": 4,
+    "peak_device_used_bytes": 116726497280,
+    "peak_own_used_bytes": 116083654656,
+    "foreign_samples": []
+  }
+}

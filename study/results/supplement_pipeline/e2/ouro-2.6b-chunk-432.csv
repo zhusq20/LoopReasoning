@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1107,full,360,360,boundary,280,89,a3afa1ebbab84f59f6f673dca2b1e29461fc47124b852d9652eb7ce59a501c55,7ba64e674075c4167a2d1d424f2fe0ac767f0d05308c1377f2ba7465f5b5c996,0.0953928679227829,7.267505031079054,440401920,402653184,0,0," If 40% of the school population is 240 boys, then 100% of the school population is 240 / 0.4 = 600 students. Since 40% are boys, 60% are girls. So the number of girls is 600 * 0.6 = 360. The answer is 360.
+
+"
+1107,shared,360,360,boundary,280,88,a3afa1ebbab84f59f6f673dca2b1e29461fc47124b852d9652eb7ce59a501c55,3336a1369f643f873eb039ea2b45284322a7190038288feb71529ed973543ec3,0.08478449657559395,6.95116588845849,440401920,100663296,0,0," If 40% of the school population is 240 boys, then 100% of the school population is 240 / 0.4 = 600. Since 40% are boys, 60% are girls. So the number of girls is 600 * 0.6 = 360. The answer is 360.
+
+"
+1107,joint,360,360,boundary,280,89,a3afa1ebbab84f59f6f673dca2b1e29461fc47124b852d9652eb7ce59a501c55,39219f68f1bf99d36d6108985939de130f0be7f61d0510fc4946e483704d19e8,0.08537446707487106,4.153342392295599,440401920,100663296,86,88," If 40% of the school population is 240 boys, then 100% of the school population is 240 / 0.4 = 600. Since 40% are boys, 60% are girls. So, the number of girls is 600 * 0.6 = 360. The answer is 360.
+
+"
+1281,shared,20,20,boundary,298,121,7482c91de674a51d09dd042d5f11fbb3fe6d8f844f8a6fed153e71fcc28e6473,5d14434929014c9aa0448b5a6a06f07da01144265705f81e852e3a5e67dec15a,0.08927963301539421,9.535234909504652,468713472,100663296,0,0," Dexter has 5 pigs. Each pig eats 4 pounds of feed twice a day, so each pig eats 4 * 2 = 8 pounds of feed per day. All 5 pigs eat 5 * 8 = 40 pounds of feed per day. In a week, they eat 40 * 7 = 280 pounds of feed. Dexter ordered 300 pounds of feed, so there are 300 - 280 = 20 pounds of feed left. The answer is 20.
+
+"
+1281,joint,20,20,boundary,298,121,7482c91de674a51d09dd042d5f11fbb3fe6d8f844f8a6fed153e71fcc28e6473,5d14434929014c9aa0448b5a6a06f07da01144265705f81e852e3a5e67dec15a,0.08445626124739647,5.552028328180313,468713472,100663296,119,120," Dexter has 5 pigs. Each pig eats 4 pounds of feed twice a day, so each pig eats 4 * 2 = 8 pounds of feed per day. All 5 pigs eat 5 * 8 = 40 pounds of feed per day. In a week, they eat 40 * 7 = 280 pounds of feed. Dexter ordered 300 pounds of feed, so there are 300 - 280 = 20 pounds of feed left. The answer is 20.
+
+"
+1281,full,20,20,boundary,298,121,7482c91de674a51d09dd042d5f11fbb3fe6d8f844f8a6fed153e71fcc28e6473,5d14434929014c9aa0448b5a6a06f07da01144265705f81e852e3a5e67dec15a,0.08438994362950325,9.886889185756445,468713472,402653184,0,0," Dexter has 5 pigs. Each pig eats 4 pounds of feed twice a day, so each pig eats 4 * 2 = 8 pounds of feed per day. All 5 pigs eat 5 * 8 = 40 pounds of feed per day. In a week, they eat 40 * 7 = 280 pounds of feed. Dexter ordered 300 pounds of feed, so there are 300 - 280 = 20 pounds of feed left. The answer is 20.
+
+"
+293,joint,83,83,boundary,335,118,dd3dc970f35cd43021c83f934f842a176af70972de4dcfa56ad1fce82d2712ea,3f8ec7d2813e2dbad9e8d5c90bcbe5128e1d8fa3628f7bd0eae77234c7bfaf29,0.08891217038035393,5.405106425285339,526909440,100663296,117,117," After 3 rounds, Mike has 21 points, Jim has 21 - 3 = 18 points, and Tony has 2 * 21 = 42 points. In the fourth round, Mike and Tony get an extra point, so they have 21 + 1 = 22 and 42 + 1 = 43 points, respectively. Jim has 18 points. The total points are 22 + 18 + 43 = 83. The answer is 83.
+
+"
+293,full,83,83,boundary,335,118,dd3dc970f35cd43021c83f934f842a176af70972de4dcfa56ad1fce82d2712ea,3f8ec7d2813e2dbad9e8d5c90bcbe5128e1d8fa3628f7bd0eae77234c7bfaf29,0.0844731554389,9.689381387084723,526909440,402653184,0,0," After 3 rounds, Mike has 21 points, Jim has 21 - 3 = 18 points, and Tony has 2 * 21 = 42 points. In the fourth round, Mike and Tony get an extra point, so they have 21 + 1 = 22 and 42 + 1 = 43 points, respectively. Jim has 18 points. The total points are 22 + 18 + 43 = 83. The answer is 83.
+
+"
+293,shared,83,83,boundary,335,118,dd3dc970f35cd43021c83f934f842a176af70972de4dcfa56ad1fce82d2712ea,3f8ec7d2813e2dbad9e8d5c90bcbe5128e1d8fa3628f7bd0eae77234c7bfaf29,0.08480973541736603,9.394137598574162,526909440,100663296,0,0," After 3 rounds, Mike has 21 points, Jim has 21 - 3 = 18 points, and Tony has 2 * 21 = 42 points. In the fourth round, Mike and Tony get an extra point, so they have 21 + 1 = 22 and 42 + 1 = 43 points, respectively. Jim has 18 points. The total points are 22 + 18 + 43 = 83. The answer is 83.
+
+"
+924,full,12,12,boundary,355,58,03969e27bcc1422905a057db358677c09412694532c2eef5a2554742a4c72bbc,414fb2f1cb5b2e45853fec4bbde8cc10e429afcd3a92d45c63b47b3149d608ff,0.09382680431008339,4.721601888537407,558366720,402653184,0,0," The sloth can make 8 / 4 = 2 trips down to the ground in 8 hours. To collect 24 berries, he needs to pick up 24 / 2 = 12 berries per trip. The answer is 12.
+
+"
+924,shared,12,12,boundary,355,60,03969e27bcc1422905a057db358677c09412694532c2eef5a2554742a4c72bbc,3e1e9384bb7370df9c1ca99f302008fd638c16457baaabb285f278b7fc50ca61,0.08536314219236374,4.728224013000727,558366720,100663296,0,0," The sloth can make 8 / 4 = 2 trips in 8 hours. He wants to collect 24 berries in 8 hours. So he needs to collect 24 / 2 = 12 berries per trip. The answer is 12.
+
+"
+924,joint,12,12,boundary,355,60,03969e27bcc1422905a057db358677c09412694532c2eef5a2554742a4c72bbc,3e1e9384bb7370df9c1ca99f302008fd638c16457baaabb285f278b7fc50ca61,0.08621976897120476,2.8792609311640263,558366720,100663296,56,59," The sloth can make 8 / 4 = 2 trips in 8 hours. He wants to collect 24 berries in 8 hours. So he needs to collect 24 / 2 = 12 berries per trip. The answer is 12.
+
+"
+844,shared,180,180,boundary,303,121,9b28e5cdef770aef2985304ffc3e539612f0659387f6ac2838a8b96ec6ce48fd,2f26de324afce3d516a3ed04223caa7739fa1d2d7feb4b91eed0848595468036,0.08865185081958771,9.675718523561954,476577792,100663296,0,0," Jack collected 60 dishes. He collected twice as many dishes as socks, so he collected 60 / 2 = 30 socks. Peter has twice as many socks as Jack, so he has 2 * 30 = 60 socks. Peter has half as many dishes as Jack, so he has 60 / 2 = 30 dishes. The total number of socks and dishes they have together is 30 + 60 + 60 + 30 = 180. The answer is 180.
+
+"
+844,joint,180,180,boundary,303,121,9b28e5cdef770aef2985304ffc3e539612f0659387f6ac2838a8b96ec6ce48fd,2f26de324afce3d516a3ed04223caa7739fa1d2d7feb4b91eed0848595468036,0.08484301343560219,5.650590039789677,476577792,100663296,119,120," Jack collected 60 dishes. He collected twice as many dishes as socks, so he collected 60 / 2 = 30 socks. Peter has twice as many socks as Jack, so he has 2 * 30 = 60 socks. Peter has half as many dishes as Jack, so he has 60 / 2 = 30 dishes. The total number of socks and dishes they have together is 30 + 60 + 60 + 30 = 180. The answer is 180.
+
+"
+844,full,180,180,boundary,303,122,9b28e5cdef770aef2985304ffc3e539612f0659387f6ac2838a8b96ec6ce48fd,1aaee10fa090ae4ad85f6f04a6a9d69d92fe1693f1a2c68a414dfd26362a5b55,0.08520407974720001,10.030512228608131,476577792,402653184,0,0," Jack collected 60 dishes. Peter has half times as many dishes as Jack, so Peter has 60 / 2 = 30 dishes. Jack collected twice as many dishes as socks, so Jack has 60 / 2 = 30 socks. Peter has twice as many socks as Jack, so Peter has 30 * 2 = 60 socks. The total number of socks and dishes they have together is 60 + 30 + 30 + 60 = 180. The answer is 180.
+
+"
+239,joint,280,280,boundary,342,115,c44775b5f09809f9dfb701264aaabce9f80d685be8d7f0540e38244e210eb493,beee03d0a29791ddd294eb11eb070fb2b13b1f4d00fe38b40d594aee7b338cd5,0.09030794724822044,5.399672299623489,537919488,100663296,112,114," 30% of 1000 students = 0.3 * 1000 = 300 students went out through exit A. 1000 - 300 = 700 students remained. 3/5 of 700 = (3/5) * 700 = 420 students went out through exit B. 700 - 420 = 280 students went out through exit C. The answer is 280.
+
+"
+239,full,280,280,boundary,342,104,c44775b5f09809f9dfb701264aaabce9f80d685be8d7f0540e38244e210eb493,9a8accd5efab6ccc8081c755fb83f7d20d94d453e3e8be4bf4f562fbe87b6fba,0.08842303603887558,8.572727832943201,537919488,402653184,0,0," 30% of 1000 is 300. So 300 students went out through exit A. 1000 - 300 = 700 students remained. 3/5 of 700 is 420. So 420 students went out through exit B. 700 - 420 = 280 students went out through exit C. The answer is 280.
+
+"
+239,shared,280,280,boundary,342,114,c44775b5f09809f9dfb701264aaabce9f80d685be8d7f0540e38244e210eb493,7b9aab6e7acda33c5d9c19b79c077efe82e677271a42ace2ab1e37a5527208e0,0.08570080995559692,9.080478232353926,537919488,100663296,0,0," 30% of 1000 students = 0.3 * 1000 = 300 students went out through exit A. 1000 - 300 = 700 students remained. 3/5 of 700 = 0.6 * 700 = 420 students went out through exit B. 700 - 420 = 280 students went out through exit C. The answer is 280.
+
+"
+986,full,70,70,boundary,323,95,6402adbfdc3cb1f7ae6ca8e150ba805be6f7b2c488d76e3a24edf85352cfec28,d3f1a80fe25f7d6bc94b0a1d082526160aefa3456a830aebfbda0b1e20aab24f,0.08760794624686241,7.8052165396511555,508035072,402653184,0,0," Katherine will need 5 * 3 = 15 petunias and 5 * 2 = 10 sweet potato vines. The cost of the petunias is 15 * $3 = $45. The cost of the sweet potato vines is 10 * $2.50 = $25. The total cost is $45 + $25 = $70. The answer is $70.
+
+"
+986,shared,70,70,boundary,323,95,6402adbfdc3cb1f7ae6ca8e150ba805be6f7b2c488d76e3a24edf85352cfec28,d3f1a80fe25f7d6bc94b0a1d082526160aefa3456a830aebfbda0b1e20aab24f,0.08517224714159966,7.593812260776758,508035072,100663296,0,0," Katherine will need 5 * 3 = 15 petunias and 5 * 2 = 10 sweet potato vines. The cost of the petunias is 15 * $3 = $45. The cost of the sweet potato vines is 10 * $2.50 = $25. The total cost is $45 + $25 = $70. The answer is $70.
+
+"
+986,joint,70,70,boundary,323,95,6402adbfdc3cb1f7ae6ca8e150ba805be6f7b2c488d76e3a24edf85352cfec28,d3f1a80fe25f7d6bc94b0a1d082526160aefa3456a830aebfbda0b1e20aab24f,0.0850144699215889,4.47627929598093,508035072,100663296,92,94," Katherine will need 5 * 3 = 15 petunias and 5 * 2 = 10 sweet potato vines. The cost of the petunias is 15 * $3 = $45. The cost of the sweet potato vines is 10 * $2.50 = $25. The total cost is $45 + $25 = $70. The answer is $70.
+
+"
+1167,shared,120,120,boundary,283,47,053f9c6d76cf6ec8fa09f741a23bc8d20321e4a62e7dd2ac21896b02653e432f,12d4ed3f09cc96cced20c53f7eae21ab1735d407f56165f7b6b8ccdc2fce3699,0.08954014256596565,3.6730383709073067,445120512,100663296,0,0," Sophia gave Jack 1/5 of her $100, which is $20. Jack now has $100 + $20 = $120. The answer is $120.
+
+"
+1167,joint,120,120,boundary,283,47,053f9c6d76cf6ec8fa09f741a23bc8d20321e4a62e7dd2ac21896b02653e432f,12d4ed3f09cc96cced20c53f7eae21ab1735d407f56165f7b6b8ccdc2fce3699,0.08529320731759071,2.2286743596196175,445120512,100663296,44,46," Sophia gave Jack 1/5 of her $100, which is $20. Jack now has $100 + $20 = $120. The answer is $120.
+
+"
+1167,full,120,120,boundary,283,57,053f9c6d76cf6ec8fa09f741a23bc8d20321e4a62e7dd2ac21896b02653e432f,9b5749bfb7ab490b7d3746a94f463156da5f1981d4de63451a8c43d55d6591c9,0.08480053395032883,4.635452702641487,445120512,402653184,0,0," Sophia gave Jack 1/5 of her $100, which is $100 * 1/5 = $20. Jack now has $100 + $20 = $120. The answer is $120.
+
+"
+355,joint,34,34,boundary,315,83,e79e463789f7a223cda4a5b7750fa50ef979f09863f4d06349d3dcf03024f5a4,0e79bd7475ae758747fbdae8eb025a6705bd864d96915478a476af6f901fcfbe,0.08758304640650749,3.839279416948557,495452160,100663296,81,82," The shortest tree is 6 feet tall. The second tree is 5 feet taller, so it is 6 + 5 = 11 feet tall. The two trees combined are 6 + 11 = 17 feet tall. The tallest tree is twice that, so it is 2 * 17 = 34 feet tall. The answer is 34.
+
+"
+355,full,34,34,boundary,315,84,e79e463789f7a223cda4a5b7750fa50ef979f09863f4d06349d3dcf03024f5a4,4690ce5b385811b549c2e4d78fc6cb088a3fa5e9f107efeb43f3b6a8a460d24e,0.08531789481639862,6.9047881700098515,495452160,402653184,0,0," The shortest tree is 6 feet tall. The second tree is 5 feet taller, so it is 6 + 5 = 11 feet tall. The two trees combined are 6 + 11 = 17 feet tall. The tallest tree is twice this height, so it is 2 * 17 = 34 feet tall. The answer is 34.
+
+"
+355,shared,34,34,boundary,315,83,e79e463789f7a223cda4a5b7750fa50ef979f09863f4d06349d3dcf03024f5a4,0e79bd7475ae758747fbdae8eb025a6705bd864d96915478a476af6f901fcfbe,0.08551710098981857,6.79513169080019,495452160,100663296,0,0," The shortest tree is 6 feet tall. The second tree is 5 feet taller, so it is 6 + 5 = 11 feet tall. The two trees combined are 6 + 11 = 17 feet tall. The tallest tree is twice that, so it is 2 * 17 = 34 feet tall. The answer is 34.
+
+"
+1269,full,54,54,boundary,310,97,c93eb30d4c762155c1f48028f1252965bf3d935e84786d4172bf9c9ac753fe50,b98a0432694f6361fe66fc46e69d1a59d0d9c8e7495827d44d2f053aa151a25c,0.08675594255328178,8.021570794284344,487587840,402653184,0,0," Elvis drove west for 5 hours at 18mph, so he traveled 5 * 18 = 90 miles. Then he drove east for 8 hours at 18mph, so he traveled 8 * 18 = 144 miles. Since he drove east for more time, he is now 144 - 90 = 54 miles east of his house. The answer is 54.
+
+"
+1269,shared,54,54,boundary,310,96,c93eb30d4c762155c1f48028f1252965bf3d935e84786d4172bf9c9ac753fe50,31e46d39dff2c0986870689747f575b9def3cf683e6e049ad004c4a5655c2a78,0.08575877174735069,7.666482750326395,487587840,100663296,0,0," Elvis drove west for 5 hours at 18mph, so he traveled 5 * 18 = 90 miles. Then he drove east for 8 hours at 18mph, so he traveled 8 * 18 = 144 miles. Since he drove east after driving west, he is now 144 - 90 = 54 miles from his house. The answer is 54.
+
+"
+1269,joint,54,54,boundary,310,98,c93eb30d4c762155c1f48028f1252965bf3d935e84786d4172bf9c9ac753fe50,265748829c7e485fc27dee2b72c6d7df8937613154e155986fc9c189ac7f0d97,0.08416376635432243,4.569135867059231,487587840,100663296,95,97," Elvis drove west for 5 hours at 18mph. So he traveled 5 * 18 = 90 miles west. Then he drove east for 8 hours at 18mph. So he traveled 8 * 18 = 144 miles east. Since he drove 144 - 90 = 54 miles east, he is 54 miles from his house. The answer is 54.
+
+"
+549,shared,398,398,boundary,303,81,82608eaec51ded8163a3337ac09d476ade03d748b53ef4db27f9ba22151e4aba,efd8463e9f333b9da5c68c1a365bf1de9145a7055c6325a9c070ef35be29fe6c,0.08548280596733093,6.387174058705568,476577792,100663296,0,0," James's play set has 80 toys. A play set five times larger than James's would have 5 * 80 = 400 toys. Jonathan needs 2 more toys than he already has to have 400 toys. So, Jonathan currently has 400 - 2 = 398 toys. The answer is 398.
+
+"
+549,joint,398,398,boundary,303,81,82608eaec51ded8163a3337ac09d476ade03d748b53ef4db27f9ba22151e4aba,efd8463e9f333b9da5c68c1a365bf1de9145a7055c6325a9c070ef35be29fe6c,0.08473538234829903,3.784291632473469,476577792,100663296,78,80," James's play set has 80 toys. A play set five times larger than James's would have 5 * 80 = 400 toys. Jonathan needs 2 more toys than he already has to have 400 toys. So, Jonathan currently has 400 - 2 = 398 toys. The answer is 398.
+
+"
+549,full,398,398,boundary,303,76,82608eaec51ded8163a3337ac09d476ade03d748b53ef4db27f9ba22151e4aba,9d1895ac2406086e42ccd9ca4c5f9037e86df780ea4feb984429b37bf67c0848,0.08442556858062744,6.216530051082373,476577792,402653184,0,0," James's play set has 80 toys. A play set five times larger than James's would have 5 * 80 = 400 toys. Jonathan needs 2 more toys to have 400 toys, so he currently has 400 - 2 = 398 toys. The answer is 398.
+
+"
+823,joint,14,18,boundary,358,98,e07e595cbb368267cbae6e546303ed33aab6c362dfeee00d67d9c36cec0fad4d,ac1b51ceda6bb41584e558f185e9b08cf0be15801578cca100ac2e16611b88e2,0.08778662234544754,4.5634542517364025,563085312,100663296,96,97," Sasha scored 14 points in the first game. Julie scored 4 fewer points than Sasha, so Julie scored 14 - 4 = 10 points. Sasha scored 6 fewer points in the second game than Julie's score in the first game, so Sasha scored 10 - 6 = 4 points. Sasha scored 14 + 4 = 18 points in total. The answer is 18.
+
+"
+823,full,14,18,boundary,358,61,e07e595cbb368267cbae6e546303ed33aab6c362dfeee00d67d9c36cec0fad4d,12016edeed6a4c4b2a6a0746672c8791bbd492e3c8b272ae6fbded634149a32f,0.08549467846751213,4.935684606432915,563085312,402653184,0,0," Sasha scored 14 points in the first game. In the second game, she scored 14 - 4 - 6 = 4 points. So, Sasha scored 14 + 4 = 18 points in total. The answer is 18.
+
+"
+823,shared,14,18,boundary,358,98,e07e595cbb368267cbae6e546303ed33aab6c362dfeee00d67d9c36cec0fad4d,ac1b51ceda6bb41584e558f185e9b08cf0be15801578cca100ac2e16611b88e2,0.08572833612561226,7.782464120537043,563085312,100663296,0,0," Sasha scored 14 points in the first game. Julie scored 4 fewer points than Sasha, so Julie scored 14 - 4 = 10 points. Sasha scored 6 fewer points in the second game than Julie's score in the first game, so Sasha scored 10 - 6 = 4 points. Sasha scored 14 + 4 = 18 points in total. The answer is 18.
+
+"
+33,full,70,70,boundary,284,103,c676608f54737a761c961e7cd4f7686b919f027e6b3c4d2316de122f3bf5d7d9,f072b2e70e7933b368597b0d07b5f5bd835ab02c4491c26bde866d1f69bda6f9,0.08735528960824013,8.496393237262964,446693376,402653184,0,0," Let's say there are x silver coins. Then there are x + 30 gold coins. We know that x + (x + 30) = 110. Solving for x, we get 2x + 30 = 110, 2x = 80, x = 40. So there are 40 silver coins and 40 + 30 = 70 gold coins. The answer is 70.
+
+"
+33,shared,70,70,boundary,284,100,c676608f54737a761c961e7cd4f7686b919f027e6b3c4d2316de122f3bf5d7d9,a1dffcedc6f15ab92aeddc714c1fdb1098a46c441f452f41a3ac1aa48043a672,0.0853298157453537,7.9184134639799595,446693376,100663296,0,0," Let's say there are x silver coins. Then there are x + 30 gold coins. The total number of coins is x + (x + 30) = 110. So 2x + 30 = 110. 2x = 80. x = 40. There are 40 silver coins and 40 + 30 = 70 gold coins. The answer is 70.
+
+"
+33,joint,70,70,boundary,284,100,c676608f54737a761c961e7cd4f7686b919f027e6b3c4d2316de122f3bf5d7d9,a1dffcedc6f15ab92aeddc714c1fdb1098a46c441f452f41a3ac1aa48043a672,0.08458783850073814,4.597636546939611,446693376,100663296,99,99," Let's say there are x silver coins. Then there are x + 30 gold coins. The total number of coins is x + (x + 30) = 110. So 2x + 30 = 110. 2x = 80. x = 40. There are 40 silver coins and 40 + 30 = 70 gold coins. The answer is 70.
+
+"
+738,shared,4,4,boundary,291,81,3555024004ddabc5046a25b8225dacb500ce5a3aa815c1d07ac05e072914d943,5f9b70c4946a471d00fab54c21a32fd4604c9ef17889bc127d405c278c182f3c,0.08795006573200226,6.38189484551549,457703424,100663296,0,0," Clara has 20 books. She has two times as many books as Steven, so Steven has 20 / 2 = 10 books. Alice has 6 more books than Steven, so Alice has 10 + 6 = 16 books. Clara has 20 - 16 = 4 more books than Alice. The answer is 4.
+
+"
+738,joint,4,4,boundary,291,81,3555024004ddabc5046a25b8225dacb500ce5a3aa815c1d07ac05e072914d943,5f9b70c4946a471d00fab54c21a32fd4604c9ef17889bc127d405c278c182f3c,0.08456249162554741,3.71706435829401,457703424,100663296,79,80," Clara has 20 books. She has two times as many books as Steven, so Steven has 20 / 2 = 10 books. Alice has 6 more books than Steven, so Alice has 10 + 6 = 16 books. Clara has 20 - 16 = 4 more books than Alice. The answer is 4.
+
+"
+738,full,4,4,boundary,291,81,3555024004ddabc5046a25b8225dacb500ce5a3aa815c1d07ac05e072914d943,5f9b70c4946a471d00fab54c21a32fd4604c9ef17889bc127d405c278c182f3c,0.08446748182177544,6.636490136384964,457703424,402653184,0,0," Clara has 20 books. She has two times as many books as Steven, so Steven has 20 / 2 = 10 books. Alice has 6 more books than Steven, so Alice has 10 + 6 = 16 books. Clara has 20 - 16 = 4 more books than Alice. The answer is 4.
+
+"
+1279,joint,180,180,boundary,334,75,9a8a0a4d09dd3e39ec32c4183b5b2d4358feee39475a85f8a519d040b1660810,c1212e726d1dceec85e764172cf9be57e289868aabe21e7e5509716c8a43b746,0.08759474754333496,3.5236004777252674,525336576,100663296,72,74," Avery needs 12 sets of place settings. Each set costs $6.00 + $5.00 + $4.00 = $15.00. So she will spend 12 * $15.00 = $180.00. The answer is $180.00.
+
+"
+1279,full,180,180,boundary,334,75,9a8a0a4d09dd3e39ec32c4183b5b2d4358feee39475a85f8a519d040b1660810,8886a305efc1ac868cdd4e6c7a8a459d876c8d74c53b74d5ff4bdfdc33ee48d1,0.08489340916275978,6.101526781916618,525336576,402653184,0,0," Avery needs 12 place settings. Each place setting has 1 dinner plate, 1 salad plate, and 1 bowl. The cost of each place setting is $6 + $4 + $5 = $15. The total cost is 12 * $15 = $180. The answer is $180.
+
+"
+1279,shared,180,180,boundary,334,75,9a8a0a4d09dd3e39ec32c4183b5b2d4358feee39475a85f8a519d040b1660810,c1212e726d1dceec85e764172cf9be57e289868aabe21e7e5509716c8a43b746,0.08548951521515846,5.922028720378876,525336576,100663296,0,0," Avery needs 12 sets of place settings. Each set costs $6.00 + $5.00 + $4.00 = $15.00. So she will spend 12 * $15.00 = $180.00. The answer is $180.00.
+
+"
+592,full,1,1,boundary,325,72,f22c28b098ad123b5ee11206acf6129aa31f5a8278e67a864d9a743491f4b7cb,f7b2d6f852c658578a8e20f3f85cf0a498c8169011504b10a21fb30bb63f68f6,0.0878477469086647,5.846319671720266,511180800,402653184,0,0," On Amazon, the boots cost $16 + $4 = $20. On eBay, the boots cost $13 + 2 * $4 = $13 + $8 = $21. The boots are $21 - $20 = $1 more expensive on eBay. The answer is 1.
+
+"
+592,shared,1,1,boundary,325,96,f22c28b098ad123b5ee11206acf6129aa31f5a8278e67a864d9a743491f4b7cb,1325824f5b48a4d829639da7dd8bb23973fefe60406c90c244acc1e712510b10,0.08445122092962265,7.560981437563896,511180800,100663296,0,0," On Amazon, the boots cost $16 and shipping costs $4. So the total cost is $16 + $4 = $20. On eBay, the boots cost $13 and shipping costs $4 * 2 = $8. So the total cost is $13 + $8 = $21. The boots are $21 - $20 = $1 more expensive on eBay. The answer is 1.
+
+"
+592,joint,1,1,boundary,325,96,f22c28b098ad123b5ee11206acf6129aa31f5a8278e67a864d9a743491f4b7cb,1325824f5b48a4d829639da7dd8bb23973fefe60406c90c244acc1e712510b10,0.08511102944612503,4.393280323594809,511180800,100663296,95,95," On Amazon, the boots cost $16 and shipping costs $4. So the total cost is $16 + $4 = $20. On eBay, the boots cost $13 and shipping costs $4 * 2 = $8. So the total cost is $13 + $8 = $21. The boots are $21 - $20 = $1 more expensive on eBay. The answer is 1.
+
+"
+1094,shared,25,25,boundary,349,141,87f825982f4a824ec95926b5f93727bc9161171c51591227acf9084b0585ad0c,2237962761e5bcf176874ba479c36bb4e9f88793ef5e32e78817e0a8455d5184,0.08824766054749489,11.111425992101431,548929536,100663296,0,0," There were 12 sodas in the case. 3 were shaken and 9 were unshaken. Ellen took 1 unshaken soda, so there were 8 unshaken sodas left. Her brother took 1 shaken soda and 2 unshaken sodas, so there were 2 shaken sodas and 6 unshaken sodas left. The total number of sodas left is 2 + 6 = 8. The likelihood of getting a shaken soda is 2/8 = 0.25. Expressed as a percentage, the likelihood is 0.25 * 100 = 25%. The answer is 25%.
+
+"
+1094,joint,25,25,boundary,349,163,87f825982f4a824ec95926b5f93727bc9161171c51591227acf9084b0585ad0c,929d4b861bf742c2543d1f4ae0f0a653a95089cc5a31ce3e7f0186feb76853b9,0.08552878350019455,7.679750986397266,548929536,100663296,155,162," There were 12 sodas in the case. 3 were shaken, so 12 - 3 = 9 were unshaken. Ellen took 1 unshaken soda, so there were 9 - 1 = 8 unshaken sodas left. Ellen's brother took 1 shaken soda and 2 unshaken sodas, so there were 3 - 1 = 2 shaken sodas and 8 - 2 = 6 unshaken sodas left. The total number of sodas left is 2 + 6 = 8. The likelihood of Ellen's friend getting sprayed with soda from a shaken can is 2/8 = 0.25, which is 25% when expressed as a percentage. The answer is 25%.
+
+"
+1094,full,25,25,boundary,349,141,87f825982f4a824ec95926b5f93727bc9161171c51591227acf9084b0585ad0c,2237962761e5bcf176874ba479c36bb4e9f88793ef5e32e78817e0a8455d5184,0.08609847724437714,11.482428219169378,548929536,402653184,0,0," There were 12 sodas in the case. 3 were shaken and 9 were unshaken. Ellen took 1 unshaken soda, so there were 8 unshaken sodas left. Her brother took 1 shaken soda and 2 unshaken sodas, so there were 2 shaken sodas and 6 unshaken sodas left. The total number of sodas left is 2 + 6 = 8. The likelihood of getting a shaken soda is 2/8 = 0.25. Expressed as a percentage, the likelihood is 0.25 * 100 = 25%. The answer is 25%.
+
+"
+546,joint,130,130,boundary,307,105,0e4c51458c63472fe02ab0f47c26d2f2716a784f27d1e265e0ce9d46e1eb1122,14b192f0d04386646bc7626c3ba23011b25b3bc25adb424ad6eda2227e85c708,0.08637481927871704,4.979140475392342,482869248,100663296,101,104," Elise writes the alphabet in full twice, which is 26 * 2 = 52 letters. She writes half of it once, which is 26 / 2 = 13 letters. Then she re-writes everything she has already written, which is 52 + 13 = 65 letters. So in total, she has written 52 + 13 + 65 = 130 letters. The answer is 130.
+
+"
+546,full,130,130,boundary,307,105,0e4c51458c63472fe02ab0f47c26d2f2716a784f27d1e265e0ce9d46e1eb1122,14b192f0d04386646bc7626c3ba23011b25b3bc25adb424ad6eda2227e85c708,0.08452246338129044,8.598061736673117,482869248,402653184,0,0," Elise writes the alphabet in full twice, which is 26 * 2 = 52 letters. She writes half of it once, which is 26 / 2 = 13 letters. Then she re-writes everything she has already written, which is 52 + 13 = 65 letters. So in total, she has written 52 + 13 + 65 = 130 letters. The answer is 130.
+
+"
+546,shared,130,130,boundary,307,105,0e4c51458c63472fe02ab0f47c26d2f2716a784f27d1e265e0ce9d46e1eb1122,14b192f0d04386646bc7626c3ba23011b25b3bc25adb424ad6eda2227e85c708,0.09207738190889359,8.279731392860413,482869248,100663296,0,0," Elise writes the alphabet in full twice, which is 26 * 2 = 52 letters. She writes half of it once, which is 26 / 2 = 13 letters. Then she re-writes everything she has already written, which is 52 + 13 = 65 letters. So in total, she has written 52 + 13 + 65 = 130 letters. The answer is 130.
+
+"
+560,full,45,45,boundary,297,86,4137a321bd22d4e5d0d217123e6c0dbb98b74081522534b98f57e6ede946a05d,cfd6f6bf9caaba2d13b20215f6463b818289e08cdd9c57311ba1434690c8866e,0.08711264654994011,7.012340981513262,467140608,402653184,0,0," The pet shop had 3 cages with 10 hamsters each, so they had 3 * 10 = 30 hamsters. They also had 3 cages with 5 guinea pigs each, so they had 3 * 5 = 15 guinea pigs. In total, they had 30 + 15 = 45 rodents. The answer is 45.
+
+"
+560,shared,45,45,boundary,297,89,4137a321bd22d4e5d0d217123e6c0dbb98b74081522534b98f57e6ede946a05d,91ef5766e9f5d2d3b756e7c8e3a645f666f40bf841bb303b71238681ee46c6ba,0.08467734977602959,7.004124261438847,467140608,100663296,0,0," The pet shop had 6 cages. 3 cages had 10 hamsters each, so there were 3 * 10 = 30 hamsters. The other 3 cages had 5 guinea pigs each, so there were 3 * 5 = 15 guinea pigs. In total, there were 30 + 15 = 45 rodents. The answer is 45.
+
+"
+560,joint,45,45,boundary,297,89,4137a321bd22d4e5d0d217123e6c0dbb98b74081522534b98f57e6ede946a05d,91ef5766e9f5d2d3b756e7c8e3a645f666f40bf841bb303b71238681ee46c6ba,0.0847754254937172,4.1087630316615105,467140608,100663296,87,88," The pet shop had 6 cages. 3 cages had 10 hamsters each, so there were 3 * 10 = 30 hamsters. The other 3 cages had 5 guinea pigs each, so there were 3 * 5 = 15 guinea pigs. In total, there were 30 + 15 = 45 rodents. The answer is 45.
+
+"
+482,shared,26,26,boundary,325,56,635aaf52a7b75418c43169a046def085fad4daae77217bd6153f1713face5e63,e8139752ffe50e7ebcfd839aa8c538d78e5abc2911108830394e41e2b8ccdf12,0.08459699898958206,4.389633893966675,511180800,100663296,0,0," Keegan and Tashay had earned $83 + $91 = $174. They needed $200, so they needed $200 - $174 = $26 more. The answer is $26.
+
+"
+482,joint,26,26,boundary,325,56,635aaf52a7b75418c43169a046def085fad4daae77217bd6153f1713face5e63,e8139752ffe50e7ebcfd839aa8c538d78e5abc2911108830394e41e2b8ccdf12,0.08630526065826416,2.6857290528714657,511180800,100663296,54,55," Keegan and Tashay had earned $83 + $91 = $174. They needed $200, so they needed $200 - $174 = $26 more. The answer is $26.
+
+"
+482,full,26,26,boundary,325,59,635aaf52a7b75418c43169a046def085fad4daae77217bd6153f1713face5e63,d38e40af4084ad6f1bca5bbe3425bff32174f3e6ec2dd3d3fbd7ac4639d621ee,0.09395898133516312,4.813970349729061,511180800,402653184,0,0," Keegan and Tasha had earned $83 + $91 = $174. They needed to earn $200, so they needed to earn $200 - $174 = $26 more. The answer is $26.
+
+"
+122,joint,48,49,boundary,315,107,9a27063ef7690c39e1db0c850b59f3ff3b00002e274581f96df432a0f8b23d45,0b913f3b6ecab2fce98e3355b7eb9dbd1803cf31bbf397d82ccbac38fbd5ae47,0.08471210300922394,5.015407349914312,495452160,100663296,103,106," Sadie slept 8 hours on Monday. She slept 2 hours less on Tuesday and Wednesday, so she slept 8 - 2 = 6 hours each day. She slept 1 hour more on Thursday, Friday, Saturday, and Sunday, so she slept 6 + 1 = 7 hours each day. The total hours she slept is 8 + 6 + 6 + 7 + 7 + 7 + 7 = 49 hours. The answer is 49.
+
+"
+122,full,48,49,boundary,315,89,9a27063ef7690c39e1db0c850b59f3ff3b00002e274581f96df432a0f8b23d45,e0229b5268f226ded18fbc8df644f6780d2a4c5b31ad6f7d12e8e59fa9286068,0.08475260809063911,7.256472438573837,495452160,402653184,0,0," Sadie slept 8 hours on Monday. For the next two days, she slept 8 - 2 = 6 hours each. For the rest of the week, she slept 6 + 1 = 7 hours each. So, she slept 8 + 6 + 6 + 7 + 7 + 7 + 7 = 49 hours in total. The answer is 49.
+
+"
+122,shared,48,49,boundary,315,107,9a27063ef7690c39e1db0c850b59f3ff3b00002e274581f96df432a0f8b23d45,0b913f3b6ecab2fce98e3355b7eb9dbd1803cf31bbf397d82ccbac38fbd5ae47,0.08420570939779282,8.480630330741405,495452160,100663296,0,0," Sadie slept 8 hours on Monday. She slept 2 hours less on Tuesday and Wednesday, so she slept 8 - 2 = 6 hours each day. She slept 1 hour more on Thursday, Friday, Saturday, and Sunday, so she slept 6 + 1 = 7 hours each day. The total hours she slept is 8 + 6 + 6 + 7 + 7 + 7 + 7 = 49 hours. The answer is 49.
+
+"
+434,full,5,5,boundary,303,124,0260ea2d46ec3a854d1e1c52c1bead7f8148756335f7f0d55c83b43f6bc23966,b53c4586123809d8e6882f3cffc32e1bed5f97909df8b10f3639ea94c150b35d,0.08498239517211914,10.285190932452679,476577792,402653184,0,0," George spent $5 and had 1% of his money left. So he spent 99% of $5, which is 0.99 * $5 = $4.95. He bought 3 bags of chips for 3 * 40 = 120 cents. So he spent $4.95 - $1.20 = $3.75 on candy bars. Since each candy bar costs 75 cents, he bought $3.75 / $0.75 = 5 candy bars. The answer is 5.
+
+"
+434,shared,5,5,boundary,303,124,0260ea2d46ec3a854d1e1c52c1bead7f8148756335f7f0d55c83b43f6bc23966,aed07b0287b280cad57866ef552dcbb38ceb9d3400ccee2370346fd8761bcdcd,0.0844721868634224,9.841216258704662,476577792,100663296,0,0," George spent $5 and had 1% of his money left. So he spent 99% of his money. 99% of $5 is $4.95. He spent $4.95 on chips and candy bars. He bought 3 bags of chips for 3 * 40 = 120 cents. So he spent $4.95 - $1.20 = $3.75 on candy bars. He bought $3.75 / $0.75 = 5 candy bars. The answer is 5.
+
+"
+434,joint,5,5,boundary,303,124,0260ea2d46ec3a854d1e1c52c1bead7f8148756335f7f0d55c83b43f6bc23966,aed07b0287b280cad57866ef552dcbb38ceb9d3400ccee2370346fd8761bcdcd,0.08453385159373283,6.028045102953911,476577792,100663296,118,123," George spent $5 and had 1% of his money left. So he spent 99% of his money. 99% of $5 is $4.95. He spent $4.95 on chips and candy bars. He bought 3 bags of chips for 3 * 40 = 120 cents. So he spent $4.95 - $1.20 = $3.75 on candy bars. He bought $3.75 / $0.75 = 5 candy bars. The answer is 5.
+
+"
+201,shared,114200,114200,boundary,324,90,4cbdd4875b6c133b8eff663b63b80c2162862cfbb8fb00f261b182b3dd8085e0,db985eb57f34b0b44c1ffc20b9fb44abe48ee0f2d0899f834947946a2c262edd,0.0910477340221405,7.15606177598238,509607936,100663296,0,0," John's new salary is 2000 + 0.05 * 2000 = 2100. He makes 2100 * 52 = 109200. Adding the award, he makes 109200 + 5000 = 114200. The answer is 114200.
+
+"
+201,joint,114200,114200,boundary,324,90,4cbdd4875b6c133b8eff663b63b80c2162862cfbb8fb00f261b182b3dd8085e0,db985eb57f34b0b44c1ffc20b9fb44abe48ee0f2d0899f834947946a2c262edd,0.08493565022945404,4.195742264389992,509607936,100663296,87,89," John's new salary is 2000 + 0.05 * 2000 = 2100. He makes 2100 * 52 = 109200. Adding the award, he makes 109200 + 5000 = 114200. The answer is 114200.
+
+"
+201,full,114200,114200,boundary,324,96,4cbdd4875b6c133b8eff663b63b80c2162862cfbb8fb00f261b182b3dd8085e0,0e01ea2112d76adf57b9fd827f6c4d23562fd0cee7296b9427fbb5f54760064b,0.08468460291624069,7.821784690022469,509607936,402653184,0,0," John's new salary is 2000 + 0.05 * 2000 = 2100. He makes 2100 * 52 = 109200. He also gets $5000. So he makes 109200 + 5000 = 114200. The answer is 114200.
+
+"
+684,joint,11,11,boundary,313,64,475f5278bcc32b69e919ef3e07b71dc50d7e5cf0734cd4305d80eb50243b3a23,f6cf95f0aeb37daa3ea8c0959bc3595ae80a13d935a517d3fb67da0a99bcba4d,0.08745868504047394,3.0845892913639545,492306432,100663296,59,63," John and Jack have 30 minutes to walk to school. They spent 6 + 13 = 19 minutes walking to the library and the fire station. They have 30 - 19 = 11 minutes left to get to school. The answer is 11.
+
+"
+684,full,11,11,boundary,313,55,475f5278bcc32b69e919ef3e07b71dc50d7e5cf0734cd4305d80eb50243b3a23,ea7d9804982f030aa48effde09b5b0e4ff56c3acd22326e5bc1f0e2eb2adf3fb,0.08533506840467453,4.450593501329422,492306432,402653184,0,0," John and Jack have 30 minutes to walk to school. They have already walked 6 + 13 = 19 minutes. So they have 30 - 19 = 11 minutes left. The answer is 11.
+
+"
+684,shared,11,11,boundary,313,64,475f5278bcc32b69e919ef3e07b71dc50d7e5cf0734cd4305d80eb50243b3a23,f6cf95f0aeb37daa3ea8c0959bc3595ae80a13d935a517d3fb67da0a99bcba4d,0.08483830094337463,5.029298365116119,492306432,100663296,0,0," John and Jack have 30 minutes to walk to school. They spent 6 + 13 = 19 minutes walking to the library and the fire station. They have 30 - 19 = 11 minutes left to get to school. The answer is 11.
+
+"

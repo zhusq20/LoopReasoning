@@ -1,0 +1,27 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 63,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "prompt_width": 384,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "joint",
+  "batch": 51,
+  "order": [],
+  "peak_bytes": 66608562176,
+  "slot_bytes": 1113784320,
+  "tail_slot_bytes": 43253760,
+  "reserved_bytes": 65735229440,
+  "outside_bytes": 873332736,
+  "feasible": true,
+  "started_unix": 1796607649.4987123,
+  "finished_unix": 1796607650.4230366,
+  "gpu_activity": {
+    "pid": 82224,
+    "interval_seconds": 0.25,
+    "samples": 5,
+    "peak_device_used_bytes": 67242098688,
+    "peak_own_used_bytes": 66599256064,
+    "foreign_samples": []
+  }
+}

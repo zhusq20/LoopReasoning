@@ -1,0 +1,4 @@
+{
+  "reason": "Capacity probe exceeded an int32 packed-bank offset; no formal point existed. The entire fixed-model run will use the amended frozen source.",
+  "model": "inkling-2-mini"
+}

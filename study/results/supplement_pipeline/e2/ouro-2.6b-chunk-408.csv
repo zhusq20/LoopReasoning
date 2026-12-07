@@ -1,0 +1,223 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+157,full,80,80,boundary,359,94,988cce38acb5c826ef43d7f656301b243eb63d536c41c41dbd0ab5dce9aef04d,696321a378d1b5937b789865ddb014560b0d1030fc032c0f39f93954444443eb,0.09676965698599815,8.254796281456947,564658176,402653184,0,0," Blake runs 15 * 2 * 100 = 3000 yards. Kelly runs 1 * 2 * 100 + 34 * 2 * 40 = 200 + 2720 = 2920 yards. Blake runs 3000 - 2920 = 80 yards farther than Kelly. The answer is 80.
+
+"
+157,shared,80,80,boundary,359,94,988cce38acb5c826ef43d7f656301b243eb63d536c41c41dbd0ab5dce9aef04d,696321a378d1b5937b789865ddb014560b0d1030fc032c0f39f93954444443eb,0.09007977694272995,7.744347099214792,564658176,100663296,0,0," Blake runs 15 * 2 * 100 = 3000 yards. Kelly runs 1 * 2 * 100 + 34 * 2 * 40 = 200 + 2720 = 2920 yards. Blake runs 3000 - 2920 = 80 yards farther than Kelly. The answer is 80.
+
+"
+157,joint,80,80,boundary,359,94,988cce38acb5c826ef43d7f656301b243eb63d536c41c41dbd0ab5dce9aef04d,696321a378d1b5937b789865ddb014560b0d1030fc032c0f39f93954444443eb,0.08830224350094795,4.495178733021021,564658176,100663296,92,93," Blake runs 15 * 2 * 100 = 3000 yards. Kelly runs 1 * 2 * 100 + 34 * 2 * 40 = 200 + 2720 = 2920 yards. Blake runs 3000 - 2920 = 80 yards farther than Kelly. The answer is 80.
+
+"
+1131,shared,96,96,boundary,321,134,2733b358140b596248ac9f3d0f8d79ef91dad9dc93e5c4ee6b229585751763e7,32bc728ea177c5067ae29ee6daee7790003750b5b650bbf2f898835a5230fd5e,0.09237517789006233,10.990004908293486,504889344,100663296,0,0," John cuts down an 80-foot tree. He can make logs out of 80% of it. So he can make 80 * 0.8 = 64 feet of logs. He cuts it into 4-foot logs. So he can make 64 / 4 = 16 logs. From each of those logs, he cuts 5 planks. So he can make 16 * 5 = 80 planks. He then sells each plank for $1.2. So he makes 80 * 1.2 = $96. The answer is 96.
+
+"
+1131,joint,96,96,boundary,321,134,2733b358140b596248ac9f3d0f8d79ef91dad9dc93e5c4ee6b229585751763e7,32bc728ea177c5067ae29ee6daee7790003750b5b650bbf2f898835a5230fd5e,0.08853176981210709,6.623916331678629,504889344,100663296,132,133," John cuts down an 80-foot tree. He can make logs out of 80% of it. So he can make 80 * 0.8 = 64 feet of logs. He cuts it into 4-foot logs. So he can make 64 / 4 = 16 logs. From each of those logs, he cuts 5 planks. So he can make 16 * 5 = 80 planks. He then sells each plank for $1.2. So he makes 80 * 1.2 = $96. The answer is 96.
+
+"
+1131,full,96,96,boundary,321,128,2733b358140b596248ac9f3d0f8d79ef91dad9dc93e5c4ee6b229585751763e7,c5713899cbfadfb45f1703fbf67ac8470f317e261199c8761d8885e29299fa25,0.0980856791138649,11.286944642663002,504889344,402653184,0,0," John cuts down an 80-foot tree. He can make logs out of 80% of it, which is 80 * 0.8 = 64 feet. He cuts it into 4-foot logs, so he gets 64 / 4 = 16 logs. From each of those logs, he cuts 5 planks, so he gets 16 * 5 = 80 planks. He then sells each plank for $1.2, so he makes 80 * 1.2 = $96. The answer is $96.
+
+"
+91,joint,28,28,boundary,292,62,b3b10a7ab841c569ca91d07b13e5eade03d63979632658b44d5dffab0be881bd,caf22a9199459fdcce5e484f187b95b2a8e09356bf7d37c502d96958eddb843b,0.09192617982625961,2.946480482816696,459276288,100663296,61,61," Cindy has 4 pets. Marcia has 4 + 2 = 6 pets. Jan has 3 * 6 = 18 pets. The total number of pets is 4 + 6 + 18 = 28. The answer is 28.
+
+"
+91,full,28,28,boundary,292,62,b3b10a7ab841c569ca91d07b13e5eade03d63979632658b44d5dffab0be881bd,caf22a9199459fdcce5e484f187b95b2a8e09356bf7d37c502d96958eddb843b,0.08744139224290848,5.195851042866707,459276288,402653184,0,0," Cindy has 4 pets. Marcia has 4 + 2 = 6 pets. Jan has 3 * 6 = 18 pets. The total number of pets is 4 + 6 + 18 = 28. The answer is 28.
+
+"
+91,shared,28,28,boundary,292,62,b3b10a7ab841c569ca91d07b13e5eade03d63979632658b44d5dffab0be881bd,caf22a9199459fdcce5e484f187b95b2a8e09356bf7d37c502d96958eddb843b,0.08711782842874527,5.033318787813187,459276288,100663296,0,0," Cindy has 4 pets. Marcia has 4 + 2 = 6 pets. Jan has 3 * 6 = 18 pets. The total number of pets is 4 + 6 + 18 = 28. The answer is 28.
+
+"
+1193,full,9,9,boundary,345,110,79624c8d1284c9802a7aada9bfd262dc988c5c53869bd0794fdd87d714ffacbf,f168741d327e5f612c08046252d38f5a62ddf75318245381847cbca91acf97e6,0.0933556817471981,9.653678208589554,542638080,402653184,0,0," Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 * 2 = $1.50 for taking the trash out twice, and $0.50 * 6 = $3.00 for emptying the dishwasher 6 times. So Jason earned $3.00 + $1.50 + $1.50 + $3.00 = $9.00. The answer is $9.00.
+
+"
+1193,shared,9,9,boundary,345,124,79624c8d1284c9802a7aada9bfd262dc988c5c53869bd0794fdd87d714ffacbf,b7a9911284f32f44065c685f7172a204767b18fc4b4d22bad38d279eea196d14,0.08985563740134239,10.231085106730461,542638080,100663296,0,0," Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 for taking the trash to the curb twice, and $0.50 for emptying the dishwasher 6 times. So he earned $3.00 + $1.50 + $0.75 * 2 + $0.50 * 6 = $3.00 + $1.50 + $1.50 + $3.00 = $9.00. The answer is $9.00.
+
+"
+1193,joint,9,9,boundary,345,124,79624c8d1284c9802a7aada9bfd262dc988c5c53869bd0794fdd87d714ffacbf,b7a9911284f32f44065c685f7172a204767b18fc4b4d22bad38d279eea196d14,0.08883862569928169,6.071447726339102,542638080,100663296,121,123," Jason earned $3.00 for doing his laundry, $1.50 for cleaning his room, $0.75 for taking the trash to the curb twice, and $0.50 for emptying the dishwasher 6 times. So he earned $3.00 + $1.50 + $0.75 * 2 + $0.50 * 6 = $3.00 + $1.50 + $1.50 + $3.00 = $9.00. The answer is $9.00.
+
+"
+424,shared,570,570,boundary,318,108,e84ec21e3f4daaaddc0e0228f96cb1539debf5d9ad54c85dc4ad7fd8baa3534e,a6040432be5cf2302f9b6e84b7f31d79fb4b8d698abe54400a83ecf110483067,0.0901050865650177,8.952316217124462,500170752,100663296,0,0," The 4 buses can hold 4 * 60 = 240 employees. The 6 minibusses can hold 6 * 30 = 180 employees. The 10 minivans can hold 10 * 15 = 150 employees. So, the total number of employees that can join the day trip is 240 + 180 + 150 = 570. The answer is 570.
+
+"
+424,joint,570,570,boundary,318,108,e84ec21e3f4daaaddc0e0228f96cb1539debf5d9ad54c85dc4ad7fd8baa3534e,a6040432be5cf2302f9b6e84b7f31d79fb4b8d698abe54400a83ecf110483067,0.08703893423080444,5.131875973194838,500170752,100663296,107,107," The 4 buses can hold 4 * 60 = 240 employees. The 6 minibusses can hold 6 * 30 = 180 employees. The 10 minivans can hold 10 * 15 = 150 employees. So, the total number of employees that can join the day trip is 240 + 180 + 150 = 570. The answer is 570.
+
+"
+424,full,570,570,boundary,318,103,e84ec21e3f4daaaddc0e0228f96cb1539debf5d9ad54c85dc4ad7fd8baa3534e,8a4c8f9757818e5ec4e614daf829b143052c10f75dae01aa3077022832c3a851,0.08706355839967728,8.711370680481195,500170752,402653184,0,0," The 4 buses can hold 4 * 60 = 240 employees. The 6 minibusses can hold 6 * 30 = 180 employees. The 10 minivans can hold 10 * 15 = 150 employees. In total, 240 + 180 + 150 = 570 employees can join the day trip. The answer is 570.
+
+"
+587,joint,30,,boundary,346,206,0d868889b21e56238eadcf3b922f6e177bd7894661009022bdeeb167aaced18f,7ec77f99331343f404c919e6f9355d88d5138bc667d95092e5f4268bff8bbd8c,0.09416799247264862,9.99296797439456,544210944,100663296,201,205," Let $r$, $b$, and $g$ be the number of red, blue, and green jelly beans, respectively. We are given that $r = 0.99b$ and $g = 1.01b$. We are also given that $r + b + g = 4500$. Substituting for $r$ and $g$, we have $0.99b + b + 1.01b = 4500$. Combining like terms, we have $3b = 4500$, so $b = 1500$. Thus, $r = 0.99(1500) = 1485$ and $g = 1.01(1500) = 1515$. Therefore, the jar contains $1515 - 1485 = 30$ more green jelly beans than red jelly beans.
+
+"
+587,full,30,30,boundary,346,246,0d868889b21e56238eadcf3b922f6e177bd7894661009022bdeeb167aaced18f,73b612ff86fc1fac8505dbd0ee7ec12bc4b3dba4868fb3110377dc3fbd532c9a,0.08958708122372627,21.199696458876133,544210944,402653184,0,0," Let $r$, $b$, and $g$ be the number of red, blue, and green jelly beans, respectively. We are given that $r = 0.99b$ and $g = 1.01b$. We also know that $r + b + g = 4500$. Substituting the expressions for $r$ and $g$ in terms of $b$, we get $0.99b + b + 1.01b = 4500$. Simplifying, we get $3b = 4500$, so $b = 1500$. Now we can find $r$ and $g$: $r = 0.99b = 0.99(1500) = 1485$ and $g = 1.01b = 1.01(1500) = 1515$. The difference between the number of green and red jelly beans is $g - r = 1515 - 1485 = 30$. The answer is 30.
+
+"
+587,shared,30,,boundary,346,206,0d868889b21e56238eadcf3b922f6e177bd7894661009022bdeeb167aaced18f,7ec77f99331343f404c919e6f9355d88d5138bc667d95092e5f4268bff8bbd8c,0.08836483210325241,17.05785607919097,544210944,100663296,0,0," Let $r$, $b$, and $g$ be the number of red, blue, and green jelly beans, respectively. We are given that $r = 0.99b$ and $g = 1.01b$. We are also given that $r + b + g = 4500$. Substituting for $r$ and $g$, we have $0.99b + b + 1.01b = 4500$. Combining like terms, we have $3b = 4500$, so $b = 1500$. Thus, $r = 0.99(1500) = 1485$ and $g = 1.01(1500) = 1515$. Therefore, the jar contains $1515 - 1485 = 30$ more green jelly beans than red jelly beans.
+
+"
+1165,full,1248,1248,boundary,328,163,fdc89d762a574cfc42bf255d843cc4883b6bf394004b38c74af659fa904a9ff1,080a0635f9cd5fd7d9da60a69381eda8cc32efacef7c3b64d0b5fa80012c21df,0.09404672682285309,13.862717006355524,515899392,402653184,0,0," The first two complexes have 200 apartments each, so they have 200 + 200 = 400 apartments combined. The last complex is 60% bigger than the other two combined, so it has 400 * 1.6 = 640 apartments. John collects garbage 3 times a week from each place, so he collects 3 * (200 + 200 + 640) = 3 * 1040 = 3120 times a week. He gets paid $.40 per collection for each apartment, so he makes 3120 * .40 = $1248 a week. The answer is $1248.
+
+"
+1165,shared,1248,1248,boundary,328,226,fdc89d762a574cfc42bf255d843cc4883b6bf394004b38c74af659fa904a9ff1,d9c2d5e9c8fc6dcf6242308f648ce85148a29a12777d3be664e5021bd97b96d5,0.08761081844568253,18.823009304702282,515899392,100663296,0,0," The first two complexes have 200 apartments each, so they have 200 + 200 = 400 apartments combined. The last complex is 60% bigger than the other two combined, so it has 400 + (0.6 * 400) = 400 + 240 = 640 apartments. John collects garbage 3 times a week from each place, so he collects 3 * 400 = 1200 times from the first two complexes and 3 * 640 = 1920 times from the last complex. He gets paid $.40 per collection for each apartment, so he makes 1200 * .40 = $480 from the first two complexes and 1920 * .40 = $768 from the last complex. In total, he makes $480 + $768 = $1248 in a week. The answer is $1248.
+
+"
+1165,joint,1248,1248,boundary,328,226,fdc89d762a574cfc42bf255d843cc4883b6bf394004b38c74af659fa904a9ff1,d9c2d5e9c8fc6dcf6242308f648ce85148a29a12777d3be664e5021bd97b96d5,0.09436647966504097,10.83468709141016,515899392,100663296,223,225," The first two complexes have 200 apartments each, so they have 200 + 200 = 400 apartments combined. The last complex is 60% bigger than the other two combined, so it has 400 + (0.6 * 400) = 400 + 240 = 640 apartments. John collects garbage 3 times a week from each place, so he collects 3 * 400 = 1200 times from the first two complexes and 3 * 640 = 1920 times from the last complex. He gets paid $.40 per collection for each apartment, so he makes 1200 * .40 = $480 from the first two complexes and 1920 * .40 = $768 from the last complex. In total, he makes $480 + $768 = $1248 in a week. The answer is $1248.
+
+"
+1209,shared,29,29,boundary,416,214,8b57eff40aa33bc8f6217fc7b14b126b00d0ae2484a3191d651a95ac6bc690eb,ecbfa1f8e7c027abdea392e07fbfdd433e98bf3992a9408cca8884640b0102f9,0.09653076156973839,17.668081499636173,654311424,100663296,0,0," The low setting removes 1 liter of water per day. The medium setting removes twice as much water per day as the low setting, so it removes 2 * 1 = 2 liters of water per day. The high setting removes twice as much water per day as the medium setting, so it removes 2 * 2 = 4 liters of water per day. 
+Brian ran the dehumidifier for 3 days on the low setting, so it removed 3 * 1 = 3 liters of water. 
+He ran it for 3 days on the medium setting, so it removed 3 * 2 = 6 liters of water. 
+He ran it for 5 days on the high setting, so it removed 5 * 4 = 20 liters of water. 
+The total amount of water that the dehumidifier removed from the air in his basement is 3 + 6 + 20 = 29 liters. The answer is 29.
+
+"
+1209,joint,29,29,boundary,416,214,8b57eff40aa33bc8f6217fc7b14b126b00d0ae2484a3191d651a95ac6bc690eb,ecbfa1f8e7c027abdea392e07fbfdd433e98bf3992a9408cca8884640b0102f9,0.08880969509482384,10.30980647355318,654311424,100663296,211,213," The low setting removes 1 liter of water per day. The medium setting removes twice as much water per day as the low setting, so it removes 2 * 1 = 2 liters of water per day. The high setting removes twice as much water per day as the medium setting, so it removes 2 * 2 = 4 liters of water per day. 
+Brian ran the dehumidifier for 3 days on the low setting, so it removed 3 * 1 = 3 liters of water. 
+He ran it for 3 days on the medium setting, so it removed 3 * 2 = 6 liters of water. 
+He ran it for 5 days on the high setting, so it removed 5 * 4 = 20 liters of water. 
+The total amount of water that the dehumidifier removed from the air in his basement is 3 + 6 + 20 = 29 liters. The answer is 29.
+
+"
+1209,full,29,29,boundary,416,206,8b57eff40aa33bc8f6217fc7b14b126b00d0ae2484a3191d651a95ac6bc690eb,6d59b99313dfd3d252ea93ac308fbb878df40ac5a917189d687c27e60b2b1436,0.08821264281868935,17.66787539795041,654311424,402653184,0,0," The low setting removes 1 liter of water per day. The medium setting removes twice as much water per day as the low setting, so it removes 2 liters of water per day. The high setting removes twice as much water per day as the medium setting, so it removes 4 liters of water per day. 
+Brian ran the dehumidifier for 3 days on the low setting, so it removed 3 * 1 = 3 liters of water. 
+He ran it for an additional 3 days on the medium setting, so it removed 3 * 2 = 6 liters of water. 
+He ran it for an additional 5 days on the high setting, so it removed 5 * 4 = 20 liters of water. 
+The total amount of water that the dehumidifier removed from the air in his basement is 3 + 6 + 20 = 29 liters. The answer is 29.
+
+"
+746,joint,28,28,boundary,347,89,1503539e624c61f33e1219912f227e8f860377e078d78992f1141c6a06071a38,7a58535c3a548cd327f80bd50fd25ae3bb415f9f8b64c24d7d831165cf370bd5,0.09343095496296883,4.325548198074102,545783808,100663296,86,88," The first amusement park costs 26 * 2 + 12 * 2 = 52 + 24 = 76 dollars. The second amusement park costs 14 * 2 + 10 * 2 = 28 + 20 = 48 dollars. They can save 76 - 48 = 28 dollars. The answer is 28.
+
+"
+746,full,28,28,boundary,347,89,1503539e624c61f33e1219912f227e8f860377e078d78992f1141c6a06071a38,d2908ade77d5a413b772c8adf4ad1c6cc539a8ce483d02580ce3b1852dbbe20f,0.09117833897471428,7.786153092980385,545783808,402653184,0,0," The first amusement park costs 26 * 2 + 12 * 2 = 52 + 24 = 76 dollars. The second amusement park costs 14 * 2 + 10 * 2 = 28 + 20 = 48 dollars. They will save 76 - 48 = 28 dollars. The answer is 28.
+
+"
+746,shared,28,28,boundary,347,89,1503539e624c61f33e1219912f227e8f860377e078d78992f1141c6a06071a38,7a58535c3a548cd327f80bd50fd25ae3bb415f9f8b64c24d7d831165cf370bd5,0.0882691852748394,7.338745903223753,545783808,100663296,0,0," The first amusement park costs 26 * 2 + 12 * 2 = 52 + 24 = 76 dollars. The second amusement park costs 14 * 2 + 10 * 2 = 28 + 20 = 48 dollars. They can save 76 - 48 = 28 dollars. The answer is 28.
+
+"
+196,full,120,120,boundary,296,51,c35e8e8a6c15eb8d6faee95376c81258c78c49e4cb6581bb465f66b74983d7b5,2022a27d9b7669ef3f182f19741fce9a742767a0f359322f504bc26848376656,0.09014341235160828,4.278361674398184,465567744,402653184,0,0," 40 restaurants will receive 40 * 2 = 80 pounds of carrots. 200 - 80 = 120 pounds of carrots will not be used. The answer is 120.
+
+"
+196,shared,120,120,boundary,296,63,c35e8e8a6c15eb8d6faee95376c81258c78c49e4cb6581bb465f66b74983d7b5,c1db3b77d505a54633b90bc3f294785e3f064aaa7b4983663a139f7b4512f633,0.08729559928178787,5.130583580583334,465567744,100663296,0,0," 40 restaurants are to receive 2 pounds of carrots each. So 40 * 2 = 80 pounds of carrots will be used. 200 - 80 = 120 pounds of carrots will not be used. The answer is 120.
+
+"
+196,joint,120,120,boundary,296,63,c35e8e8a6c15eb8d6faee95376c81258c78c49e4cb6581bb465f66b74983d7b5,c1db3b77d505a54633b90bc3f294785e3f064aaa7b4983663a139f7b4512f633,0.08763102442026138,2.9594429805874825,465567744,100663296,62,62," 40 restaurants are to receive 2 pounds of carrots each. So 40 * 2 = 80 pounds of carrots will be used. 200 - 80 = 120 pounds of carrots will not be used. The answer is 120.
+
+"
+108,shared,50,50,boundary,334,96,803b81fae6ccb0eea1c5bce684c0f49e7bdf679ed963a80019122919e0ae028a,f7dc0420dd2763a963eac7e3ec07d60efab746ea0ee6f2ce8d7b3e6dc1ae8467,0.09068645909428596,7.914640609174967,525336576,100663296,0,0," Henry dropped 5 cookies, so he had 110 + 5 = 115 cookies before he dropped them. He baked 15 more than he meant to, so he meant to bake 115 - 15 = 100 cookies. He wanted to bake twice as many as last year, so last year he baked 100 / 2 = 50 cookies. The answer is 50.
+
+"
+108,joint,50,50,boundary,334,96,803b81fae6ccb0eea1c5bce684c0f49e7bdf679ed963a80019122919e0ae028a,a18fd988debd861f27b297f43d4dd2ea9e93ff2550625de62cc24428f27a44a6,0.0876440517604351,4.705988340079784,525336576,100663296,92,95," Henry dropped 5 cookies, so he had 110 + 5 = 115 cookies before he dropped them. He baked 15 more than he meant to, so he meant to bake 115 - 15 = 100 cookies. He wanted to bake twice as many as last year, so he baked 100 / 2 = 50 cookies last year. The answer is 50.
+
+"
+108,full,50,50,boundary,334,99,803b81fae6ccb0eea1c5bce684c0f49e7bdf679ed963a80019122919e0ae028a,a09ca6bdc30007c9712f25ef6140955738443eab492581e2a04c255e5a5b03ca,0.08872229605913162,8.43578915297985,525336576,402653184,0,0," Henry dropped 5 cookies, so he had 110 + 5 = 115 cookies before he dropped them. He baked 15 more cookies than he meant to, so he meant to bake 115 - 15 = 100 cookies. He wanted to bake twice as many as he did last year, so he baked 100 / 2 = 50 cookies last year. The answer is 50.
+
+"
+1086,joint,131250,,limit,376,256,e763a3a17b3e10a79f1467901722b79a71220135781d1d0bd81af52d0e6af754,f6aa5b4a230913050cf34199b2322931460a09cc84bcf06b23481a3145fe4e73,0.09669070318341255,12.275091420859098,591396864,100663296,253,255," Marcel sold 300 bikes in total. Half of them were Trekking bikes, so he sold 300 / 2 = 150 Trekking bikes. 15% of the bikes were BMX, so he sold 300 * 15% = 45 BMX bikes. The rest of the bikes were MTB, so he sold 300 - 150 - 45 = 105 MTB bikes. The price of one MTB is $500, so Marcel earned 105 * $500 = $52500 from selling MTB bikes. The price of one BMX is half the price of an MTB, so it is $500 / 2 = $250. Marcel earned 45 * $250 = $11250 from selling BMX bikes. The price of one Trekking bike is $450, so Marcel earned 150 * $450 = $67500 from selling Trekking bikes. In total, Marcel earned $52500 + $11250 + $"
+1086,full,131250,,limit,376,256,e763a3a17b3e10a79f1467901722b79a71220135781d1d0bd81af52d0e6af754,5e926f365d37601624446f2b979b09acf15e25c9c2ebe5819ae0aca9269ccc23,0.08871014416217804,22.202490217983723,591396864,402653184,0,0," Marcel sold 300 bikes in total. Half of them were Trekking bikes, so he sold 300 / 2 = 150 Trekking bikes. 15% of the bikes were BMX, so he sold 300 * 0.15 = 45 BMX bikes. The rest of the bikes were MTB, so he sold 300 - 150 - 45 = 105 MTB bikes. The price of one MTB is $500, so Marcel earned 105 * $500 = $52,500 from selling MTB bikes. The price of one BMX is half the price of an MTB, so it is $500 / 2 = $250. Marcel earned 45 * $250 = $11,250 from selling BMX bikes. The price of one Trekking bike is $450, so Marcel earned 150 * $450 = $67,500 from selling Trekking bikes. In total, Marcel earned $52,500 + $11"
+1086,shared,131250,,limit,376,256,e763a3a17b3e10a79f1467901722b79a71220135781d1d0bd81af52d0e6af754,f6aa5b4a230913050cf34199b2322931460a09cc84bcf06b23481a3145fe4e73,0.0930321216583252,21.22668355703354,591396864,100663296,0,0," Marcel sold 300 bikes in total. Half of them were Trekking bikes, so he sold 300 / 2 = 150 Trekking bikes. 15% of the bikes were BMX, so he sold 300 * 15% = 45 BMX bikes. The rest of the bikes were MTB, so he sold 300 - 150 - 45 = 105 MTB bikes. The price of one MTB is $500, so Marcel earned 105 * $500 = $52500 from selling MTB bikes. The price of one BMX is half the price of an MTB, so it is $500 / 2 = $250. Marcel earned 45 * $250 = $11250 from selling BMX bikes. The price of one Trekking bike is $450, so Marcel earned 150 * $450 = $67500 from selling Trekking bikes. In total, Marcel earned $52500 + $11250 + $"
+975,full,20,20,boundary,296,68,4cc18c53cb7f0a1cddd01f9e006b3e83dad08cf38125f633a3ae82382ced1126,841defc768f8ca45ee78df75b10ab9dbfb6b58d2da7d235ead8649553abe1234,0.08722703903913498,5.817247275263071,465567744,402653184,0,0," Robert has 30 cherries. Richard has 30 - 10 = 20 cherries. Jerry has 60 - 30 - 20 = 10 cherries. Robert has 30 - 10 = 20 more cherries than Jerry. The answer is 20.
+
+"
+975,shared,20,20,boundary,296,68,4cc18c53cb7f0a1cddd01f9e006b3e83dad08cf38125f633a3ae82382ced1126,841defc768f8ca45ee78df75b10ab9dbfb6b58d2da7d235ead8649553abe1234,0.08888525515794754,5.6350694596767426,465567744,100663296,0,0," Robert has 30 cherries. Richard has 30 - 10 = 20 cherries. Jerry has 60 - 30 - 20 = 10 cherries. Robert has 30 - 10 = 20 more cherries than Jerry. The answer is 20.
+
+"
+975,joint,20,20,boundary,296,68,4cc18c53cb7f0a1cddd01f9e006b3e83dad08cf38125f633a3ae82382ced1126,841defc768f8ca45ee78df75b10ab9dbfb6b58d2da7d235ead8649553abe1234,0.08881669491529465,3.265561155974865,465567744,100663296,67,67," Robert has 30 cherries. Richard has 30 - 10 = 20 cherries. Jerry has 60 - 30 - 20 = 10 cherries. Robert has 30 - 10 = 20 more cherries than Jerry. The answer is 20.
+
+"
+1066,shared,14,14,boundary,301,141,dfd5776118fe64bdbbb9f61576a86d9838e57d3d91d99e0833f1644258ab37b2,46269fe00ddf1db094cfe34d48696a205421b1d9f7262e88fd1c31ab488d4a4f,0.09268827736377716,11.63900775834918,473432064,100663296,0,0," The glee club ate 70% of 20 pizzas, which is 0.7 * 20 = 14 pizzas. They have 20 - 14 = 6 pizzas left. The football team ordered 2 * 20 = 40 pizzas and ate 80% of them, which is 0.8 * 40 = 32 pizzas. They have 40 - 32 = 8 pizzas left. In total, they have 6 + 8 = 14 pizzas left. The answer is 14.
+
+"
+1066,joint,14,14,boundary,301,141,dfd5776118fe64bdbbb9f61576a86d9838e57d3d91d99e0833f1644258ab37b2,46269fe00ddf1db094cfe34d48696a205421b1d9f7262e88fd1c31ab488d4a4f,0.0967046432197094,6.917244371026754,473432064,100663296,140,140," The glee club ate 70% of 20 pizzas, which is 0.7 * 20 = 14 pizzas. They have 20 - 14 = 6 pizzas left. The football team ordered 2 * 20 = 40 pizzas and ate 80% of them, which is 0.8 * 40 = 32 pizzas. They have 40 - 32 = 8 pizzas left. In total, they have 6 + 8 = 14 pizzas left. The answer is 14.
+
+"
+1066,full,14,14,boundary,301,141,dfd5776118fe64bdbbb9f61576a86d9838e57d3d91d99e0833f1644258ab37b2,1f918a2447d4061becf483e1474d528758c63d8c86089bccad4fb1936e481358,0.0878230445086956,12.021847039461136,473432064,402653184,0,0," The glee club ate 70% of 20 pizzas, which is 0.7 * 20 = 14 pizzas. They have 20 - 14 = 6 pizzas left. The football team ordered 2 * 20 = 40 pizzas and ate 80% of them, which is 0.8 * 40 = 32 pizzas. They have 40 - 32 = 8 pizzas left. In total, there are 6 + 8 = 14 pizzas left. The answer is 14.
+
+"
+200,joint,55,55,boundary,304,78,e4240791578ab8331a38fdcddd19275049b4987127fd1c1ac98da775c95e4a10,0355ace33f796ffd4f68584556cda135031c886a9a4e63264e37553ae1f0757f,0.09095760062336922,3.759635753929615,478150656,100663296,76,77," Baldur gets 5 pails of water in the morning and 6 pails in the afternoon. So he gets 5 + 6 = 11 pails of water every day. Each pail contains 5 liters of water. So he gets 11 * 5 = 55 liters of water every day. The answer is 55.
+
+"
+200,full,55,55,boundary,304,78,e4240791578ab8331a38fdcddd19275049b4987127fd1c1ac98da775c95e4a10,44f37b1415abd569619525e54b2b962b83831936eacdddf3fc2a404b9341a9cd,0.09151384979486465,6.581694342195988,478150656,402653184,0,0," Baldur gets 5 pails of water every morning and 6 pails of water every afternoon. So he gets 5 + 6 = 11 pails of water every day. Each pail contains 5 liters of water, so he gets 11 * 5 = 55 liters of water every day. The answer is 55.
+
+"
+200,shared,55,55,boundary,304,78,e4240791578ab8331a38fdcddd19275049b4987127fd1c1ac98da775c95e4a10,0355ace33f796ffd4f68584556cda135031c886a9a4e63264e37553ae1f0757f,0.08726043626666069,6.368556097149849,478150656,100663296,0,0," Baldur gets 5 pails of water in the morning and 6 pails in the afternoon. So he gets 5 + 6 = 11 pails of water every day. Each pail contains 5 liters of water. So he gets 11 * 5 = 55 liters of water every day. The answer is 55.
+
+"
+348,full,10,10,boundary,320,97,fb69f0e103f5bf784b698b7ebe60cf04ef38220227f7b6494978ad031c7dbaca,7f59c9ca84257c57cb0f9d46bc16916d8cb05bfa355fb8b5e71a1403fbec6733,0.09408008307218552,8.25223234668374,503316480,402653184,0,0," Originally, the factory made 10 * $100 = $1000 per day. Now, they make 5 * $220 = $1100 per day. The difference is $1100 - $1000 = $100. The percentage increase is ($100 / $1000) * 100% = 10%. The answer is 10%.
+
+"
+348,shared,10,10,boundary,320,97,fb69f0e103f5bf784b698b7ebe60cf04ef38220227f7b6494978ad031c7dbaca,7f59c9ca84257c57cb0f9d46bc16916d8cb05bfa355fb8b5e71a1403fbec6733,0.08956236019730568,7.95483798161149,503316480,100663296,0,0," Originally, the factory made 10 * $100 = $1000 per day. Now, they make 5 * $220 = $1100 per day. The difference is $1100 - $1000 = $100. The percentage increase is ($100 / $1000) * 100% = 10%. The answer is 10%.
+
+"
+348,joint,10,10,boundary,320,97,fb69f0e103f5bf784b698b7ebe60cf04ef38220227f7b6494978ad031c7dbaca,7f59c9ca84257c57cb0f9d46bc16916d8cb05bfa355fb8b5e71a1403fbec6733,0.08763909712433815,4.620840951800346,503316480,100663296,96,96," Originally, the factory made 10 * $100 = $1000 per day. Now, they make 5 * $220 = $1100 per day. The difference is $1100 - $1000 = $100. The percentage increase is ($100 / $1000) * 100% = 10%. The answer is 10%.
+
+"
+207,shared,2600,2600,boundary,310,91,e0ccbd9a14065a764ba4f4c0b12741d6f4753944e58e832d16ec6412d38a9b52,7cb7c39351144f8703bbf111b8a065ec1a377cfaec911fc88ba203f9916bbbde,0.08890076726675034,7.60655715316534,487587840,100663296,0,0," Each chocolate bar weighs 40g. Each candied apple weighs 40 / 2 = 20g. There are 25 chocolate bars and 80 candied apples. The total weight is 25 * 40 + 80 * 20 = 1000 + 1600 = 2600g. The answer is 2600.
+
+"
+207,joint,2600,2600,boundary,310,91,e0ccbd9a14065a764ba4f4c0b12741d6f4753944e58e832d16ec6412d38a9b52,7cb7c39351144f8703bbf111b8a065ec1a377cfaec911fc88ba203f9916bbbde,0.0966668576002121,4.4460841827094555,487587840,100663296,89,90," Each chocolate bar weighs 40g. Each candied apple weighs 40 / 2 = 20g. There are 25 chocolate bars and 80 candied apples. The total weight is 25 * 40 + 80 * 20 = 1000 + 1600 = 2600g. The answer is 2600.
+
+"
+207,full,2600,2600,boundary,310,110,e0ccbd9a14065a764ba4f4c0b12741d6f4753944e58e832d16ec6412d38a9b52,7a56c860fa227b83598000b12096c03dbb0283972a93169e66b3e70d7222d2b5,0.08734254911541939,9.375908259302378,487587840,402653184,0,0," Each chocolate bar weighs 40g. Each candied apple weighs 40 / 2 = 20g. The total weight of the chocolate bars is 25 * 40 = 1000g. The total weight of the candied apples is 80 * 20 = 1600g. The total weight of the candy is 1000 + 1600 = 2600g. The answer is 2600.
+
+"
+134,joint,720,720,boundary,281,66,5241e8b99d844d93097fb072726bca02174ecd5a23cc29092a5eef0aa61afa1e,0cda2e016a4e5cff9977fb65b12746bc15b3d10a708dbe0f110e26412e17fc5b,0.09462850540876389,3.15989625826478,441974784,100663296,64,65," Tom gets 4 car washes a month. So in a year, he gets 4 * 12 = 48 car washes. Each car wash costs $15. So he pays 48 * 15 = $720 in a year. The answer is $720.
+
+"
+134,full,720,720,boundary,281,62,5241e8b99d844d93097fb072726bca02174ecd5a23cc29092a5eef0aa61afa1e,2c25f3f4669e0bd0e2ba25d27ef544da1dfb573611653d7172835c92864b75fa,0.09136722981929779,5.2409725822508335,441974784,402653184,0,0," Tom gets 4 car washes a month. Each car wash costs $15. So he pays 4 * $15 = $60 a month. In a year, he pays $60 * 12 = $720. The answer is $720.
+
+"
+134,shared,720,720,boundary,281,66,5241e8b99d844d93097fb072726bca02174ecd5a23cc29092a5eef0aa61afa1e,0cda2e016a4e5cff9977fb65b12746bc15b3d10a708dbe0f110e26412e17fc5b,0.087247084826231,5.361626211553812,441974784,100663296,0,0," Tom gets 4 car washes a month. So in a year, he gets 4 * 12 = 48 car washes. Each car wash costs $15. So he pays 48 * 15 = $720 in a year. The answer is $720.
+
+"
+173,full,18000,18000,boundary,335,189,f8968c5cdc7f23f54a68c3ae033ebd792fee476ae41f55eda74ec1e4d0a203c4,bc6789c0c60eb145d5f419080a0d1467c8b385795b84a2d089370a20af636bf8,0.0904039777815342,16.05360245704651,526909440,402653184,0,0," Jessica's student loan minimum is $300/month. She wants to pay 50% more, so she pays $300 + $150 = $450/month. Her credit card minimum is $200/month. She wants to pay 50% more, so she pays $200 + $100 = $300/month. Her mortgage minimum is $500/month. She wants to pay 50% more, so she pays $500 + $250 = $750/month. In total, she pays $450 + $300 + $750 = $1500/month. In a year, she pays $1500 * 12 = $18000. The answer is $18000.
+
+"
+173,shared,18000,18000,boundary,335,171,f8968c5cdc7f23f54a68c3ae033ebd792fee476ae41f55eda74ec1e4d0a203c4,e5ec5f9a336e1c7442b47758a324a632cf4d7fbfb95b311289e6cebc1e0c9c1f,0.08939582854509354,14.295684956014156,526909440,100663296,0,0," Jessica's student loan minimum is $300/month. She wants to pay 50% more, so she pays $300 * 1.5 = $450/month. Her credit card's minimum is $200/month, so she pays $200 * 1.5 = $300/month. Her mortgage's minimum is $500/month, so she pays $500 * 1.5 = $750/month. In total, she pays $450 + $300 + $750 = $1500/month. In a year, she pays $1500 * 12 = $18000. The answer is $18000.
+
+"
+173,joint,18000,18000,boundary,335,171,f8968c5cdc7f23f54a68c3ae033ebd792fee476ae41f55eda74ec1e4d0a203c4,e5ec5f9a336e1c7442b47758a324a632cf4d7fbfb95b311289e6cebc1e0c9c1f,0.08862810581922531,8.392878957092762,526909440,100663296,169,170," Jessica's student loan minimum is $300/month. She wants to pay 50% more, so she pays $300 * 1.5 = $450/month. Her credit card's minimum is $200/month, so she pays $200 * 1.5 = $300/month. Her mortgage's minimum is $500/month, so she pays $500 * 1.5 = $750/month. In total, she pays $450 + $300 + $750 = $1500/month. In a year, she pays $1500 * 12 = $18000. The answer is $18000.
+
+"
+808,shared,12,12,boundary,307,149,ec53b846cc21f3e861aa13b4a5e93a35a3a68b113328278f31fc95f2a7a0696d,2e5ddbe6dc7db8e849b2f3d779fd34d1273cccd5c744439220bb06619733a9b2,0.09059309959411621,12.298558611422777,482869248,100663296,0,0," There are 10 quarts of tea left. 4 students drank 1.5 quarts each, so they drank 4 * 1.5 = 6 quarts. 16 students drank 2 quarts each, so they drank 16 * 2 = 32 quarts. In total, they drank 6 + 32 = 38 quarts. So, there were 38 + 10 = 48 quarts at the beginning of the party. Since 1 gallon = 4 quarts, there were 48 / 4 = 12 gallons of tea at the beginning of the party. The answer is 12.
+
+"
+808,joint,12,12,boundary,307,150,ec53b846cc21f3e861aa13b4a5e93a35a3a68b113328278f31fc95f2a7a0696d,6e77ca962111e17cacec7aac5d3bb7c5c80ee65b7fb5f12b6162f36bb7318468,0.08914917334914207,7.2161613665521145,482869248,100663296,147,149," There are 10 quarts of tea left. 4 students drank 1.5 quarts each, so they drank 4 * 1.5 = 6 quarts. 16 students drank 2 quarts each, so they drank 16 * 2 = 32 quarts. In total, they drank 6 + 32 = 38 quarts. So, there were 38 + 10 = 48 quarts at the beginning of the party. Since there are 4 quarts in a gallon, there were 48 / 4 = 12 gallons of tea at the beginning of the party. The answer is 12.
+
+"
+808,full,12,12,boundary,307,151,ec53b846cc21f3e861aa13b4a5e93a35a3a68b113328278f31fc95f2a7a0696d,1b2897d16c0b35fd70aeca4662f8e4107a237650d2ba9cc9227e4045a5f34859,0.0869939923286438,13.015213821083307,482869248,402653184,0,0," There are 10 quarts of tea left. 4 students drank 1.5 quarts each, so they drank 4 * 1.5 = 6 quarts. 16 students drank 2 quarts each, so they drank 16 * 2 = 32 quarts. In total, they drank 6 + 32 = 38 quarts. So, there were 38 + 10 = 48 quarts of tea at the beginning of the party. Since 1 gallon = 4 quarts, there were 48 / 4 = 12 gallons of tea at the beginning of the party. The answer is 12.
+
+"
+1121,joint,35,35,boundary,292,55,a7e80809fbbfd4574859993ee8ba8e8944a67b1eb8a6c0f8ec96bb2a4c376c32,32ae8c7a513d25473bc85cda75e56d8b9a23e0c182c85476305bb373f9e6e99d,0.08752219378948212,2.667487021535635,459276288,100663296,52,54," Sofie will walk 10 * 7 = 70 miles in 7 days. Since Sofie will walk twice as far as Brian, Brian will walk 70 / 2 = 35 miles. The answer is 35.
+
+"
+1121,full,35,35,boundary,292,55,a7e80809fbbfd4574859993ee8ba8e8944a67b1eb8a6c0f8ec96bb2a4c376c32,32ae8c7a513d25473bc85cda75e56d8b9a23e0c182c85476305bb373f9e6e99d,0.08710630238056183,4.618043527007103,459276288,402653184,0,0," Sofie will walk 10 * 7 = 70 miles in 7 days. Since Sofie will walk twice as far as Brian, Brian will walk 70 / 2 = 35 miles. The answer is 35.
+
+"
+1121,shared,35,35,boundary,292,55,a7e80809fbbfd4574859993ee8ba8e8944a67b1eb8a6c0f8ec96bb2a4c376c32,32ae8c7a513d25473bc85cda75e56d8b9a23e0c182c85476305bb373f9e6e99d,0.09349936991930008,4.463184401392937,459276288,100663296,0,0," Sofie will walk 10 * 7 = 70 miles in 7 days. Since Sofie will walk twice as far as Brian, Brian will walk 70 / 2 = 35 miles. The answer is 35.
+
+"
+474,full,80,80,boundary,294,74,1acd283f63a1e242a5cdef51eb28508912b46a1d7efc79b2c191ad7d9213bb91,137d26e78e69a74eaa16184dc532dd94fd6de76e88695a9ff540c40ec034c343,0.08922955766320229,6.238523080945015,462422016,402653184,0,0," Let x be the total number of students. Since three-fourths of the students have desktop computers, one-fourth of the students do not have desktop computers. So, (1/4)x = 20. Solving for x, we get x = 20 * 4 = 80. The answer is 80.
+
+"
+474,shared,80,80,boundary,294,69,1acd283f63a1e242a5cdef51eb28508912b46a1d7efc79b2c191ad7d9213bb91,95e7c53f546d2e2cf025399d680aede83647f5d86d74ecdffa37b2296d609485,0.08714530616998672,5.630226220935583,462422016,100663296,0,0," Let x be the total number of students. Then 3/4x have desktop computers and 1/4x do not. Since 20 students do not have desktop computers, 1/4x = 20. Solving for x, we get x = 80. The answer is 80.
+
+"
+474,joint,80,80,boundary,294,69,1acd283f63a1e242a5cdef51eb28508912b46a1d7efc79b2c191ad7d9213bb91,95e7c53f546d2e2cf025399d680aede83647f5d86d74ecdffa37b2296d609485,0.08850276097655296,3.6758729480206966,462422016,100663296,65,68," Let x be the total number of students. Then 3/4x have desktop computers and 1/4x do not. Since 20 students do not have desktop computers, 1/4x = 20. Solving for x, we get x = 80. The answer is 80.
+
+"
+234,shared,21,3,boundary,306,83,c6f21e41f319f9f95238c1ae771c47f5efd38f8c47909d2f4684010882097d26,f0b6c9c6ae6eaa401d81bc28e82004f423df5a4477f2eb94069c73b597288a3b,0.09833690524101257,6.949048209935427,481296384,100663296,0,0," Steve eats 6 tomatoes per day. His girlfriend eats half as much, so she eats 6 / 2 = 3 tomatoes per day. Together, they eat 6 + 3 = 9 tomatoes per day. Since a vine can produce 3 tomatoes per week, they need 9 / 3 = 3 vines to produce enough tomatoes for them. The answer is 3.
+
+"
+234,joint,21,3,boundary,306,82,c6f21e41f319f9f95238c1ae771c47f5efd38f8c47909d2f4684010882097d26,2e853ee35caba0ca982a842d1a73ead32439e04c9d683035b214e4e35a550036,0.08678266033530235,3.9721059016883373,481296384,100663296,79,81," Steve eats 6 tomatoes per day. His girlfriend eats half as much, so she eats 6 / 2 = 3 tomatoes per day. Together, they eat 6 + 3 = 9 tomatoes per day. Since a vine produces 3 tomatoes per week, they need 9 / 3 = 3 vines to produce enough tomatoes for them. The answer is 3.
+
+"
+234,full,21,21,boundary,306,105,c6f21e41f319f9f95238c1ae771c47f5efd38f8c47909d2f4684010882097d26,db1503f96648c5997a8a0b3268cdeb0eca8316e28a9be8624998ecc02c82ebbc,0.08799480274319649,8.925764732062817,481296384,402653184,0,0," Steve eats 6 tomatoes per day. His girlfriend eats half as much, so she eats 6 / 2 = 3 tomatoes per day. Together, they eat 6 + 3 = 9 tomatoes per day. Since there are 7 days in a week, they eat 9 * 7 = 63 tomatoes per week. A vine can produce 3 tomatoes per week, so Steve needs 63 / 3 = 21 vines. The answer is 21.
+
+"
+591,joint,220,220,boundary,376,115,90b8643f520d5140e66bae71cd92865c184cb22f41297123e7fb48b0d68e6d31,c1bb402c78cb07c850e129cf686dc8d1aeb7b729b70b61da85082ba9d3d36882,0.08843923732638359,5.542518753558397,591396864,100663296,113,114," The Affenpinscher weighed 10 pounds. The Dachshund weighed twice as much as the Affenpinscher, so it weighed 2 * 10 = 20 pounds. The Papillon weighed one-fourth as much as the Dachshund, so it weighed 20 / 4 = 5 pounds. The Mastiff weighed 44 times the weight of the Papillon, so it weighed 44 * 5 = 220 pounds. The answer is 220.
+
+"
+591,full,220,220,boundary,376,108,90b8643f520d5140e66bae71cd92865c184cb22f41297123e7fb48b0d68e6d31,d68d1d3f2abac26a51b4d1ac649d1506e210dff1e474abcbb22879638bba3049,0.09328588098287582,9.11784017458558,591396864,402653184,0,0," The Affenpinscher weighed 10 pounds. The Dachshund weighed twice as much, so it weighed 2 * 10 = 20 pounds. The Papillon weighed one-fourth as much as the Dachshund, so it weighed 20 / 4 = 5 pounds. The Mastiff weighed 44 times the weight of the Papillon, so it weighed 44 * 5 = 220 pounds. The answer is 220.
+
+"
+591,shared,220,220,boundary,376,115,90b8643f520d5140e66bae71cd92865c184cb22f41297123e7fb48b0d68e6d31,c1bb402c78cb07c850e129cf686dc8d1aeb7b729b70b61da85082ba9d3d36882,0.08891845121979713,9.385949317365885,591396864,100663296,0,0," The Affenpinscher weighed 10 pounds. The Dachshund weighed twice as much as the Affenpinscher, so it weighed 2 * 10 = 20 pounds. The Papillon weighed one-fourth as much as the Dachshund, so it weighed 20 / 4 = 5 pounds. The Mastiff weighed 44 times the weight of the Papillon, so it weighed 44 * 5 = 220 pounds. The answer is 220.
+
+"

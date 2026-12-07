@@ -1,0 +1,102 @@
+{
+  "model": "inkling-2-mini",
+  "budget_gib": 120,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "protocol_hash": "8d861037adcfb3acae7fc8cf181544f4f3ca4d39c762c7e99b924068d3f78710",
+  "grids": {
+    "full": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      111,
+      128,
+      192,
+      256,
+      384,
+      416,
+      483
+    ],
+    "spec": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      95,
+      96,
+      128,
+      192,
+      256,
+      384,
+      416
+    ],
+    "shared": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      117,
+      128,
+      192,
+      256,
+      384,
+      483,
+      512,
+      577
+    ],
+    "joint": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      109,
+      128,
+      192,
+      256,
+      384,
+      483
+    ]
+  },
+  "capacities": {
+    "full": {
+      "feasible": 483,
+      "first_failure": 489,
+      "largest_stream_feasible": 483
+    },
+    "spec": {
+      "feasible": 416,
+      "first_failure": 422,
+      "largest_stream_feasible": 416
+    },
+    "shared": {
+      "feasible": 577,
+      "first_failure": 585,
+      "largest_stream_feasible": 577
+    },
+    "joint": {
+      "feasible": 483,
+      "first_failure": 490,
+      "largest_stream_feasible": 483
+    }
+  }
+}

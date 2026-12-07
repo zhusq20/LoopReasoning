@@ -1,0 +1,21 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 120,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "joint",
+  "batch": 131,
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796620541.3297436,
+  "finished_unix": 1796620541.8170133,
+  "gpu_activity": {
+    "pid": 239248,
+    "interval_seconds": 0.25,
+    "samples": 3,
+    "peak_device_used_bytes": 128952893440,
+    "peak_own_used_bytes": 128310050816,
+    "foreign_samples": []
+  }
+}

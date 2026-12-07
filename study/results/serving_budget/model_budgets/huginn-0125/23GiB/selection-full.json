@@ -1,0 +1,44 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 23,
+  "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+  "cap": 256,
+  "prompt_width": 384,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "full",
+  "status": "selected",
+  "batch": 7,
+  "calibration_tokens_s": 112.33005994073204,
+  "finalists": [
+    {
+      "batch": 8,
+      "calibration_tokens_s": 122.7552275047315
+    },
+    {
+      "batch": 7,
+      "calibration_tokens_s": 112.33005994073204
+    },
+    {
+      "batch": 6,
+      "calibration_tokens_s": 98.93878727932149
+    }
+  ],
+  "largest_tested_feasible": 8,
+  "first_larger_failure": 9,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8
+  ],
+  "initial_selection_batch": 8,
+  "confirmation_failures": [
+    {
+      "batch": 8,
+      "repeat": 0,
+      "reason": "evaluation allocation failure"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "exact_tokens_hits_and_admissions": true,
+  "checks": {
+    "inkling-2-mini": {
+      "full": {
+        "row_ticks": 300,
+        "emitted": 300,
+        "admissions": 12,
+        "repairs": 0,
+        "rejected": 0
+      },
+      "spec": {
+        "row_ticks": 300,
+        "emitted": 250,
+        "admissions": 11,
+        "repairs": 50,
+        "rejected": 41
+      },
+      "shared": {
+        "row_ticks": 300,
+        "emitted": 300,
+        "admissions": 12,
+        "repairs": 0,
+        "rejected": 0
+      },
+      "joint": {
+        "row_ticks": 300,
+        "emitted": 254,
+        "admissions": 11,
+        "repairs": 46,
+        "rejected": 36
+      }
+    },
+    "tml-d24-varloop-research": {
+      "full": {
+        "row_ticks": 300,
+        "emitted": 300,
+        "admissions": 12,
+        "repairs": 0,
+        "rejected": 0
+      },
+      "spec": {
+        "row_ticks": 300,
+        "emitted": 270,
+        "admissions": 12,
+        "repairs": 30,
+        "rejected": 19
+      },
+      "shared": {
+        "row_ticks": 300,
+        "emitted": 300,
+        "admissions": 12,
+        "repairs": 0,
+        "rejected": 0
+      },
+      "joint": {
+        "row_ticks": 300,
+        "emitted": 270,
+        "admissions": 12,
+        "repairs": 30,
+        "rejected": 19
+      }
+    }
+  },
+  "source_sha256": {
+    "continuous_kv_decode.py": "12f0abf9e9bdd89d9fc560f9e7d045129a3eaef39c9889bed077645a2d36d8c3",
+    "inkling_continuous_stages.py": "942bfb8bc893a7d4c8663c0506b0c6569ca8163dd94e18afcf671ec0eb305ed6",
+    "recurrent_serving.py": "d49c6dff7dbe45270fcde74215e460d04333a7bfd62f79241c623e9b05d00046",
+    "check_inkling_buffers.py": "0f7ff917de940e929b5b670b802315222fee7cef30fd2182fb512b528c7a6b2f"
+  }
+}

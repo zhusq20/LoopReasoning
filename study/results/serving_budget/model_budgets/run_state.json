@@ -1,0 +1,191 @@
+{
+  "dispatcher": 83153,
+  "inkling_diagnostics": 404023,
+  "inkling_length_control": 404024,
+  "first_repeat_finisher": 427124,
+  "previous_dispatcher": 7982,
+  "diagnostic_priority_change": {
+    "interrupted_pid": 463889,
+    "model": "huginn-0125",
+    "budget_gib": 63,
+    "recorded_unix": 1796600812.070262,
+    "reason": "Prioritize ready Inkling diagnostics; completed Huginn calibration records are reused on resume."
+  },
+  "gpu_ownership_watch": 509184,
+  "memory_invalidation": [
+    {
+      "model": "dory1.0-4b-bf16",
+      "budget_gib": 15,
+      "reason": "Unexplained large external-memory readings: preserve raw records and rerun with device-ownership monitoring. Parcae was also interrupted for API diagnostics.",
+      "cutoff_unix": 1796600523.297489,
+      "entire_point": false,
+      "anomalous_records": [
+        [
+          1796600608.565941,
+          "confirm-full-37-0.json",
+          63217008640
+        ],
+        [
+          1796600799.161337,
+          "confirm-spec-36-0.json",
+          37136826368
+        ],
+        [
+          1796600607.1732078,
+          "probe-joint.json",
+          11048255488
+        ],
+        [
+          1796600606.6796494,
+          "probe-shared.json",
+          8204517376
+        ],
+        [
+          1796600583.297489,
+          "retune-spec-27.json",
+          6520504320
+        ]
+      ],
+      "archive": "/ossfs/workspace/LoopReasoning/study/results/serving_budget/model_budgets/invalidated/dory1.0-4b-bf16/15GiB-1796602203"
+    },
+    {
+      "model": "ouro-2.6b",
+      "budget_gib": 41,
+      "reason": "Unexplained large external-memory readings: preserve raw records and rerun with device-ownership monitoring. Parcae was also interrupted for API diagnostics.",
+      "cutoff_unix": 1796600535.039495,
+      "entire_point": false,
+      "anomalous_records": [
+        [
+          1796600618.1737382,
+          "search-joint-11.json",
+          65389658112
+        ],
+        [
+          1796600659.268149,
+          "search-joint-2.json",
+          65393852416
+        ],
+        [
+          1796600595.039495,
+          "search-joint-22.json",
+          40393703424
+        ],
+        [
+          1796600640.2557356,
+          "search-joint-5.json",
+          65393852416
+        ]
+      ],
+      "archive": "/ossfs/workspace/LoopReasoning/study/results/serving_budget/model_budgets/invalidated/ouro-2.6b/41GiB-1796602203"
+    },
+    {
+      "model": "parcae-770m",
+      "budget_gib": 10,
+      "reason": "Unexplained large external-memory readings: preserve raw records and rerun with device-ownership monitoring. Parcae was also interrupted for API diagnostics.",
+      "cutoff_unix": null,
+      "entire_point": true,
+      "anomalous_records": [
+        [
+          1796600995.257976,
+          "capacity-full-19.json",
+          9643163648
+        ],
+        [
+          1796600994.868174,
+          "capacity-full-20.json",
+          7420182528
+        ],
+        [
+          1796600994.4785163,
+          "capacity-full-22.json",
+          5524357120
+        ],
+        [
+          1796600994.066882,
+          "capacity-full-27.json",
+          3922132992
+        ],
+        [
+          1796602080.7113929,
+          "confirm-full-7-0.json",
+          8355512320
+        ],
+        [
+          1796601111.4892786,
+          "search-full-1.json",
+          65691648000
+        ],
+        [
+          1796600995.6682749,
+          "search-full-18.json",
+          63751782400
+        ],
+        [
+          1796601096.2592263,
+          "search-full-3.json",
+          65691648000
+        ],
+        [
+          1796601079.8809144,
+          "search-full-8.json",
+          30304305152
+        ],
+        [
+          1796601014.2313857,
+          "search-full-9.json",
+          65173651456
+        ],
+        [
+          1796601418.6888757,
+          "search-shared-11.json",
+          65219788800
+        ],
+        [
+          1796601503.286005,
+          "search-shared-2.json",
+          65217691648
+        ],
+        [
+          1796601397.822754,
+          "search-shared-22.json",
+          65207205888
+        ],
+        [
+          1796601487.6088572,
+          "search-shared-4.json",
+          65217691648
+        ],
+        [
+          1796601373.75958,
+          "search-shared-45.json",
+          12411404288
+        ],
+        [
+          1796601470.9087331,
+          "search-shared-9.json",
+          20862926848
+        ]
+      ],
+      "archive": "/ossfs/workspace/LoopReasoning/study/results/serving_budget/model_budgets/invalidated/parcae-770m/10GiB-1796602203"
+    }
+  ],
+  "ownership_guard_started_unix": 1796602744.3027039,
+  "inkling_length_control_status": "Stopped old helper and affected control; unified dispatcher now owns remaining controls.",
+  "scheduling_changes": [
+    {
+      "recorded_unix": 1796606708.1955054,
+      "previous_dispatcher": 7982,
+      "new_dispatcher": 83153,
+      "reason": "Start longer remaining checkpoints before shorter ones to reduce the scheduling tail; running benchmark children continue.",
+      "methodology_changed": false
+    }
+  ],
+  "gpu_ownership_watch_status": "stopped after all GPU measurements completed",
+  "measurements_completed_unix": 1796613686.5313792,
+  "completed_main_points": 84,
+  "completed_length_controls": 8,
+  "completed_profiles": 2,
+  "dispatcher_status": "completed",
+  "report_status": "audited and exported",
+  "report_completed_unix": 1796613895.8132055
+}

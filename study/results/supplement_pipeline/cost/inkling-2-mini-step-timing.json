@@ -1,0 +1,6949 @@
+{
+  "model": "inkling-2-mini",
+  "full_depth": 3,
+  "draft_depth": 1,
+  "questions_per_benchmark": 32,
+  "timed_tokens_per_question": 23,
+  "method": "Fresh eager GPU replay on the 64 original short prompts using their tokenized prompt digests. Each arm followed its own greedy trajectory. All token IDs, proposal counts, acceptances and loop step counts were compared to its frozen formal E1 records. Both arms for a question shared one physical GPU and their order alternated. Non-overlapping CUDA stream event intervals partition post-prefill wall time. All rows include two warmed paths. Non-pipeline stages start at stream input, first recurrent layer or first message for a later pass, and first coda layer. Pipeline stages are start(), advance() and shallow/full top(). Coda includes final readout and prediction retrieval. Remaining time is wall time outside those three categories. It includes verifier finalization for non-pipeline. CUDA stream elapsed times include time waiting for the host to submit further work.",
+  "note": "Step totals count sequential recurrent rounds; a pipeline call with span=2 advances two rounds. Per-question stage measurements are a separate instrumented replay of E1. Step-time comparison uses sums over all questions. Intervals for pipeline minus non-pipeline ms/token resample paired questions within each benchmark.",
+  "summary": {
+    "nonpipe": {
+      "steps": 3344,
+      "original_ms_per_token": 104.34733348159605,
+      "original_ms_per_step": 45.93279751342984,
+      "instrumented_ms_per_token": 104.16796132314788,
+      "instrumented_ms_per_step": 45.85383943411294,
+      "stage_totals": {
+        "prelude": {
+          "calls": 1656,
+          "ms_per_step": 6.90650262045518,
+          "ms_per_generated_token": 15.689772257338399
+        },
+        "recurrent": {
+          "calls": 3344,
+          "ms_per_step": 31.842829795545367,
+          "ms_per_generated_token": 72.33860247031502
+        },
+        "coda_and_readout": {
+          "calls": 1656,
+          "ms_per_step": 6.975369971049459,
+          "ms_per_generated_token": 15.846220912492793
+        },
+        "remaining": {
+          "calls": 812,
+          "ms_per_step": 0.12913704706293544,
+          "ms_per_generated_token": 0.29336568300166854
+        }
+      },
+      "stage_shapes": {
+        "coda/draft/1": {
+          "calls": 243,
+          "ms_per_call": 13.62535652506008
+        },
+        "coda/draft/2": {
+          "calls": 569,
+          "ms_per_call": 14.466912135508023
+        },
+        "coda/target/1": {
+          "calls": 32,
+          "ms_per_call": 13.553595006465912
+        },
+        "coda/target/2": {
+          "calls": 812,
+          "ms_per_call": 13.976955052079825
+        },
+        "core_first/draft/1": {
+          "calls": 243,
+          "ms_per_call": 25.8556201134199
+        },
+        "core_first/draft/2": {
+          "calls": 569,
+          "ms_per_call": 26.49733343610445
+        },
+        "core_first/target/1": {
+          "calls": 32,
+          "ms_per_call": 25.565273106098175
+        },
+        "core_first/target/2": {
+          "calls": 812,
+          "ms_per_call": 26.17495734585917
+        },
+        "core_later/target/1": {
+          "calls": 64,
+          "ms_per_call": 36.290004432201385
+        },
+        "core_later/target/2": {
+          "calls": 1624,
+          "ms_per_call": 37.393971696863034
+        },
+        "finish_verify": {
+          "calls": 812,
+          "ms_per_call": 0.46058333074224406
+        },
+        "pre/draft/1": {
+          "calls": 243,
+          "ms_per_call": 13.667660112734195
+        },
+        "pre/draft/2": {
+          "calls": 569,
+          "ms_per_call": 14.137853394493277
+        },
+        "pre/target/1": {
+          "calls": 32,
+          "ms_per_call": 13.541759967803955
+        },
+        "pre/target/2": {
+          "calls": 812,
+          "ms_per_call": 13.911734550457282
+        }
+      }
+    },
+    "pipeline": {
+      "steps": 2206,
+      "original_ms_per_token": 117.21727109524299,
+      "original_ms_per_step": 78.21569494659914,
+      "instrumented_ms_per_token": 117.43422227395375,
+      "instrumented_ms_per_step": 78.36046019368084,
+      "stage_totals": {
+        "prelude": {
+          "calls": 2067,
+          "ms_per_step": 12.614988486980808,
+          "ms_per_generated_token": 18.905342800461728
+        },
+        "recurrent": {
+          "calls": 2195,
+          "ms_per_step": 45.43562500366598,
+          "ms_per_generated_token": 68.09170431935269
+        },
+        "coda_and_readout": {
+          "calls": 3247,
+          "ms_per_step": 20.23039905957925,
+          "ms_per_generated_token": 30.31811163412488
+        },
+        "remaining": {
+          "calls": 0,
+          "ms_per_step": 0.07944764345479033,
+          "ms_per_generated_token": 0.119063520014448
+        }
+      },
+      "stage_shapes": {
+        "core/0": {
+          "calls": 367,
+          "ms_per_call": 26.388871476176
+        },
+        "core/1,0": {
+          "calls": 356,
+          "ms_per_call": 46.52249346958118
+        },
+        "core/1/span2": {
+          "calls": 11,
+          "ms_per_call": 77.74893951416016
+        },
+        "core/2": {
+          "calls": 53,
+          "ms_per_call": 39.33916077523861
+        },
+        "core/2,1": {
+          "calls": 64,
+          "ms_per_call": 45.963414311409
+        },
+        "core/2,1,0": {
+          "calls": 1344,
+          "ms_per_call": 50.671423273427145
+        },
+        "draft_coda": {
+          "calls": 1775,
+          "ms_per_call": 13.728801620913224
+        },
+        "pre": {
+          "calls": 2067,
+          "ms_per_call": 13.463311370236896
+        },
+        "target_coda": {
+          "calls": 1472,
+          "ms_per_call": 13.763340657819873
+        }
+      }
+    }
+  },
+  "pipeline_minus_nonpipe": {
+    "recurrent": {
+      "ms_per_token": -4.246898150962331,
+      "paired_95_ci_ms_per_token": [
+        -5.355727666033351,
+        -3.144330007356146
+      ]
+    },
+    "prelude": {
+      "ms_per_token": 3.215570543123328,
+      "paired_95_ci_ms_per_token": [
+        2.6829084081494288,
+        3.763941853946965
+      ]
+    },
+    "coda_and_readout": {
+      "ms_per_token": 14.471890721632086,
+      "paired_95_ci_ms_per_token": [
+        14.111902885786865,
+        14.794721622165778
+      ]
+    },
+    "remaining": {
+      "ms_per_token": -0.17430216298722057,
+      "paired_95_ci_ms_per_token": [
+        -0.1851229493263299,
+        -0.16421971990443446
+      ]
+    }
+  },
+  "representative_recurrent_kernel_counts": {
+    "question": 900,
+    "phase": "test",
+    "nonpipe_target_two_adjacent_positions": {
+      "first": {
+        "kernels": 2246,
+        "copies_or_memsets": 48
+      },
+      "later": {
+        "kernels": 3614,
+        "copies_or_memsets": 48
+      }
+    },
+    "pipeline_by_zero_based_round_of_each_position": {
+      "0": {
+        "kernels": 1644,
+        "copies_or_memsets": 74
+      },
+      "1,0": {
+        "kernels": 2984,
+        "copies_or_memsets": 51
+      },
+      "2,1,0": {
+        "kernels": 3662,
+        "copies_or_memsets": 49
+      }
+    }
+  },
+  "questions": [
+    {
+      "phase": "math",
+      "id": 2,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.4668920040130615,
+          "original_decode_s": 2.4904037825763226,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 382.29356479644775
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 104.03497505187988
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 352.5101146697998
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 182.07971572875977
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1046.2466201782227
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 312.19881534576416
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.64643096923828
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.55763244628906
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.3136415109038353,
+          "original_decode_s": 2.2788038291037083,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 40.061856269836426
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 76.70713806152344
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 39.82368087768555
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 163.8306245803833
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 321.225341796875
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 899.0051155090332
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 163.1627836227417
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.09235206246376
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 123.55574226379395
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 233.84121894836426
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 121.86822414398193
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.361984252929688
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.952512741088867
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.02425384521484
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.318528175354004
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 14,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.16478605940938,
+          "original_decode_s": 2.158731058239937,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 26.81932830810547
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.72118377685547
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.642751693725586
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 161.87731266021729
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 308.6176643371582
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 887.1926383972168
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 162.92767906188965
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.697312027215958
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 137.117826461792
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 260.8536319732666
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 136.55615997314453
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.410602103918791,
+          "original_decode_s": 2.3760486766695976,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 362.5489273071289
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 79.18550300598145
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 348.04540824890137
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 138.81052780151367
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1073.6169815063477
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 318.4606695175171
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 48.555137634277344
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.975040435791016
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 33,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.497727297246456,
+          "original_decode_s": 2.5716041028499603,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 392.3780460357666
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 106.09836769104004
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 355.96259212493896
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 189.57081604003906
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1051.7460441589355
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.04886531829834
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.61564636230469
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.62508773803711
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.2245625779032707,
+          "original_decode_s": 2.262010306119919,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.34943962097168
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.72070503234863
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.998432159423828
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 165.32470512390137
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 311.44643211364746
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 915.069164276123
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 172.63507175445557
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 8.80291211605072
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 142.8472318649292
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 264.50348472595215
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 137.9567995071411
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 106,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.724121566861868,
+          "original_decode_s": 2.7150394916534424,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 32,
+              "ms": 436.69203186035156
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 158.6090259552002
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 384.2524175643921
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 229.63542938232422
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1067.8937301635742
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 320.3489923477173
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.691551208496094
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 78.15328216552734
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.4908549413084984,
+          "original_decode_s": 2.5183339454233646,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 53.84150505065918
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 104.01529502868652
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.665184020996094
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 181.58851432800293
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 334.8115177154541
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 960.8164215087891
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 178.49881839752197
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.9970239996910095
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 128.36419200897217
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 235.77446746826172
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 128.3789758682251
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.328927993774414
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.515968322753906
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.98118209838867
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.320511817932129
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 121,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.140742290765047,
+          "original_decode_s": 3.1167869679629803,
+          "steps": 41,
+          "stages": {
+            "pre": {
+              "calls": 39,
+              "ms": 510.40537452697754
+            },
+            "core/0": {
+              "calls": 9,
+              "ms": 232.1312656402588
+            },
+            "draft_coda": {
+              "calls": 31,
+              "ms": 418.5069103240967
+            },
+            "core/1,0": {
+              "calls": 9,
+              "ms": 531.6993293762207
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1050.5755577087402
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 311.4278745651245
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.66672134399414
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.051902770996094
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.6330185793340206,
+          "original_decode_s": 2.700745303183794,
+          "steps": 59,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 7,
+              "ms": 92.96185493469238
+            },
+            "core_first/draft/1": {
+              "calls": 7,
+              "ms": 175.9416961669922
+            },
+            "coda/draft/1": {
+              "calls": 7,
+              "ms": 92.23404693603516
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 192.44316864013672
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 363.06387519836426
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1022.6197471618652
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 187.66931343078613
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.7317759692668915
+            },
+            "pre/draft/2": {
+              "calls": 7,
+              "ms": 99.10662460327148
+            },
+            "core_first/draft/2": {
+              "calls": 7,
+              "ms": 181.57004928588867
+            },
+            "coda/draft/2": {
+              "calls": 7,
+              "ms": 94.4489917755127
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.278112411499023
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.348703384399414
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.39158248901367
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.244223594665527
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 144,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.5252931378781796,
+          "original_decode_s": 2.4540573433041573,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 391.7709445953369
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 106.28928184509277
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 358.81731128692627
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 185.46217727661133
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1074.0628356933594
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 320.5988779067993
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.497535705566406
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.20809555053711
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.2486300989985466,
+          "original_decode_s": 2.108633082360029,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 28.025792121887207
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 52.39273643493652
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.340672492980957
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 169.81020736694336
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 318.2558078765869
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 915.1825942993164
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 176.17376136779785
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.8846399784088135
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 144.81116676330566
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 268.8708801269531
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 142.00470542907715
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 150,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.7320256158709526,
+          "original_decode_s": 2.671603783965111,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 441.4268798828125
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 158.5259838104248
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 385.17785358428955
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 275.9854393005371
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1062.855094909668
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 318.74409770965576
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.9686393737793
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.035743713378906
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.475689548999071,
+          "original_decode_s": 2.6431595645844936,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 66.92534351348877
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 129.72528076171875
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 66.5219841003418
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 176.1655044555664
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 337.352352142334
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 958.5446090698242
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 175.77763175964355
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.736384004354477
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 110.46956825256348
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 211.74380683898926
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 111.88608264923096
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.45580768585205
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.42451286315918
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.82483291625977
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.283040046691895
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 152,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.8732939027249813,
+          "original_decode_s": 2.796215083450079,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 574.0685167312622
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 159.31587409973145
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 388.0826225280762
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 280.85823822021484
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1065.9387245178223
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.9042854309082
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.50511932373047
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.84729766845703
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.510300938040018,
+          "original_decode_s": 2.5243983045220375,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 67.88172817230225
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 129.15177536010742
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 68.91510391235352
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 180.07420921325684
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 340.1167049407959
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 975.2609901428223
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 178.3778247833252
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.6839039623737335
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 115.98540687561035
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 212.1050910949707
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 109.72329616546631
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.591744422912598
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.817888259887695
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 73.09497833251953
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.61193561553955
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 170,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.1510613076388836,
+          "original_decode_s": 2.12827942147851,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 26.648831367492676
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.16864013671875
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.228384017944336
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 164.93660640716553
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 306.56918716430664
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 880.949821472168
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 162.32009601593018
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.8532480001449585
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 135.9162244796753
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 257.15299224853516
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 134.52217483520508
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.4055408276617527,
+          "original_decode_s": 2.3290385380387306,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 362.68428802490234
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 86.04275131225586
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 345.4546871185303
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 139.94457626342773
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1067.6502304077148
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.5387849807739
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.17331314086914
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.529502868652344
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 172,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.649586148560047,
+          "original_decode_s": 2.445571407675743,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 72.87033653259277
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 133.56457710266113
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 71.62579250335693
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 192.52367973327637
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 353.0457286834717
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 1029.5843124389648
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 196.71072006225586
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 8.450239896774292
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.23667240142822
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 229.4156150817871
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 113.63308715820312
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.687871932983398
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.2076473236084
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 81.26937484741211
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.748384475708008
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 3.156896438449621,
+          "original_decode_s": 2.9977379627525806,
+          "steps": 41,
+          "stages": {
+            "pre": {
+              "calls": 39,
+              "ms": 530.9956111907959
+            },
+            "core/0": {
+              "calls": 9,
+              "ms": 252.38969612121582
+            },
+            "draft_coda": {
+              "calls": 31,
+              "ms": 438.91161346435547
+            },
+            "core/1,0": {
+              "calls": 9,
+              "ms": 422.1094055175781
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1103.3829154968262
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 321.66003227233887
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.76870346069336
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.62451171875
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 184,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.4214459508657455,
+          "original_decode_s": 2.4622898548841476,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 28,
+              "ms": 362.2273588180542
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 101.97737503051758
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 346.21859073638916
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 134.9144287109375
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1042.5935440063477
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 310.191517829895
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.25075149536133
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 76.82838439941406
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.2267084643244743,
+          "original_decode_s": 2.2711166329681873,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 26.160767555236816
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 49.56288146972656
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 25.94713592529297
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 161.10656070709229
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 301.12070083618164
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 856.6358108520508
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 158.3504343032837
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.897632002830505
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 134.6382713317871
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 253.86028671264648
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 132.73116779327393
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.15561580657959
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 24.705408096313477
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.09420776367188
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 12.964735984802246
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 204,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.16647569835186,
+          "original_decode_s": 2.4658600352704525,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.100192070007324
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.5536003112793
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.75164794921875
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 167.8910732269287
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 308.5477123260498
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 881.0370483398438
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 162.91625690460205
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.938304007053375
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 141.47900772094727
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 258.25436782836914
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 136.15705680847168
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.141453705728054,
+          "original_decode_s": 2.2700536027550697,
+          "steps": 25,
+          "stages": {
+            "pre": {
+              "calls": 23,
+              "ms": 304.84889698028564
+            },
+            "core/0": {
+              "calls": 1,
+              "ms": 26.350112915039062
+            },
+            "draft_coda": {
+              "calls": 23,
+              "ms": 314.02671909332275
+            },
+            "core/1,0": {
+              "calls": 1,
+              "ms": 46.5931510925293
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1048.8380813598633
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.555871963501
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.781951904296875
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.40220642089844
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 212,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.347722392529249,
+          "original_decode_s": 2.396709132939577,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 54.723039627075195
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 101.68191909790039
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.279648780822754
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 180.93932914733887
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 333.3288631439209
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 957.8694000244141
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 176.1526393890381
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.802944004535675
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 127.33145713806152
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 232.90604400634766
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 122.75615978240967
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.706407755613327,
+          "original_decode_s": 2.7661996111273766,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 438.6942710876465
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 157.10787200927734
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 381.6608657836914
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 271.98230361938477
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1054.6090507507324
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.0873918533325
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.58652877807617
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.92911911010742
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 223,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.3182587176561356,
+          "original_decode_s": 2.2755881920456886,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 40.61990451812744
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 77.38256072998047
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 40.3222713470459
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 164.47270488739014
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 313.01014518737793
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 896.5662078857422
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 164.13011169433594
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.907712042331696
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 128.42508792877197
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 238.03171157836914
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 123.77875232696533
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.575231552124023
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.903200149536133
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.89059066772461
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.481216430664062
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.8541651219129562,
+          "original_decode_s": 2.802641712129116,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 467.0384931564331
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 185.49244689941406
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 402.07795429229736
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 323.68493270874023
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1070.6943092346191
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.13289642333984
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.14886474609375
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.96761703491211
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 240,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.250882811844349,
+          "original_decode_s": 2.314975503832102,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 40.954463958740234
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 74.82268905639648
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 39.26358413696289
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 161.3997106552124
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 303.27222633361816
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 872.1652755737305
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 159.48838329315186
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 6.9235521256923676
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 119.09216117858887
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 232.04342460632324
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 118.50371265411377
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.237983703613281
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 24.90230369567871
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.94364929199219
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.022047996520996
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.554712977260351,
+          "original_decode_s": 2.6329231299459934,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 401.06332778930664
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 127.97311973571777
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 363.55500984191895
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 224.11775970458984
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1042.910213470459
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 309.9939832687378
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.5937614440918
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.01475143432617
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 266,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.1774725429713726,
+          "original_decode_s": 2.1539865732192993,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.315072059631348
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.61734390258789
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.87894344329834
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 168.22803115844727
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 309.50861167907715
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 885.8694114685059
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 164.16912078857422
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.00422403216362
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 138.8268165588379
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 259.32640075683594
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 140.85574436187744
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.378366842865944,
+          "original_decode_s": 2.338602162897587,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 362.05174350738525
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 78.63081550598145
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 341.75673389434814
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 137.69065856933594
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1057.4120063781738
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 314.8858880996704
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.97430419921875
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.522560119628906
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 280,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.9593245051801205,
+          "original_decode_s": 2.990276984870434,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 37,
+              "ms": 497.0251188278198
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 211.13411140441895
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 413.45996856689453
+            },
+            "core/1,0": {
+              "calls": 8,
+              "ms": 367.55129623413086
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1060.2037467956543
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 323.15091037750244
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.25939178466797
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.7861442565918
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.493346255272627,
+          "original_decode_s": 2.5006194785237312,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 67.38995265960693
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 127.53715133666992
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 66.91955184936523
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 177.48992156982422
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 342.8138904571533
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 967.127872467041
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 177.21484851837158
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 8.305824041366577
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 111.0598726272583
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.27478218078613
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 113.77151775360107
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.523072242736816
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.60198402404785
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.03126525878906
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.398207664489746
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 300,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.1637037359178066,
+          "original_decode_s": 3.1347125992178917,
+          "steps": 43,
+          "stages": {
+            "pre": {
+              "calls": 40,
+              "ms": 529.4271993637085
+            },
+            "core/0": {
+              "calls": 10,
+              "ms": 264.21993827819824
+            },
+            "draft_coda": {
+              "calls": 32,
+              "ms": 442.07542610168457
+            },
+            "core/1,0": {
+              "calls": 9,
+              "ms": 417.056640625
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1067.3073692321777
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.8039674758911
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.71807861328125
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 78.14518737792969
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.5281220637261868,
+          "original_decode_s": 2.457283642143011,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 68.08016014099121
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 130.3952980041504
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 68.03603267669678
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 185.34319972991943
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 343.41785621643066
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 981.1297264099121
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 180.7156171798706
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.887807935476303
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 111.76140785217285
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 213.3587188720703
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 110.95574474334717
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.639167785644531
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.05855941772461
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 74.78905487060547
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.671648025512695
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 323,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.7596526108682156,
+          "original_decode_s": 2.754957925528288,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 444.47667026519775
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 159.40182304382324
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 386.43471813201904
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 281.8691215515137
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1078.8717765808105
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 318.8035535812378
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 47.607872009277344
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.472129821777344
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.3902607820928097,
+          "original_decode_s": 2.389077376574278,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 54.98745536804199
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 104.13798141479492
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 54.53632068634033
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 180.9169921875
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 339.83135986328125
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 975.9399375915527
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 180.79648113250732
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.677216023206711
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 130.27660751342773
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 237.45843124389648
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 124.8023042678833
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 341,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.3633540123701096,
+          "original_decode_s": 2.3528805188834667,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 358.05535984039307
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 78.66636848449707
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 339.3447675704956
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 137.48137664794922
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1050.317668914795
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.9108142852783
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.81865692138672
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.38361740112305
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.090753510594368,
+          "original_decode_s": 2.0951169431209564,
+          "steps": 47,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 1,
+              "ms": 13.14140796661377
+            },
+            "core_first/draft/1": {
+              "calls": 1,
+              "ms": 24.95961570739746
+            },
+            "coda/draft/1": {
+              "calls": 1,
+              "ms": 12.993056297302246
+            },
+            "pre/target/2": {
+              "calls": 11,
+              "ms": 148.80384063720703
+            },
+            "core_first/target/2": {
+              "calls": 11,
+              "ms": 279.24095916748047
+            },
+            "core_later/target/2": {
+              "calls": 22,
+              "ms": 801.7475814819336
+            },
+            "coda/target/2": {
+              "calls": 11,
+              "ms": 148.13318347930908
+            },
+            "finish_verify": {
+              "calls": 11,
+              "ms": 4.304864019155502
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 138.86486339569092
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 257.676607131958
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 135.91321563720703
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.595487594604492
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.395519256591797
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.68431854248047
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.510144233703613
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 342,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.2245183661580086,
+          "original_decode_s": 2.237980969250202,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.98796844482422
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 52.52028846740723
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.36137580871582
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 167.47183895111084
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 317.0907230377197
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 905.70947265625
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 167.984769821167
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.076608031988144
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 146.0425901412964
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 266.03043365478516
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 140.42191982269287
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.425084985792637,
+          "original_decode_s": 2.4455111138522625,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 366.86396884918213
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 80.38899040222168
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 345.9289264678955
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 141.49820709228516
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1081.829532623291
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 319.7453451156616
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.573184967041016
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.82281494140625
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 371,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.29743966832757,
+          "original_decode_s": 2.321872618049383,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 40.64912033081055
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 75.88111877441406
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 39.67008018493652
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 170.1346549987793
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 307.6122245788574
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 886.0294456481934
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 163.09276676177979
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.011103957891464
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 126.82396602630615
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 235.37270545959473
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 121.89696025848389
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.701055526733398
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.383520126342773
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.96223831176758
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.341440200805664
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.803445391356945,
+          "original_decode_s": 2.832073774188757,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 34,
+              "ms": 450.0476760864258
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 183.20038223266602
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 393.7401599884033
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 279.3332824707031
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1054.6728286743164
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 314.5264949798584
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.7125129699707
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 79.19718170166016
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 376,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.348623774945736,
+          "original_decode_s": 2.340959921479225,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 41.24156856536865
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 76.87555122375488
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 40.506943702697754
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 176.851167678833
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 314.15836906433105
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 909.4127082824707
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 165.0558385848999
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.260896027088165
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 124.86694526672363
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 238.1697597503662
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 129.31849670410156
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.787839889526367
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.804256439208984
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.84764862060547
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.621184349060059
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.5295227617025375,
+          "original_decode_s": 2.542657122015953,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 389.5254077911377
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 105.09955024719238
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 361.8423681259155
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 185.13680267333984
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1075.8391952514648
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.887583732605
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 52.40934371948242
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.117889404296875
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 396,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.273289494216442,
+          "original_decode_s": 2.308692079037428,
+          "steps": 27,
+          "stages": {
+            "pre": {
+              "calls": 25,
+              "ms": 332.06947135925293
+            },
+            "core/0": {
+              "calls": 2,
+              "ms": 52.832767486572266
+            },
+            "draft_coda": {
+              "calls": 24,
+              "ms": 327.4507532119751
+            },
+            "core/1,0": {
+              "calls": 2,
+              "ms": 93.50726318359375
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1063.2955513000488
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.41740703582764
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.61391830444336
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.959903717041016
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.1513103917241096,
+          "original_decode_s": 2.2952198125422,
+          "steps": 47,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 1,
+              "ms": 13.627936363220215
+            },
+            "core_first/draft/1": {
+              "calls": 1,
+              "ms": 25.850719451904297
+            },
+            "coda/draft/1": {
+              "calls": 1,
+              "ms": 13.436479568481445
+            },
+            "pre/target/2": {
+              "calls": 11,
+              "ms": 151.5659523010254
+            },
+            "core_first/target/2": {
+              "calls": 11,
+              "ms": 285.8109760284424
+            },
+            "core_later/target/2": {
+              "calls": 22,
+              "ms": 821.9970588684082
+            },
+            "coda/target/2": {
+              "calls": 11,
+              "ms": 151.99078464508057
+            },
+            "finish_verify": {
+              "calls": 11,
+              "ms": 4.298143982887268
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 143.4843521118164
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 264.8486728668213
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 146.37302494049072
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.615584373474121
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.989856719970703
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 74.09923553466797
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.517312049865723
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 417,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.3065882436931133,
+          "original_decode_s": 2.353762399405241,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 40.67459201812744
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 76.63577651977539
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 40.20400047302246
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 165.7229127883911
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 312.19439697265625
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 894.8001670837402
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 164.89999866485596
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.144287973642349
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 123.78982448577881
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 234.20825576782227
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 123.19961643218994
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.456640243530273
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.349407196044922
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.1220474243164
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.319487571716309
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.4039895720779896,
+          "original_decode_s": 2.4142752327024937,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 360.8708162307739
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 79.21392059326172
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 348.53020572662354
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 140.22317123413086
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1071.158535003662
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.80121517181396
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.96188735961914
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.95155334472656
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 431,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.936168137937784,
+          "original_decode_s": 2.890600733458996,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 37,
+              "ms": 483.5629463195801
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 210.36614608764648
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 414.80304050445557
+            },
+            "core/1,0": {
+              "calls": 8,
+              "ms": 364.2724151611328
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1059.2207717895508
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.3791084289551
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.66899108886719
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.981407165527344
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.352924093604088,
+          "original_decode_s": 2.3182801119983196,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 53.47455978393555
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 102.04115295410156
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.27577590942383
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 178.92460918426514
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 337.08112144470215
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 961.4542083740234
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 177.2238712310791
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.587008088827133
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 122.55849552154541
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 237.79721641540527
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 122.6624641418457
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 439,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.235031709074974,
+          "original_decode_s": 2.2977324090898037,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 39.28787136077881
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 74.74342346191406
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 39.095584869384766
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 160.69561576843262
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 301.7253761291504
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 860.827579498291
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 159.53968143463135
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.927776038646698
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 119.65945529937744
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 232.0594539642334
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 119.47427177429199
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.317343711853027
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.112064361572266
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.61977767944336
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.156800270080566
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.4630554504692554,
+          "original_decode_s": 2.4314047545194626,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 379.5863370895386
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 103.13407897949219
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 353.8741102218628
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 184.3796157836914
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1046.2821731567383
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 310.87679958343506
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.69327926635742
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 37.73846435546875
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 440,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.7938018515706062,
+          "original_decode_s": 2.812248818576336,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 457.24924755096436
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 182.1476173400879
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 390.8908157348633
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 316.25270080566406
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1044.1249618530273
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.5504608154297
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.81449508666992
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.14342498779297
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.1615965105593204,
+          "original_decode_s": 2.1810633577406406,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 26.69126319885254
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 50.28473663330078
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.463808059692383
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 162.8121919631958
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 307.4383373260498
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 889.3145294189453
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 162.57404708862305
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.828575998544693
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 137.55590534210205
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 257.91142082214355
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 134.91794967651367
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 459,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.3989968672394753,
+          "original_decode_s": 2.364303767681122,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 55.179391860961914
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 102.41318321228027
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 54.01590442657471
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 181.53868865966797
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 340.6739196777344
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 978.2240295410156
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 182.17529678344727
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 6.138175994157791
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 130.72464179992676
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 240.3218879699707
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 126.67750358581543
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.5164743699133396,
+          "original_decode_s": 2.4752167277038097,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 393.33369636535645
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 105.66550636291504
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 357.06995391845703
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 189.8210220336914
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1064.0027160644531
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 318.3054733276367
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.74233627319336
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.79033660888672
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 476,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.6544661298394203,
+          "original_decode_s": 2.5091104432940483,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 75.11017513275146
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 130.4173126220703
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 73.43030452728271
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 188.62166500091553
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 362.4089889526367
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 1033.3687553405762
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 189.95091152191162
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.9392960369586945
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 131.3249921798706
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 217.12841415405273
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 114.1430082321167
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.783743858337402
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.75539207458496
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 78.52495956420898
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.570528030395508
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.637550011277199,
+          "original_decode_s": 2.7193037420511246,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 419.0477418899536
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 131.11820793151855
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 374.3087673187256
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 230.48607635498047
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1074.4274864196777
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 321.25891304016113
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.473182678222656
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.83385467529297
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 481,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.4372624084353447,
+          "original_decode_s": 2.3297014124691486,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 58.647422790527344
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 106.77433586120605
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 56.42118453979492
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 183.8278408050537
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 346.9132499694824
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 995.559139251709
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 185.63657569885254
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 8.70527994632721
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 127.75763130187988
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 239.63798332214355
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 126.4930248260498
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.8466038554906845,
+          "original_decode_s": 2.782147403806448,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 471.1833600997925
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 185.3189754486084
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 397.75433444976807
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 325.4717445373535
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1063.298412322998
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.4867534637451
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.52348709106445
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.84377670288086
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "math",
+      "id": 486,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.81548835337162,
+          "original_decode_s": 2.8819242045283318,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 457.8044481277466
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 181.33341026306152
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 397.6373128890991
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 317.72108459472656
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1048.824806213379
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 312.9333448410034
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 54.60598373413086
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 41.76716613769531
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.4197429940104485,
+          "original_decode_s": 2.5099067203700542,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 65.47574424743652
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 126.20988845825195
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 65.5708475112915
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 176.34745693206787
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 331.09296226501465
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 936.1884841918945
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 172.91628646850586
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.705824047327042
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 108.6355504989624
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 203.52441596984863
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 106.05270481109619
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.123071670532227
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 24.807008743286133
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.08975982666016
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.16870403289795
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 24,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.956687167286873,
+          "original_decode_s": 2.9950545132160187,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 36,
+              "ms": 486.6307182312012
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 218.34460830688477
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 420.56143951416016
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 321.88358306884766
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1067.4015731811523
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.90313720703125
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.26870346069336
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 76.60896301269531
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.498531397432089,
+          "original_decode_s": 2.52535667270422,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 69.30348873138428
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 128.36080169677734
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 68.14089584350586
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 180.56377601623535
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 341.58578872680664
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 964.2075500488281
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 179.72194957733154
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.98319998383522
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.13615989685059
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 209.93939018249512
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 112.78540802001953
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.621248245239258
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.535104751586914
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 72.18035125732422
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.459136009216309
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 58,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.845115028321743,
+          "original_decode_s": 2.8025919422507286,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 473.2611837387085
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 186.37763023376465
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 396.5033960342407
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 320.55690002441406
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1063.542568206787
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.13744163513184
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.90198516845703
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.97407913208008
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.257460333406925,
+          "original_decode_s": 2.2840616069734097,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.452991485595703
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 51.993343353271484
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.144800186157227
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 169.57452774047852
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 317.2549419403076
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 909.7544364929199
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 168.1349754333496
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.985696047544479
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 142.3109130859375
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 263.42112159729004
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 174.55247974395752
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 78,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.121312577277422,
+          "original_decode_s": 3.1510339602828026,
+          "steps": 43,
+          "stages": {
+            "pre": {
+              "calls": 41,
+              "ms": 542.0402231216431
+            },
+            "core/0": {
+              "calls": 10,
+              "ms": 258.7478084564209
+            },
+            "draft_coda": {
+              "calls": 32,
+              "ms": 430.6470060348511
+            },
+            "core/1,0": {
+              "calls": 10,
+              "ms": 449.94989013671875
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1042.1248359680176
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 312.52409648895264
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.432735443115234
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 37.73875045776367
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.7016621492803097,
+          "original_decode_s": 2.702786035835743,
+          "steps": 60,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 8,
+              "ms": 105.77241611480713
+            },
+            "core_first/draft/1": {
+              "calls": 8,
+              "ms": 201.13494491577148
+            },
+            "coda/draft/1": {
+              "calls": 8,
+              "ms": 105.41014385223389
+            },
+            "pre/target/2": {
+              "calls": 15,
+              "ms": 205.63132762908936
+            },
+            "core_first/target/2": {
+              "calls": 15,
+              "ms": 386.0681610107422
+            },
+            "core_later/target/2": {
+              "calls": 30,
+              "ms": 1111.468677520752
+            },
+            "coda/target/2": {
+              "calls": 15,
+              "ms": 203.52332878112793
+            },
+            "finish_verify": {
+              "calls": 15,
+              "ms": 7.447007983922958
+            },
+            "pre/draft/2": {
+              "calls": 7,
+              "ms": 96.13532829284668
+            },
+            "core_first/draft/2": {
+              "calls": 7,
+              "ms": 182.3340187072754
+            },
+            "coda/draft/2": {
+              "calls": 7,
+              "ms": 95.72444725036621
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 117,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.211819216609001,
+          "original_decode_s": 2.154350344091654,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.610880851745605
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 51.3120002746582
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.187711715698242
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 170.14278411865234
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 314.75004959106445
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 901.2301406860352
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 167.43020915985107
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.0314880311489105
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 140.66758251190186
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 263.84204864501953
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 141.6975040435791
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.503426145762205,
+          "original_decode_s": 2.4782592244446278,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 387.77465629577637
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 105.51948738098145
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 357.5689277648926
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 189.62390518188477
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1060.9706268310547
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.1230411529541
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.593536376953125
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.689537048339844
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 136,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.5215494446456432,
+          "original_decode_s": 2.6155142337083817,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 74.2943983078003
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 129.69999885559082
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 67.25340747833252
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 178.65603160858154
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 344.2683811187744
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 974.5053405761719
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 186.17165088653564
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 6.495808035135269
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.04767990112305
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 209.91177558898926
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 110.55228900909424
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.950624465942383
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.02012825012207
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 73.01417541503906
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.685088157653809
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.634165484458208,
+          "original_decode_s": 2.6551779322326183,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 413.12486457824707
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 131.72124862670898
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 372.41273498535156
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 230.02518463134766
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1066.6866607666016
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.82432079315186
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.24038314819336
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 55.503265380859375
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 145,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.25769030302763,
+          "original_decode_s": 2.19643584638834,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 28.242976188659668
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 52.83872032165527
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.538528442382812
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 170.94883251190186
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 321.6986255645752
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 922.2841949462891
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 171.99820613861084
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.350783973932266
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 143.83407878875732
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 270.0329895019531
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 142.03228759765625
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.5056611336767673,
+          "original_decode_s": 2.493257522583008,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 386.70361614227295
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 105.65020751953125
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 356.33888149261475
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 183.77529525756836
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1067.1838722229004
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.25353717803955
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.84873580932617
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 40.3416633605957
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 197,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.2684861682355404,
+          "original_decode_s": 2.3122978322207928,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 39.95753574371338
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 74.96419143676758
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 39.70368003845215
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 162.51059246063232
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 306.2521324157715
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 872.8932685852051
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 167.61744022369385
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.125888019800186
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 123.41094303131104
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 231.33024406433105
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 121.51337623596191
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.31494426727295
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.057472229003906
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.7492790222168
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.204383850097656
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.652713179588318,
+          "original_decode_s": 2.714338518679142,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 427.4577941894531
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 153.2896957397461
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 373.49792098999023
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 270.2112350463867
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1034.8427200317383
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 307.74271869659424
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.74911880493164
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.224769592285156
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 207,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.5667097084224224,
+          "original_decode_s": 2.4587527252733707,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 396.6973123550415
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 107.77401733398438
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 365.46025562286377
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 194.027587890625
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1090.246238708496
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 323.74908924102783
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.24937438964844
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.66691207885742
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.3429878689348698,
+          "original_decode_s": 2.3679710403084755,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.312448501586914
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 51.363840103149414
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 27.04076862335205
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 167.81609630584717
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 313.51759910583496
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 897.230884552002
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 164.70336055755615
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.960479974746704
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 139.88768100738525
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 262.4292182922363
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 285.87248516082764
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 219,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.156918901950121,
+          "original_decode_s": 2.240789368748665,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 27.98857593536377
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 51.07804870605469
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.62284755706787
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 162.96361637115479
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 307.23430252075195
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 878.3548851013184
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 163.500226020813
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.875008016824722
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 138.3532485961914
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 259.3307514190674
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 135.7547206878662
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.3630831465125084,
+          "original_decode_s": 2.4792212210595608,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 359.7400016784668
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 77.77657508850098
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 337.076416015625
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 139.3147201538086
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1048.871238708496
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 314.5154228210449
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.976478576660156
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.384639739990234
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 224,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.0247009210288525,
+          "original_decode_s": 2.8875294290483,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 37,
+              "ms": 513.3652505874634
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 218.09091186523438
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 420.74348640441895
+            },
+            "core/1,0": {
+              "calls": 8,
+              "ms": 402.46022033691406
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1066.8466835021973
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.7172155380249
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.549278259277344
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.82179260253906
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.501639999449253,
+          "original_decode_s": 2.6191721856594086,
+          "steps": 56,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 80.02854442596436
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 151.1568946838379
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 79.39654445648193
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 189.2257604598999
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 357.5311698913574
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1023.7621154785156
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 189.3007688522339
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.568383991718292
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 109.14284706115723
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 205.9420509338379
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 108.61142444610596
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 308,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.5174363404512405,
+          "original_decode_s": 2.4490961879491806,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 68.37084770202637
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 129.1537265777588
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 70.93235206604004
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 178.50137519836426
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 346.38432121276855
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 977.3695983886719
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 179.80316829681396
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.795008063316345
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 111.01827144622803
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 211.9811191558838
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 110.76761531829834
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.587231636047363
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.244096755981445
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 73.10268783569336
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.53212833404541
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.869228348135948,
+          "original_decode_s": 2.763126462697983,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 468.70899391174316
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 186.86687850952148
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 398.81027126312256
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 327.7133140563965
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1082.1337890625
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.289439201355
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.82905578613281
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.965023040771484
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 356,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.3808020167052746,
+          "original_decode_s": 2.328674342483282,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 41.567551612854004
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 78.56012725830078
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 52.453152656555176
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 171.394624710083
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 317.2081928253174
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 906.0792083740234
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 167.92742347717285
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.361600011587143
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 133.31513500213623
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 248.8106231689453
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 129.41545486450195
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.907456398010254
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.036767959594727
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 74.0964469909668
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.728511810302734
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.558638744056225,
+          "original_decode_s": 2.518054898828268,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 397.3849277496338
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 106.5931510925293
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 363.521279335022
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 190.1650276184082
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1089.322654724121
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 323.09545612335205
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.527774810791016
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.376190185546875
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 443,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.961347594857216,
+          "original_decode_s": 2.987717267125845,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 36,
+              "ms": 485.6572790145874
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 212.5825901031494
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 417.7519998550415
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 323.2952651977539
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1074.9053115844727
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 320.5408010482788
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.905792236328125
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 77.70511627197266
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.7747549898922443,
+          "original_decode_s": 2.733851369470358,
+          "steps": 59,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 84.51529598236084
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 157.44662475585938
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 84.0091199874878
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 203.97945594787598
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 384.4290256500244
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1076.133285522461
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 198.9398717880249
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 7.624288022518158
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 119.3471040725708
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 215.4755859375
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 113.45097637176514
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 14.05907154083252
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 26.189664840698242
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 74.20438385009766
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.886176109313965
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 457,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.6480954848229885,
+          "original_decode_s": 2.3627723790705204,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 55.52441596984863
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 103.7626895904541
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 54.480544090270996
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 190.13123226165771
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 345.05981063842773
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 1091.8248481750488
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 298.5287055969238
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 6.346719980239868
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 131.7148780822754
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 242.8567657470703
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 126.85379123687744
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.618227507919073,
+          "original_decode_s": 2.585029613226652,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 416.47145557403564
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 131.63062477111816
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 373.1662721633911
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 229.75522994995117
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1063.1794891357422
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.8792333602905
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.40019226074219
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.00310516357422
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 523,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.2060515359044075,
+          "original_decode_s": 2.987187385559082,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 37,
+              "ms": 504.662784576416
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 214.58803176879883
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 425.826114654541
+            },
+            "core/1,0": {
+              "calls": 8,
+              "ms": 386.29760360717773
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1241.1370697021484
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 338.12915229797363
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 49.89459228515625
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 42.32572937011719
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.685660559684038,
+          "original_decode_s": 2.5338648296892643,
+          "steps": 56,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 85.3011531829834
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 166.5702724456787
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 83.70188808441162
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 201.66720294952393
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 385.89807891845703
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1095.7904930114746
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 204.03913688659668
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.564159989356995
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.49900722503662
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 227.16381072998047
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 115.54304027557373
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 593,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.180726233869791,
+          "original_decode_s": 2.194443706423044,
+          "steps": 48,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 2,
+              "ms": 26.59868812561035
+            },
+            "core_first/draft/1": {
+              "calls": 2,
+              "ms": 51.51500701904297
+            },
+            "coda/draft/1": {
+              "calls": 2,
+              "ms": 26.395583152770996
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 170.54566287994385
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 314.66118240356445
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 884.6694717407227
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 163.39993476867676
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 4.960224002599716
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 137.560959815979
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 262.10217475891113
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 137.44979286193848
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.40322120860219,
+          "original_decode_s": 2.390307702124119,
+          "steps": 29,
+          "stages": {
+            "pre": {
+              "calls": 27,
+              "ms": 367.8592987060547
+            },
+            "core/0": {
+              "calls": 3,
+              "ms": 77.92569541931152
+            },
+            "draft_coda": {
+              "calls": 25,
+              "ms": 347.2486095428467
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 141.3855972290039
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1059.4763145446777
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.72144317626953
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 47.060768127441406
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 42.08403015136719
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 615,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.4229727499186993,
+          "original_decode_s": 2.32513989508152,
+          "steps": 51,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 3,
+              "ms": 39.53244876861572
+            },
+            "core_first/draft/1": {
+              "calls": 3,
+              "ms": 85.81283187866211
+            },
+            "coda/draft/1": {
+              "calls": 3,
+              "ms": 40.93516826629639
+            },
+            "pre/target/2": {
+              "calls": 12,
+              "ms": 173.29756832122803
+            },
+            "core_first/target/2": {
+              "calls": 12,
+              "ms": 331.3118724822998
+            },
+            "core_later/target/2": {
+              "calls": 24,
+              "ms": 921.3319702148438
+            },
+            "coda/target/2": {
+              "calls": 12,
+              "ms": 175.04483222961426
+            },
+            "finish_verify": {
+              "calls": 12,
+              "ms": 5.308544039726257
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 142.12726497650146
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 262.0053768157959
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 123.70681571960449
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.260224342346191
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.481855392456055
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 69.97676849365234
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 12.994208335876465
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.6684369146823883,
+          "original_decode_s": 2.7332923002541065,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 432.58518505096436
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 156.18959999084473
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 376.83622550964355
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 268.86796951293945
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1036.3142166137695
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 309.50713634490967
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.168704986572266
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 41.27446365356445
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 687,
+      "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.1933502852916718,
+          "original_decode_s": 3.0589837059378624,
+          "steps": 41,
+          "stages": {
+            "pre": {
+              "calls": 39,
+              "ms": 645.6760025024414
+            },
+            "core/0": {
+              "calls": 9,
+              "ms": 239.06841468811035
+            },
+            "draft_coda": {
+              "calls": 31,
+              "ms": 425.84902477264404
+            },
+            "core/1,0": {
+              "calls": 9,
+              "ms": 412.9951934814453
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1064.43989944458
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.52563285827637
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.78092956542969
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.72547149658203
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.5121397487819195,
+          "original_decode_s": 2.5371495857834816,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 67.70316791534424
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 128.22249603271484
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 67.356032371521
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 179.32339000701904
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 338.950719833374
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 976.8497314453125
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 179.02054405212402
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.865791976451874
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 111.29142379760742
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 214.48540878295898
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 111.39311981201172
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.517472267150879
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.81065559387207
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 73.03887939453125
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 18.3984317779541
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 744,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.9291363172233105,
+          "original_decode_s": 2.9744038619101048,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 36,
+              "ms": 478.478271484375
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 209.49459266662598
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 411.4617280960083
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 321.56726455688477
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1068.0482597351074
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.37699127197266
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.179969787597656
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 76.58998107910156
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.6561051197350025,
+          "original_decode_s": 2.6961225643754005,
+          "steps": 59,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 80.87977600097656
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 153.56454467773438
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 79.94534397125244
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 190.60223960876465
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 360.89894676208496
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1037.1219520568848
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 192.64854335784912
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.7938240468502045
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 110.7203197479248
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.587007522583
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 109.3152322769165
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.526304244995117
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.32080078125
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.85859298706055
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.331263542175293
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 750,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.8672627583146095,
+          "original_decode_s": 2.9193855449557304,
+          "steps": 39,
+          "stages": {
+            "pre": {
+              "calls": 37,
+              "ms": 479.3082580566406
+            },
+            "core/0": {
+              "calls": 8,
+              "ms": 204.13616180419922
+            },
+            "draft_coda": {
+              "calls": 30,
+              "ms": 400.49775981903076
+            },
+            "core/1,0": {
+              "calls": 8,
+              "ms": 356.00179290771484
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1033.3310356140137
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 308.4040632247925
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.17136001586914
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.5478401184082
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.558907836675644,
+          "original_decode_s": 2.5225931592285633,
+          "steps": 56,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 83.35555171966553
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 150.18233680725098
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 81.77964878082275
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 194.08281421661377
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 366.2213134765625
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1048.785057067871
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 193.30550479888916
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.610047996044159
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 113.8067512512207
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.88153266906738
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 110.9114875793457
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 852,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.5325927399098873,
+          "original_decode_s": 2.5530567578971386,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 66.83212757110596
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 133.23590660095215
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 66.779616355896
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 176.02665615081787
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 338.4686393737793
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 957.1042289733887
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 175.98355197906494
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.808288007974625
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 110.09740924835205
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.25974464416504
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 170.0432939529419
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.344191551208496
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.333791732788086
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.24550247192383
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.148863792419434
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.5708682276308537,
+          "original_decode_s": 2.6948601081967354,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 405.1386909484863
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 129.56643295288086
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 363.58374309539795
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 229.95702362060547
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1044.9566383361816
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 311.5841283798218
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.318302154541016
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.13945770263672
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 872,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.4843905232846737,
+          "original_decode_s": 2.4596999064087868,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 385.00335788726807
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 109.96393394470215
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 354.9209270477295
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 184.91571426391602
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1049.9227485656738
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.5135383605957
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.2534065246582
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.43328094482422
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.429194074124098,
+          "original_decode_s": 2.5313471853733063,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 53.530113220214844
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 107.40611267089844
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 71.42470359802246
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 177.43020820617676
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 337.7516212463379
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 959.1487617492676
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 177.76515007019043
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.720063954591751
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 155.93474960327148
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 255.31363105773926
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 126.8549451828003
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 886,
+      "gpu": "d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.7887152768671513,
+          "original_decode_s": 2.9044366404414177,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 462.76006507873535
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 181.2256622314453
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 389.6101140975952
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 316.4856948852539
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1043.4979782104492
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 309.8849267959595
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.591007232666016
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 37.8006706237793
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.3468048609793186,
+          "original_decode_s": 2.565115660429001,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 53.8406400680542
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 100.59750366210938
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.052032470703125
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 179.98544025421143
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 343.12377738952637
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 951.6745681762695
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 176.3495683670044
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.944159954786301
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 124.48963260650635
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 233.67414665222168
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 123.08035278320312
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 900,
+      "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.531652260571718,
+          "original_decode_s": 2.6541196703910828,
+          "steps": 56,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 80.44483184814453
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 150.63062286376953
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 81.97193622589111
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 191.789568901062
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 360.719425201416
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1033.626609802246
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 190.47023963928223
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.66595196723938
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 114.04409599304199
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 207.1754913330078
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 113.12252902984619
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.7187872789800167,
+          "original_decode_s": 2.756120804697275,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 33,
+              "ms": 439.4843511581421
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 156.37356758117676
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 382.05631828308105
+            },
+            "core/1,0": {
+              "calls": 6,
+              "ms": 274.8153305053711
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1057.7804222106934
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 322.2296314239502
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 44.99488067626953
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.2174072265625
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 915,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.6428120248019695,
+          "original_decode_s": 2.651058278977871,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 418.5220470428467
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 135.53097534179688
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 372.4013776779175
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 231.70819473266602
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1075.3152618408203
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 320.96639919281006
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 46.33443069458008
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 39.36172866821289
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.425725392997265,
+          "original_decode_s": 2.3829230703413486,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 55.39692783355713
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 125.4620475769043
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 54.5285758972168
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 181.777024269104
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 343.8325138092041
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 985.4931564331055
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 181.42787265777588
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.568512052297592
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 126.24931144714355
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 239.34720420837402
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 125.71843242645264
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 969,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "pipeline": {
+          "decode_s": 3.112137760967016,
+          "original_decode_s": 3.2072549760341644,
+          "steps": 43,
+          "stages": {
+            "pre": {
+              "calls": 40,
+              "ms": 520.9168663024902
+            },
+            "core/0": {
+              "calls": 10,
+              "ms": 256.8514232635498
+            },
+            "draft_coda": {
+              "calls": 32,
+              "ms": 436.9705924987793
+            },
+            "core/1,0": {
+              "calls": 9,
+              "ms": 408.3291206359863
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1048.2783279418945
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.0078401565552
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.07619094848633
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 79.56700897216797
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.487177077680826,
+          "original_decode_s": 2.7005787044763565,
+          "steps": 55,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 5,
+              "ms": 68.09920024871826
+            },
+            "core_first/draft/1": {
+              "calls": 5,
+              "ms": 125.81955146789551
+            },
+            "coda/draft/1": {
+              "calls": 5,
+              "ms": 66.54684734344482
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 180.188063621521
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 342.712833404541
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 960.0346870422363
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 181.78406620025635
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 6.492607951164246
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.0197114944458
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.71788787841797
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 110.22150421142578
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.690752029418945
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.407520294189453
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 71.14713668823242
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.28384017944336
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1082,
+      "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.6463870368897915,
+          "original_decode_s": 2.642191968858242,
+          "steps": 59,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 80.82492733001709
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 155.74150466918945
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 80.52284812927246
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 193.3553924560547
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 361.46825218200684
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1025.4175987243652
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 190.37596988677979
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.969087988138199
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 111.04678344726562
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 208.0863037109375
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 109.93059349060059
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.364095687866211
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 24.84499168395996
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 70.36620712280273
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.046719551086426
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 3.2333879098296165,
+          "original_decode_s": 3.221994813531637,
+          "steps": 45,
+          "stages": {
+            "pre": {
+              "calls": 42,
+              "ms": 553.4604473114014
+            },
+            "core/0": {
+              "calls": 11,
+              "ms": 285.18188858032227
+            },
+            "draft_coda": {
+              "calls": 33,
+              "ms": 445.9404468536377
+            },
+            "core/1,0": {
+              "calls": 10,
+              "ms": 451.0011863708496
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1059.0563850402832
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.3918409347534
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.078590393066406
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 76.95484924316406
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1101,
+      "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.697077576071024,
+          "original_decode_s": 2.645242590457201,
+          "steps": 35,
+          "stages": {
+            "pre": {
+              "calls": 32,
+              "ms": 424.08556842803955
+            },
+            "core/0": {
+              "calls": 6,
+              "ms": 156.48700714111328
+            },
+            "draft_coda": {
+              "calls": 28,
+              "ms": 385.5560302734375
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 230.61468887329102
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1060.2132759094238
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 315.81273555755615
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.078529357910156
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 76.45001220703125
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.4154108352959156,
+          "original_decode_s": 2.3132424019277096,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 55.47107219696045
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 104.91251182556152
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.86880016326904
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 181.8991985321045
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 344.7804470062256
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 979.7585945129395
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 184.24915027618408
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 6.214432060718536
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 131.62271976470947
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 245.1519660949707
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 126.46976089477539
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1157,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.3630276769399643,
+          "original_decode_s": 2.2932780012488365,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 53.77248001098633
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 103.61993789672852
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.54358386993408
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 176.54499053955078
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 338.4772777557373
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 969.0343933105469
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 177.94371223449707
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.71600005030632
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 125.09369468688965
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 235.9922218322754
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 122.36576175689697
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.519846122711897,
+          "original_decode_s": 2.4491023533046246,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 29,
+              "ms": 392.69212532043457
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 114.3395824432373
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 364.7301445007324
+            },
+            "core/1,0": {
+              "calls": 4,
+              "ms": 184.93270111083984
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1060.097152709961
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 316.6190719604492
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.43929672241211
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.3177604675293
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1173,
+      "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+      "arms": {
+        "pipeline": {
+          "decode_s": 2.667727444320917,
+          "original_decode_s": 2.65618047490716,
+          "steps": 33,
+          "stages": {
+            "pre": {
+              "calls": 31,
+              "ms": 416.51801681518555
+            },
+            "core/0": {
+              "calls": 5,
+              "ms": 135.27097511291504
+            },
+            "draft_coda": {
+              "calls": 27,
+              "ms": 376.98044776916504
+            },
+            "core/1,0": {
+              "calls": 5,
+              "ms": 245.61891174316406
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1081.0439071655273
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 325.62105655670166
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.28627014160156
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.63212966918945
+            }
+          }
+        },
+        "nonpipe": {
+          "decode_s": 2.419061090797186,
+          "original_decode_s": 2.421757709234953,
+          "steps": 52,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 4,
+              "ms": 54.659584045410156
+            },
+            "core_first/draft/1": {
+              "calls": 4,
+              "ms": 102.41164779663086
+            },
+            "coda/draft/1": {
+              "calls": 4,
+              "ms": 53.26927947998047
+            },
+            "pre/target/2": {
+              "calls": 13,
+              "ms": 178.47043132781982
+            },
+            "core_first/target/2": {
+              "calls": 13,
+              "ms": 340.6673278808594
+            },
+            "core_later/target/2": {
+              "calls": 26,
+              "ms": 968.7124786376953
+            },
+            "coda/target/2": {
+              "calls": 13,
+              "ms": 178.0088653564453
+            },
+            "finish_verify": {
+              "calls": 13,
+              "ms": 5.6776639223098755
+            },
+            "pre/draft/2": {
+              "calls": 9,
+              "ms": 124.75017642974854
+            },
+            "core_first/draft/2": {
+              "calls": 9,
+              "ms": 287.19103813171387
+            },
+            "coda/draft/2": {
+              "calls": 9,
+              "ms": 124.31609725952148
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1184,
+      "gpu": "a9680b88-18e2-d089-e97e-615ee93adae8",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.5550477989017963,
+          "original_decode_s": 2.53425220772624,
+          "steps": 56,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 6,
+              "ms": 81.59209537506104
+            },
+            "core_first/draft/1": {
+              "calls": 6,
+              "ms": 153.3611831665039
+            },
+            "coda/draft/1": {
+              "calls": 6,
+              "ms": 80.29935932159424
+            },
+            "pre/target/2": {
+              "calls": 14,
+              "ms": 193.11158275604248
+            },
+            "core_first/target/2": {
+              "calls": 14,
+              "ms": 364.5428771972656
+            },
+            "core_later/target/2": {
+              "calls": 28,
+              "ms": 1040.9389724731445
+            },
+            "coda/target/2": {
+              "calls": 14,
+              "ms": 198.25177574157715
+            },
+            "finish_verify": {
+              "calls": 14,
+              "ms": 6.659744083881378
+            },
+            "pre/draft/2": {
+              "calls": 8,
+              "ms": 112.06950378417969
+            },
+            "core_first/draft/2": {
+              "calls": 8,
+              "ms": 209.73308944702148
+            },
+            "coda/draft/2": {
+              "calls": 8,
+              "ms": 113.45740699768066
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.796139683574438,
+          "original_decode_s": 2.8026732578873634,
+          "steps": 37,
+          "stages": {
+            "pre": {
+              "calls": 35,
+              "ms": 453.9104919433594
+            },
+            "core/0": {
+              "calls": 7,
+              "ms": 182.78150367736816
+            },
+            "draft_coda": {
+              "calls": 29,
+              "ms": 397.34726333618164
+            },
+            "core/1,0": {
+              "calls": 7,
+              "ms": 317.66780853271484
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1043.739589691162
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 313.6017608642578
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 45.59145736694336
+            },
+            "core/2": {
+              "calls": 1,
+              "ms": 38.54227066040039
+            }
+          }
+        }
+      }
+    },
+    {
+      "phase": "test",
+      "id": 1281,
+      "gpu": "da45f447-6176-4280-2ceb-ac47301486c0",
+      "arms": {
+        "nonpipe": {
+          "decode_s": 2.28617525100708,
+          "original_decode_s": 2.156074684113264,
+          "steps": 47,
+          "stages": {
+            "pre/draft/1": {
+              "calls": 1,
+              "ms": 13.558208465576172
+            },
+            "core_first/draft/1": {
+              "calls": 1,
+              "ms": 25.616159439086914
+            },
+            "coda/draft/1": {
+              "calls": 1,
+              "ms": 13.34937572479248
+            },
+            "pre/target/2": {
+              "calls": 11,
+              "ms": 164.51049518585205
+            },
+            "core_first/target/2": {
+              "calls": 11,
+              "ms": 303.5381736755371
+            },
+            "core_later/target/2": {
+              "calls": 22,
+              "ms": 832.0196113586426
+            },
+            "coda/target/2": {
+              "calls": 11,
+              "ms": 152.5561933517456
+            },
+            "finish_verify": {
+              "calls": 11,
+              "ms": 4.30035200715065
+            },
+            "pre/draft/2": {
+              "calls": 10,
+              "ms": 140.30265617370605
+            },
+            "core_first/draft/2": {
+              "calls": 10,
+              "ms": 263.4443531036377
+            },
+            "coda/draft/2": {
+              "calls": 10,
+              "ms": 245.353759765625
+            },
+            "pre/target/1": {
+              "calls": 1,
+              "ms": 13.976415634155273
+            },
+            "core_first/target/1": {
+              "calls": 1,
+              "ms": 25.77017593383789
+            },
+            "core_later/target/1": {
+              "calls": 2,
+              "ms": 73.29491424560547
+            },
+            "coda/target/1": {
+              "calls": 1,
+              "ms": 13.746208190917969
+            }
+          }
+        },
+        "pipeline": {
+          "decode_s": 2.5026130117475986,
+          "original_decode_s": 2.5023635737597942,
+          "steps": 31,
+          "stages": {
+            "pre": {
+              "calls": 28,
+              "ms": 381.2667541503906
+            },
+            "core/0": {
+              "calls": 4,
+              "ms": 105.37868690490723
+            },
+            "draft_coda": {
+              "calls": 26,
+              "ms": 356.582688331604
+            },
+            "core/1,0": {
+              "calls": 3,
+              "ms": 138.88780975341797
+            },
+            "core/2,1,0": {
+              "calls": 21,
+              "ms": 1072.7826614379883
+            },
+            "target_coda": {
+              "calls": 23,
+              "ms": 317.8281583786011
+            },
+            "core/2,1": {
+              "calls": 1,
+              "ms": 48.26512145996094
+            },
+            "core/1/span2": {
+              "calls": 1,
+              "ms": 79.03836822509766
+            }
+          }
+        }
+      }
+    }
+  ]
+}

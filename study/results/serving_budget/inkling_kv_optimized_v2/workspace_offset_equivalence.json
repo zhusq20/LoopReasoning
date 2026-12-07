@@ -1,0 +1,138 @@
+{
+  "measured_source_sha256": "12f0abf9e9bdd89d9fc560f9e7d045129a3eaef39c9889bed077645a2d36d8c3",
+  "current_source_sha256": "9222f567bb3a6d5179f71f8297e8e4d2d507b8edc82bc8990c129e2280a4af19",
+  "reason": "Concurrent follow-up changes index arithmetic only when out_side exceeds signed int32; the frozen experiment remains unchanged.",
+  "max_recorded_out_side_elements": 519045120,
+  "condition_false_for_all_recorded_trials": true,
+  "cuda_context_created": false,
+  "cases": [
+    {
+      "batch": 8,
+      "paired": false,
+      "keep": false,
+      "out_side": 17301504,
+      "identical_ptx": true,
+      "ptx_sha256": "02879dc467e52e12cca5d743ad169f34bdf081ae56d0e84957f77ec218d756f5"
+    },
+    {
+      "batch": 8,
+      "paired": false,
+      "keep": true,
+      "out_side": 17301504,
+      "identical_ptx": true,
+      "ptx_sha256": "da3ebf0439fd41b1074d47a31eb78ea36592f7db74c364fb0f24ebbdbc22e399"
+    },
+    {
+      "batch": 8,
+      "paired": true,
+      "keep": false,
+      "out_side": 34603008,
+      "identical_ptx": true,
+      "ptx_sha256": "e26162c53902a28c89ede78d6a2b7091da45e2d08a4a23d5fcfd336f9077421b"
+    },
+    {
+      "batch": 8,
+      "paired": true,
+      "keep": true,
+      "out_side": 34603008,
+      "identical_ptx": true,
+      "ptx_sha256": "dd51241693bb42e6f3b7a6a32e7ccc07bb98395c1911d79cd02bfb96ce9398eb"
+    },
+    {
+      "batch": 56,
+      "paired": false,
+      "keep": false,
+      "out_side": 121110528,
+      "identical_ptx": true,
+      "ptx_sha256": "d6ee5f96e36fbe6775f5681070ffef214a56fc8dcf364f6e8af38cb0035f7ae9"
+    },
+    {
+      "batch": 56,
+      "paired": false,
+      "keep": true,
+      "out_side": 121110528,
+      "identical_ptx": true,
+      "ptx_sha256": "646f39018bad724dd0356ed5bb09836a7179a416806bb055d7cacaee4b7a97b9"
+    },
+    {
+      "batch": 56,
+      "paired": true,
+      "keep": false,
+      "out_side": 242221056,
+      "identical_ptx": true,
+      "ptx_sha256": "91498ac966da2ada74bbbb44d0911f8972d7ed6df1148ffa8d83ce371e76bb4b"
+    },
+    {
+      "batch": 56,
+      "paired": true,
+      "keep": true,
+      "out_side": 242221056,
+      "identical_ptx": true,
+      "ptx_sha256": "58053b6b3b18c0b001f24d854bbaa31e887ac40424f2d3c549e310febb86d016"
+    },
+    {
+      "batch": 113,
+      "paired": false,
+      "keep": false,
+      "out_side": 244383744,
+      "identical_ptx": true,
+      "ptx_sha256": "c4ed964d6faca6d8d7550c4e4dd88b31536cbd58fc216b1d74e03cb68a9a4941"
+    },
+    {
+      "batch": 113,
+      "paired": false,
+      "keep": true,
+      "out_side": 244383744,
+      "identical_ptx": true,
+      "ptx_sha256": "82a721f091aa7f6d677b12b49046b32e960a2b79a8f06adb7e9031c7d8e2974f"
+    },
+    {
+      "batch": 113,
+      "paired": true,
+      "keep": false,
+      "out_side": 488767488,
+      "identical_ptx": true,
+      "ptx_sha256": "43d837bc099be9af201d6b7c2e3e9301ea247a96f700f35f030dd9313cb278e7"
+    },
+    {
+      "batch": 113,
+      "paired": true,
+      "keep": true,
+      "out_side": 488767488,
+      "identical_ptx": true,
+      "ptx_sha256": "a0b37a9a7eea2fa8f0aa0eafeb22284d51752fabdf51fc81270524a67660661d"
+    },
+    {
+      "batch": 141,
+      "paired": false,
+      "keep": false,
+      "out_side": 304939008,
+      "identical_ptx": true,
+      "ptx_sha256": "5453bb2b28179dc78af95aa3bef4c7a55f68341e9f6dbb6d205f59441c85ee5d"
+    },
+    {
+      "batch": 141,
+      "paired": false,
+      "keep": true,
+      "out_side": 304939008,
+      "identical_ptx": true,
+      "ptx_sha256": "a4b6e9090959d4966856abcbe36016cf6c8cad9f2378372a9f8094d4d5566b7c"
+    },
+    {
+      "batch": 141,
+      "paired": true,
+      "keep": false,
+      "out_side": 609878016,
+      "identical_ptx": true,
+      "ptx_sha256": "0e91bd7223a1321d316d177266cedf77ed61f8be2e1036176d81070c388ffdc0"
+    },
+    {
+      "batch": 141,
+      "paired": true,
+      "keep": true,
+      "out_side": 609878016,
+      "identical_ptx": true,
+      "ptx_sha256": "98353bd5eb5a55939ee860d0b76e44847a3375d917a1c34b23a479a8ea9a4142"
+    }
+  ]
+}

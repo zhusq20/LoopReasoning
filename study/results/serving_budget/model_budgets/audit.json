@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "completed_unix": 1796613705.0508072,
+  "main_points": 84,
+  "length_controls": 8,
+  "primary_repeats": [
+    1
+  ],
+  "confirmation_windows": 140,
+  "raw_measurements": 1929,
+  "ownership_guarded_measurements": 973,
+  "queue_windows": 1204,
+  "scored_answers": 47104,
+  "checks": [
+    "frozen dataset hash and disjoint question pools",
+    "no observed foreign process in ownership-guarded raw records",
+    "feasible measurements within memory allowance",
+    "queue token and request conservation",
+    "prespecified calibration and evaluation orders",
+    "minimum duration, ticks and completions",
+    "512 actual answers decoded and scored at every operating point",
+    "profile phase and GPU timing consistency"
+  ],
+  "ownership_note": "Early records predate NVML ownership sampling. Known interference was archived and excluded; this count does not claim continuous ownership monitoring for those earlier records."
+}

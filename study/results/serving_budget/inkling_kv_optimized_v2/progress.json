@@ -1,0 +1,33 @@
+{
+  "updated_unix": 1796629426.6253836,
+  "selected_methods": 24,
+  "measured_methods": 24,
+  "total_methods": 24,
+  "matched_profiles": 2,
+  "results": [
+    "inkling-2-mini/56GiB/result-full.json",
+    "inkling-2-mini/56GiB/result-spec.json",
+    "inkling-2-mini/56GiB/result-shared.json",
+    "inkling-2-mini/56GiB/result-joint.json",
+    "inkling-2-mini/59GiB/result-full.json",
+    "inkling-2-mini/59GiB/result-spec.json",
+    "inkling-2-mini/59GiB/result-shared.json",
+    "inkling-2-mini/59GiB/result-joint.json",
+    "inkling-2-mini/67GiB/result-full.json",
+    "inkling-2-mini/67GiB/result-spec.json",
+    "inkling-2-mini/67GiB/result-shared.json",
+    "inkling-2-mini/67GiB/result-joint.json",
+    "tml-d24-varloop-research/56GiB/result-full.json",
+    "tml-d24-varloop-research/56GiB/result-spec.json",
+    "tml-d24-varloop-research/56GiB/result-shared.json",
+    "tml-d24-varloop-research/56GiB/result-joint.json",
+    "tml-d24-varloop-research/61GiB/result-full.json",
+    "tml-d24-varloop-research/61GiB/result-spec.json",
+    "tml-d24-varloop-research/61GiB/result-shared.json",
+    "tml-d24-varloop-research/61GiB/result-joint.json",
+    "tml-d24-varloop-research/74GiB/result-full.json",
+    "tml-d24-varloop-research/74GiB/result-spec.json",
+    "tml-d24-varloop-research/74GiB/result-shared.json",
+    "tml-d24-varloop-research/74GiB/result-joint.json"
+  ]
+}

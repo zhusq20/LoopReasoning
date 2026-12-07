@@ -1,0 +1,42 @@
+{
+  "model": "ouro-2.6b",
+  "budget_gib": 41,
+  "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "full",
+  "status": "measured",
+  "batch": 32,
+  "calibration_tokens_s": 426.75435252993054,
+  "finalists": [
+    {
+      "batch": 32,
+      "calibration_tokens_s": 426.75435252993054
+    },
+    {
+      "batch": 28,
+      "calibration_tokens_s": 387.9771769399073
+    },
+    {
+      "batch": 24,
+      "calibration_tokens_s": 357.2428746228088
+    }
+  ],
+  "largest_tested_feasible": 32,
+  "first_larger_failure": 33,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    24,
+    28,
+    32
+  ],
+  "output_tokens_s": 421.42116301451927,
+  "confirmation_repeats": 1,
+  "min_tokens_s": 421.42116301451927,
+  "max_tokens_s": 421.42116301451927
+}

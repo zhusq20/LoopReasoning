@@ -1,0 +1,70 @@
+{
+  "updated_unix": 1796616856.6192222,
+  "models": [
+    {
+      "model": "ouro-1.4b",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 0,
+      "latency_requests": 0,
+      "interference_exclusions": 0
+    },
+    {
+      "model": "ouro-2.6b",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 0,
+      "latency_requests": 0,
+      "interference_exclusions": 0
+    },
+    {
+      "model": "dory1.0-4b-bf16",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 0,
+      "latency_requests": 0,
+      "interference_exclusions": 0
+    },
+    {
+      "model": "huginn-0125",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 41,
+      "latency_requests": 0,
+      "interference_exclusions": 1
+    },
+    {
+      "model": "parcae-770m",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 0,
+      "latency_requests": 0,
+      "interference_exclusions": 0
+    },
+    {
+      "model": "inkling-2-mini",
+      "complete": false,
+      "measured_points": 1,
+      "infeasible_points": 0,
+      "planned_points": 47,
+      "latency_requests": 128,
+      "interference_exclusions": 0
+    },
+    {
+      "model": "tml-d24-varloop-research",
+      "complete": false,
+      "measured_points": 0,
+      "infeasible_points": 0,
+      "planned_points": 46,
+      "latency_requests": 0,
+      "interference_exclusions": 0
+    }
+  ],
+  "complete_models": 0,
+  "measured_points": 1
+}

@@ -1,0 +1,42 @@
+# Steady-state throughput with continuous batching
+
+One request reads three worked examples and a new GSM8K question, then writes a solution. A token is one piece of text the model handles at a time, as short as a digit or part of a word. At each position the model executes all configured loops and takes the final loop's most likely token. Speculative decoding is disabled. As soon as a solution ends, the next request in the queue takes its place. Other requests keep their histories and advance at the next decode step.
+
+![Steady-state token throughput relative to full KV](continuous_kv.png)
+
+**Figure 1. Effect of sharing generated KV on sustained output throughput.** Circles compare the two layouts at the largest concurrency allowed by full KV. Diamonds compare each layout at its own largest concurrency. The vertical dashed line marks equal throughput. Points divide the pooled shared rate by the pooled full-KV rate. Segments span the individual ratios in two disjoint question streams. These ranges describe variation between the two runs. [PDF](continuous_kv.pdf) · [LaTeX](continuous_kv.tex) · [Pooled rates and individual ratios](summary.csv)
+
+## Measured rates and answer quality
+
+<!-- measured table -->
+
+## Workload and memory
+
+Each checkpoint's three configurations run separately on the same physical NVIDIA L20X. Each uses the same weights, backend, precision, loop count, greedy rule and 120 GiB PyTorch allocation ceiling. The main comparison reserves up to 4 GiB within that ceiling for persistent attention keys and values. The per-request allocation includes a padded prompt at every visit, plus 128 generated positions. The full layout retains per-visit output history. Both Ouro checkpoints retain only recurrent pass 2 for generated positions under sharing. Huginn, Parcae, Dory, fixed Inkling and variable Inkling retain their last pass at depths 32, 8, 2, 3 and 5. Each visit still uses its own current key and value. Both layouts keep independent convolution histories. Process peaks also include weights, temporary prefill storage and workspaces. [Pinned environment, devices and checkpoint revisions](../batch_kv/environment.json) · [Measured KV bytes per trial](trials.csv)
+
+Admission uses fixed-size physical slots, with the prompt width and 128 reserved output positions set before requests run. For the two capacity endpoints, the program checks that the actual attention tensors fit and that one more slot would exceed the KV allowance. A third configuration enables sharing at the full layout's maximum concurrency. The limit is a configured KV pool. An engine with on-demand paging, another prompt distribution or another output cap can admit different numbers of requests. Repeated questions are always prefetched from their text tokens with a fresh model pass. All slots have separate prompt storage. The decoder uses the native adapters and segmented attention for five checkpoints, and the release Transformers attention and grouped experts for both Inkling checkpoints. It reads replacement prompts individually before the next batched decode tick. [Continuous decoder](../../continuous_kv_decode.py) · [Queue and timer](../../bench_continuous_kv.py)
+
+Shuffle the original 128-question manifest and split it into two disjoint groups of 64. Each trial cycles through its assigned group in a fixed FIFO order with an unlimited backlog. The first permutation uses seed 61101 and the second group is reshuffled with seed 61102. For each checkpoint the first group runs full KV, shared KV at the common concurrency, then shared KV at its capacity. The second group reverses that order. Each group and treatment starts with an empty engine and a fresh initial cohort. The first 128 decode ticks warm the queue and replace the entire initial cohort. The next three consecutive windows of 128 ticks each are timed, while requests continue across the boundaries. The timed stream ends with every slot still occupied. Each EOS, solution delimiter (blank line or new question), or 128-token cap releases the slot. The raw records retain emitted IDs for every completed request and the identities and lengths of requests in flight at each window boundary. [Question manifest](../terminal_kv/gsm128/protocol.json) · [Solution stops and scoring](../../kv_rounds.py)
+
+Throughput divides the sum of newly emitted tokens over all timed windows by their total synchronized elapsed seconds. The count excludes prompt tokens and includes the first token from each replacement prefill, emitted stops, and tokens emitted by requests still in flight at the end. Elapsed time includes real prompt inference, decode, token transfers, stop detection, slot recycling and scheduling. Completion rate divides finished requests by the same seconds. Natural stopping allows solution lengths to change with KV sharing or batch shape. Thus completion rate also depends on the number of tokens a solution needs. Each timed decode tick advances every admitted slot. Output counts equal the completed solutions' token counts plus the net change in tokens held by live requests. The scorer checks that arrivals are consecutive, completed requests leave exactly once, and the next window starts with the previous window's active requests. [Individual windows, including warmup](windows.csv) · [Per-stream rates and process peaks](trials.csv)
+
+For accuracy, both capacity endpoints serve a separate, identical queue drawn from 64 held-out questions outside the timing pool. We grade the first 64 arrivals from their actual continuous-batched outputs. The queue keeps refilling while the last graded requests finish, so comparing the same questions also preserves saturation. All capped or unparseable answers remain in the denominator. We use the project's existing explicit-number parser. Paired counts and conservative 95% intervals for the change in accuracy are included with the scores. [Held-out IDs](../batch_kv/confirmation_ids.json) · [Per-question results](answers.csv) · [Paired accuracy](accuracy.csv)
+
+## Numerical validation
+
+For each checkpoint and layout, a two-slot test replaces one row after four decode steps and the other row after eight. It poisons stale generated KV with NaNs on creation and reuse, then compares 24 next-token distributions with a separate one-request decoder on the same input tokens. Across all 336 predictions, 331 top choices agree. The largest relative L2 logit difference on finite entries is 8.70% (shared Parcae), with equal finite logit masks and zero NaN logits. BF16 operations and grouped experts can vary with batch shape. The independent kernel check uses three different prompt lengths and generated histories of 0, 31 and 126 positions in the same step. Native attention agrees with an explicit unpadded FP64 reference to within 0.00098 absolute error across all four released head configurations. Separate checks of the Inkling packer verify its complete input to attention and each slot's KV writes with padded rows and poisoned stale history. [Kernel results](kernel_check.json) · [Reference code](../../check_continuous_kv.py) · [Raw example of a checkpoint recycling check](parcae-770m-checks.json)
+
+## Reproduction
+
+Use the pinned environment linked above. Set `MODEL` to a checkpoint key in the environment manifest, `WEIGHTS` to its local directory, and `MODELS_DIR` to the weights parent. Assign the same physical GPU to all runs of one checkpoint. Use an empty output directory for new measurements. To regenerate the tables and figure, supply the completed runs from all seven models. The seven checkpoint keys and display names are defined in the scoring script. The wide-pool comparison can be stored in a `wide/` subdirectory of the main results.
+
+```sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 TOKENIZERS_PARALLELISM=false
+export PYTHONPATH="vllm-rlt:${PARCAE_ROOT}"
+python study/bench_continuous_kv.py "$MODEL" "$WEIGHTS" --out "$OUT"
+python study/bench_continuous_kv.py "$MODEL" "$WEIGHTS" --out "$OUT" --quality
+python study/bench_continuous_kv.py ouro-1.4b "$MODELS_DIR/ouro-1.4b" --kv-budget-gib 32 --out "$OUT/wide"
+python study/score_continuous_kv.py --out "$OUT" --models-dir "$MODELS_DIR"
+```
+
+Each model has six timing JSON files, two quality JSON files and one slot-reuse check. The warmup is marked as window zero and excluded from all pooled numbers. Re-running the scorer on the archived directory without a models directory uses the saved per-question parses. [Scoring and figure source](../../score_continuous_kv.py)

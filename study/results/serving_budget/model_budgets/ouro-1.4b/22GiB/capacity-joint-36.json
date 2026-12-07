@@ -1,0 +1,19 @@
+{
+  "model": "ouro-1.4b",
+  "budget_gib": 22,
+  "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "joint",
+  "batch": 36,
+  "order": [],
+  "peak_bytes": 18927714304,
+  "slot_bytes": 402653184,
+  "tail_slot_bytes": 50331648,
+  "reserved_bytes": 18079547392,
+  "outside_bytes": 848166912,
+  "feasible": true,
+  "started_unix": 1796599637.031425,
+  "finished_unix": 1796599637.3473504
+}

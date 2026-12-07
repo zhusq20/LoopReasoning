@@ -1,0 +1,1 @@
+{"model":"ouro-1.4b","budget_gib":72,"arm":"full","gpu":"05f98f26-9390-6bde-0db8-5593ba4c1b1f","status":"measured","batch":178,"search_tokens_s":1500.6815301702313,"confirmed_tokens_s":1430.5762116279273,"samples":10,"largest_tested_feasible":178,"first_larger_failure":181}

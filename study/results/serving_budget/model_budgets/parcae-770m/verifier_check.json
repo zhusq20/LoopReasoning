@@ -1,0 +1,18 @@
+{
+  "spec": {
+    "verified": 90,
+    "equal": 90,
+    "hits": 77,
+    "misses": 13,
+    "forced_guesses": 8,
+    "slot_replacements": 2
+  },
+  "joint": {
+    "verified": 90,
+    "equal": 90,
+    "hits": 78,
+    "misses": 12,
+    "forced_guesses": 8,
+    "slot_replacements": 2
+  }
+}

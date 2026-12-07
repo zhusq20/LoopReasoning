@@ -1,0 +1,55 @@
+{
+  "model": "huginn-0125",
+  "budget_gib": 120,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "spec",
+  "batch": 68,
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796620491.2920518,
+  "finished_unix": 1796620491.8961864,
+  "gpu_activity": {
+    "pid": 238269,
+    "interval_seconds": 0.25,
+    "samples": 3,
+    "peak_device_used_bytes": 130531590144,
+    "peak_own_used_bytes": 128563806208,
+    "foreign_samples": [
+      {
+        "unix": 1796620491.397633,
+        "device_used_bytes": 129218510848,
+        "own_used_bytes": 128555417600,
+        "foreign": [
+          {
+            "pid": 238656,
+            "used_bytes": 14680064
+          }
+        ]
+      },
+      {
+        "unix": 1796620491.6482196,
+        "device_used_bytes": 9790160896,
+        "own_used_bytes": 8367636480,
+        "foreign": [
+          {
+            "pid": 238656,
+            "used_bytes": 773849088
+          }
+        ]
+      },
+      {
+        "unix": 1796620491.8966563,
+        "device_used_bytes": 130531590144,
+        "own_used_bytes": 128563806208,
+        "foreign": [
+          {
+            "pid": 238656,
+            "used_bytes": 1319108608
+          }
+        ]
+      }
+    ]
+  }
+}

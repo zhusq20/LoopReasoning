@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+159,shared,15,15,boundary,309,74,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,1430f1e2cbdcc545bc0a940a184602320054b73c229a77e815b26472c01ac13e,0.09143158048391342,5.9681626707315445,486014976,100663296,0,0," Finn sees 11 tadpoles swimming in the pond. 6 of them come out of hiding, so now he sees 11 + 6 = 17 tadpoles. Then 2 of them hide under a rock, so now he sees 17 - 2 = 15 tadpoles. The answer is 15.
+
+"
+159,joint,15,15,boundary,309,74,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,1430f1e2cbdcc545bc0a940a184602320054b73c229a77e815b26472c01ac13e,0.08679000288248062,3.5004560984671116,486014976,100663296,72,73," Finn sees 11 tadpoles swimming in the pond. 6 of them come out of hiding, so now he sees 11 + 6 = 17 tadpoles. Then 2 of them hide under a rock, so now he sees 17 - 2 = 15 tadpoles. The answer is 15.
+
+"
+159,full,15,15,boundary,309,73,347ac1bc8264c6a5abefd57bd375a77145c8f3dd9444a5a5d8345355730c004d,7d13657f316270edcee84a845618530af414946320d3e8ae93061c7b409d37fd,0.08652465045452118,6.043009255081415,486014976,402653184,0,0," Finn sees 11 tadpoles swimming in the pond. 6 of them come out of hiding, so now he sees 11 + 6 = 17 tadpoles. 2 of them hide under a rock, so now he sees 17 - 2 = 15 tadpoles. The answer is 15.
+
+"
+364,full,49,49,boundary,310,63,6184f7d03f0f7b9ea4513fe177a7197aa709ea92d01c317988f51817dc300835,d2f8d358ebd5162dafafccc4b0c73cedfef46edeb723eb7deadff05eed2cf6bd,0.08900436386466026,5.233593124896288,487587840,402653184,0,0," There are 96 - 43 = 53 fourth-grade boys at Small Tree  School. 4 of them were absent, so 53 - 4 = 49 fourth-grade boys were at Small Tree  School on Friday. The answer is 49.
+
+"
+364,shared,49,49,boundary,310,65,6184f7d03f0f7b9ea4513fe177a7197aa709ea92d01c317988f51817dc300835,1a0d956805685dd664e375bfb83a7df79bf8d63e047d93abf9c891eaf8c0b146,0.0862557627260685,5.387620735913515,487587840,100663296,0,0," There are 96 - 43 = 53 fourth-grade boys at Small Tree  School. 4 of them were absent on Friday. So 53 - 4 = 49 fourth-grade boys were at Small Tree  School on Friday. The answer is 49.
+
+"
+364,joint,49,49,boundary,310,65,6184f7d03f0f7b9ea4513fe177a7197aa709ea92d01c317988f51817dc300835,1a0d956805685dd664e375bfb83a7df79bf8d63e047d93abf9c891eaf8c0b146,0.0977449119091034,3.255050912499428,487587840,100663296,61,64," There are 96 - 43 = 53 fourth-grade boys at Small Tree  School. 4 of them were absent on Friday. So 53 - 4 = 49 fourth-grade boys were at Small Tree  School on Friday. The answer is 49.
+
+"
+463,joint,18,18,boundary,296,41,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,7c7363e1c528c5c595eb6615d0e7219c6af16a317d17019a5c7157a57bf89a43,0.09137284755706787,1.9441867768764496,465567744,100663296,39,40," The total amount Ashley should give is $15 + (1/5 * $15) = $15 + $3 = $18. The answer is $18.
+
+"
+463,full,18,18,boundary,296,41,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,7c7363e1c528c5c595eb6615d0e7219c6af16a317d17019a5c7157a57bf89a43,0.08644728735089302,3.357008334249258,465567744,402653184,0,0," The total amount Ashley should give is $15 + (1/5 * $15) = $15 + $3 = $18. The answer is $18.
+
+"
+463,shared,18,18,boundary,296,41,3ed369a2d2b442c3267940cf7cbb31cfea95a8c6e73ba149394860ba98bab0ca,7c7363e1c528c5c595eb6615d0e7219c6af16a317d17019a5c7157a57bf89a43,0.08704037219285965,3.302103154361248,465567744,100663296,0,0," The total amount Ashley should give is $15 + (1/5 * $15) = $15 + $3 = $18. The answer is $18.
+
+"
+9,full,460,460,boundary,312,94,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,f6dd4c6870a3f351cc4ee562fc335ca9ff01bd58d2598dec81688b6a0e78066a,0.08974649012088776,7.875889424234629,490733568,402653184,0,0," Eliza's regular hourly rate is $10. She worked 40 hours at this rate, so she earned 40 * $10 = $400. She worked 5 hours of overtime, so she earned 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+9,shared,460,460,boundary,312,94,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,f6dd4c6870a3f351cc4ee562fc335ca9ff01bd58d2598dec81688b6a0e78066a,0.08714238554239273,7.602062530815601,490733568,100663296,0,0," Eliza's regular hourly rate is $10. She worked 40 hours at this rate, so she earned 40 * $10 = $400. She worked 5 hours of overtime, so she earned 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+9,joint,460,460,boundary,312,94,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,f6dd4c6870a3f351cc4ee562fc335ca9ff01bd58d2598dec81688b6a0e78066a,0.08638215810060501,4.4530176892876625,490733568,100663296,92,93," Eliza's regular hourly rate is $10. She worked 40 hours at this rate, so she earned 40 * $10 = $400. She worked 5 hours of overtime, so she earned 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+178,shared,122,122,boundary,292,71,e90fa7043d4a43e69e435b8cef63678cb66c9c79241afae91376a3b754942254,83f11aee1fac430aa6d3ba16fb305a29f84727c499ee7af5b3d29df4c28023fe,0.09164699167013168,5.73487264662981,459276288,100663296,0,0," Bo has 40 crabs. Monic has 40 - 4 = 36 crabs. Rani has 36 + 10 = 46 crabs. The total number of crabs is 40 + 36 + 46 = 122. The answer is 122.
+
+"
+178,joint,122,122,boundary,292,71,e90fa7043d4a43e69e435b8cef63678cb66c9c79241afae91376a3b754942254,83f11aee1fac430aa6d3ba16fb305a29f84727c499ee7af5b3d29df4c28023fe,0.08670476824045181,3.344992268830538,459276288,100663296,70,70," Bo has 40 crabs. Monic has 40 - 4 = 36 crabs. Rani has 36 + 10 = 46 crabs. The total number of crabs is 40 + 36 + 46 = 122. The answer is 122.
+
+"
+178,full,122,122,boundary,292,71,e90fa7043d4a43e69e435b8cef63678cb66c9c79241afae91376a3b754942254,83f11aee1fac430aa6d3ba16fb305a29f84727c499ee7af5b3d29df4c28023fe,0.08656195923686028,5.91566701605916,459276288,402653184,0,0," Bo has 40 crabs. Monic has 40 - 4 = 36 crabs. Rani has 36 + 10 = 46 crabs. The total number of crabs is 40 + 36 + 46 = 122. The answer is 122.
+
+"
+163,joint,50,54,boundary,310,64,eb12c51a2595f10688def23b7f763468d910b20c7b9c18d430a429eec8ad2d7d,564cf102f371368d3f74a425103a8403ebd773029fbe3e4deb18ba23b31670cb,0.0878203995525837,3.044318649917841,487587840,100663296,62,63," The doll costs 3 * $5 + $4 = $19. The total cost of all toys is 5 * $4 + 3 * $5 + $19 = $20 + $15 + $19 = $54. The answer is $54.
+
+"
+163,full,50,44,boundary,310,52,eb12c51a2595f10688def23b7f763468d910b20c7b9c18d430a429eec8ad2d7d,f1a09fc7dccbe560a268d68df767e02419c2ec5aadb2673851172c92c16f661c,0.08667805418372154,4.305871602147818,487587840,402653184,0,0," The doll costs 3 * $5 + $4 = $19. The total cost of all toys is 5 * $4 + 3 * $5 + $19 = $44. The answer is $44.
+
+"
+163,shared,50,54,boundary,310,64,eb12c51a2595f10688def23b7f763468d910b20c7b9c18d430a429eec8ad2d7d,564cf102f371368d3f74a425103a8403ebd773029fbe3e4deb18ba23b31670cb,0.08672264218330383,5.148487970232964,487587840,100663296,0,0," The doll costs 3 * $5 + $4 = $19. The total cost of all toys is 5 * $4 + 3 * $5 + $19 = $20 + $15 + $19 = $54. The answer is $54.
+
+"
+982,full,12,12,boundary,329,56,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,9e680c2455bc41d709d28679aa319bc9650bb34ed41a981f181ef713c3956406,0.09172046929597855,4.868702154606581,517472256,402653184,0,0," 20% of 30 is 6. 80% of 30 is 24. 25% of 24 is 6. 6 + 6 = 12. The answer is 12.
+
+"
+982,shared,12,12,boundary,329,88,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,6741aea13e5b5e250a4aedfbabcc2707285530778ad0278ad970294d6a2795bc,0.08692154288291931,7.099632672965527,517472256,100663296,0,0," 20% of 30 is 6. So 6 students are football players. 30 - 6 = 24 students are not football players. 25% of 24 is 6. So 6 students are cheerleaders or part of band. The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+982,joint,12,12,boundary,329,86,26082d456049f3c1ffe0cced20829aacc11964549d82d72404c344d328e6de11,6f531447a71fd28ead464c65c9ea6b60a5e8037f82a2af3deacbc8a53d4dd381,0.09053763747215271,4.161058966070414,517472256,100663296,82,85," 20% of 30 is 6. So 6 students are football players. 30 - 6 = 24 students are left. 25% of 24 is 6. So 6 students are cheerleaders or part of band. The total number of students leaving early is 6 + 6 = 12. The answer is 12.
+
+"
+305,shared,4,4,boundary,279,58,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,84f41645b8731e56f384e96920df9bfb048b0c6bf01f6d65103384cb1efb66bc,0.09391405805945396,4.625734597444534,438829056,100663296,0,0," John beat 80% of 20 people. 80% of 20 is 0.8 * 20 = 16. So he lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,joint,4,4,boundary,279,58,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,84f41645b8731e56f384e96920df9bfb048b0c6bf01f6d65103384cb1efb66bc,0.08659587427973747,2.7050029821693897,438829056,100663296,57,57," John beat 80% of 20 people. 80% of 20 is 0.8 * 20 = 16. So he lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,full,4,4,boundary,279,58,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,84f41645b8731e56f384e96920df9bfb048b0c6bf01f6d65103384cb1efb66bc,0.08690498396754265,4.797163657844067,438829056,402653184,0,0," John beat 80% of 20 people. 80% of 20 is 0.8 * 20 = 16. So he lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+382,joint,350,350,boundary,308,120,9e656cef1f61506a2a7fff11eb66d5ca16dbe41d66d0dab63327053192962c3c,f79daf1bf6d5c66cffe2f04c662ea4f8d2fbcfdd56bf242b6194b9eefd3d97b7,0.0885884277522564,5.638816859573126,484442112,100663296,119,119," Axel has 50 silver pesos and 80 gold pesos. Anna has 2 * 50 = 100 silver pesos and 80 + 40 = 120 gold pesos. Together, they have 50 + 100 = 150 silver pesos and 80 + 120 = 200 gold pesos. The total number of pesos is 150 + 200 = 350. The answer is 350.
+
+"
+382,full,350,350,boundary,308,120,9e656cef1f61506a2a7fff11eb66d5ca16dbe41d66d0dab63327053192962c3c,f79daf1bf6d5c66cffe2f04c662ea4f8d2fbcfdd56bf242b6194b9eefd3d97b7,0.0870765671133995,10.023879338055849,484442112,402653184,0,0," Axel has 50 silver pesos and 80 gold pesos. Anna has 2 * 50 = 100 silver pesos and 80 + 40 = 120 gold pesos. Together, they have 50 + 100 = 150 silver pesos and 80 + 120 = 200 gold pesos. The total number of pesos is 150 + 200 = 350. The answer is 350.
+
+"
+382,shared,350,350,boundary,308,120,9e656cef1f61506a2a7fff11eb66d5ca16dbe41d66d0dab63327053192962c3c,f79daf1bf6d5c66cffe2f04c662ea4f8d2fbcfdd56bf242b6194b9eefd3d97b7,0.0867435522377491,9.710441291332245,484442112,100663296,0,0," Axel has 50 silver pesos and 80 gold pesos. Anna has 2 * 50 = 100 silver pesos and 80 + 40 = 120 gold pesos. Together, they have 50 + 100 = 150 silver pesos and 80 + 120 = 200 gold pesos. The total number of pesos is 150 + 200 = 350. The answer is 350.
+
+"
+891,full,55,55,boundary,317,108,0df1b389fd208813db0cdcbcf75042e2a742189063588dfd215225834cc0e56b,4f5b07ba970a03cc676384eb0ac1db97fc3e3ebc700fb591c1e6e74e1af9dc41,0.08894968777894974,8.987505741417408,498597888,402653184,0,0," A whatchamacallit spins at 121 meters per second. A whatchamacallit spins eleven times faster than a thingamabob, so a thingamabob spins at 121 / 11 = 11 meters per second. A whirligig spins at five times the speed of a thingamabob, so a whirligig spins at 5 * 11 = 55 meters per second. The answer is 55.
+
+"
+891,shared,55,55,boundary,317,70,0df1b389fd208813db0cdcbcf75042e2a742189063588dfd215225834cc0e56b,a20339bed54da781298e29771030cb0baa81bb80ab21a680572a304316e63bc2,0.08691985532641411,5.83585849404335,498597888,100663296,0,0," A whatchamacallit spins at 121 meters per second. A thingamabob spins at 121 / 11 = 11 meters per second. A whirligig spins at 5 * 11 = 55 meters per second. The answer is 55.
+
+"
+891,joint,55,55,boundary,317,70,0df1b389fd208813db0cdcbcf75042e2a742189063588dfd215225834cc0e56b,a20339bed54da781298e29771030cb0baa81bb80ab21a680572a304316e63bc2,0.09607066586613655,3.3314888402819633,498597888,100663296,68,69," A whatchamacallit spins at 121 meters per second. A thingamabob spins at 121 / 11 = 11 meters per second. A whirligig spins at 5 * 11 = 55 meters per second. The answer is 55.
+
+"
+1189,shared,6,6,boundary,301,58,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,975e71a8e39e10699da703f7f592f0f36192cecce654645e992fc15034a22a08,0.09200407564640045,4.658410254865885,473432064,100663296,0,0," Doxa ate 1 slice. Her sister ate 1 + 1 = 2 slices. Her brother ate 2 + 1 = 3 slices. They all ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,joint,6,6,boundary,301,58,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,975e71a8e39e10699da703f7f592f0f36192cecce654645e992fc15034a22a08,0.08614996075630188,2.7121089920401573,473432064,100663296,57,57," Doxa ate 1 slice. Her sister ate 1 + 1 = 2 slices. Her brother ate 2 + 1 = 3 slices. They all ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+1189,full,6,6,boundary,301,58,d364ffd89d6991751cdd45f34ea479018a7b232ed459ca8b51d6e33e9ff59b06,975e71a8e39e10699da703f7f592f0f36192cecce654645e992fc15034a22a08,0.08645207434892654,4.795054476708174,473432064,402653184,0,0," Doxa ate 1 slice. Her sister ate 1 + 1 = 2 slices. Her brother ate 2 + 1 = 3 slices. They all ate 1 + 2 + 3 = 6 slices. The answer is 6.
+
+"
+309,joint,8,8,boundary,319,106,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,56fabb259291b8e279198e089ab622fbb893a6968115954502b1c6a50538704b,0.08852210640907288,5.084227357059717,501743616,100663296,103,105," The serum will make the drinker grow an extra arm every three days. In fifteen days, the serum will make the drinker grow 15 / 3 = 5 extra arms. The serum will make the drinker grow an extra leg every five days. In fifteen days, the serum will make the drinker grow 15 / 5 = 3 extra legs. So the serum will make the drinker grow 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,full,8,8,boundary,319,60,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,ad34d5d22e324f00e5110fcbcd45d238d7b005236a177443f7f47617c87ad847,0.08733503147959709,4.9726819433271885,501743616,402653184,0,0," The serum will cause a person to grow 15 / 3 = 5 new arms and 15 / 5 = 3 new legs. So the serum will cause a person to grow 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,shared,8,8,boundary,319,106,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,56fabb259291b8e279198e089ab622fbb893a6968115954502b1c6a50538704b,0.08660644665360451,8.667062688618898,501743616,100663296,0,0," The serum will make the drinker grow an extra arm every three days. In fifteen days, the serum will make the drinker grow 15 / 3 = 5 extra arms. The serum will make the drinker grow an extra leg every five days. In fifteen days, the serum will make the drinker grow 15 / 5 = 3 extra legs. So the serum will make the drinker grow 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+1054,full,2400,2400,boundary,310,61,0fb4403a4057295a597fc7f719939fe93f73e272eb910e25b414cfd28bfb7d43,26a678c69af2d2453a2eb54a555e5fef9d823f07e30c4b35e5ce460662ca2d89,0.08597089722752571,5.263626534491777,487587840,402653184,0,0," The area of each tile is 1 * 1 = 1 SqFt. I need 200 tiles to cover the floor. The total cost is 200 * $12 = $2400. The answer is $2400.
+
+"
+1054,shared,2400,2400,boundary,310,62,0fb4403a4057295a597fc7f719939fe93f73e272eb910e25b414cfd28bfb7d43,91187a6a73f5db4b8106b4457989ecbdac86496dfdb6cb2293244a826aab2071,0.08725883439183235,5.002512864768505,487587840,100663296,0,0," The area of each tile is 1 * 1 = 1 SqFt. I need 200 tiles to cover the floor. The total cost will be 200 * $12 = $2400. The answer is $2400.
+
+"
+1054,joint,2400,2400,boundary,310,62,0fb4403a4057295a597fc7f719939fe93f73e272eb910e25b414cfd28bfb7d43,91187a6a73f5db4b8106b4457989ecbdac86496dfdb6cb2293244a826aab2071,0.0872100219130516,2.9468823075294495,487587840,100663296,60,61," The area of each tile is 1 * 1 = 1 SqFt. I need 200 tiles to cover the floor. The total cost will be 200 * $12 = $2400. The answer is $2400.
+
+"
+743,shared,8,8,boundary,321,100,cd543e335dc63ddd4bab9824e9567b2f234f4acef510a4e2ee88bef488029024,1757943416495f014b293d265d3b351fd5bc7b30d4d1a82c310a49937afb6f75,0.08984366804361343,8.102382071316242,504889344,100663296,0,0," Mara had 2 slices on the plate. She added 3 slices, so she had 2 + 3 = 5 slices. She tripled the number of slices, so she had 5 * 3 = 15 slices. She ate 2 slices, so she had 15 - 2 = 13 slices. Her friend stole 5 slices, so she had 13 - 5 = 8 slices. The answer is 8.
+
+"
+743,joint,8,8,boundary,321,100,cd543e335dc63ddd4bab9824e9567b2f234f4acef510a4e2ee88bef488029024,1757943416495f014b293d265d3b351fd5bc7b30d4d1a82c310a49937afb6f75,0.08733190596103668,4.703886687755585,504889344,100663296,98,99," Mara had 2 slices on the plate. She added 3 slices, so she had 2 + 3 = 5 slices. She tripled the number of slices, so she had 5 * 3 = 15 slices. She ate 2 slices, so she had 15 - 2 = 13 slices. Her friend stole 5 slices, so she had 13 - 5 = 8 slices. The answer is 8.
+
+"
+743,full,8,8,boundary,321,103,cd543e335dc63ddd4bab9824e9567b2f234f4acef510a4e2ee88bef488029024,235834b4601251b30ec5ad0de05bcae8b54dd919ddd986b6fd2d0b891c9a9ec5,0.08640787750482559,8.847637481987476,504889344,402653184,0,0," Mara added 3 slices to a plate that already had 2 slices. So she had 2 + 3 = 5 slices. She tripled the number of slices she currently has, so she had 5 * 3 = 15 slices. She ate 2 slices, so she had 15 - 2 = 13 slices. Her friend stole 5 slices, so she had 13 - 5 = 8 slices. The answer is 8.
+
+"
+920,joint,47,47,boundary,337,153,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,423844c3aaa2266aaaa81d5174e36a15d6c5b97aa2ad9e817a911d13ab06c9bc,0.09411601349711418,7.138161271810532,530055168,100663296,152,152," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,full,47,47,boundary,337,154,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,2a7db9ab93462526cc2170d3153372030312f6e1ae7a65e95011a0e9650e3537,0.08655093610286713,12.801747560501099,530055168,402653184,0,0," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He also has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+920,shared,47,47,boundary,337,153,6cbbc915480f0b620e3dd1131d832c745f3063580b3d90ab2552ecbf4829371f,423844c3aaa2266aaaa81d5174e36a15d6c5b97aa2ad9e817a911d13ab06c9bc,0.08717353641986847,12.462036408483982,530055168,100663296,0,0," Larry has 3 cats. He has 3 times as many dogs as cats, so he has 3 * 3 = 9 dogs. He has 2 fewer rabbits than dogs, so he has 9 - 2 = 7 rabbits. He has a fish tank with three times the number of fish as rabbits, so he has 3 * 7 = 21 fish. He has a collection of gerbils that's 1/3 the number of fish he has, so he has 21 / 3 = 7 gerbils. In total, Larry has 3 + 9 + 7 + 21 + 7 = 47 pets. The answer is 47.
+
+"
+298,full,500,350,boundary,332,92,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,3b14872a2ad3a876d408a4ff02c587701eff375b4b87109348d43ec43e8b6169,0.0905960239470005,7.704873085021973,522190848,402653184,0,0," Carmen bids after each of the 3 other people. So she bids 4 times. The first bid is $200. The second bid is $200 + $50 = $250. The third bid is $250 + $50 = $300. The fourth bid is $300 + $50 = $350. The answer is $350.
+
+"
+298,shared,500,350,boundary,332,92,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,add51cb4b4beeb4b208daa5898209ba7f2640b1ee402eb61cbb9334988779781,0.08710335940122604,7.412562306970358,522190848,100663296,0,0," Carmen bids after each of the 3 other people. So she bids 4 times. The first bid is $200. The second bid is $200 + $50 = $250. The third bid is $250 + $50 = $300. The fourth bid is $300 + $50 = $350. The answer is 350.
+
+"
+298,joint,500,500,boundary,332,91,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,32f82291ae20a28ab9d068a927c43454f1bb1763fb1e6fb93df53c9ee8e57c59,0.08681415393948555,4.5077594593167305,522190848,100663296,84,90," Carmen bids after each of the 3 other people. The bids rise by $50 each time. So, the bids are $200, $250, $300, $350, $400, $450, $500. Carmen bids $500 and wins. The desk costs her $500. The answer is 500.
+
+"
+597,shared,90,90,boundary,302,116,ad53fc4106f8b7ea32c263dc7b454e4e589b796f1dc69b676f0e4ad9ef06758f,9bd3130c2f0c56479288aa1c0eca3ec98f042668fa60e062db076b99a4e7a2a3,0.0891946479678154,9.643561463803053,475004928,100663296,0,0," Let the smallest angle be x. Then the other two angles are 2x and 3x. We know that x + 2x + 3x = 180. Combining like terms, we get 6x = 180. Dividing both sides by 6, we get x = 30. So the smallest angle is 30 degrees, the second angle is 2x = 60 degrees, and the largest angle is 3x = 90 degrees. The answer is 90.
+
+"
+597,joint,90,90,boundary,302,116,ad53fc4106f8b7ea32c263dc7b454e4e589b796f1dc69b676f0e4ad9ef06758f,9bd3130c2f0c56479288aa1c0eca3ec98f042668fa60e062db076b99a4e7a2a3,0.08614284172654152,5.493100792169571,475004928,100663296,113,115," Let the smallest angle be x. Then the other two angles are 2x and 3x. We know that x + 2x + 3x = 180. Combining like terms, we get 6x = 180. Dividing both sides by 6, we get x = 30. So the smallest angle is 30 degrees, the second angle is 2x = 60 degrees, and the largest angle is 3x = 90 degrees. The answer is 90.
+
+"
+597,full,90,90,boundary,302,100,ad53fc4106f8b7ea32c263dc7b454e4e589b796f1dc69b676f0e4ad9ef06758f,0e41c1d76963ee278564e35bcbdf12403ccb48c23ff4e72fff543c2900f6869d,0.08656297996640205,8.300654150545597,475004928,402653184,0,0," Let the smallest angle be x. Then the other two angles are 2x and 3x. We know that x + 2x + 3x = 180. Combining like terms, we get 6x = 180. Dividing both sides by 6, we get x = 30. So the largest angle is 3x = 3 * 30 = 90 degrees. The answer is 90.
+
+"
+174,joint,95,95,boundary,353,115,bdf3504397a1b1d01c07bee25f2171229f722d0eae794d48d0af6ebc6a933389,6927c8d6af5914079b40a89e1849a4f5e1758e07c2cbe55be5108dda90be3082,0.09405728429555893,5.4312806613743305,555220992,100663296,113,114," It takes Billy 1.5 minutes to peel a potato and 5 seconds to cut it up. So it takes him 1.5 * 60 + 5 = 95 seconds to prep a potato. He has 60 potatoes to prep, so it will take him 60 * 95 = 5700 seconds. There are 60 seconds in a minute, so it will take him 5700 / 60 = 95 minutes. The answer is 95 minutes.
+
+"
+174,full,95,95,boundary,353,108,bdf3504397a1b1d01c07bee25f2171229f722d0eae794d48d0af6ebc6a933389,5e9d41b8a41eafe309d91ffad8bbadca2a4eabdae16faee2f38dce9f65633926,0.0879659652709961,9.00857923924923,555220992,402653184,0,0," It takes Billy 1.5 minutes to peel a potato and 5 seconds to cut it up. So it takes him 1.5 minutes + 5 seconds = 1.5 minutes + 0.083 minutes = 1.583 minutes to prep each potato. Since he has 60 potatoes to prep, it will take him 60 * 1.583 minutes = 95 minutes to finish prepping the potatoes. The answer is 95 minutes.
+
+"
+174,shared,95,95,boundary,353,115,bdf3504397a1b1d01c07bee25f2171229f722d0eae794d48d0af6ebc6a933389,6927c8d6af5914079b40a89e1849a4f5e1758e07c2cbe55be5108dda90be3082,0.08789294958114624,9.383165791630745,555220992,100663296,0,0," It takes Billy 1.5 minutes to peel a potato and 5 seconds to cut it up. So it takes him 1.5 * 60 + 5 = 95 seconds to prep a potato. He has 60 potatoes to prep, so it will take him 60 * 95 = 5700 seconds. There are 60 seconds in a minute, so it will take him 5700 / 60 = 95 minutes. The answer is 95 minutes.
+
+"
+843,full,19,19,boundary,297,84,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,76b6a8538bb3e08f8dae65b83e4b69cefb0d551d8c7ec67561f60edd3169d80d,0.09010496735572815,6.995418842881918,467140608,402653184,0,0," Craig has 2 * 20 = 40 dollars. He spends 6 * 2 = 12 dollars on squirt guns and 3 * 3 = 9 dollars on water balloons. So he spends 12 + 9 = 21 dollars. He has 40 - 21 = 19 dollars left. The answer is 19.
+
+"
+843,shared,19,19,boundary,297,69,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,8c87ae06bb907a343d131985c1616b133a652d1f1da6349edf2e5aaff05a7aba,0.08691111952066422,5.5705571956932545,467140608,100663296,0,0," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. So he has $40 - $12 - $9 = $19 left. The answer is $19.
+
+"
+843,joint,19,19,boundary,297,69,0d1174f07353312acd3f9417df86b2585347bb4952b00ba0121ea5e1c416ed17,8c87ae06bb907a343d131985c1616b133a652d1f1da6349edf2e5aaff05a7aba,0.0878782607614994,3.256962563842535,467140608,100663296,68,68," Craig has 2 * $20 = $40. He spends $2 * 6 = $12 on squirt guns and $3 * 3 = $9 on water balloons. So he has $40 - $12 - $9 = $19 left. The answer is $19.
+
+"
+62,shared,25000,52500,boundary,324,100,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,cafd57f51dfee80687606ebdb8ceb973e481c0b76f1911d269e321fb6679d841,0.08996259793639183,8.28174688667059,509607936,100663296,0,0," Marcy will get $50,000/year for 20 years. After that, she will get 5% of $50,000/year. 5% of $50,000 is $2,500. So her annual pension will be $50,000 + $2,500 = $52,500. The answer is $52,500.
+
+"
+62,joint,25000,52500,boundary,324,100,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,cafd57f51dfee80687606ebdb8ceb973e481c0b76f1911d269e321fb6679d841,0.08694932982325554,4.682710517197847,509607936,100663296,98,99," Marcy will get $50,000/year for 20 years. After that, she will get 5% of $50,000/year. 5% of $50,000 is $2,500. So her annual pension will be $50,000 + $2,500 = $52,500. The answer is $52,500.
+
+"
+62,full,25000,52500,boundary,324,97,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,ecf2655b9c4e5c128aab345a004fce6e546402eb8b45d719d9f58900f4ba9610,0.08702600002288818,8.085445545613766,509607936,402653184,0,0," Marcy will get $50,000/year for 20 years. After 20 years, she will get 5% of $50,000/year, which is $2,500/year. So her annual pension will be $50,000 + $2,500 = $52,500/year. The answer is $52,500.
+
+"
+18,joint,7,7,boundary,282,76,5919ae6303a60a1b5138256c5e9a7a61aea7baa47e9f54342bc937ac45eb1210,2c172eb23682ab867e97c6b1cbf5ec0ad3e62a65fc28bdc9fe63b2f241e95395,0.08937685564160347,3.593433529138565,443547648,100663296,74,75," Claire eats 3 eggs every day. In 4 weeks, there are 4 * 7 = 28 days. So she eats 3 * 28 = 84 eggs. Since there are 12 eggs in a dozen, she eats 84 / 12 = 7 dozens of eggs. The answer is 7.
+
+"
+18,full,7,7,boundary,282,64,5919ae6303a60a1b5138256c5e9a7a61aea7baa47e9f54342bc937ac45eb1210,44cae783169f0d06c4cf15d6ef8b027d3b93d33a6d99fb9f4988864fce1b93bf,0.08666577190160751,5.296580329537392,443547648,402653184,0,0," Claire eats 3 eggs every day. In 4 weeks, she will eat 3 * 28 = 84 eggs. Since there are 12 eggs in a dozen, she will eat 84 / 12 = 7 dozens of eggs. The answer is 7.
+
+"
+18,shared,7,7,boundary,282,76,5919ae6303a60a1b5138256c5e9a7a61aea7baa47e9f54342bc937ac45eb1210,2c172eb23682ab867e97c6b1cbf5ec0ad3e62a65fc28bdc9fe63b2f241e95395,0.08656643703579903,6.096428040415049,443547648,100663296,0,0," Claire eats 3 eggs every day. In 4 weeks, there are 4 * 7 = 28 days. So she eats 3 * 28 = 84 eggs. Since there are 12 eggs in a dozen, she eats 84 / 12 = 7 dozens of eggs. The answer is 7.
+
+"
+663,full,193,193,boundary,300,68,626abab75dfe1274e190a37d46bd43756e4b90aff0b66197c05d14ea8a92afd5,eebec295dc7fa5eca1cfc08d369841b157f2b279a59f493377f9cf4a4d678d29,0.08903506770730019,5.587966006249189,471859200,402653184,0,0," James delivers 600 newspapers in a day. He delivers 198 newspapers to District A and 209 newspapers to District C. So he delivers 600 - 198 - 209 = 193 newspapers to District B. The answer is 193.
+
+"
+663,shared,193,193,boundary,300,74,626abab75dfe1274e190a37d46bd43756e4b90aff0b66197c05d14ea8a92afd5,71be5abc5d9185e8d17c437940464a39828aa7a655d883706143d5b4f826c011,0.08613498508930206,5.987611070275307,471859200,100663296,0,0," James delivers 600 newspapers in a day. He delivers 198 newspapers to District A, 209 newspapers to District C, and some to District B. So he delivers 600 - 198 - 209 = 193 newspapers to District B. The answer is 193.
+
+"
+663,joint,193,193,boundary,300,74,626abab75dfe1274e190a37d46bd43756e4b90aff0b66197c05d14ea8a92afd5,71be5abc5d9185e8d17c437940464a39828aa7a655d883706143d5b4f826c011,0.08672366291284561,3.619180306792259,471859200,100663296,72,73," James delivers 600 newspapers in a day. He delivers 198 newspapers to District A, 209 newspapers to District C, and some to District B. So he delivers 600 - 198 - 209 = 193 newspapers to District B. The answer is 193.
+
+"
+781,shared,17,17,boundary,302,84,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,a2e1fdb03880f00960aefc3ad14c75f4e39c1fe57ef6d2134c24107aee9d06d7,0.08677085861563683,6.7293546423316,475004928,100663296,0,0," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars. So the other two pizzas cost 64 - 30 = 34 dollars. Since the two pizzas cost the same amount, each of them costs 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,joint,17,17,boundary,302,84,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,a2e1fdb03880f00960aefc3ad14c75f4e39c1fe57ef6d2134c24107aee9d06d7,0.08711164817214012,3.9186326898634434,475004928,100663296,83,83," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars. So the other two pizzas cost 64 - 30 = 34 dollars. Since the two pizzas cost the same amount, each of them costs 34 / 2 = 17 dollars. The answer is 17.
+
+"
+781,full,17,17,boundary,302,83,b9d6b1ec61c00f355fe2b65164f77a4bd3f766badb4649f24add5b5d1d472469,20e2b5b569896778e9a1c89d345c5bb277f0bbf24ef5c14f426a0c5980e6c125,0.08641718700528145,7.089581672102213,475004928,402653184,0,0," The total cost of the four pizzas is 64 dollars. Two of the pizzas cost 30 dollars, so the other two pizzas cost 64 - 30 = 34 dollars. Since the two pizzas cost the same amount, each pizza costs 34 / 2 = 17 dollars. The answer is 17.
+
+"
+747,joint,350,350,boundary,314,92,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,d01ff6d590de55817fed13c121886d74643602773b584152069d44174ee55002,0.08888895809650421,4.424753278493881,493879296,100663296,88,91," The vendor used to spend 500 * 0.5 = 250 dollars a day. Now he spends 500 * 0.4 = 200 dollars a day. He saves 250 - 200 = 50 dollars a day. In a week, he saves 50 * 7 = 350 dollars. The answer is 350.
+
+"
+747,full,350,350,boundary,314,92,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,d01ff6d590de55817fed13c121886d74643602773b584152069d44174ee55002,0.08791963383555412,7.6740355007350445,493879296,402653184,0,0," The vendor used to spend 500 * 0.5 = 250 dollars a day. Now he spends 500 * 0.4 = 200 dollars a day. He saves 250 - 200 = 50 dollars a day. In a week, he saves 50 * 7 = 350 dollars. The answer is 350.
+
+"
+747,shared,350,350,boundary,314,93,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,e7c4ac2ed499e6bb193bb782e3c8021f24d69652d6678065a4a9b99525323f42,0.08619547262787819,7.485299222171307,493879296,100663296,0,0," The vendor used to buy tomatoes for $.5 each. Now he buys them for $.4 each. So he saves $.5 - $.4 = $.1 per tomato. He sells 500 tomatoes a day, so he saves 500 * $.1 = $50 a day. He saves $50 * 7 = $350 a week. The answer is 350.
+
+"

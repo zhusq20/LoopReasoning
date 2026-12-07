@@ -1,0 +1,78 @@
+[
+  {
+    "heads": 16,
+    "kv_heads": 16,
+    "dim": 128,
+    "prompt_lengths": [
+      269,
+      352,
+      384
+    ],
+    "output_history_lengths": [
+      0,
+      31,
+      126
+    ],
+    "reference_elements": 6144,
+    "max_abs_error": 0.0008507930351727144,
+    "pack_checks": 2,
+    "bank_write_checks": 4
+  },
+  {
+    "heads": 55,
+    "kv_heads": 55,
+    "dim": 96,
+    "prompt_lengths": [
+      269,
+      352,
+      384
+    ],
+    "output_history_lengths": [
+      0,
+      31,
+      126
+    ],
+    "reference_elements": 15840,
+    "max_abs_error": 0.0009715547563584059,
+    "pack_checks": 2,
+    "bank_write_checks": 4
+  },
+  {
+    "heads": 10,
+    "kv_heads": 10,
+    "dim": 128,
+    "prompt_lengths": [
+      269,
+      352,
+      384
+    ],
+    "output_history_lengths": [
+      0,
+      31,
+      126
+    ],
+    "reference_elements": 3840,
+    "max_abs_error": 0.0009418652704474839,
+    "pack_checks": 2,
+    "bank_write_checks": 4
+  },
+  {
+    "heads": 16,
+    "kv_heads": 4,
+    "dim": 256,
+    "prompt_lengths": [
+      269,
+      352,
+      384
+    ],
+    "output_history_lengths": [
+      0,
+      31,
+      126
+    ],
+    "reference_elements": 12288,
+    "max_abs_error": 0.0009708459223986554,
+    "pack_checks": 2,
+    "bank_write_checks": 4
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budget_gib": 120,
+  "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "grids": {
+    "full": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      103,
+      128,
+      192,
+      256,
+      384,
+      512,
+      716,
+      722
+    ],
+    "spec": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      101,
+      128,
+      192,
+      256,
+      384,
+      512,
+      716
+    ],
+    "shared": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      117,
+      128,
+      192,
+      256,
+      384,
+      512,
+      768,
+      822,
+      827
+    ],
+    "joint": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      115,
+      128,
+      192,
+      256,
+      384,
+      512,
+      768,
+      822
+    ]
+  },
+  "capacities": {
+    "full": {
+      "feasible": 722,
+      "first_failure": 731,
+      "largest_stream_feasible": 722
+    },
+    "spec": {
+      "feasible": 716,
+      "first_failure": 726,
+      "largest_stream_feasible": 716
+    },
+    "shared": {
+      "feasible": 827,
+      "first_failure": 838,
+      "largest_stream_feasible": 827
+    },
+    "joint": {
+      "feasible": 822,
+      "first_failure": 832,
+      "largest_stream_feasible": 822
+    }
+  }
+}

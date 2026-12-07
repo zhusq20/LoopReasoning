@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+385,full,16,16,boundary,346,120,e19058828561cc73d0ff80db7b68132fae3969cf779f7eb25a6fc19c6f07213a,c099f5f38e94b3a2a6d5e371574bbfbeb3a57513946bd9992dca862839ac9914,0.1000397801399231,9.993956319987774,544210944,402653184,0,0," The choir has 52 members, 50% of which are girls. So there are 52 * 0.5 = 26 girls. Half of the girls can't make it, so 26 * 0.5 = 13 girls can't make it. The number of girls who can make it is 26 - 13 = 13. The 3 teachers sing with them, so the total number of people who sang is 13 + 3 = 16. The answer is 16.
+
+"
+385,shared,16,16,boundary,346,130,e19058828561cc73d0ff80db7b68132fae3969cf779f7eb25a6fc19c6f07213a,68f6456827af74f9b336fede40f8cdd343281ae7d0032bdb76d5dd0923c5db40,0.08671123906970024,10.334035627543926,544210944,100663296,0,0," The choir has 52 members, 50% of which are boys and 50% of which are girls. So there are 52 / 2 = 26 girls in the choir. On the day of the performance, half the people performing can't make it to the show because their bus breaks down. So 26 / 2 = 13 girls can't make it. The choir's 3 teachers then decide to sing with them. So the total number of people who sang in the performance is 13 + 3 = 16. The answer is 16.
+
+"
+385,joint,16,16,boundary,346,130,e19058828561cc73d0ff80db7b68132fae3969cf779f7eb25a6fc19c6f07213a,68f6456827af74f9b336fede40f8cdd343281ae7d0032bdb76d5dd0923c5db40,0.08621712401509285,6.0239636041224,544210944,100663296,127,129," The choir has 52 members, 50% of which are boys and 50% of which are girls. So there are 52 / 2 = 26 girls in the choir. On the day of the performance, half the people performing can't make it to the show because their bus breaks down. So 26 / 2 = 13 girls can't make it. The choir's 3 teachers then decide to sing with them. So the total number of people who sang in the performance is 13 + 3 = 16. The answer is 16.
+
+"
+60,shared,17,17,boundary,292,82,3aef0cf3138827458169d9f4b845d451a4c2e324ea479494b66f906c3cc6ac66,65093569aafa0f2405c81513cdd729de9805986242eb6d948760c049aff890fd,0.09159903973340988,6.403616469353437,459276288,100663296,0,0," There are 25 oranges in the basket. 1 is bad, 2 are sour, and 20% are unripe. 20% of 25 is 5, so there are 5 unripe oranges. The number of good oranges is 25 - 1 - 2 - 5 = 17. The answer is 17.
+
+"
+60,joint,17,17,boundary,292,94,3aef0cf3138827458169d9f4b845d451a4c2e324ea479494b66f906c3cc6ac66,b96787aaf605fc4710e95f844ca73d4f6d95188f548073b092a06630fa125332,0.08446772769093513,4.430725663900375,459276288,100663296,91,93," There are 25 oranges in the basket. 1 is bad, 2 are sour, and 20% are unripe. 20% of 25 is 0.2 * 25 = 5. So, 1 + 2 + 5 = 8 oranges are not good. The number of good oranges is 25 - 8 = 17. The answer is 17.
+
+"
+60,full,17,17,boundary,292,79,3aef0cf3138827458169d9f4b845d451a4c2e324ea479494b66f906c3cc6ac66,301a5b1fb2a025c64788523e52d6bcbf8cb2a72780ba836ec957563500686e0c,0.08510791137814522,6.570922460407019,459276288,402653184,0,0," There are 25 oranges in the basket. 1 is bad, 20% are unripe, and 2 are sour. So, 25 - 1 - 2 - 20% of 25 = 25 - 1 - 2 - 5 = 17 oranges are good. The answer is 17.
+
+"
+1230,joint,440,440,boundary,354,157,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,1f1bd57bbae36de4ca75019e14e4f81b2308038b78770305d9f486f4f286f823,0.10841437056660652,7.5988105200231075,556793856,100663296,152,156," Charlie's standard rate is $80 per hour. He reduces his rate by 25% when he is giving lessons to a veteran. So, his reduced rate is $80 - (25% of $80) = $80 - $20 = $60 per hour. He has 4 1-hour lessons at his standard rate, so he makes 4 x $80 = $320. He has 2 1-hour lessons with a veteran, so he makes 2 x $60 = $120. The total amount of money he will make for the day is $320 + $120 = $440. The answer is 440.
+
+"
+1230,full,440,440,boundary,354,150,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,98d4d3ba0af4abb80da08b5cee0c80527112734adbfa56c1f2d4e39f84585a0d,0.08576854690909386,12.282794147729874,556793856,402653184,0,0," Charlie's standard rate is $80 per hour. He reduces his rate by 25% when he is giving lessons to a veteran. So his rate for a veteran is $80 - 0.25 * $80 = $60 per hour. He has 4 1-hour lessons at his standard rate, so he makes 4 * $80 = $320. He has 2 1-hour lessons with a veteran, so he makes 2 * $60 = $120. The total amount of money he will make for the day is $320 + $120 = $440. The answer is 440.
+
+"
+1230,shared,440,440,boundary,354,158,2510297cab4b4efbb22da6b6e765fb83fc24e4827b1047c74d1835d1c5d9f9ee,b0d76167cbe8a4f13d64612381444f8b9107c0a8abea864a292f14635004158d,0.08701693639159203,12.828976690769196,556793856,100663296,0,0," Charlie's standard rate is $80 per hour. He reduces his rate by 25% when he is giving lessons to a veteran. So his rate for a veteran is $80 - $80 * 0.25 = $80 - $20 = $60 per hour. He has 4 1-hour lessons at his standard rate, so he makes 4 * $80 = $320. He has 2 1-hour lessons with a veteran, so he makes 2 * $60 = $120. The total amount of money he will make for the day is $320 + $120 = $440. The answer is 440.
+
+"
+729,full,1000,1000,boundary,329,151,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,fddc88b52e2221504c1e3bdb6fedd6f25dfe27906546605e0a97101b5df45aff,0.08988945558667183,12.343298502266407,517472256,402653184,0,0," At 8:00, 5000 people lined up. By midday, 2/5 of them had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people had not voted by 16:00. The answer is 1000.
+
+"
+729,shared,1000,1000,boundary,329,142,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,5456d660e8b4d871491cf7d9c7460259de8c9f1d2524b8b2d9c5a8378097488f,0.08438598364591599,11.273092042654753,517472256,100663296,0,0," At 8:00, 5000 people lined up. By midday, 2/5 of them had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people remained. The answer is 1000.
+
+"
+729,joint,1000,1000,boundary,329,142,0503775da3ef3e7880235e20c214d843d0366d52aa5f12cd8c4ff59e27f85778,5456d660e8b4d871491cf7d9c7460259de8c9f1d2524b8b2d9c5a8378097488f,0.08386892080307007,6.433739081025124,517472256,100663296,141,141," At 8:00, 5000 people lined up. By midday, 2/5 of them had voted, which is 2/5 * 5000 = 2000 people. So, 5000 - 2000 = 3000 people remained. By 16:00, 2/3 of the remaining people had voted, which is 2/3 * 3000 = 2000 people. So, 3000 - 2000 = 1000 people remained. The answer is 1000.
+
+"
+1178,shared,17,17,boundary,282,47,d480ea388ad5018d1eb5ca114ded0631f0b076402e3080caa1d25648d0690f7a,66549b8891beba9a104101b0b5548f4ac039685b8c2e09cc9246bcf8ec5a5ccc,0.09285547584295273,3.6676197350025177,443547648,100663296,0,0," Mike bought 5 face masks. Johnny bought 2 more than thrice as many as Mike. So Johnny bought 3 * 5 + 2 = 17 face masks. The answer is 17.
+
+"
+1178,joint,17,17,boundary,282,47,d480ea388ad5018d1eb5ca114ded0631f0b076402e3080caa1d25648d0690f7a,66549b8891beba9a104101b0b5548f4ac039685b8c2e09cc9246bcf8ec5a5ccc,0.08483045920729637,2.1791878640651703,443547648,100663296,45,46," Mike bought 5 face masks. Johnny bought 2 more than thrice as many as Mike. So Johnny bought 3 * 5 + 2 = 17 face masks. The answer is 17.
+
+"
+1178,full,17,17,boundary,282,47,d480ea388ad5018d1eb5ca114ded0631f0b076402e3080caa1d25648d0690f7a,66549b8891beba9a104101b0b5548f4ac039685b8c2e09cc9246bcf8ec5a5ccc,0.08483912795782089,3.7891110256314278,443547648,402653184,0,0," Mike bought 5 face masks. Johnny bought 2 more than thrice as many as Mike. So Johnny bought 3 * 5 + 2 = 17 face masks. The answer is 17.
+
+"
+1170,joint,2,2,boundary,322,99,7f93a5167c89cd6e788edbb7864b592abac8d875541deb0c4e0bcfe144724268,c4dfbf6494cd47bad44cece904f6847edcd9da6330989cb091fe5918bb8dafdd,0.08683418110013008,4.479583736509085,506462208,100663296,98,98," The mural used 12 pints of paint in all. Half of the mural is yellow, so 12 / 2 = 6 pints of yellow paint was used. The mural has equal amounts of red, white, and purple paint. So 12 - 6 = 6 pints of red, white, and purple paint was used. 6 / 3 = 2 pints of red paint was used. The answer is 2.
+
+"
+1170,full,2,2,boundary,322,97,7f93a5167c89cd6e788edbb7864b592abac8d875541deb0c4e0bcfe144724268,7cb85d8f3d7a890c0a551fa73312a4b58a7a2f8d4303ea95339919810ae3b8f6,0.08467521145939827,7.939464449882507,506462208,402653184,0,0," The mural used 12 pints of paint in all. Half of the mural is yellow, so there are 12 / 2 = 6 pints of yellow paint. The remaining 12 - 6 = 6 pints are red, white, and purple. Since there are equal amounts of red, white, and purple paint, there are 6 / 3 = 2 pints of red paint. The answer is 2.
+
+"
+1170,shared,2,2,boundary,322,99,7f93a5167c89cd6e788edbb7864b592abac8d875541deb0c4e0bcfe144724268,c4dfbf6494cd47bad44cece904f6847edcd9da6330989cb091fe5918bb8dafdd,0.08464992046356201,8.089426562190056,506462208,100663296,0,0," The mural used 12 pints of paint in all. Half of the mural is yellow, so 12 / 2 = 6 pints of yellow paint was used. The mural has equal amounts of red, white, and purple paint. So 12 - 6 = 6 pints of red, white, and purple paint was used. 6 / 3 = 2 pints of red paint was used. The answer is 2.
+
+"
+756,full,22,22,boundary,308,98,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,9506aa287ac678ddc14998158cb7319006b69215a5dc444f92609c3c15c136ed,0.08607787638902664,7.998630825430155,484442112,402653184,0,0," Let x be the number of votes against the new regulation. Then, the number of votes in favor is 2x. Since there are 33 people on the council, x + 2x = 33. Solving for x, we get 3x = 33, so x = 11. The number of votes in favor is 2x = 2 * 11 = 22. The answer is 22.
+
+"
+756,shared,22,22,boundary,308,98,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,4a2dd260c13604e9af1517e1f4511ac6aec4c1ede027a6e1b67cc868c2570260,0.08671436458826065,7.736629962921143,484442112,100663296,0,0," Let x be the number of votes against the new regulation. Then, the number of votes in favor is 2x. Since there are 33 people on the council, x + 2x = 33. Solving for x, we get 3x = 33, so x = 11. The number of votes in favor is 2x = 2(11) = 22. The answer is 22.
+
+"
+756,joint,22,22,boundary,308,98,480f913eae78aca1917031f8b13927250500663c5017a4401da93b92e955a410,4a2dd260c13604e9af1517e1f4511ac6aec4c1ede027a6e1b67cc868c2570260,0.0843273475766182,4.648575022816658,484442112,100663296,94,97," Let x be the number of votes against the new regulation. Then, the number of votes in favor is 2x. Since there are 33 people on the council, x + 2x = 33. Solving for x, we get 3x = 33, so x = 11. The number of votes in favor is 2x = 2(11) = 22. The answer is 22.
+
+"
+1075,shared,16,20,boundary,310,110,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,623398b4134f7a90d2a676b8b9e209ee97b4cd2e4fae1af9c81d0e23b9f64f24,0.08791067078709602,8.70359667390585,487587840,100663296,0,0," Jenny bought 15 roses. She paid $2 for each rose, so she paid 15 * 2 = $30. She arrived with five 5 dollar bills, so she had 5 * 5 = $25. She had to pay $30, so she had to pay $30 - $25 = $5 more. The florist only has quarters for change, so she had to pay 5 * 4 = 20 quarters. The answer is 20.
+
+"
+1075,joint,16,20,boundary,310,101,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,c83fd9ecba02a651686863c54bda88f8beb43478ed15b93957e9d89fe03a6d83,0.08421160653233528,4.710690978914499,487587840,100663296,98,100," Jenny bought 15 roses. She paid $2 for each rose, so she paid 15 * 2 = $30. She arrived with five 5 dollar bills, so she had 5 * 5 = $25. She paid $30, so she had $25 - $30 = -$5. She had $5 in change, which is 5 * 4 = 20 quarters. The answer is 20.
+
+"
+1075,full,16,32,boundary,310,100,de59ad7914ca35b06567e56ba872dac0a256627e5a301503f9157af89c132bb4,0d15d1bdf9cd886c48f2756b0b7217533a08cfad89965d069cf8804a364974be,0.08423952385783195,8.147820629179478,487587840,402653184,0,0," Jenny bought 15 roses. Since 12 roses cost $15, she bought 15 roses for $15 + $2 = $17. She arrived with five 5 dollar bills, which is $25. So she got $25 - $17 = $8 in change. Since they only have quarters for change, she left with $8 / $0.25 = 32 quarters. The answer is 32.
+
+"
+1291,joint,27,27,boundary,290,37,5b6a184ed1576332cbb77a0be479cf2b74c75f5a04c6c72093a04ee960565ab1,2d055626db199c3cf8ceaa5848e2940edda2be11799a59d9d1d464f416dbbe81,0.0863582119345665,1.6846836619079113,456130560,100663296,36,36," Timothy has 3 * 18 = 54 pens. Sarah has 54 / 2 = 27 pens. The answer is 27.
+
+"
+1291,full,27,27,boundary,290,37,5b6a184ed1576332cbb77a0be479cf2b74c75f5a04c6c72093a04ee960565ab1,2d055626db199c3cf8ceaa5848e2940edda2be11799a59d9d1d464f416dbbe81,0.08390229940414429,2.9447505101561546,456130560,402653184,0,0," Timothy has 3 * 18 = 54 pens. Sarah has 54 / 2 = 27 pens. The answer is 27.
+
+"
+1291,shared,27,27,boundary,290,37,5b6a184ed1576332cbb77a0be479cf2b74c75f5a04c6c72093a04ee960565ab1,2d055626db199c3cf8ceaa5848e2940edda2be11799a59d9d1d464f416dbbe81,0.08430864289402962,2.854587748646736,456130560,100663296,0,0," Timothy has 3 * 18 = 54 pens. Sarah has 54 / 2 = 27 pens. The answer is 27.
+
+"
+576,full,11232,11232,boundary,343,137,16668713cfaa43021fc98468f55b9fc456c120005d7e7945e0b3fdbb3276dbe2,91ccce9cecfd15a581d68208e75e3bd9394f821701b31ba392417c21d5495931,0.08787962794303894,11.347182724624872,539492352,402653184,0,0," The area of the bedroom is 18 * 12 = 216 square feet. The cost of the new carpet is $12 + $2 = $14 per square foot. The cost of removing the old carpet is $4 per square foot. The cost of installing the new carpet is $34 per square foot. The total cost is $14 * 216 + $4 * 216 + $34 * 216 = $3024 + $864 + $7344 = $11232. The answer is $11232.
+
+"
+576,shared,11232,11192,boundary,343,137,16668713cfaa43021fc98468f55b9fc456c120005d7e7945e0b3fdbb3276dbe2,287fc4b8662ac0e28cb41e26ee7a8c8aea87acb3ddf358d377f95c683972a2cf,0.09255138412117958,10.801944646984339,539492352,100663296,0,0," The area of the bedroom is 18 * 12 = 216 square feet. The cost of the new carpet is $12 + $2 = $14 per square foot. The cost of removing the old carpet is $4 per square foot. The cost of installing the new carpet is $34 per square foot. The total cost is $14 * 216 + $4 * 216 + $34 * 216 = $2984 + $864 + $7344 = $11192. The answer is $11192.
+
+"
+576,joint,11232,10936,boundary,343,137,16668713cfaa43021fc98468f55b9fc456c120005d7e7945e0b3fdbb3276dbe2,3ea1143372df16b1969e4fcc309b76ec46de77aa02c21b15ff171d561d5fd1ff,0.08542316406965256,6.348653476685286,539492352,100663296,133,136," The area of the bedroom is 18 * 12 = 216 square feet. The cost of the new carpet is $12 + $2 = $14 per square foot. The cost of removing the old carpet is $4 per square foot. The cost of installing the new carpet is $34 per square foot. The total cost is $14 * 216 + $4 * 216 + $34 * 216 = $2928 + $864 + $7344 = $10936. The answer is $10936.
+
+"
+987,shared,3,3,boundary,320,90,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,cda67b7ca5af8543028c1d5c56e602b17b887e1fe31fcabf31867adf23940ad9,0.09330282732844353,7.1074981316924095,503316480,100663296,0,0," They plant 4 sunflowers and 10 carnations. 4 sunflowers take 4 * 3 = 12 pounds. 10 carnations take 10 * 1.5 = 15 pounds. So they have 30 - 12 - 15 = 3 pounds left. They can plant 3 / 1 = 3 roses. The answer is 3.
+
+"
+987,joint,3,3,boundary,320,90,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,cda67b7ca5af8543028c1d5c56e602b17b887e1fe31fcabf31867adf23940ad9,0.08507337048649788,4.1412228383123875,503316480,100663296,88,89," They plant 4 sunflowers and 10 carnations. 4 sunflowers take 4 * 3 = 12 pounds. 10 carnations take 10 * 1.5 = 15 pounds. So they have 30 - 12 - 15 = 3 pounds left. They can plant 3 / 1 = 3 roses. The answer is 3.
+
+"
+987,full,3,3,boundary,320,86,741c430b76dfb36db341470f415f2837272f845c8be03ab334d5574c832b0db6,06ed2a751668fc1c5cc085dbc34adc7934661dfaab89e565c2567e81f0fcbe15,0.08378658443689346,7.03581303358078,503316480,402653184,0,0," They plant 4 sunflowers and 10 carnations. The total weight of soil used is 4 * 3 + 10 * 1.5 = 12 + 15 = 27 pounds. They have 30 - 27 = 3 pounds of soil left. They can plant 3 / 1 = 3 roses. The answer is 3.
+
+"
+330,joint,31,31,boundary,334,109,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,72ee4c4182eabe30b201e3e1d7fdc7d67d391c11d6c90d0ec4d87dcd6fa4ad2f,0.08651876449584961,5.02948671579361,525336576,100663296,107,108," The customer spent $80 on their last shopping trip, so they earned $80 / $20 = 4 rewards. They spent $43 on this shopping trip, so they used 4 rewards, which is $4 * $1 = $4 off. They also applied a coupon that took twice the amount of rewards off, which is $4 * 2 = $8 off. So they paid $43 - $4 - $8 = $31. The answer is 31.
+
+"
+330,full,31,31,boundary,334,111,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,6fde581c36a5e8dc8e145dfda8b8c5a4162799c6fafb6f7213afe80c62c9f625,0.08491526916623116,9.084208715707064,525336576,402653184,0,0," The customer spent $80 on their last shopping trip, so they earned $80 / $20 = 4 rewards. They spent $43 on this shopping trip, so they used 4 rewards, which is $4 * $1 = $4 off. They also applied a coupon that took twice the amount of rewards off the price, which is $4 * 2 = $8 off. So they paid $43 - $4 - $8 = $31. The answer is 31.
+
+"
+330,shared,31,31,boundary,334,109,cc59373536b0afe15603485616f40a66801ad6170d16cd11eff3e0d448ffe2d8,72ee4c4182eabe30b201e3e1d7fdc7d67d391c11d6c90d0ec4d87dcd6fa4ad2f,0.08369500935077667,8.551724411547184,525336576,100663296,0,0," The customer spent $80 on their last shopping trip, so they earned $80 / $20 = 4 rewards. They spent $43 on this shopping trip, so they used 4 rewards, which is $4 * $1 = $4 off. They also applied a coupon that took twice the amount of rewards off, which is $4 * 2 = $8 off. So they paid $43 - $4 - $8 = $31. The answer is 31.
+
+"
+245,full,7,7,boundary,313,86,5b0a79942371ddbd59339c07b6fac3453f514e1781d393559c0ad9e934232aa4,9921756c6c8093d46d94ae405606104090be802649a95170df42687bd411f5e8,0.09123700484633446,7.223096895962954,492306432,402653184,0,0," The difference between the number of snails in the two aquariums is 32 - 4 = 28. This is twice the amount of fish in both aquariums, so there are 28 / 2 = 14 fish in both aquariums. Since both aquariums have the same number of fish, there are 14 / 2 = 7 fish in each aquarium. The answer is 7.
+
+"
+245,shared,7,7,boundary,313,90,5b0a79942371ddbd59339c07b6fac3453f514e1781d393559c0ad9e934232aa4,dcb03a74bb273cdbb9338969007db665478527728461e0b7ed6405706185cc95,0.08583337068557739,7.0806654542684555,492306432,100663296,0,0," The difference between the number of snails in the two aquariums is 32 - 4 = 28. This is twice the amount of fish in both aquariums. So, the total number of fish in both aquariums is 28 / 2 = 14. Since both aquariums have the same number of fish, there are 14 / 2 = 7 fish in each aquarium. The answer is 7.
+
+"
+245,joint,7,7,boundary,313,90,5b0a79942371ddbd59339c07b6fac3453f514e1781d393559c0ad9e934232aa4,dcb03a74bb273cdbb9338969007db665478527728461e0b7ed6405706185cc95,0.0839417465031147,4.094116911292076,492306432,100663296,89,89," The difference between the number of snails in the two aquariums is 32 - 4 = 28. This is twice the amount of fish in both aquariums. So, the total number of fish in both aquariums is 28 / 2 = 14. Since both aquariums have the same number of fish, there are 14 / 2 = 7 fish in each aquarium. The answer is 7.
+
+"
+279,shared,6,9,boundary,285,91,0f4881dc7c69de256dff9560d07f9e3ce8adcc10057796ee49043d928280619a,6b0654c08fb85a5506d69edff6e3a9daa4f437bf707e68b475a4d4d2cd2cb53c,0.08707444742321968,7.154596317559481,448266240,100663296,0,0," Let's say Sam is x years old now. Ruby is 6x years old. In 9 years, Ruby will be 6x + 9 years old and Sam will be x + 9 years old. We know that 6x + 9 = 3(x + 9). Solving for x, we get x = 9. So Sam is 9 years old now. The answer is 9.
+
+"
+279,joint,6,9,boundary,285,91,0f4881dc7c69de256dff9560d07f9e3ce8adcc10057796ee49043d928280619a,6b0654c08fb85a5506d69edff6e3a9daa4f437bf707e68b475a4d4d2cd2cb53c,0.08449850603938103,4.26721254363656,448266240,100663296,87,90," Let's say Sam is x years old now. Ruby is 6x years old. In 9 years, Ruby will be 6x + 9 years old and Sam will be x + 9 years old. We know that 6x + 9 = 3(x + 9). Solving for x, we get x = 9. So Sam is 9 years old now. The answer is 9.
+
+"
+279,full,6,6,boundary,285,111,0f4881dc7c69de256dff9560d07f9e3ce8adcc10057796ee49043d928280619a,3155fd6556e207e15e45bc653c757b096006281a6e22c576c921ca957bedb8b0,0.08417703956365585,9.074135977774858,448266240,402653184,0,0," Let's say Sam is x years old now. Then Ruby is 6x years old. In 9 years, Sam will be x + 9 and Ruby will be 6x + 9. We know that 6x + 9 = 3(x + 9). Solving for x, we get 6x + 9 = 3x + 27, 3x = 18, x = 6. So Sam is 6 years old now. The answer is 6.
+
+"
+1132,joint,45000,45000,boundary,296,131,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,aebac3bf9948d0497726d9af9b8f60935691b30b7cd6627e57372288de04235d,0.08711875602602959,6.023696836084127,465567744,100663296,129,130," Valerie earns $5000 per month. Her brother earns 2 * $5000 = $10000 per month. Their combined salary is $5000 + $10000 = $15000 per month. Their mother earns 2 * $15000 = $30000 per month. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000 per month. The answer is $45000.
+
+"
+1132,full,45000,45000,boundary,296,125,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,d25311ac700cf02693583363d48ddc56e456a2aa4b9bfbe7c9290220662518a7,0.08405470103025436,10.188187643885612,465567744,402653184,0,0," Valerie earns $5000 per month. Her brother earns 2 * $5000 = $10000 per month. Their combined salary is $5000 + $10000 = $15000. Their mother earns 2 * $15000 = $30000. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000. The answer is $45000.
+
+"
+1132,shared,45000,45000,boundary,296,131,f4c704f970e10927357e9b332bd619b7956c51cc183d9820248d64654ed4ca1b,aebac3bf9948d0497726d9af9b8f60935691b30b7cd6627e57372288de04235d,0.08433841541409492,10.402814354747534,465567744,100663296,0,0," Valerie earns $5000 per month. Her brother earns 2 * $5000 = $10000 per month. Their combined salary is $5000 + $10000 = $15000 per month. Their mother earns 2 * $15000 = $30000 per month. The total amount of money they all have together is $5000 + $10000 + $30000 = $45000 per month. The answer is $45000.
+
+"
+226,full,33,33,boundary,323,97,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,37bf534ff841a2a032da027fc7b10edbc52007bff84beeaf0cf7ffdc84cb40f6,0.08748903498053551,8.00643614307046,508035072,402653184,0,0," James has 30 + 20 + 40 = 90 cards. After losing 8 water type and buying 14 grass type, he has 30 + 34 + 32 = 96 cards. The percentage chance of picking a water type is (32/96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33.
+
+"
+226,shared,33,33,boundary,323,117,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,f6fe9a4a05ed32c8f7e1f633b11a6fea8c740678893413e5b437a092aaebbbd9,0.08407973870635033,9.381164647638798,508035072,100663296,0,0," James has 30 + 20 + 40 = 90 cards. After losing 8 water type and buying 14 grass type, he has 30 + 20 + 40 - 8 + 14 = 96 cards. The number of water type cards is 40 - 8 = 32. The percentage chance is (32/96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33.
+
+"
+226,joint,33,33,boundary,323,117,98c430eb6c526f83c63159b1e08b268e0dc1614947f50c7189d4ebe8aac6fe60,f6fe9a4a05ed32c8f7e1f633b11a6fea8c740678893413e5b437a092aaebbbd9,0.08541123569011688,5.428574416786432,508035072,100663296,114,116," James has 30 + 20 + 40 = 90 cards. After losing 8 water type and buying 14 grass type, he has 30 + 20 + 40 - 8 + 14 = 96 cards. The number of water type cards is 40 - 8 = 32. The percentage chance is (32/96) * 100 = 33.33%. Rounded to the nearest integer, the answer is 33.
+
+"
+119,shared,95200,99077,boundary,337,168,ee4bcfd55689f9cccf7b54aa3a7735d5d637aa6f3f9df432974a46c88c67fc8e,f51903284f409403700b19ef719ab6e3a601bed68e5df46e4442686a5a2ef3ff,0.0867319256067276,13.343762796372175,530055168,100663296,0,0," Adrien's salary four years ago was $40000. His salary is now 40% more than what he was making four years ago. So his salary now is 40000 + 40000 * 40/100 = 40000 + 16000 = $56000. Adrien's total salary was 30 percent higher than Lylah's. So Lylah's salary is 56000 / 1.3 = $43077. The total salary the two were receiving four years later is 56000 + 43077 = $99077. The answer is $99077.
+
+"
+119,joint,95200,99077,boundary,337,168,ee4bcfd55689f9cccf7b54aa3a7735d5d637aa6f3f9df432974a46c88c67fc8e,f51903284f409403700b19ef719ab6e3a601bed68e5df46e4442686a5a2ef3ff,0.08486675098538399,7.869074046611786,530055168,100663296,161,167," Adrien's salary four years ago was $40000. His salary is now 40% more than what he was making four years ago. So his salary now is 40000 + 40000 * 40/100 = 40000 + 16000 = $56000. Adrien's total salary was 30 percent higher than Lylah's. So Lylah's salary is 56000 / 1.3 = $43077. The total salary the two were receiving four years later is 56000 + 43077 = $99077. The answer is $99077.
+
+"
+119,full,95200,99076.92,boundary,337,222,ee4bcfd55689f9cccf7b54aa3a7735d5d637aa6f3f9df432974a46c88c67fc8e,f6705619f6a4883e90d9ca3b4b72070c0e5d0a8128238cef7fbc378c14146323,0.08532958850264549,18.07581903412938,530055168,402653184,0,0," Adrien's salary four years ago was $40000. His salary increased by 40%, so his new salary is $40000 + (40% of $40000) = $40000 + $16000 = $56000. Lylah's salary four years ago was $40000 / 1.3 = $30769.23. Her salary increased by 40%, so her new salary is $30769.23 + (40% of $30769.23) = $30769.23 + $12307.69 = $43076.92. The total salary the two were receiving four years later is $56000 + $43076.92 = $99076.92. The answer is $99076.92.
+
+"
+1059,joint,2,6,boundary,291,66,ed3e67e69f9b41fe8d72d48e731847b27adf05c26167fea0b3fd1835219e96c2,a52d87572ca206241ba2e4b3169da58ac74165b70b0ffca615883d01bcd7430f,0.08725912496447563,3.0494591407477856,457703424,100663296,65,65," Imma feeds her cats 60 grams twice a day, so she uses 60 * 2 = 120 grams of cat food per day. 720 grams of cat food will last 720 / 120 = 6 days. The answer is 6.
+
+"
+1059,full,2,6,boundary,291,60,ed3e67e69f9b41fe8d72d48e731847b27adf05c26167fea0b3fd1835219e96c2,795ba6ddf064161e829351d36a9b087a3e37935b27490405514041f3b279d683,0.0844636857509613,4.938076637685299,457703424,402653184,0,0," Imma feeds her cats 60 grams twice a day, so she uses 60 * 2 = 120 grams per day. 720 grams will last 720 / 120 = 6 days. The answer is 6.
+
+"
+1059,shared,2,6,boundary,291,66,ed3e67e69f9b41fe8d72d48e731847b27adf05c26167fea0b3fd1835219e96c2,a52d87572ca206241ba2e4b3169da58ac74165b70b0ffca615883d01bcd7430f,0.0857698991894722,5.181563317775726,457703424,100663296,0,0," Imma feeds her cats 60 grams twice a day, so she uses 60 * 2 = 120 grams of cat food per day. 720 grams of cat food will last 720 / 120 = 6 days. The answer is 6.
+
+"
+858,full,3430,430,boundary,279,88,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,828703705273c53d02aec9b3a890dce7149160da7c41214b81aecc7a1a876e1a,0.08730943873524666,7.2029931247234344,438829056,402653184,0,0," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. So, after three days, 10 + 60 + 360 = 430 people are infected. The answer is 430.
+
+"
+858,shared,3430,430,boundary,279,87,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,785836b1e3116533124e9028f1be2798b615eece9cf843139d0b96ea1aef8e2e,0.08438142761588097,6.809693142771721,438829056,100663296,0,0," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. So, 10 + 60 + 360 = 430 people are infected after three days. The answer is 430.
+
+"
+858,joint,3430,430,boundary,279,87,0e0329fe1a7d2a5d7809ac9c2be06e046ce294fe201338c11ee6223f25684415,785836b1e3116533124e9028f1be2798b615eece9cf843139d0b96ea1aef8e2e,0.08424865454435349,3.935429133474827,438829056,100663296,86,86," On the first day, 10 people are infected. On the second day, 10 * 6 = 60 people are infected. On the third day, 60 * 6 = 360 people are infected. So, 10 + 60 + 360 = 430 people are infected after three days. The answer is 430.
+
+"
+126,shared,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.08726364374160767,5.3162804916501045,478150656,100663296,0,0," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,joint,82,82,boundary,304,68,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,8266c1b3fb57162c8cc2639a65104988e78d4be190c97ae679e0a37dcaa42ab5,0.0847131684422493,3.120088391005993,478150656,100663296,66,67," Dylan bought 38 chicken sausages. He bought 6 more fish sausages than chicken sausages, so he bought 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+126,full,82,82,boundary,304,52,4f81ca524ca119e730d762bc7a77b770e4973c4e30f4fa7b4e62889b250efc17,52861c5512aa07bdc9af7d5e7e833f3cbeeffa77b06d5e9488743174455f75b3,0.08366455137729645,4.187897872179747,478150656,402653184,0,0," Dylan bought 38 chicken sausages and 38 + 6 = 44 fish sausages. In total, he bought 38 + 44 = 82 sausages. The answer is 82.
+
+"
+1035,joint,35,35,boundary,358,104,73a28ffa0d9f5a2eda8ca244184f7e2eb3572c3551bfdf054391a9b031e48216,944ddddff7816e28655b7e422ba2b61ecf2f51fd8fbb8a1b5e333a8e7f71bb91,0.08805488049983978,4.861609231680632,563085312,100663296,100,103," Richard wants to put a bottle of soda every 3 feet of the driveway. The driveway is 24 feet wide. So he will put 24 / 3 = 8 bottles of soda. After starting at the first bottle, it will take Richard 5 seconds to go from one soda bottle to the next. So it will take him 5 * (8 - 1) = 35 seconds to set off all the soda fountains. The answer is 35.
+
+"
+1035,full,35,35,boundary,358,122,73a28ffa0d9f5a2eda8ca244184f7e2eb3572c3551bfdf054391a9b031e48216,4a3536de93f269fc06d9dffed26a04c260e25b39ae8a9378c307a360e81d1c54,0.08509060740470886,9.962879545986652,563085312,402653184,0,0," Richard wants to put a bottle of soda every 3 feet of the driveway. The driveway is 24 feet wide, so he will put 24 / 3 = 8 bottles of soda. After starting at the first bottle, it will take Richard 5 seconds to go from one soda bottle to the next. Since there are 8 bottles, he will have to go from one bottle to the next 7 times. So it will take him 7 * 5 = 35 seconds to set off all the soda fountains. The answer is 35.
+
+"
+1035,shared,35,35,boundary,358,104,73a28ffa0d9f5a2eda8ca244184f7e2eb3572c3551bfdf054391a9b031e48216,944ddddff7816e28655b7e422ba2b61ecf2f51fd8fbb8a1b5e333a8e7f71bb91,0.08811478689312935,8.281190875917673,563085312,100663296,0,0," Richard wants to put a bottle of soda every 3 feet of the driveway. The driveway is 24 feet wide. So he will put 24 / 3 = 8 bottles of soda. After starting at the first bottle, it will take Richard 5 seconds to go from one soda bottle to the next. So it will take him 5 * (8 - 1) = 35 seconds to set off all the soda fountains. The answer is 35.
+
+"
+1174,full,240,240,boundary,333,150,c59ca1b77887019c313e5e13c135ee1bd2dceab7f89326a9b311fccbb58cff05,4a9c9769efea55aed102cccf89cffd140787f0b9cd264b5bf9e5c9d9eab717dc,0.10016686841845512,12.458605360239744,523763712,402653184,0,0," Thomas withdraws $1000 in 20 dollar bills, so he has 1000 / 20 = 50 bills. He loses 10 bills, so he has 50 - 10 = 40 bills left. He uses half of the remaining bills to pay for a bill, so he has 40 / 2 = 20 bills left. Thomas then triples his money, so he has 20 * 3 = 60 bills. He then converts all his bills to 5 dollar bills, so he has 60 * 20 / 5 = 240 bills. The answer is 240.
+
+"
+1174,shared,240,60,boundary,333,161,c59ca1b77887019c313e5e13c135ee1bd2dceab7f89326a9b311fccbb58cff05,4e476c13b5c477e5e02b10d4d2674292dcc58b56cb18ed19313cfd63ad03e3c1,0.08400899916887283,12.674886632710695,523763712,100663296,0,0," Thomas withdraws $1000 in 20 dollar bills, so he has 1000 / 20 = 50 bills. He loses 10 bills, so he has 50 - 10 = 40 bills left. He uses half of the remaining bills, so he has 40 / 2 = 20 bills left. He then triples his money, so he has 20 * 3 = 60 bills. He converts all his bills to 5 dollar bills, so he has 60 * 5 = 300 dollars. The number of 5 dollar bills he has is 300 / 5 = 60. The answer is 60.
+
+"
+1174,joint,240,60,boundary,333,161,c59ca1b77887019c313e5e13c135ee1bd2dceab7f89326a9b311fccbb58cff05,4e476c13b5c477e5e02b10d4d2674292dcc58b56cb18ed19313cfd63ad03e3c1,0.08370787277817726,7.524576023221016,523763712,100663296,154,160," Thomas withdraws $1000 in 20 dollar bills, so he has 1000 / 20 = 50 bills. He loses 10 bills, so he has 50 - 10 = 40 bills left. He uses half of the remaining bills, so he has 40 / 2 = 20 bills left. He then triples his money, so he has 20 * 3 = 60 bills. He converts all his bills to 5 dollar bills, so he has 60 * 5 = 300 dollars. The number of 5 dollar bills he has is 300 / 5 = 60. The answer is 60.
+
+"
+1288,shared,34,1800,boundary,310,183,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,caae863e7484a370369eca8a1e0eeba94086747cf258034d0c2bf8a282a69449,0.09864447265863419,14.455701630562544,487587840,100663296,0,0," Charisma meditates 15 minutes twice a day, so she meditates 15 * 2 = 30 minutes a day. She meditates 5 days a week, so she meditates 30 * 5 = 150 minutes a week. She practices yoga 1 hour a day, which is 60 minutes a day. She practices yoga 5 days a week, so she practices yoga 60 * 5 = 300 minutes a week. In 4 weeks, she meditates 150 * 4 = 600 minutes and practices yoga 300 * 4 = 1200 minutes. In total, she spends 600 + 1200 = 1800 minutes on meditation/yoga practice. The answer is 1800.
+
+"
+1288,joint,34,1800,boundary,310,183,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,caae863e7484a370369eca8a1e0eeba94086747cf258034d0c2bf8a282a69449,0.08405520766973495,8.501690197736025,487587840,100663296,180,182," Charisma meditates 15 minutes twice a day, so she meditates 15 * 2 = 30 minutes a day. She meditates 5 days a week, so she meditates 30 * 5 = 150 minutes a week. She practices yoga 1 hour a day, which is 60 minutes a day. She practices yoga 5 days a week, so she practices yoga 60 * 5 = 300 minutes a week. In 4 weeks, she meditates 150 * 4 = 600 minutes and practices yoga 300 * 4 = 1200 minutes. In total, she spends 600 + 1200 = 1800 minutes on meditation/yoga practice. The answer is 1800.
+
+"
+1288,full,34,2040,boundary,310,166,0341a1d92a8d4183689314a35d90ad3eb1e69779ef0c79b6b1a77a7698a646b5,fbcefe8b0a8b6329643b233875217efc081708cd8ea4b1045014aae6080ca4eb,0.08410990238189697,13.845084995031357,487587840,402653184,0,0," Charisma meditates 15 minutes twice a day, so she meditates 15 * 2 = 30 minutes a day. She practices yoga 1 hour a day, 5 days a week, so she practices yoga 1 * 5 = 5 hours a week. In 4 weeks, she meditates 30 * 7 * 4 = 840 minutes and practices yoga 5 * 4 = 20 hours. Since 1 hour = 60 minutes, she practices yoga 20 * 60 = 1200 minutes. In total, she spends 840 + 1200 = 2040 minutes on meditation/yoga practice. The answer is 2040.
+
+"
+118,joint,4,4,boundary,327,110,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,19fdfef551de2fd7012f232152aaf84349e2479d45645f8207cbf4e2e56151e1,0.08657184988260269,5.0248227417469025,514326528,100663296,108,109," On the first day, the customs officer counted 2 containers with 5 vehicles each, so there were 2 * 5 = 10 vehicles. On the second day, more containers were brought in, and the total number of vehicles became 30. So, 30 - 10 = 20 vehicles were brought in on the second day. Since each container has 5 vehicles, 20 / 5 = 4 containers were brought in on the second day. The answer is 4.
+
+"
+118,full,4,4,boundary,327,114,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,55582f80dc788b4d90dd0f097795be62a0f65f277d7087e0113519bee1c5342e,0.08528651297092438,9.268828637897968,514326528,402653184,0,0," On the first day, the customs officer counted 2 containers with 5 vehicles each, so there were 2 * 5 = 10 vehicles. On the second day, more containers were brought in, and the total number of vehicles became 30. Let's assume x containers were imported on the second day. Then, the total number of vehicles is 10 + 5x = 30. Solving for x, we get 5x = 20, so x = 4. The answer is 4.
+
+"
+118,shared,4,4,boundary,327,110,fb4e1169301b1894a254bbe0d852170eff4c4e1dcd67692e4adf52013f94bc18,19fdfef551de2fd7012f232152aaf84349e2479d45645f8207cbf4e2e56151e1,0.08417350426316261,8.732453968375921,514326528,100663296,0,0," On the first day, the customs officer counted 2 containers with 5 vehicles each, so there were 2 * 5 = 10 vehicles. On the second day, more containers were brought in, and the total number of vehicles became 30. So, 30 - 10 = 20 vehicles were brought in on the second day. Since each container has 5 vehicles, 20 / 5 = 4 containers were brought in on the second day. The answer is 4.
+
+"

@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+994,full,2,2,boundary,354,146,de5eae3a1107b3e6c70e1c4581023b1cec8dceb629af1e38a2e2ead024f25fdb,55bab8e43b41ee6fd366b49f0a258fac2102374970b8dd2bc4920e031ae2d109,0.09420198947191238,11.859670486301184,556793856,402653184,0,0," Tobias howls for 20 seconds. Chikote howls for twice as long as Tobias, so Chikote howls for 2 * 20 = 40 seconds. Igneous howls for as long as the other two wolves combined, so Igneous howls for 20 + 40 = 60 seconds. The combined length of time of the three wolves' howls is 20 + 40 + 60 = 120 seconds. Since there are 60 seconds in a minute, the combined length of time is 120 / 60 = 2 minutes. The answer is 2.
+
+"
+994,shared,2,2,boundary,354,126,de5eae3a1107b3e6c70e1c4581023b1cec8dceb629af1e38a2e2ead024f25fdb,033c97eab94737e8b52db99b3b1f5180f07d7483a491218e0986e7f91f8cf779,0.08834318444132805,9.8074008859694,556793856,100663296,0,0," Tobias howls for 20 seconds. Chikote howls for twice as long, so he howls for 20 * 2 = 40 seconds. Igneous howls for as long as the other two wolves combined, so he howls for 20 + 40 = 60 seconds. The combined length of time is 20 + 40 + 60 = 120 seconds. To convert to minutes, divide by 60: 120 / 60 = 2 minutes. The answer is 2.
+
+"
+994,joint,2,2,boundary,354,126,de5eae3a1107b3e6c70e1c4581023b1cec8dceb629af1e38a2e2ead024f25fdb,033c97eab94737e8b52db99b3b1f5180f07d7483a491218e0986e7f91f8cf779,0.0853319950401783,5.91061395406723,556793856,100663296,123,125," Tobias howls for 20 seconds. Chikote howls for twice as long, so he howls for 20 * 2 = 40 seconds. Igneous howls for as long as the other two wolves combined, so he howls for 20 + 40 = 60 seconds. The combined length of time is 20 + 40 + 60 = 120 seconds. To convert to minutes, divide by 60: 120 / 60 = 2 minutes. The answer is 2.
+
+"
+1062,shared,482,482,boundary,328,62,434a3aba2a21660b4f39ab4d9e4407f0e20db06070b51adf7747245eff3c4a58,09663fc0dc60f2a36be842607de7e8798622958922be845a233521f115bd18a5,0.09280326962471008,4.825600553303957,515899392,100663296,0,0," The doctor's visit costs $200 + $300/2 + $4*30 + $6*2 = $200 + $150 + $120 + $12 = $482. The answer is $482.
+
+"
+1062,joint,482,482,boundary,328,62,434a3aba2a21660b4f39ab4d9e4407f0e20db06070b51adf7747245eff3c4a58,09663fc0dc60f2a36be842607de7e8798622958922be845a233521f115bd18a5,0.08660490438342094,2.807709027081728,515899392,100663296,60,61," The doctor's visit costs $200 + $300/2 + $4*30 + $6*2 = $200 + $150 + $120 + $12 = $482. The answer is $482.
+
+"
+1062,full,482,482,boundary,328,76,434a3aba2a21660b4f39ab4d9e4407f0e20db06070b51adf7747245eff3c4a58,cf8684b13d853b93a3167d45e1750c6679ef78fdab48273b159b9e29f49116fb,0.08378619328141212,6.077050656080246,515899392,402653184,0,0," The doctor's visit costs $200 + $300/hour * 0.5 hours + $4/pill * 30 pills + $6/hour * 2 hours = $200 + $150 + $120 + $12 = $482. The answer is $482.
+
+"
+1002,joint,8,8,boundary,303,56,29160037087e949b36f39caf8049d2d50968b739f896be809e6c8db0c6dd2e4c,f45372a009c0ecd5018235cdd8f1093b2b50728a8acd270361965c475e2f3f94,0.0895286351442337,2.5701867789030075,476577792,100663296,54,55," Lisa and Peter sold 3.5 + 4.5 = 8 boxes of chocolate bars. They sold 64 chocolate bars together. So there are 64 / 8 = 8 chocolate bars in a box. The answer is 8.
+
+"
+1002,full,8,8,boundary,303,56,29160037087e949b36f39caf8049d2d50968b739f896be809e6c8db0c6dd2e4c,95313acdfad9e4ccd70daf7e0659bc30f21ae646aab467342079159997d6574a,0.0835740901529789,4.465894114226103,476577792,402653184,0,0," Lisa and Peter sold 3.5 + 4.5 = 8 boxes of chocolate bars. They sold 64 chocolate bars together, so there are 64 / 8 = 8 chocolate bars in a box. The answer is 8.
+
+"
+1002,shared,8,8,boundary,303,56,29160037087e949b36f39caf8049d2d50968b739f896be809e6c8db0c6dd2e4c,f45372a009c0ecd5018235cdd8f1093b2b50728a8acd270361965c475e2f3f94,0.08346880227327347,4.314390849322081,476577792,100663296,0,0," Lisa and Peter sold 3.5 + 4.5 = 8 boxes of chocolate bars. They sold 64 chocolate bars together. So there are 64 / 8 = 8 chocolate bars in a box. The answer is 8.
+
+"
+1064,full,247,247,boundary,320,104,8e65dd3f4245c048c702121ed2ace581a2b7f3238b55c47e0241206d3e61385c,232a54862ce86324bd4a0ec18a6e949aad544d0919b63d55f6a3d75df43b5074,0.09234771132469177,8.563349690288305,503316480,402653184,0,0," On Monday, 32 classes visited. On Tuesday, 2 * 32 = 64 classes visited. On Wednesday, 3 * 32 = 96 classes visited. On Thursday, 30 classes visited. On Friday, 25 classes visited. In all, 32 + 64 + 96 + 30 + 25 = 247 classes visited the Science Center last week. The answer is 247.
+
+"
+1064,shared,247,247,boundary,320,104,8e65dd3f4245c048c702121ed2ace581a2b7f3238b55c47e0241206d3e61385c,232a54862ce86324bd4a0ec18a6e949aad544d0919b63d55f6a3d75df43b5074,0.08508367836475372,8.081814989447594,503316480,100663296,0,0," On Monday, 32 classes visited. On Tuesday, 2 * 32 = 64 classes visited. On Wednesday, 3 * 32 = 96 classes visited. On Thursday, 30 classes visited. On Friday, 25 classes visited. In all, 32 + 64 + 96 + 30 + 25 = 247 classes visited the Science Center last week. The answer is 247.
+
+"
+1064,joint,247,247,boundary,320,104,8e65dd3f4245c048c702121ed2ace581a2b7f3238b55c47e0241206d3e61385c,232a54862ce86324bd4a0ec18a6e949aad544d0919b63d55f6a3d75df43b5074,0.08360880240797997,4.672473389655352,503316480,100663296,103,103," On Monday, 32 classes visited. On Tuesday, 2 * 32 = 64 classes visited. On Wednesday, 3 * 32 = 96 classes visited. On Thursday, 30 classes visited. On Friday, 25 classes visited. In all, 32 + 64 + 96 + 30 + 25 = 247 classes visited the Science Center last week. The answer is 247.
+
+"
+48,shared,8,8,boundary,291,70,fbdddc00866e8d08ebf0e8196989e1aa1999990bde2870cd5d0155ea4ce3e84a,93f83c656c6dcb32960f2b29bc038e47ff287ef848217fa0bbe5964e8f91ae0d,0.08664733916521072,5.401097666472197,457703424,100663296,0,0," The wire was 4 feet long. There are 12 inches in a foot, so the wire was 4 * 12 = 48 inches long. The wire was cut into pieces 6 inches long. So, Tracy obtained 48 / 6 = 8 pieces. The answer is 8.
+
+"
+48,joint,8,8,boundary,291,70,fbdddc00866e8d08ebf0e8196989e1aa1999990bde2870cd5d0155ea4ce3e84a,93f83c656c6dcb32960f2b29bc038e47ff287ef848217fa0bbe5964e8f91ae0d,0.08374200761318207,3.2395202107727528,457703424,100663296,67,69," The wire was 4 feet long. There are 12 inches in a foot, so the wire was 4 * 12 = 48 inches long. The wire was cut into pieces 6 inches long. So, Tracy obtained 48 / 6 = 8 pieces. The answer is 8.
+
+"
+48,full,8,8,boundary,291,69,fbdddc00866e8d08ebf0e8196989e1aa1999990bde2870cd5d0155ea4ce3e84a,c6a324e3a87705c1182040553c7b7a83f7629a91ab6d5363bad54d027c3203bc,0.08430137112736702,5.502054795622826,457703424,402653184,0,0," The wire was 4 feet long. There are 12 inches in a foot, so the wire was 4 * 12 = 48 inches long. The wire was cut into pieces 6 inches long. So, she obtained 48 / 6 = 8 pieces. The answer is 8.
+
+"
+169,joint,120,120,boundary,285,95,323531b4713d4be3288cbf1e25149dab96fc0b1df2f68509c47197a993d4c659,7246feae1ed6f979626bfedc445dba379f3f4c4f765027ef27d39834d7b5b4e2,0.09166514500975609,4.328446544706821,448266240,100663296,93,94," Pancho walks 20 miles a day, 5 days a week. So he walks 20 * 5 = 100 miles. On weekends, he walks 10 miles a day, 2 days a week. So he walks 10 * 2 = 20 miles. In total, he walks 100 + 20 = 120 miles. The answer is 120.
+
+"
+169,full,120,120,boundary,285,97,323531b4713d4be3288cbf1e25149dab96fc0b1df2f68509c47197a993d4c659,0cc789e2f8208aecfaf6371ce6e0c049c3f0c73730e8f9d2337a02cbca7b95e9,0.08501546457409859,7.782508458942175,448266240,402653184,0,0," Pancho walks 20 miles a day, 5 days a week, so he walks 20 * 5 = 100 miles. On weekends, he walks 10 miles a day, 2 days a week, so he walks 10 * 2 = 20 miles. In total, he walks 100 + 20 = 120 miles a week. The answer is 120.
+
+"
+169,shared,120,120,boundary,285,95,323531b4713d4be3288cbf1e25149dab96fc0b1df2f68509c47197a993d4c659,7246feae1ed6f979626bfedc445dba379f3f4c4f765027ef27d39834d7b5b4e2,0.08467225357890129,7.381504412740469,448266240,100663296,0,0," Pancho walks 20 miles a day, 5 days a week. So he walks 20 * 5 = 100 miles. On weekends, he walks 10 miles a day, 2 days a week. So he walks 10 * 2 = 20 miles. In total, he walks 100 + 20 = 120 miles. The answer is 120.
+
+"
+1222,full,350,350,boundary,300,63,296b4156a20875971f6f82a948a369cfacb547d8b48308e1b9bd8eeb3a04fdbb,50659b4b408ebb6350b15a6e4769147825a2c9f282900b2ff4f55fe858f4eff9,0.08682812005281448,5.022193972021341,471859200,402653184,0,0," The total width of the windows is 5 * 35 = 175 inches. Luke needs to buy fabric equal to 2 times the total width, so he needs 2 * 175 = 350 inches of fabric. The answer is 350.
+
+"
+1222,shared,350,350,boundary,300,68,296b4156a20875971f6f82a948a369cfacb547d8b48308e1b9bd8eeb3a04fdbb,6301d6352aaea7b44c94232bb22b797724ce1ff5d8a3f462c2abde31875cfcca,0.0881250724196434,5.29710691049695,471859200,100663296,0,0," The total width of the windows is 5 * 35 = 175 inches. Luke needs to buy fabric equal to 2 times the total width of the windows, so he needs to buy 2 * 175 = 350 inches of fabric. The answer is 350.
+
+"
+1222,joint,350,350,boundary,300,68,296b4156a20875971f6f82a948a369cfacb547d8b48308e1b9bd8eeb3a04fdbb,6301d6352aaea7b44c94232bb22b797724ce1ff5d8a3f462c2abde31875cfcca,0.08780893683433533,3.293951701372862,471859200,100663296,66,67," The total width of the windows is 5 * 35 = 175 inches. Luke needs to buy fabric equal to 2 times the total width of the windows, so he needs to buy 2 * 175 = 350 inches of fabric. The answer is 350.
+
+"
+648,shared,54,54,boundary,333,65,24ad9b1635413e3b0cdc5d098dfc9ba3f42a11c4abc7adddad1d3d331fc5258d,6295058856229f8f6c165000acbeb6255f42b97489500b19981e1a78fea61285,0.08948192372918129,5.018387280404568,523763712,100663296,0,0," Howie has 1 + 1 + 25 = 27 people to buy cupcakes for. He wants to get 2 cupcakes for each person. So he needs to buy 27 * 2 = 54 cupcakes. The answer is 54.
+
+"
+648,joint,54,54,boundary,333,65,24ad9b1635413e3b0cdc5d098dfc9ba3f42a11c4abc7adddad1d3d331fc5258d,6295058856229f8f6c165000acbeb6255f42b97489500b19981e1a78fea61285,0.08380349725484848,3.092464916408062,523763712,100663296,60,64," Howie has 1 + 1 + 25 = 27 people to buy cupcakes for. He wants to get 2 cupcakes for each person. So he needs to buy 27 * 2 = 54 cupcakes. The answer is 54.
+
+"
+648,full,54,54,boundary,333,69,24ad9b1635413e3b0cdc5d098dfc9ba3f42a11c4abc7adddad1d3d331fc5258d,49e99a1fe7e97de474aebe3cc3fe33b6fc0b1f7ca0c3cee0ee8152a58f23cd80,0.08489077910780907,5.5447219498455524,523763712,402653184,0,0," Howie wants to get 1 cupcake of each flavor for himself, his teacher, and his 25 classmates. That's 1 + 1 + 25 = 27 people. So he needs 27 * 2 = 54 cupcakes. The answer is 54.
+
+"
+1100,joint,5,5,boundary,294,61,2a06d08571a45082f92f55db6035d6c49874558c441808abbf8ebd33cbd702af,2830c3d3ae5155298fed6a282e598fed7c136f3a687753e1b1c19c18d6566f38,0.08656387776136398,2.8400150798261166,462422016,100663296,58,60," Bobby takes 30 min + 2 * 15 min = 60 min = 1 hour of lunch and breaks per day. After 5 days, his lunches and breaks add up to 5 * 1 hour = 5 hours. The answer is 5.
+
+"
+1100,full,5,5,boundary,294,76,2a06d08571a45082f92f55db6035d6c49874558c441808abbf8ebd33cbd702af,afec1242215bb086532df37e7da87aec703fdbbd206116de36379ec6afd51fa5,0.08527468517422676,6.0517902709543705,462422016,402653184,0,0," Bobby takes 30 min lunch and 2 * 15 min = 30 min breaks per day. So he takes 30 + 30 = 60 min = 1 hour per day. After 5 days, his lunches and breaks add up to 5 * 1 = 5 hours. The answer is 5.
+
+"
+1100,shared,5,5,boundary,294,61,2a06d08571a45082f92f55db6035d6c49874558c441808abbf8ebd33cbd702af,2830c3d3ae5155298fed6a282e598fed7c136f3a687753e1b1c19c18d6566f38,0.0847957544028759,4.687008421868086,462422016,100663296,0,0," Bobby takes 30 min + 2 * 15 min = 60 min = 1 hour of lunch and breaks per day. After 5 days, his lunches and breaks add up to 5 * 1 hour = 5 hours. The answer is 5.
+
+"
+306,full,10,10,boundary,306,97,ca066be84b3dbb24803a24e4de4a2ef27c698a1ec6c920eec322f4d4c306cd4b,4636bd18458afc95c214350fcb9881dd46f6614567f9e77a51945200b55e6468,0.08548002317547798,7.90488838404417,481296384,402653184,0,0," The bakery produces 60 loaves each day. Two-thirds of the loaves are sold in the morning, which is 2/3 * 60 = 40 loaves. This leaves 60 - 40 = 20 loaves. Half of what is left is sold equally in the afternoon and evening, which is 1/2 * 20 = 10 loaves. The answer is 10.
+
+"
+306,shared,10,10,boundary,306,101,ca066be84b3dbb24803a24e4de4a2ef27c698a1ec6c920eec322f4d4c306cd4b,7252301dc1b42b11449f29262e91cda72a35e919c118391bcf16fc065bc53c69,0.08484325930476189,7.87899586558342,481296384,100663296,0,0," The bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning, which is 2/3 * 60 = 40 loaves. So, 60 - 40 = 20 loaves are left. Half of what is left is sold equally in the afternoon and evening, which is 1/2 * 20 = 10 loaves. The answer is 10.
+
+"
+306,joint,10,10,boundary,306,101,ca066be84b3dbb24803a24e4de4a2ef27c698a1ec6c920eec322f4d4c306cd4b,7252301dc1b42b11449f29262e91cda72a35e919c118391bcf16fc065bc53c69,0.08406953141093254,4.6577454805374146,481296384,100663296,98,100," The bakery produces 60 loaves of bread each day. Two-thirds of the loaves are sold in the morning, which is 2/3 * 60 = 40 loaves. So, 60 - 40 = 20 loaves are left. Half of what is left is sold equally in the afternoon and evening, which is 1/2 * 20 = 10 loaves. The answer is 10.
+
+"
+1306,shared,2,2,boundary,397,131,a72acb0db7643cb6da1fe7b28fd50a80d2b9ef4c4033cca7d2fe8dcdd206e494,b4c3fdfc2623be9a1910e6ae0a006a5bd098d5b7d76eb9b173f61e689052ae27,0.09067445620894432,10.247364729642868,624427008,100663296,0,0," Igor gathered half as many test tubes as requested, so he gathered 16 / 2 = 8 test tubes. He gathered two more than the number of Petri dishes requested, so he gathered 14 + 2 = 16 Petri dishes. He gathered the correct number of beakers, so he gathered 7 beakers. In total, Igor gathered 8 + 16 + 7 = 31 items. But he only placed 29 items on the lab bench, so he lost 31 - 29 = 2 beakers. The answer is 2.
+
+"
+1306,joint,2,2,boundary,397,131,a72acb0db7643cb6da1fe7b28fd50a80d2b9ef4c4033cca7d2fe8dcdd206e494,b4c3fdfc2623be9a1910e6ae0a006a5bd098d5b7d76eb9b173f61e689052ae27,0.08383256196975708,6.105143215507269,624427008,100663296,128,130," Igor gathered half as many test tubes as requested, so he gathered 16 / 2 = 8 test tubes. He gathered two more than the number of Petri dishes requested, so he gathered 14 + 2 = 16 Petri dishes. He gathered the correct number of beakers, so he gathered 7 beakers. In total, Igor gathered 8 + 16 + 7 = 31 items. But he only placed 29 items on the lab bench, so he lost 31 - 29 = 2 beakers. The answer is 2.
+
+"
+1306,full,2,2,boundary,397,131,a72acb0db7643cb6da1fe7b28fd50a80d2b9ef4c4033cca7d2fe8dcdd206e494,c68767c65f0d9217b9818c3f05e511b8f124988660f8b29f0b3a64df4957c28b,0.08396470919251442,10.565686546266079,624427008,402653184,0,0," Igor gathered half as many test tubes as requested, so he gathered 16 / 2 = 8 test tubes. He gathered two more than the number of Petri dishes requested, so he gathered 14 + 2 = 16 Petri dishes. He gathered the correct number of beakers, which is 7. The total number of items Igor gathered is 8 + 16 + 7 = 31. However, he only placed 29 items on the lab bench, so he lost 31 - 29 = 2 beakers. The answer is 2.
+
+"
+1316,joint,230,230,boundary,330,81,2652eeeaba2312580a603a3d22fef5fac99857ff215fce85f724d5b19ee4d2b2,2ecf16720f5062ca1b0b691e29d60eb0119ce70949c00759976b82da55db8b83,0.08721873909235,3.776812233030796,519045120,100663296,77,80," The new radiator costs $400, but Mark gets it for 80% off, so he pays 20% of $400, which is $80. The mechanic charges $50 an hour for 3 hours, so the total cost is $80 + $150 = $230. The answer is $230.
+
+"
+1316,full,230,230,boundary,330,107,2652eeeaba2312580a603a3d22fef5fac99857ff215fce85f724d5b19ee4d2b2,5a44205bad21b4de20c95301cfc6ad283ef4202a41dc1c64621d2fe1dad687f0,0.0852864682674408,8.654806520789862,519045120,402653184,0,0," The new radiator costs $400, but Mark gets it for 80% off. So he pays 20% of $400, which is 0.2 * $400 = $80. The mechanic charges $50 an hour for 3 hours, so the total cost is 3 * $50 = $150. The total cost is $80 + $150 = $230. The answer is $230.
+
+"
+1316,shared,230,230,boundary,330,81,2652eeeaba2312580a603a3d22fef5fac99857ff215fce85f724d5b19ee4d2b2,2ecf16720f5062ca1b0b691e29d60eb0119ce70949c00759976b82da55db8b83,0.0842231810092926,6.314579967409372,519045120,100663296,0,0," The new radiator costs $400, but Mark gets it for 80% off, so he pays 20% of $400, which is $80. The mechanic charges $50 an hour for 3 hours, so the total cost is $80 + $150 = $230. The answer is $230.
+
+"
+452,full,50,50,boundary,296,116,839d3990e82a5ae14529d91a74e56f38c284790509e9fce56964810826f10880,1758385531f475f2d4ef431b24e063e6157a11752df0a7c2e90865454e89a05c,0.08991886302828789,9.315692480653524,465567744,402653184,0,0," The car drove 60 mph for 2 hours, so it traveled 60 * 2 = 120 miles. It then drove 30 mph for 1 hour, so it traveled 30 * 1 = 30 miles. The total distance traveled is 120 + 30 = 150 miles. The total time taken is 2 + 1 = 3 hours. The average speed is 150 / 3 = 50 mph. The answer is 50.
+
+"
+452,shared,50,50,boundary,296,116,839d3990e82a5ae14529d91a74e56f38c284790509e9fce56964810826f10880,af433ecc1a32748dd580efb6f05586afe7bc5e974dc7616c56880f7afa625aeb,0.0850161761045456,8.99440310522914,465567744,100663296,0,0," The car drove 60 mph for 2 hours, so it traveled 60 * 2 = 120 miles. It then drove 30 mph for 1 hour, so it traveled 30 * 1 = 30 miles. The total distance traveled is 120 + 30 = 150 miles. The total time traveled is 2 + 1 = 3 hours. The average speed is 150 / 3 = 50 mph. The answer is 50.
+
+"
+452,joint,50,50,boundary,296,116,839d3990e82a5ae14529d91a74e56f38c284790509e9fce56964810826f10880,af433ecc1a32748dd580efb6f05586afe7bc5e974dc7616c56880f7afa625aeb,0.08470283448696136,5.189970526844263,465567744,100663296,115,115," The car drove 60 mph for 2 hours, so it traveled 60 * 2 = 120 miles. It then drove 30 mph for 1 hour, so it traveled 30 * 1 = 30 miles. The total distance traveled is 120 + 30 = 150 miles. The total time traveled is 2 + 1 = 3 hours. The average speed is 150 / 3 = 50 mph. The answer is 50.
+
+"
+1315,shared,5,5,boundary,311,66,9a6374c02821b2b8091662c6b8e3ec0bc1064eb7000ecfb17ec951ca065ac4bf,7e8d0358c2c04709566d1eee115e653d242898f2972875be76adacf156352acc,0.08579641208052635,5.097602315247059,489160704,100663296,0,0," In one hour, Ana can peel 60 / 3 = 20 oranges. In one hour, Jane can peel 60 / 4 = 15 oranges. So, Ana can peel 20 - 15 = 5 more oranges than Jane. The answer is 5.
+
+"
+1315,joint,5,5,boundary,311,66,9a6374c02821b2b8091662c6b8e3ec0bc1064eb7000ecfb17ec951ca065ac4bf,7e8d0358c2c04709566d1eee115e653d242898f2972875be76adacf156352acc,0.08429810777306557,2.9964761957526207,489160704,100663296,65,65," In one hour, Ana can peel 60 / 3 = 20 oranges. In one hour, Jane can peel 60 / 4 = 15 oranges. So, Ana can peel 20 - 15 = 5 more oranges than Jane. The answer is 5.
+
+"
+1315,full,5,5,boundary,311,63,9a6374c02821b2b8091662c6b8e3ec0bc1064eb7000ecfb17ec951ca065ac4bf,d7c42f4de7d289ea4f8b46827a9b5da08584fdbe6b5019a8ac43019cffad5991,0.08463404327630997,5.028924524784088,489160704,402653184,0,0," In one hour, Ana can peel 60 / 3 = 20 oranges. Jane can peel 60 / 4 = 15 oranges. So, Ana will have peeled 20 - 15 = 5 more oranges than Jane. The answer is 5.
+
+"
+942,joint,205,205,boundary,313,97,8ac7e9352ce7475a61b6f94069dfb452102e0f00170943e40154600b6fdfaeb6,0ccb5b6b558b441babfc9f89de6774f4088f6340fcf4ac152555628fa90e6352,0.08639491349458694,4.489727836102247,492306432,100663296,93,96," Patty's Plumbing charges $40 to visit the house. They charge $35 per hour, or part thereof, for labor. The job took 2.25 hours, so they charge $35 x 3 = $105 for labor. They also charge $60 in parts. The total charge is $40 + $105 + $60 = $205. The answer is $205.
+
+"
+942,full,205,205,boundary,313,88,8ac7e9352ce7475a61b6f94069dfb452102e0f00170943e40154600b6fdfaeb6,d7a8809dcd3c26ea6a8bb415a3d681cf7e99cad9e283086a6ab29694ff790ced,0.08419416844844818,7.121268384158611,492306432,402653184,0,0," Patty charged $40 for the visit, $35 for 2 hours of labor, and $35 for the additional 0.25 hours, totaling $40 + $70 + $35 = $145. Adding the $60 in parts, the total charge is $145 + $60 = $205. The answer is $205.
+
+"
+942,shared,205,205,boundary,313,97,8ac7e9352ce7475a61b6f94069dfb452102e0f00170943e40154600b6fdfaeb6,0ccb5b6b558b441babfc9f89de6774f4088f6340fcf4ac152555628fa90e6352,0.08509062230587006,7.6550869308412075,492306432,100663296,0,0," Patty's Plumbing charges $40 to visit the house. They charge $35 per hour, or part thereof, for labor. The job took 2.25 hours, so they charge $35 x 3 = $105 for labor. They also charge $60 in parts. The total charge is $40 + $105 + $60 = $205. The answer is $205.
+
+"
+1289,full,101,101,boundary,346,51,aedb8d68cc88b061b6d59d270a7ca4e5fb6d4be73b728f302dd97bf783e513dc,0e087ca54fcb9539a46d5e4ee86b9b669100f38150dff20eee093b6816df6944,0.09062578901648521,4.130966849625111,544210944,402653184,0,0," The quilt is 11 * 3 + 8 * 4 + 6 * 6 = 33 + 32 + 36 = 101 square feet. The answer is 101.
+
+"
+1289,shared,101,101,boundary,346,51,aedb8d68cc88b061b6d59d270a7ca4e5fb6d4be73b728f302dd97bf783e513dc,0e087ca54fcb9539a46d5e4ee86b9b669100f38150dff20eee093b6816df6944,0.08674457296729088,4.016378045082092,544210944,100663296,0,0," The quilt is 11 * 3 + 8 * 4 + 6 * 6 = 33 + 32 + 36 = 101 square feet. The answer is 101.
+
+"
+1289,joint,101,101,boundary,346,51,aedb8d68cc88b061b6d59d270a7ca4e5fb6d4be73b728f302dd97bf783e513dc,0e087ca54fcb9539a46d5e4ee86b9b669100f38150dff20eee093b6816df6944,0.08681341633200645,2.315864134579897,544210944,100663296,50,50," The quilt is 11 * 3 + 8 * 4 + 6 * 6 = 33 + 32 + 36 = 101 square feet. The answer is 101.
+
+"
+1080,shared,72000,72000,boundary,285,78,445f8dab9cc98a62602c90480d3fc5b7f479d1b7f6a9a6e6611a6baf2f92d6e6,617a7409d21491919e2ec33720287ed6a57e6f4ca759f4bdf80345ca9aa885b0,0.08405778184533119,6.048325557261705,448266240,100663296,0,0," In 1 second, 5 springs create 5 jellyfish. In 1 hour, 5 springs create 5 * 3600 = 18000 jellyfish. In 4 hours, 5 springs create 18000 * 4 = 72000 jellyfish. The answer is 72000.
+
+"
+1080,joint,72000,72000,boundary,285,78,445f8dab9cc98a62602c90480d3fc5b7f479d1b7f6a9a6e6611a6baf2f92d6e6,617a7409d21491919e2ec33720287ed6a57e6f4ca759f4bdf80345ca9aa885b0,0.08380726352334023,3.576277144253254,448266240,100663296,76,77," In 1 second, 5 springs create 5 jellyfish. In 1 hour, 5 springs create 5 * 3600 = 18000 jellyfish. In 4 hours, 5 springs create 18000 * 4 = 72000 jellyfish. The answer is 72000.
+
+"
+1080,full,72000,72000,boundary,285,80,445f8dab9cc98a62602c90480d3fc5b7f479d1b7f6a9a6e6611a6baf2f92d6e6,0e57e0c61fcfdbf30844e9ae2dbbf0a2ee179341afcb506ace3dcd1620383c5d,0.0841992013156414,6.393889088183641,448266240,402653184,0,0," In 1 second, 5 springs create 5 jellyfish. In 1 hour, 5 springs create 5 * 60 * 60 = 18000 jellyfish. In 4 hours, 5 springs create 18000 * 4 = 72000 jellyfish. The answer is 72000.
+
+"
+1124,joint,64,64,boundary,306,74,c1b20fe6e1032498b7114e06dd3e64fa4386365902ed2aa43848423aeeb28f77,4c2640a7eff67694457bd0afbc5edf5d5e4e5ca5d8c7c26469cbf0c716e306fd,0.08416299149394035,3.4622549526393414,481296384,100663296,70,73," Kris had 9 + 7 = 16 stickers. Kris had half of the stickers that Luis had. So Luis had 16 * 2 = 32 stickers. Luis had half of the stickers that Seth had. So Seth had 32 * 2 = 64 stickers. The answer is 64.
+
+"
+1124,full,64,64,boundary,306,51,c1b20fe6e1032498b7114e06dd3e64fa4386365902ed2aa43848423aeeb28f77,de1ac3c24b9b736960f76ba65dd059d0011ccd5d64866b6e84506fe38cd2cbe9,0.08443654328584671,4.064452361315489,481296384,402653184,0,0," Kris had 9 + 7 = 16 stickers. Luis had 16 * 2 = 32 stickers. Seth had 32 * 2 = 64 stickers. The answer is 64.
+
+"
+1124,shared,64,64,boundary,306,74,c1b20fe6e1032498b7114e06dd3e64fa4386365902ed2aa43848423aeeb28f77,e1be5d734a1679c7b47503f0b8c8211254604e2e200a2166f0896aed747a387f,0.08351937681436539,5.7291300147771835,481296384,100663296,0,0," Kris had 9 + 7 = 16 stickers. Kris had half of the stickers that Luis had. So Luis had 16 x 2 = 32 stickers. Luis had half of the stickers that Seth had. So Seth had 32 x 2 = 64 stickers. The answer is 64.
+
+"
+1041,full,101,101,boundary,313,70,019b6b07ccd6ba5b82f819054e2c02f0f632d0ac4a931cbd01f090ac2ed02a1a,34034467c1467d8ca34654a57847ce76eb1d2880bd65b11e00086855bd0d1c06,0.08410057425498962,5.596607945859432,492306432,402653184,0,0," The total cost for the chicken salad is 10 * $6.50 = $65. The total cost for the pasta salad is 6 * $6 = $36. The total amount Molly will pay is $65 + $36 = $101. The answer is $101.
+
+"
+1041,shared,101,101,boundary,313,70,019b6b07ccd6ba5b82f819054e2c02f0f632d0ac4a931cbd01f090ac2ed02a1a,34034467c1467d8ca34654a57847ce76eb1d2880bd65b11e00086855bd0d1c06,0.08643737807869911,5.408242076635361,492306432,100663296,0,0," The total cost for the chicken salad is 10 * $6.50 = $65. The total cost for the pasta salad is 6 * $6 = $36. The total amount Molly will pay is $65 + $36 = $101. The answer is $101.
+
+"
+1041,joint,101,101,boundary,313,70,019b6b07ccd6ba5b82f819054e2c02f0f632d0ac4a931cbd01f090ac2ed02a1a,34034467c1467d8ca34654a57847ce76eb1d2880bd65b11e00086855bd0d1c06,0.08441926166415215,3.2121534682810307,492306432,100663296,68,69," The total cost for the chicken salad is 10 * $6.50 = $65. The total cost for the pasta salad is 6 * $6 = $36. The total amount Molly will pay is $65 + $36 = $101. The answer is $101.
+
+"
+112,shared,24,24,boundary,312,70,6bd606063ad7b2c0525485d8f6b47551ee0c26e13089fb7b82472d7b39c9afcf,c69b3cf3db3b57cc4e95798c36f6d7a4e00d12982d462fddbc93cefd5abbd404,0.08605551719665527,5.448606867343187,490733568,100663296,0,0," Each teacher uses the whiteboard 2 times per day. There are 4 teachers, so the whiteboard is used 4 * 2 = 8 times per day. The whiteboard is cleaned 3 times per use, so it is cleaned 8 * 3 = 24 times per day. The answer is 24.
+
+"
+112,joint,24,24,boundary,312,70,6bd606063ad7b2c0525485d8f6b47551ee0c26e13089fb7b82472d7b39c9afcf,c69b3cf3db3b57cc4e95798c36f6d7a4e00d12982d462fddbc93cefd5abbd404,0.08436330035328865,3.2068790085613728,490733568,100663296,68,69," Each teacher uses the whiteboard 2 times per day. There are 4 teachers, so the whiteboard is used 4 * 2 = 8 times per day. The whiteboard is cleaned 3 times per use, so it is cleaned 8 * 3 = 24 times per day. The answer is 24.
+
+"
+112,full,24,24,boundary,312,70,6bd606063ad7b2c0525485d8f6b47551ee0c26e13089fb7b82472d7b39c9afcf,c69b3cf3db3b57cc4e95798c36f6d7a4e00d12982d462fddbc93cefd5abbd404,0.08442043140530586,5.654368754476309,490733568,402653184,0,0," Each teacher uses the whiteboard 2 times per day. There are 4 teachers, so the whiteboard is used 4 * 2 = 8 times per day. The whiteboard is cleaned 3 times per use, so it is cleaned 8 * 3 = 24 times per day. The answer is 24.
+
+"
+164,joint,15,15,boundary,322,66,5e61386c87cafe519af3498bc221303b211d9a846d1107a56655a4aaf91f69b9,866959b9751558f36a61906c3d7ec8feb07f0f97d0b4fe966ed6dbbeec8b43b5,0.08865086361765862,3.037761215120554,506462208,100663296,64,65," If Jackie does the taxes herself, she'll lose $35/hour * 3 hours = $105. The accountant charges $90. So, Jackie will have $105 - $90 = $15 more if she hires the accountant. The answer is 15.
+
+"
+164,full,15,15,boundary,322,64,5e61386c87cafe519af3498bc221303b211d9a846d1107a56655a4aaf91f69b9,cd063c8670d249b683f0719c338bdd767529f081fc7cc1c72336a60c5e2265ee,0.08482902869582176,5.142212945967913,506462208,402653184,0,0," If Jackie does the taxes herself, she'll lose 3 * $35 = $105. The accountant charges $90. So, if she hires the accountant, she'll have $105 - $90 = $15 more. The answer is $15.
+
+"
+164,shared,15,15,boundary,322,66,5e61386c87cafe519af3498bc221303b211d9a846d1107a56655a4aaf91f69b9,866959b9751558f36a61906c3d7ec8feb07f0f97d0b4fe966ed6dbbeec8b43b5,0.08402806520462036,5.12611797451973,506462208,100663296,0,0," If Jackie does the taxes herself, she'll lose $35/hour * 3 hours = $105. The accountant charges $90. So, Jackie will have $105 - $90 = $15 more if she hires the accountant. The answer is 15.
+
+"
+263,full,8,8,boundary,307,85,70f09ff70d9ec243c746fb39174d4d62c18b8b9224e66fd7afe7e62f5971debd,75859c7164348dc19255eef2c9050cc2d181a7d8fd5c86b652461c5beca12a03,0.0887509360909462,6.802601937204599,482869248,402653184,0,0," Chris has 6 trees. Ferdinand has half of that, so he has 6 / 2 = 3 trees. Harry has 5 more than twice the number of trees that Ferdinand has, so he has 2 * 3 + 5 = 11 trees. The difference between Harry's and Ferdinand's trees is 11 - 3 = 8. The answer is 8.
+
+"
+263,shared,8,8,boundary,307,85,70f09ff70d9ec243c746fb39174d4d62c18b8b9224e66fd7afe7e62f5971debd,75859c7164348dc19255eef2c9050cc2d181a7d8fd5c86b652461c5beca12a03,0.08529049530625343,6.657186973839998,482869248,100663296,0,0," Chris has 6 trees. Ferdinand has half of that, so he has 6 / 2 = 3 trees. Harry has 5 more than twice the number of trees that Ferdinand has, so he has 2 * 3 + 5 = 11 trees. The difference between Harry's and Ferdinand's trees is 11 - 3 = 8. The answer is 8.
+
+"
+263,joint,8,8,boundary,307,85,70f09ff70d9ec243c746fb39174d4d62c18b8b9224e66fd7afe7e62f5971debd,75859c7164348dc19255eef2c9050cc2d181a7d8fd5c86b652461c5beca12a03,0.08430326730012894,3.864365480840206,482869248,100663296,84,84," Chris has 6 trees. Ferdinand has half of that, so he has 6 / 2 = 3 trees. Harry has 5 more than twice the number of trees that Ferdinand has, so he has 2 * 3 + 5 = 11 trees. The difference between Harry's and Ferdinand's trees is 11 - 3 = 8. The answer is 8.
+
+"
+1068,shared,24,24,boundary,312,91,90f15bdd234ee2f8e4910e319913e3cfc943d704fd3613c113c547b28ff94b8a,ade44792682f7a9fadc5e59a3bb6c09166b583dfdae69c29fd1dfe9c1f00652a,0.08403043076395988,7.103520032018423,490733568,100663296,0,0," Sidney ordered 10 - 3 = 7 sub sandwiches. Mark ate 4 of them, so Sidney had 7 - 4 = 3 sub sandwiches left. Sidney ordered another 3 sub sandwiches, so she had 3 + 3 = 6 sub sandwiches. Each sub sandwich contains 4 meatballs, so Sidney had 6 * 4 = 24 meatballs. The answer is 24.
+
+"
+1068,joint,24,24,boundary,312,91,90f15bdd234ee2f8e4910e319913e3cfc943d704fd3613c113c547b28ff94b8a,ade44792682f7a9fadc5e59a3bb6c09166b583dfdae69c29fd1dfe9c1f00652a,0.08524677157402039,4.193277187645435,490733568,100663296,88,90," Sidney ordered 10 - 3 = 7 sub sandwiches. Mark ate 4 of them, so Sidney had 7 - 4 = 3 sub sandwiches left. Sidney ordered another 3 sub sandwiches, so she had 3 + 3 = 6 sub sandwiches. Each sub sandwich contains 4 meatballs, so Sidney had 6 * 4 = 24 meatballs. The answer is 24.
+
+"
+1068,full,24,24,boundary,312,91,90f15bdd234ee2f8e4910e319913e3cfc943d704fd3613c113c547b28ff94b8a,ade44792682f7a9fadc5e59a3bb6c09166b583dfdae69c29fd1dfe9c1f00652a,0.0844934768974781,7.301394760608673,490733568,402653184,0,0," Sidney ordered 10 - 3 = 7 sub sandwiches. Mark ate 4 of them, so Sidney had 7 - 4 = 3 sub sandwiches left. Sidney ordered another 3 sub sandwiches, so she had 3 + 3 = 6 sub sandwiches. Each sub sandwich contains 4 meatballs, so Sidney had 6 * 4 = 24 meatballs. The answer is 24.
+
+"
+75,joint,60,56,boundary,320,97,ce437f74f4579210e41eb070e7914a2c92fd032bf46a90533348951b6a35c44c,e0461b613e57b63f48172722380e53bd0b7416d31e73a10fe20ffdbb4d33dabb,0.08441253378987312,4.478912942111492,503316480,100663296,94,96," The top level has a square footage of 16. The second level has 16 * 2 = 32. The third level has 32 * 2 = 64. The fourth level has 64 * 2 = 128. The average square footage is (16 + 32 + 64 + 128) / 4 = 56. The answer is 56.
+
+"
+75,full,60,60,boundary,320,119,ce437f74f4579210e41eb070e7914a2c92fd032bf46a90533348951b6a35c44c,ab4903585dd281cffeb0a0e89c1ca63248a3c96996a6e7937da93017e69fdbfa,0.08428753167390823,9.561799373477697,503316480,402653184,0,0," The top level has a square footage of 16. The level below it has 16 * 2 = 32 square feet. The level below that has 32 * 2 = 64 square feet. The bottom level has 64 * 2 = 128 square feet. The total square footage is 16 + 32 + 64 + 128 = 240. The average square footage is 240 / 4 = 60. The answer is 60.
+
+"
+75,shared,60,56,boundary,320,97,ce437f74f4579210e41eb070e7914a2c92fd032bf46a90533348951b6a35c44c,e0461b613e57b63f48172722380e53bd0b7416d31e73a10fe20ffdbb4d33dabb,0.08447626605629921,7.607984583824873,503316480,100663296,0,0," The top level has a square footage of 16. The second level has 16 * 2 = 32. The third level has 32 * 2 = 64. The fourth level has 64 * 2 = 128. The average square footage is (16 + 32 + 64 + 128) / 4 = 56. The answer is 56.
+
+"

@@ -1,0 +1,6 @@
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{study/results/batch_kv/batch_kv_128.pdf}
+  \caption{Greedy batched decoding of 128 output tokens per GSM8K request under a 4 GiB attention KV budget on one L20X per checkpoint. The prompt keeps per-loop KV. Both Ouro checkpoints share pass 2 for generated positions. The other checkpoints share their final pass. Throughput counts tokens generated after prefill across all concurrent requests. Each curve ends at its largest admitted batch.}
+  \label{fig:batch-kv-128}
+\end{figure*}

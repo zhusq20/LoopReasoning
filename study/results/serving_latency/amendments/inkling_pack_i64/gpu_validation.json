@@ -1,0 +1,58 @@
+{
+  "compile": {
+    "small_specializations": [
+      {
+        "keep": false,
+        "out_side": 34603008,
+        "identical_ptx": true,
+        "ptx_sha256": "62a353df9617f9d9ea3dd13b7025579d45c77e47d67cba24d4e6fb80c501266c"
+      },
+      {
+        "keep": false,
+        "out_side": 1786380288,
+        "identical_ptx": true,
+        "ptx_sha256": "3e515913038ecc11421a2dde66cf4177483f7c6b694fad7d3c466aaed80f7ba3"
+      },
+      {
+        "keep": true,
+        "out_side": 34603008,
+        "identical_ptx": true,
+        "ptx_sha256": "98bbd7dce749f2778f37bb63ad0a671def1f298caf7e2a52a402d546b48d72df"
+      },
+      {
+        "keep": true,
+        "out_side": 1786380288,
+        "identical_ptx": true,
+        "ptx_sha256": "3be413fab86485a4404fafaa3950447fb9d558a49f56a0408086725133883f01"
+      }
+    ],
+    "original_large_compile_failed": true,
+    "corrected_large_compile_passed": true,
+    "corrected_ptx_sha256": "9563ed9a32d2053bbe5b2f8dd71a118bf8befb963a70d8f6232dea9786524bab"
+  },
+  "gpu": {
+    "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "cases": [
+      {
+        "keep": false,
+        "out_side": 2147484672,
+        "allocation_bytes": 4294970368,
+        "correct": true
+      },
+      {
+        "keep": true,
+        "out_side": 2147484672,
+        "allocation_bytes": 4294970368,
+        "correct": true
+      }
+    ]
+  },
+  "gpu_activity": {
+    "pid": 288684,
+    "interval_seconds": 0.25,
+    "samples": 3,
+    "peak_device_used_bytes": 5579538432,
+    "peak_own_used_bytes": 4936695808,
+    "foreign_samples": []
+  }
+}

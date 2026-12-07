@@ -1,0 +1,99 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+698,full,720,720,boundary,322,110,f9f9252cc0c3a18d516489b284960ea89fdedb473c9d87eccd9c816a969d0d0e,2bf57f549b92c49d30e3ea4925f6b97cac8d8f1443ca97063d4e9db4cb4b933e,0.09733051806688309,9.815928149968386,506462208,402653184,0,0," Greta puts 50% of her paycheck into her retirement account, which is 0.5 * $2400 = $1200. She then uses 20% of her paycheck to make her monthly car payment, which is 0.2 * $2400 = $480. So, she has $2400 - $1200 - $480 = $720 left to spend. The answer is $720.
+
+"
+698,shared,720,720,boundary,322,127,f9f9252cc0c3a18d516489b284960ea89fdedb473c9d87eccd9c816a969d0d0e,7381e5781b58ed4640b315f73b3357868112addb7c3ffdf0b619d8952b9ebf4a,0.09006303176283836,10.78702038154006,506462208,100663296,0,0," Greta puts 50% of her paycheck into her retirement account. 50% of $2400 is $2400 * 0.5 = $1200. She then uses 20% of her paycheck to make her monthly car payment. 20% of $2400 is $2400 * 0.2 = $480. So she has $2400 - $1200 - $480 = $720 left to spend. The answer is $720.
+
+"
+698,joint,720,720,boundary,322,127,f9f9252cc0c3a18d516489b284960ea89fdedb473c9d87eccd9c816a969d0d0e,7381e5781b58ed4640b315f73b3357868112addb7c3ffdf0b619d8952b9ebf4a,0.0914631336927414,6.208100702613592,506462208,100663296,125,126," Greta puts 50% of her paycheck into her retirement account. 50% of $2400 is $2400 * 0.5 = $1200. She then uses 20% of her paycheck to make her monthly car payment. 20% of $2400 is $2400 * 0.2 = $480. So she has $2400 - $1200 - $480 = $720 left to spend. The answer is $720.
+
+"
+937,shared,159,159,boundary,308,66,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,2602a71f5b55b9abaa885c42ddf200ba8658445e310e896890da35bed24fc511,0.0946580357849598,5.5872925743460655,484442112,100663296,0,0," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,joint,159,159,boundary,308,66,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,2602a71f5b55b9abaa885c42ddf200ba8658445e310e896890da35bed24fc511,0.08916440233588219,3.224219646304846,484442112,100663296,64,65," Each goat needs 5 pounds. Each sheep needs 2 * 5 - 3 = 7 pounds. Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+937,full,159,159,boundary,308,70,d24de5f6165bcbe023a5027ff54af5e17e5fd67d4d034c4542f355b00df094b6,ff98e56ea42c5ef947ae0c884bba52746951eb7ad9b4f1770e1d1af8b193df55,0.08945020660758018,6.148751504719257,484442112,402653184,0,0," Each goat needs 5 pounds of hay. Each sheep needs 2 * 5 - 3 = 7 pounds of hay. Nate needs 15 * 5 + 12 * 7 = 75 + 84 = 159 pounds of hay. The answer is 159.
+
+"
+140,joint,20,20,boundary,297,55,dacbb56143160858a4963636ce8c42b8c1873c78dc759b4326c15a828130ee9c,5aeb38696e232958905bf328508a3f2bf2919e2116e362beedfe1f20b5827828,0.09242846816778183,2.679056629538536,467140608,100663296,54,54," There are 20 - 12 - 4 = 4 semi-automatic cars. The percentage of semi-automatic cars is (4/20) * 100 = 20%. The answer is 20%.
+
+"
+140,full,20,20,boundary,297,88,dacbb56143160858a4963636ce8c42b8c1873c78dc759b4326c15a828130ee9c,4ebe7050cd9552088d47b9d7a8fa2c6047b350b8f4992351be24688f8f084cae,0.08998247236013412,7.7503093257546425,467140608,402653184,0,0," There are 20 cars in total. 12 are automatic, 4 are manual, and the rest are semi-automatic. So, the number of semi-automatic cars is 20 - 12 - 4 = 4. The percentage of semi-automatic cars is (4/20) * 100 = 20%. The answer is 20%.
+
+"
+140,shared,20,20,boundary,297,55,dacbb56143160858a4963636ce8c42b8c1873c78dc759b4326c15a828130ee9c,5aeb38696e232958905bf328508a3f2bf2919e2116e362beedfe1f20b5827828,0.09268148243427277,4.617041669785976,467140608,100663296,0,0," There are 20 - 12 - 4 = 4 semi-automatic cars. The percentage of semi-automatic cars is (4/20) * 100 = 20%. The answer is 20%.
+
+"
+692,full,32,32,boundary,350,85,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,96a825067a048c34e62a2d32e860ee501a7ad022b5f68c78262e02c996b24745,0.09789363667368889,7.439672976732254,550502400,402653184,0,0," One apple costs $0.5. One banana costs 2 * $0.5 = $1. One orange costs 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,shared,32,32,boundary,350,85,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,96a825067a048c34e62a2d32e860ee501a7ad022b5f68c78262e02c996b24745,0.09424245357513428,7.327741544693708,550502400,100663296,0,0," One apple costs $0.5. One banana costs 2 * $0.5 = $1. One orange costs 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+692,joint,32,32,boundary,350,85,dc7dbfe5ca3934e2c06996be77f9d61974689da13ed6b3f39c56dbc0101f511e,96a825067a048c34e62a2d32e860ee501a7ad022b5f68c78262e02c996b24745,0.09051834046840668,4.274714529514313,550502400,100663296,82,84," One apple costs $0.5. One banana costs 2 * $0.5 = $1. One orange costs 3 * $1 = $3. The price of the crate is 5 * $1 + 12 * $0.5 + 7 * $3 = $5 + $6 + $21 = $32. The answer is $32.
+
+"
+803,shared,9,9,boundary,314,107,dfde0f7c9a3f4729a101a0c18b591fee8037e667eceb4ff3244dc562e8574a76,bf5d785b2abd788c6049bc1e113caaa9c1690f069cdb2a745a7dfd12e7a0dc63,0.09164544194936752,9.055526953190565,493879296,100663296,0,0," Kris plays for 0.5 hours every day for 14 days, so she plays 0.5 * 14 = 7 hours. Then she plays for 2 hours every day for 7 days, so she plays 2 * 7 = 14 hours. In total, she plays 7 + 14 = 21 hours. She needs to play 30 - 21 = 9 more hours to earn the achievement. The answer is 9.
+
+"
+803,joint,9,9,boundary,314,107,dfde0f7c9a3f4729a101a0c18b591fee8037e667eceb4ff3244dc562e8574a76,bf5d785b2abd788c6049bc1e113caaa9c1690f069cdb2a745a7dfd12e7a0dc63,0.09039069339632988,5.299786567687988,493879296,100663296,103,106," Kris plays for 0.5 hours every day for 14 days, so she plays 0.5 * 14 = 7 hours. Then she plays for 2 hours every day for 7 days, so she plays 2 * 7 = 14 hours. In total, she plays 7 + 14 = 21 hours. She needs to play 30 - 21 = 9 more hours to earn the achievement. The answer is 9.
+
+"
+803,full,9,9,boundary,314,106,dfde0f7c9a3f4729a101a0c18b591fee8037e667eceb4ff3244dc562e8574a76,9dd1bb38040e945d49f671da44762739be8ba8660e52dcfbb6fdbd99328a25c3,0.08902237564325333,9.182788658887148,493879296,402653184,0,0," Kris plays for 0.5 hours every day for 14 days, which is 0.5 * 14 = 7 hours. Then she plays for 2 hours every day for 7 days, which is 2 * 7 = 14 hours. In total, she has played 7 + 14 = 21 hours. She needs to play 30 - 21 = 9 more hours to earn the achievement. The answer is 9.
+
+"
+1180,joint,5600,5600,boundary,340,106,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,35f4a1951cedb8c8eb36c988765bcf3905d35ae5dfdb3d3b744700875070fcbd,0.09175927191972733,5.143061049282551,534773760,100663296,105,105," The company sold 4000 gallons of milk at $3.5 per gallon. The total cost is 4000 * 3.5 = $14000. Mr. Marcellus returned 2/5 of the milk, which is 2/5 * 4000 = 1600 gallons. The refund is 1600 * 3.5 = $5600. The answer is $5600.
+
+"
+1180,full,5600,5600,boundary,340,77,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,eee93ed7ae33b6862b23b05bce990314b4aeef89f81700d839ae422dc31abb2a,0.08912883698940277,6.647350437939167,534773760,402653184,0,0," The company sold 4000 gallons of milk. 2/5 of the milk was sour, which is 2/5 * 4000 = 1600 gallons. The cost of the sour milk is 1600 * $3.5 = $5600. The answer is $5600.
+
+"
+1180,shared,5600,5600,boundary,340,106,8d156b24b4dc954ccf1d8308a68773583f18e54c8bb14ae9e8b315dfdcfc6005,35f4a1951cedb8c8eb36c988765bcf3905d35ae5dfdb3d3b744700875070fcbd,0.08889516070485115,8.911421742290258,534773760,100663296,0,0," The company sold 4000 gallons of milk at $3.5 per gallon. The total cost is 4000 * 3.5 = $14000. Mr. Marcellus returned 2/5 of the milk, which is 2/5 * 4000 = 1600 gallons. The refund is 1600 * 3.5 = $5600. The answer is $5600.
+
+"
+992,full,52,60,boundary,328,103,4a221153c9275d7fd801dee224c872063b90550195e809aa78c47abd469cc39c,c461e4499f1090adbdb2dc2d7cb76cc4198303172448a09b6b83966529d8794f,0.09541858732700348,9.09302781522274,515899392,402653184,0,0," Buford writes 1 check per month for the electric bill, 1 check per month for the gas bill, 2 checks per month to the church, and 1 check per quarter to the pest and lawn service. So he writes 1 + 1 + 2 + 1 = 5 checks per month. In a year, there are 12 months, so he writes 5 * 12 = 60 checks per year. The answer is 60.
+
+"
+992,shared,52,52,boundary,328,118,4a221153c9275d7fd801dee224c872063b90550195e809aa78c47abd469cc39c,1a8ca452ebbe5dd540e12f671681f0bd59722e7f5fe87199ee40c2e7c8bccd0a,0.09698404744267464,9.958220113068819,515899392,100663296,0,0," Buford writes 1 check per month for the electric bill, 1 check per month for the gas bill, 2 checks per month for the church, and 1 check per quarter for the pest and lawn service. So he writes 1 + 1 + 2 = 4 checks per month, and 4 * 12 = 48 checks per year, plus 4 checks per year for the pest and lawn service, for a total of 48 + 4 = 52 checks per year. The answer is 52.
+
+"
+992,joint,52,52,boundary,328,118,4a221153c9275d7fd801dee224c872063b90550195e809aa78c47abd469cc39c,1a8ca452ebbe5dd540e12f671681f0bd59722e7f5fe87199ee40c2e7c8bccd0a,0.08944471925497055,5.86218536272645,515899392,100663296,115,117," Buford writes 1 check per month for the electric bill, 1 check per month for the gas bill, 2 checks per month for the church, and 1 check per quarter for the pest and lawn service. So he writes 1 + 1 + 2 = 4 checks per month, and 4 * 12 = 48 checks per year, plus 4 checks per year for the pest and lawn service, for a total of 48 + 4 = 52 checks per year. The answer is 52.
+
+"
+1099,shared,2,2,boundary,330,68,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,131d238183a1de9ea19cfea2b7d437c14dd0b120736f287130c3638d88662ddb,0.09186279028654099,5.694016553461552,519045120,100663296,0,0," It takes 300 / 60 = 5 minutes to ride the biggest slide. It takes 240 / 80 = 3 minutes to ride the second biggest slide. So it takes 5 - 3 = 2 minutes longer to ride the biggest slide. The answer is 2.
+
+"
+1099,joint,2,2,boundary,330,63,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,48784325de9f2d6c3f4b83cc4f343fb0048900f450f49c866d441076a9c62c7f,0.08975321054458618,3.0716599449515343,519045120,100663296,62,62," It takes 300 / 60 = 5 minutes to ride the biggest slide. It takes 240 / 80 = 3 minutes to ride the second biggest slide. The difference is 5 - 3 = 2 minutes. The answer is 2 minutes.
+
+"
+1099,full,2,2,boundary,330,62,ee0a68ebf4208696e9bb39fde9a919c17bfe18057e682e0251eaf152fabbba29,d9b79f26452285a3212cab5962bc9752edea7de315b5a4d630f0098b5ffde370,0.09127290546894073,5.333669885993004,519045120,402653184,0,0," It takes 300 / 60 = 5 minutes to ride the biggest slide. It takes 240 / 80 = 3 minutes to ride the second biggest slide. The difference is 5 - 3 = 2 minutes. The answer is 2.
+
+"
+1176,joint,2,2,boundary,405,123,d56693a121059b519dd07329a1934d03aace4d16381df8424262b78d52382d49,9da7df22d3a3822e64f209fad559a659310bd725f7f74b7c1cbf510ac8507a6a,0.09580547735095024,6.114347610622644,637009920,100663296,119,122," The teacher used 45% of the chalk on Monday. He has 100% - 45% = 55% of the chalk left. He uses 20% of the chalk each day. To find out how many days he has before he has to recycle the chalk, we need to divide the remaining percentage by the daily usage: 55% / 20% = 2.75. Since he cannot use a fraction of a day, he has 2 full days before he has to recycle the chalk. The answer is 2.
+
+"
+1176,full,2,3,boundary,405,130,d56693a121059b519dd07329a1934d03aace4d16381df8424262b78d52382d49,5035ec6e50059afb4d495194832da928df08fef6098b32a558db9ba352b56b32,0.09039764478802681,11.42462732642889,637009920,402653184,0,0," The teacher used 45% of the chalk on Monday, so he has 55% of the chalk left. He uses 20% of the chalk each day, so he will have 55% - 20% = 35% of the chalk left on Tuesday. He will have 35% - 20% = 15% of the chalk left on Wednesday. He will have 15% - 20% = -5% of the chalk left on Thursday, which means he will have to recycle the chalk on Thursday. The answer is 3 days.
+
+"
+1176,shared,2,3,limit,405,256,d56693a121059b519dd07329a1934d03aace4d16381df8424262b78d52382d49,b77a6a06f816afd0b57cd2c7a913b7ad2cd620575c6c5be4e03f3069eb40cb2f,0.08959304541349411,21.9361668266356,637009920,100663296,0,0," The teacher used 45% of the chalk on Monday. He has 100% - 45% = 55% of the chalk left. Since he uses 20% of the chalk each day, he can use the chalk for 55% / 20% = 2.75 days. Since he cannot use a fraction of a day, he can use the chalk for 2 full days. On the third day, he will use 20% of the remaining chalk, which is 20% * 55% = 11% of the original chalk. He will have 55% - 11% = 44% of the chalk left, which is still more than 20%. However, on the fourth day, he will use 20% of the remaining chalk, which is 20% * 44% = 8.8% of the original chalk. He will have 44% - 8.8% = 35.2% of the chalk left, which is less than 20%. Therefore, he has to recycle the chalk on the fourth day. The answer is 3 days.
+"
+324,full,14,14,boundary,313,72,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,c72df35d39220d4b50592f35496d9289e0f817b8669617eeb0905294be797594,0.09120097756385803,6.192624907940626,492306432,402653184,0,0," Each person who comes in with 2 old records gets 1 new one. So 5 people who come in with 2 old records each get 5 new ones. But they leave with 7 new records, so they must have come in with 7 * 2 = 14 old records. The answer is 14.
+
+"
+324,shared,14,14,boundary,313,46,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,0f2f8fc5dd8a23ee5a64146926c46891aad9f0689a7280a0f472053959c0deb4,0.08942391350865364,3.8083034344017506,492306432,100663296,0,0," Each person who leaves with a new record must have brought in 2 old records. So 7 people must have brought in 7 * 2 = 14 old records. The answer is 14.
+
+"
+324,joint,14,14,boundary,313,46,005ad7094d53800b588e4852363b5a0ff0740771472f30f793d0d2b0275c0319,0f2f8fc5dd8a23ee5a64146926c46891aad9f0689a7280a0f472053959c0deb4,0.08960306271910667,2.356449384242296,492306432,100663296,42,45," Each person who leaves with a new record must have brought in 2 old records. So 7 people must have brought in 7 * 2 = 14 old records. The answer is 14.
+
+"
+700,shared,135,135,boundary,335,99,a931829e1e790b0f921c0cc5fa26711bd43993646b6a1f2ec596380fdbb8885d,ab005dbc6708a8477c1a1f32530ac427a631a492ad73c24668bf38f9799c686c,0.0932447649538517,8.309971898794174,526909440,100663296,0,0," Hannah's city will set off 15 * 20 = 300 fireworks. Hannah will see 40% of these, which is 0.4 * 300 = 120 fireworks. Hannah will also set off 3 * 5 = 15 fireworks in her backyard. So in total, Hannah will see 120 + 15 = 135 fireworks. The answer is 135.
+
+"
+700,joint,135,135,boundary,335,99,a931829e1e790b0f921c0cc5fa26711bd43993646b6a1f2ec596380fdbb8885d,ab005dbc6708a8477c1a1f32530ac427a631a492ad73c24668bf38f9799c686c,0.08913791924715042,4.886211037635803,526909440,100663296,96,98," Hannah's city will set off 15 * 20 = 300 fireworks. Hannah will see 40% of these, which is 0.4 * 300 = 120 fireworks. Hannah will also set off 3 * 5 = 15 fireworks in her backyard. So in total, Hannah will see 120 + 15 = 135 fireworks. The answer is 135.
+
+"
+700,full,135,135,boundary,335,100,a931829e1e790b0f921c0cc5fa26711bd43993646b6a1f2ec596380fdbb8885d,bc639daaba14af788f4af18bd08e3fde9f5a1b7cdf87dc3c44d3951984afa689,0.08915166184306145,8.618993036448956,526909440,402653184,0,0," Hannah's city is going to set off 15 * 20 = 300 fireworks. Hannah will see 40% of these, which is 0.4 * 300 = 120 fireworks. Hannah will also set off 3 * 5 = 15 fireworks in her backyard. In total, Hannah will see 120 + 15 = 135 fireworks. The answer is 135.
+
+"

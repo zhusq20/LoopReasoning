@@ -1,0 +1,330 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+496,full,38,38,boundary,286,73,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,f87ce38a7a33df318ec0b76258351c6d8e522eeda70999696290ebfbe96cb125,0.05473034456372261,3.3344885036349297,224919552,201326592,0,0," In four years, Brett will be 14 + 4 = 18 years old. Angela will be three times as old as he is now, which is 3 * 14 = 42 years old. So Angela is currently 42 - 4 = 38 years old. The answer is 38.
+
+"
+496,shared,38,38,boundary,286,46,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,a1df8aa3f2416e984380a0f8ec9f872dcf31e755d57e9afad9e061c13b9ca917,0.04725081846117973,2.0269188061356544,224919552,50331648,0,0," In four years, Angela will be 14 * 3 = 42 years old. So she is 42 - 4 = 38 years old now. The answer is 38.
+
+"
+496,pipe2,38,38,boundary,286,73,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,f87ce38a7a33df318ec0b76258351c6d8e522eeda70999696290ebfbe96cb125,0.04810091108083725,2.064993306994438,224919552,201326592,68,72," In four years, Brett will be 14 + 4 = 18 years old. Angela will be three times as old as he is now, which is 3 * 14 = 42 years old. So Angela is currently 42 - 4 = 38 years old. The answer is 38.
+
+"
+496,pipe1,38,38,boundary,286,73,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,f87ce38a7a33df318ec0b76258351c6d8e522eeda70999696290ebfbe96cb125,0.04772839695215225,1.6291365139186382,224919552,201326592,64,72," In four years, Brett will be 14 + 4 = 18 years old. Angela will be three times as old as he is now, which is 3 * 14 = 42 years old. So Angela is currently 42 - 4 = 38 years old. The answer is 38.
+
+"
+496,joint,38,38,boundary,286,46,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,a1df8aa3f2416e984380a0f8ec9f872dcf31e755d57e9afad9e061c13b9ca917,0.047367777675390244,1.199550922960043,224919552,50331648,44,45," In four years, Angela will be 14 * 3 = 42 years old. So she is 42 - 4 = 38 years old now. The answer is 38.
+
+"
+652,shared,75,105,boundary,305,71,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,fc538c1a58b67687299ee7c65cff680d497990481e913bb5d9460129ab41230b,0.051578670740127563,3.1193650998175144,239861760,50331648,0,0," James hired the carriage for 4 hours. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + $30 + $30 + $30 = $105. The answer is $105.
+
+"
+652,pipe2,75,105,boundary,305,74,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,2fb961f60eaad7a888a09aad71fb7142990a56e528ac69e916ffa0f877139d53,0.04747095704078674,2.0859692245721817,239861760,201326592,69,73," James hired the carriage for 4 hours. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + 3 * $30 = $15 + $90 = $105. The answer is $105.
+
+"
+652,pipe1,75,105,boundary,305,74,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,2fb961f60eaad7a888a09aad71fb7142990a56e528ac69e916ffa0f877139d53,0.04709871858358383,1.6829975731670856,239861760,201326592,64,73," James hired the carriage for 4 hours. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + 3 * $30 = $15 + $90 = $105. The answer is $105.
+
+"
+652,joint,75,105,boundary,305,71,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,fc538c1a58b67687299ee7c65cff680d497990481e913bb5d9460129ab41230b,0.048406053334474564,1.8479266464710236,239861760,50331648,69,70," James hired the carriage for 4 hours. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + $30 + $30 + $30 = $105. The answer is $105.
+
+"
+652,full,75,105,boundary,305,74,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,2fb961f60eaad7a888a09aad71fb7142990a56e528ac69e916ffa0f877139d53,0.05018581449985504,3.3612628988921642,239861760,201326592,0,0," James hired the carriage for 4 hours. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + 3 * $30 = $15 + $90 = $105. The answer is $105.
+
+"
+369,pipe2,1198,1198,boundary,346,202,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,9292c0d40e19d2ce849730890a6e994cdac95c11122feb25b479c8a4b766a32e,0.05519210547208786,5.506356619298458,272105472,201326592,198,201," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  The cost of the picture frames is 44 * $20 = $880. The cost of etching the logos is 44 * $20 * 20% = $176. The cost of the pins is 2 * $5 = $10. The cost of the cords is 11 * $12 = $132. The total cost is $880 + $176 + $10 + $132 = $1198. The answer is $1198.
+
+"
+369,pipe1,1198,1198,boundary,346,202,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,9292c0d40e19d2ce849730890a6e994cdac95c11122feb25b479c8a4b766a32e,0.04772528260946274,4.085276730358601,272105472,201326592,188,201," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  The cost of the picture frames is 44 * $20 = $880. The cost of etching the logos is 44 * $20 * 20% = $176. The cost of the pins is 2 * $5 = $10. The cost of the cords is 11 * $12 = $132. The total cost is $880 + $176 + $10 + $132 = $1198. The answer is $1198.
+
+"
+369,joint,1198,1288,boundary,346,235,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,4ebd346422346e1863bd383214fb1c0e423f4bcad9e3b8067a7bb6725d40c891,0.047810956835746765,6.348402056843042,272105472,50331648,230,234," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame. 2 of the seniors will also receive pins that are $5. 1/4 of the seniors are officers and they will need to receive cords that are $12 each. 
+To find the total cost, we need to calculate the cost of each item and add them together. 
+The cost of the picture frames is 44 * $20 = $880. 
+The cost of etching the logos is 44 * $20 * 20% = $176. 
+The cost of the pins is 2 * $5 = $10. 
+The cost of the cords is 11 * $12 = $132. 
+The total cost is $880 + $176 + $10 + $132 = $1288. 
+The answer is $1288.
+
+"
+369,full,1198,1198,boundary,346,202,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,9292c0d40e19d2ce849730890a6e994cdac95c11122feb25b479c8a4b766a32e,0.04849115014076233,9.277669701725245,272105472,201326592,0,0," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame.  2 of the seniors will also receive pins that are $5.  1/4 of the seniors are officers and they will need to receive cords that are $12 each.  The cost of the picture frames is 44 * $20 = $880. The cost of etching the logos is 44 * $20 * 20% = $176. The cost of the pins is 2 * $5 = $10. The cost of the cords is 11 * $12 = $132. The total cost is $880 + $176 + $10 + $132 = $1198. The answer is $1198.
+
+"
+369,shared,1198,1288,boundary,346,235,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,4ebd346422346e1863bd383214fb1c0e423f4bcad9e3b8067a7bb6725d40c891,0.048931412398815155,10.607260581105947,272105472,50331648,0,0," 44 seniors need to receive awards.  Each senior receives a picture frame that costs $20.  Each picture frame needs to be etched with the logo for an additional 20% cost per frame. 2 of the seniors will also receive pins that are $5. 1/4 of the seniors are officers and they will need to receive cords that are $12 each. 
+To find the total cost, we need to calculate the cost of each item and add them together. 
+The cost of the picture frames is 44 * $20 = $880. 
+The cost of etching the logos is 44 * $20 * 20% = $176. 
+The cost of the pins is 2 * $5 = $10. 
+The cost of the cords is 11 * $12 = $132. 
+The total cost is $880 + $176 + $10 + $132 = $1288. 
+The answer is $1288.
+
+"
+419,pipe1,3000,3000,boundary,367,112,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,6a855f39e1c325422d30ff86629a5ad53bae3cb49d961e391a999921ec07f5c3,0.05701631307601929,2.591888651251793,288620544,201326592,97,111," Stanley's comb fell 4,000 feet from Stanley's elevation of 10,000 feet. So the comb is at an elevation of 10,000 - 4,000 = 6,000 feet. Oliver is at an elevation of 3,000 feet. So he must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+419,joint,3000,3000,boundary,367,112,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,615b94cae9702f03d8a1d1719a5659ae05bdb63e581a60c6e5e0a5cd2396d7a3,0.049063656479120255,2.9155579395592213,288620544,50331648,111,111," Stanley's comb fell 4,000 feet from Stanley's elevation of 10,000 feet. So the comb is at an elevation of 10,000 - 4,000 = 6,000 feet. Oliver is at an elevation of 3,000 feet. To reach the comb, he must climb 6,000 - 3,000 = 3,000 feet. The answer is 3,000.
+
+"
+419,full,3000,3000,boundary,367,112,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,6a855f39e1c325422d30ff86629a5ad53bae3cb49d961e391a999921ec07f5c3,0.04757649078965187,5.145847085863352,288620544,201326592,0,0," Stanley's comb fell 4,000 feet from Stanley's elevation of 10,000 feet. So the comb is at an elevation of 10,000 - 4,000 = 6,000 feet. Oliver is at an elevation of 3,000 feet. So he must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+419,shared,3000,3000,boundary,367,112,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,615b94cae9702f03d8a1d1719a5659ae05bdb63e581a60c6e5e0a5cd2396d7a3,0.048561856150627136,5.022295694798231,288620544,50331648,0,0," Stanley's comb fell 4,000 feet from Stanley's elevation of 10,000 feet. So the comb is at an elevation of 10,000 - 4,000 = 6,000 feet. Oliver is at an elevation of 3,000 feet. To reach the comb, he must climb 6,000 - 3,000 = 3,000 feet. The answer is 3,000.
+
+"
+419,pipe2,3000,3000,boundary,367,112,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,6a855f39e1c325422d30ff86629a5ad53bae3cb49d961e391a999921ec07f5c3,0.04753905534744263,3.047878984361887,288620544,201326592,109,111," Stanley's comb fell 4,000 feet from Stanley's elevation of 10,000 feet. So the comb is at an elevation of 10,000 - 4,000 = 6,000 feet. Oliver is at an elevation of 3,000 feet. So he must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+271,joint,20,20,boundary,301,90,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,224d5bd6f3c9aed24ab02f52dddf566a4a73f528df535cc89a4715ab1ce136dd,0.04968274384737015,2.341057762503624,236716032,50331648,86,89," There are 2 houses. Each house has 3 bedrooms. Each bedroom has 2 windows. So there are 2 * 3 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house. So there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+271,full,20,20,boundary,301,98,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,929a2de1448cbc5651772fee806b1be1fe2bf635aefb7129170d12e550b2ad53,0.05009520798921585,4.486248955130577,236716032,201326592,0,0," There are 2 houses with 3 bedrooms each. So there are 2 * 3 = 6 bedrooms. Each bedroom has 2 windows, so there are 6 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house, so there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+271,shared,20,20,boundary,301,90,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,224d5bd6f3c9aed24ab02f52dddf566a4a73f528df535cc89a4715ab1ce136dd,0.04793504253029823,3.9785317964851856,236716032,50331648,0,0," There are 2 houses. Each house has 3 bedrooms. Each bedroom has 2 windows. So there are 2 * 3 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house. So there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+271,pipe2,20,20,boundary,301,98,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,929a2de1448cbc5651772fee806b1be1fe2bf635aefb7129170d12e550b2ad53,0.04748505353927612,2.7133818566799164,236716032,201326592,93,97," There are 2 houses with 3 bedrooms each. So there are 2 * 3 = 6 bedrooms. Each bedroom has 2 windows, so there are 6 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house, so there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+271,pipe1,20,20,boundary,301,98,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,929a2de1448cbc5651772fee806b1be1fe2bf635aefb7129170d12e550b2ad53,0.047225065529346466,2.1331398226320744,236716032,201326592,87,97," There are 2 houses with 3 bedrooms each. So there are 2 * 3 = 6 bedrooms. Each bedroom has 2 windows, so there are 6 * 2 = 12 windows in the bedrooms. There are 4 additional windows in each house, so there are 2 * 4 = 8 additional windows. The total number of windows is 12 + 8 = 20. The answer is 20.
+
+"
+360,full,25,50,boundary,289,49,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,e8c93dd5a67b5db8a7d4a788ae900d021a9c3e78ac21110ac21e62473a032e4c,0.04978939890861511,2.196537248790264,227278848,201326592,0,0," Carver is 45 years old. He is 5 years less than twice the age of his son. So his son is 45 + 5 = 50 years old. The answer is 50.
+
+"
+360,shared,25,25,boundary,289,68,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,545052a5818389693d89c584858ccd74ff555a8fedc475ea6d7a8ade54c51b00,0.047265972942113876,3.1716986633837223,227278848,50331648,0,0," Carver is 45 years old. He is 5 years less than twice the age of his son. So twice the age of his son is 45 + 5 = 50. The age of his son is 50 / 2 = 25. The answer is 25.
+
+"
+360,pipe2,25,50,boundary,289,49,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,e8c93dd5a67b5db8a7d4a788ae900d021a9c3e78ac21110ac21e62473a032e4c,0.05042552947998047,1.3999643586575985,227278848,201326592,47,48," Carver is 45 years old. He is 5 years less than twice the age of his son. So his son is 45 + 5 = 50 years old. The answer is 50.
+
+"
+360,pipe1,25,50,boundary,289,49,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,e8c93dd5a67b5db8a7d4a788ae900d021a9c3e78ac21110ac21e62473a032e4c,0.04705866426229477,1.0445654392242432,227278848,201326592,44,48," Carver is 45 years old. He is 5 years less than twice the age of his son. So his son is 45 + 5 = 50 years old. The answer is 50.
+
+"
+360,joint,25,25,boundary,289,68,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,545052a5818389693d89c584858ccd74ff555a8fedc475ea6d7a8ade54c51b00,0.04676557704806328,1.7479017935693264,227278848,50331648,66,67," Carver is 45 years old. He is 5 years less than twice the age of his son. So twice the age of his son is 45 + 5 = 50. The age of his son is 50 / 2 = 25. The answer is 25.
+
+"
+9,shared,460,460,boundary,312,85,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8e7ae43d2779800541c4eda97e14900ccf1dab6c9dcb3adcf97a5bcb9432ac1b,0.051037680357694626,3.7540669701993465,245366784,50331648,0,0," Eliza's rate per hour for the first 40 hours is $10. For the remaining 5 hours, her rate is $10 * 1.2 = $12. Her total earnings are (40 * $10) + (5 * $12) = $400 + $60 = $460. The answer is $460.
+
+"
+9,pipe2,460,460,boundary,312,83,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,602dd34c91079019562f5f883ce7abdaeb693c7b616176dc479dd8209a5f44b5,0.046848736703395844,2.31240289285779,245366784,201326592,78,82," Eliza's earnings for the first 40 hours are 40 * $10 = $400. For the 5 hours of overtime, her earnings are 5 * ($10 * 1.2) = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+9,pipe1,460,460,boundary,312,81,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8629180c000972f4bcc4a7888ea24257fe8dfe83760b4dbe1e0667e60eeb5fd7,0.04739495366811752,1.752703059464693,245366784,201326592,72,80," Eliza's earnings for the first 40 hours are 40 * $10 = $400. For the 5 hours of overtime, she earns 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+9,joint,460,460,boundary,312,85,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8e7ae43d2779800541c4eda97e14900ccf1dab6c9dcb3adcf97a5bcb9432ac1b,0.04690494015812874,2.2483863048255444,245366784,50331648,80,84," Eliza's rate per hour for the first 40 hours is $10. For the remaining 5 hours, her rate is $10 * 1.2 = $12. Her total earnings are (40 * $10) + (5 * $12) = $400 + $60 = $460. The answer is $460.
+
+"
+9,full,460,460,boundary,312,81,2a7e55ee43f7543b86874ecb8205b31cdd34dd2144cc3ed9256981192798f28d,8629180c000972f4bcc4a7888ea24257fe8dfe83760b4dbe1e0667e60eeb5fd7,0.047152329236269,3.66787626221776,245366784,201326592,0,0," Eliza's earnings for the first 40 hours are 40 * $10 = $400. For the 5 hours of overtime, she earns 5 * $10 * 1.2 = $60. Her total earnings for the week are $400 + $60 = $460. The answer is $460.
+
+"
+305,pipe2,4,4,boundary,279,62,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,d447f8d2230c16ffb78fef9c85f86502a110c9a86728e92e4ff8dccd11bad825,0.0506700836122036,1.751394160091877,219414528,201326592,57,61," John arm wrestles 20 people. 80% of 20 is 0.8 * 20 = 16. So he beat 16 people. He lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,pipe1,4,4,boundary,279,62,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,d447f8d2230c16ffb78fef9c85f86502a110c9a86728e92e4ff8dccd11bad825,0.047559551894664764,1.3878969736397266,219414528,201326592,54,61," John arm wrestles 20 people. 80% of 20 is 0.8 * 20 = 16. So he beat 16 people. He lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,joint,4,4,boundary,279,65,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,293d391b7f8a5f429da107388c7bb39b94e82611e0f3b29a4fed2e9813a56de0,0.04713442549109459,1.7143221534788609,219414528,50331648,61,64," John arm wrestles 20 people.  He beats 80% of them. 80% of 20 is 0.8 * 20 = 16. So he lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,full,4,4,boundary,279,62,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,d447f8d2230c16ffb78fef9c85f86502a110c9a86728e92e4ff8dccd11bad825,0.04724285006523132,2.802483458071947,219414528,201326592,0,0," John arm wrestles 20 people. 80% of 20 is 0.8 * 20 = 16. So he beat 16 people. He lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+305,shared,4,4,boundary,279,65,00aca2774993a0d2f68b29a3c7828c37ed2b725c69110edd24e464315543031e,293d391b7f8a5f429da107388c7bb39b94e82611e0f3b29a4fed2e9813a56de0,0.047607772052288055,2.854219425469637,219414528,50331648,0,0," John arm wrestles 20 people.  He beats 80% of them. 80% of 20 is 0.8 * 20 = 16. So he lost to 20 - 16 = 4 people. The answer is 4.
+
+"
+309,pipe1,8,8,boundary,319,60,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,b0fc1d25098bc4c883b73d5a77175137ac6c400e245f1601818b1e3a71345159,0.04726441949605942,1.3073077201843262,250871808,201326592,53,59," After 15 days, the person will have grown 15 / 3 = 5 extra arms and 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,joint,8,8,boundary,319,71,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,733169459e2727f90124f3e8da855d18bd506a93092e1a6f610fac63433a389e,0.04719237610697746,1.8542621061205864,250871808,50331648,68,70," After 15 days, the person will have grown 15 / 3 = 5 extra arms. After 15 days, the person will have grown 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,full,8,8,boundary,319,60,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,b0fc1d25098bc4c883b73d5a77175137ac6c400e245f1601818b1e3a71345159,0.047156479209661484,2.7107747308909893,250871808,201326592,0,0," After 15 days, the person will have grown 15 / 3 = 5 extra arms and 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,shared,8,8,boundary,319,71,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,733169459e2727f90124f3e8da855d18bd506a93092e1a6f610fac63433a389e,0.04720848798751831,3.113969888538122,250871808,50331648,0,0," After 15 days, the person will have grown 15 / 3 = 5 extra arms. After 15 days, the person will have grown 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+309,pipe2,8,8,boundary,319,60,b76bf1684202b635f499b3e761c4cceab62e25303d0a699c1f8fc9d0a5dd2b7f,b0fc1d25098bc4c883b73d5a77175137ac6c400e245f1601818b1e3a71345159,0.055171579122543335,1.71853594109416,250871808,201326592,54,59," After 15 days, the person will have grown 15 / 3 = 5 extra arms and 15 / 5 = 3 extra legs. So the person will have grown 5 + 3 = 8 new limbs. The answer is 8.
+
+"
+298,joint,500,500,boundary,332,113,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,24475e9250c2d77043eee1931d081fe9c06003407d2331ed21281a2fae0a7ff5,0.05212284252047539,3.117183845490217,261095424,50331648,103,112," The desk starts at $200. The other 3 people each bid once, so the price increases by $50 x 3 = $150. Carmen bids after each of the 3 other people, so the price increases by $50 x 3 = $150. The total increase is $150 + $150 = $300. The desk costs Carmen $200 + $300 = $500. The answer is $500.
+
+"
+298,full,500,400,boundary,332,109,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,c6b119ed1461767d8e65ec826c945f40455493e46c0c637f79d4b5346319da29,0.04820406064391136,4.972614601254463,261095424,201326592,0,0," The desk starts at $200. The other 3 people each bid $50, so the total increase is 3 * $50 = $150. Carmen bids after each of the 3 other people, so she bids $50 three times. The total increase is $150 + 3 * $50 = $200. The desk costs Carmen $200 + $200 = $400. The answer is $400.
+
+"
+298,shared,500,500,boundary,332,115,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,4050c26bdd6b4b9293eec3f0d30470b36ecee471d1aef45fd2bdf0eeb9095824,0.04713081568479538,5.060372505337,261095424,50331648,0,0," The desk starts at $200. The other 3 people each bid once, so the price increases by $50 x 3 = $150. Carmen bids after each of the 3 other people, so the price increases by $50 x 3 = $150. The total increase in price is $150 + $150 = $300. The desk costs Carmen $200 + $300 = $500. The answer is $500.
+
+"
+298,pipe2,500,500,boundary,332,107,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,0a4a9270376c188d0265ccfadb03b91f66da7df1532190eb44636604847b5097,0.04705004766583443,3.106557969003916,261095424,201326592,95,106," The desk starts at $200. The other 3 people each bid $50, so the total increase is 3 * $50 = $150. Carmen bids after each of the 3 other people, so she bids $50 three times. The total increase is $150 + $150 = $300. The desk costs Carmen $200 + $300 = $500. The answer is $500.
+
+"
+298,pipe1,500,500,boundary,332,107,2fa1e7875945f7b41e7c30e05ef71c0be370f3c22b476ea6521cd8afe3a81f24,0a4a9270376c188d0265ccfadb03b91f66da7df1532190eb44636604847b5097,0.047921083867549896,2.5352692119777203,261095424,201326592,90,106," The desk starts at $200. The other 3 people each bid $50, so the total increase is 3 * $50 = $150. Carmen bids after each of the 3 other people, so she bids $50 three times. The total increase is $150 + $150 = $300. The desk costs Carmen $200 + $300 = $500. The answer is $500.
+
+"
+62,full,25000,52500,boundary,324,141,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,c0ce3d55617a75cf584fbf9aeba67f56fe4c61fe64752ab370737b2390072429,0.050959132611751556,6.6621996611356735,254803968,201326592,0,0," Marcy will get $50,000/year for the first 20 years. After 20 years, she will get 5% of $50,000/year, which is $2,500/year. So, after 30 years, she will get $50,000/year for the first 20 years and $2,500/year for the next 10 years. The total annual pension will be $50,000 + $2,500 = $52,500. The answer is $52,500.
+
+"
+62,shared,25000,25000,boundary,324,65,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,ea73ccfa2ab9d726427cbcc2cbfcf74b1db49d0efdaf49f7ce3a7f1cabcc0387,0.0470358282327652,2.8388763144612312,254803968,50331648,0,0," Marcy will get 5% of $50,000 for 10 years. So her pension will be $50,000 * 0.05 * 10 = $25,000. The answer is $25,000.
+
+"
+62,pipe2,25000,52500,boundary,324,96,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,c1e02ff62b81e837a886968fc522f625e48c88624d2d47d522ee9814827cd770,0.047180626541376114,2.7261202670633793,254803968,201326592,88,95," Marcy will get $50,000/year for the first 20 years. After that, she will get 5% of $50,000/year, which is $2,500/year. So her annual pension will be $50,000 + $2,500 = $52,500/year. The answer is $52,500.
+
+"
+62,pipe1,25000,52500,boundary,324,141,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,c0ce3d55617a75cf584fbf9aeba67f56fe4c61fe64752ab370737b2390072429,0.04741661250591278,3.1163038201630116,254803968,201326592,124,140," Marcy will get $50,000/year for the first 20 years. After 20 years, she will get 5% of $50,000/year, which is $2,500/year. So, after 30 years, she will get $50,000/year for the first 20 years and $2,500/year for the next 10 years. The total annual pension will be $50,000 + $2,500 = $52,500. The answer is $52,500.
+
+"
+62,joint,25000,25000,boundary,324,65,135ed3767cf4f234fa1a3335f0c10976cdc7a71dd5fd298d9af2cdde213e8ed7,ea73ccfa2ab9d726427cbcc2cbfcf74b1db49d0efdaf49f7ce3a7f1cabcc0387,0.04699309542775154,1.73552618175745,254803968,50331648,60,64," Marcy will get 5% of $50,000 for 10 years. So her pension will be $50,000 * 0.05 * 10 = $25,000. The answer is $25,000.
+
+"
+747,shared,350,350,boundary,314,118,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,d7fce71aa05a95eaff77a176cb40e5ddcc122be2e45b40bfe808313f93082f57,0.049337293952703476,5.207185130566359,246939648,50331648,0,0," The vendor sells 500 tomatoes a day. He sells 500 * 7 = 3500 tomatoes a week. He used to buy them for $.5 each, so he spent 3500 * $.5 = $1750. He now buys them for $.4 each, so he spends 3500 * $.4 = $1400. He saves $1750 - $1400 = $350. The answer is $350.
+
+"
+747,pipe2,350,350,boundary,314,116,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,bff1c36659a4d6dbd46ba46280d4c603d2839ed5ac909e83e55cb18f1aad52dd,0.047065362334251404,3.1942931301891804,246939648,201326592,111,115," The vendor sells 500 tomatoes a day. He used to buy them for $.5 each, so he spent 500 * $.5 = $250 a day. Now he buys them for $.4 each, so he spends 500 * $.4 = $200 a day. He saves $250 - $200 = $50 a day. In a week, he saves $50 * 7 = $350. The answer is $350.
+
+"
+747,pipe1,350,350,boundary,314,116,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,bff1c36659a4d6dbd46ba46280d4c603d2839ed5ac909e83e55cb18f1aad52dd,0.047167979180812836,2.397842451930046,246939648,201326592,106,115," The vendor sells 500 tomatoes a day. He used to buy them for $.5 each, so he spent 500 * $.5 = $250 a day. Now he buys them for $.4 each, so he spends 500 * $.4 = $200 a day. He saves $250 - $200 = $50 a day. In a week, he saves $50 * 7 = $350. The answer is $350.
+
+"
+747,joint,350,350,boundary,314,118,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,d7fce71aa05a95eaff77a176cb40e5ddcc122be2e45b40bfe808313f93082f57,0.04691609740257263,3.1129857636988163,246939648,50331648,113,117," The vendor sells 500 tomatoes a day. He sells 500 * 7 = 3500 tomatoes a week. He used to buy them for $.5 each, so he spent 3500 * $.5 = $1750. He now buys them for $.4 each, so he spends 3500 * $.4 = $1400. He saves $1750 - $1400 = $350. The answer is $350.
+
+"
+747,full,350,350,boundary,314,116,1345bed7af85178f5067bc7e69a6b3cfd2af81cc342d8e9aa007f19fe22e47f1,bff1c36659a4d6dbd46ba46280d4c603d2839ed5ac909e83e55cb18f1aad52dd,0.04723966494202614,5.287327490746975,246939648,201326592,0,0," The vendor sells 500 tomatoes a day. He used to buy them for $.5 each, so he spent 500 * $.5 = $250 a day. Now he buys them for $.4 each, so he spends 500 * $.4 = $200 a day. He saves $250 - $200 = $50 a day. In a week, he saves $50 * 7 = $350. The answer is $350.
+
+"
+412,pipe2,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.05004730448126793,2.4813352301716805,256376832,201326592,86,89," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+412,pipe1,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.04693180322647095,2.186471749097109,256376832,201326592,74,89," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+412,joint,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.04688375070691109,2.361783128231764,256376832,50331648,86,89," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+412,full,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.047206245362758636,4.077093191444874,256376832,201326592,0,0," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+412,shared,5,5,boundary,326,90,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d43bff345e3573c1b4cb396eff2ee3f3ea7061336be9c144e15c4be92453af90,0.04709376022219658,3.9925937093794346,256376832,50331648,0,0," Shannon eats 2 cookies a night. She wants to have enough cookies for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies, which is 12 cookies. To find out how many dozens she needs to make, we divide 60 by 12: 60 / 12 = 5. The answer is 5.
+
+"
+411,pipe1,1110,1110,boundary,324,156,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,d6fd5aa76ea2d5f273b0ecfbb0a68a3e1466da95cc4660058e62d00bc7a394b0,0.04716331139206886,3.1742029301822186,254803968,201326592,144,155," Tim bought a package of fireworks worth $400 and another pack worth twice that much, which is 2 * $400 = $800. The total cost before the discount is $400 + $800 = $1200. He got a 20% discount, which is 0.20 * $1200 = $240. The total cost after the discount is $1200 - $240 = $960. He also bought a finale firework that costs $150. The total amount he spent is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,joint,1110,1110,boundary,324,151,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,be734e142d171eb4ba7fec9947a364f320174d784f0130c3e810ceb2b292340d,0.04730632156133652,3.9209334328770638,254803968,50331648,147,150," Tim bought a package of fireworks worth $400 and another pack worth twice that much, which is 2 * $400 = $800. The total cost of the fireworks is $400 + $800 = $1200. He gets a 20% discount, which is 0.20 * $1200 = $240. The discounted cost is $1200 - $240 = $960. He also buys a finale firework that costs $150. The total cost is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,full,1110,1110,boundary,324,156,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,d6fd5aa76ea2d5f273b0ecfbb0a68a3e1466da95cc4660058e62d00bc7a394b0,0.04806340113282204,7.23369400203228,254803968,201326592,0,0," Tim bought a package of fireworks worth $400 and another pack worth twice that much, which is 2 * $400 = $800. The total cost before the discount is $400 + $800 = $1200. He got a 20% discount, which is 0.20 * $1200 = $240. The total cost after the discount is $1200 - $240 = $960. He also bought a finale firework that costs $150. The total amount he spent is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,shared,1110,1110,boundary,324,151,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,be734e142d171eb4ba7fec9947a364f320174d784f0130c3e810ceb2b292340d,0.050641559064388275,6.942192204296589,254803968,50331648,0,0," Tim bought a package of fireworks worth $400 and another pack worth twice that much, which is 2 * $400 = $800. The total cost of the fireworks is $400 + $800 = $1200. He gets a 20% discount, which is 0.20 * $1200 = $240. The discounted cost is $1200 - $240 = $960. He also buys a finale firework that costs $150. The total cost is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,pipe2,1110,1110,boundary,324,156,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,d6fd5aa76ea2d5f273b0ecfbb0a68a3e1466da95cc4660058e62d00bc7a394b0,0.04732240363955498,4.195342622697353,254803968,201326592,153,155," Tim bought a package of fireworks worth $400 and another pack worth twice that much, which is 2 * $400 = $800. The total cost before the discount is $400 + $800 = $1200. He got a 20% discount, which is 0.20 * $1200 = $240. The total cost after the discount is $1200 - $240 = $960. He also bought a finale firework that costs $150. The total amount he spent is $960 + $150 = $1110. The answer is $1110.
+
+"
+333,joint,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.04968841373920441,2.952574796974659,265027584,50331648,115,115," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,full,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.04682886227965355,5.255736455321312,265027584,201326592,0,0," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,shared,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.04697435721755028,5.120380345731974,265027584,50331648,0,0," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,pipe2,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.04818787798285484,3.149190664291382,265027584,201326592,114,115," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,pipe1,100,100,boundary,337,116,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,ed200bf3cc7cb9e4a8a21484b11a16f6b8786b6ef243b05d8773fd4bb00e9f74,0.04700157046318054,2.1520203053951263,265027584,201326592,112,115," Furniture United's offer costs $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. Cozy Homes' offer costs $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+302,full,15,15,boundary,293,74,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4c26059165cdcf38fa0b7e8e5ba5dffe5d02861a300243475a0d9b8208b83699,0.04951738193631172,3.340516660362482,230424576,201326592,0,0," Annika spent half of $50 on food and snacks, which is $50 / 2 = $25. She also spent $10 on rides. So she spent $25 + $10 = $35. She had $50 - $35 = $15 left. The answer is $15.
+
+"
+302,shared,15,15,boundary,293,74,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4c26059165cdcf38fa0b7e8e5ba5dffe5d02861a300243475a0d9b8208b83699,0.047079361975193024,3.230209480971098,230424576,50331648,0,0," Annika spent half of $50 on food and snacks, which is $50 / 2 = $25. She also spent $10 on rides. So she spent $25 + $10 = $35. She had $50 - $35 = $15 left. The answer is $15.
+
+"
+302,pipe2,15,15,boundary,293,74,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4c26059165cdcf38fa0b7e8e5ba5dffe5d02861a300243475a0d9b8208b83699,0.046860355883836746,2.0124324411153793,230424576,201326592,71,73," Annika spent half of $50 on food and snacks, which is $50 / 2 = $25. She also spent $10 on rides. So she spent $25 + $10 = $35. She had $50 - $35 = $15 left. The answer is $15.
+
+"
+302,pipe1,15,15,boundary,293,74,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4c26059165cdcf38fa0b7e8e5ba5dffe5d02861a300243475a0d9b8208b83699,0.046614933758974075,1.5412732660770416,230424576,201326592,67,73," Annika spent half of $50 on food and snacks, which is $50 / 2 = $25. She also spent $10 on rides. So she spent $25 + $10 = $35. She had $50 - $35 = $15 left. The answer is $15.
+
+"
+302,joint,15,15,boundary,293,74,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4c26059165cdcf38fa0b7e8e5ba5dffe5d02861a300243475a0d9b8208b83699,0.04644688218832016,1.8629525415599346,230424576,50331648,73,73," Annika spent half of $50 on food and snacks, which is $50 / 2 = $25. She also spent $10 on rides. So she spent $25 + $10 = $35. She had $50 - $35 = $15 left. The answer is $15.
+
+"
+222,shared,140,140,boundary,283,68,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,06cb47ecf3dc1b62ac021b894b5dd5878b7b46ce26678bf64268287f9325a9a9,0.049477193504571915,2.9668838642537594,222560256,50331648,0,0," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums. So he plants 90 - 40 = 50 petunias. He plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+222,pipe2,140,140,boundary,283,70,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,64e11c7e075712f5bd1f6e69be57b5b692d3146a2ac267c24c02bae14ec780c5,0.0468621551990509,1.8681361638009548,222560256,201326592,69,69," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. In total, he plants 90 + 50 = 140 flowers. The answer is 140.
+
+"
+222,pipe1,140,140,boundary,283,70,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,64e11c7e075712f5bd1f6e69be57b5b692d3146a2ac267c24c02bae14ec780c5,0.04709431901574135,1.4071838296949863,222560256,201326592,65,69," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. In total, he plants 90 + 50 = 140 flowers. The answer is 140.
+
+"
+222,joint,140,140,boundary,283,68,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,06cb47ecf3dc1b62ac021b894b5dd5878b7b46ce26678bf64268287f9325a9a9,0.04715371131896973,1.7227362804114819,222560256,50331648,67,67," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums. So he plants 90 - 40 = 50 petunias. He plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+222,full,140,140,boundary,283,70,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,64e11c7e075712f5bd1f6e69be57b5b692d3146a2ac267c24c02bae14ec780c5,0.04720456525683403,3.155842177569866,222560256,201326592,0,0," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. In total, he plants 90 + 50 = 140 flowers. The answer is 140.
+
+"
+4,pipe2,20,20,boundary,364,113,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,6b65efaa826013cbbb0369c493bd0faeab60e9a45ea63ecfa80a40e8936547f9,0.050169654190540314,3.314275175333023,286261248,201326592,103,112," Wendi feeds her chickens 15 + 25 = 40 cups of feed in the morning and afternoon. She has 20 chickens, and each chicken gets 3 cups of feed per day, so she needs to feed them 20 * 3 = 60 cups of feed in total. Since she has already fed them 40 cups, she needs to feed them 60 - 40 = 20 cups of feed in the final meal of the day. The answer is 20.
+
+"
+4,pipe1,20,20,boundary,364,113,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,6b65efaa826013cbbb0369c493bd0faeab60e9a45ea63ecfa80a40e8936547f9,0.048970770090818405,2.6148254610598087,286261248,201326592,97,112," Wendi feeds her chickens 15 + 25 = 40 cups of feed in the morning and afternoon. She has 20 chickens, and each chicken gets 3 cups of feed per day, so she needs to feed them 20 * 3 = 60 cups of feed in total. Since she has already fed them 40 cups, she needs to feed them 60 - 40 = 20 cups of feed in the final meal of the day. The answer is 20.
+
+"
+4,joint,20,20,boundary,364,101,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,9e5443d8eb94f82aa07bee770d240c90f10cfaf670a58ef9b530c1c3db6c3389,0.04823710024356842,2.6042724773287773,286261248,50331648,98,100," Wendi feeds her chickens 15 + 25 = 40 cups of feed in the morning and afternoon. She has 20 chickens, and each chicken gets 3 cups of feed, so she needs 20 * 3 = 60 cups of feed in total. She has already given 40 cups, so she needs 60 - 40 = 20 cups of feed in the final meal. The answer is 20.
+
+"
+4,full,20,20,boundary,364,117,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,8b8969c1cc634964312c52487326f6e3e158f95894a7edbf171d097225435a08,0.04731146618723869,5.5590839721262455,286261248,201326592,0,0," Wendi feeds her chickens 15 + 25 = 40 cups of feed in the morning and afternoon. She has 20 chickens, and each chicken gets 3 cups of feed per day. So she needs to feed her chickens 20 * 3 = 60 cups of feed per day. She has already fed her chickens 40 cups of feed, so she needs to feed them 60 - 40 = 20 cups of feed in the final meal of the day. The answer is 20.
+
+"
+4,shared,20,20,boundary,364,101,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,9e5443d8eb94f82aa07bee770d240c90f10cfaf670a58ef9b530c1c3db6c3389,0.05148753151297569,4.448867309838533,286261248,50331648,0,0," Wendi feeds her chickens 15 + 25 = 40 cups of feed in the morning and afternoon. She has 20 chickens, and each chicken gets 3 cups of feed, so she needs 20 * 3 = 60 cups of feed in total. She has already given 40 cups, so she needs 60 - 40 = 20 cups of feed in the final meal. The answer is 20.
+
+"
+1285,pipe1,1218,1218,boundary,328,69,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,e8b3cd543d393b9f61f726acfd3b20737a112ac9f2c1438259344a099a3f42e8,0.05011596158146858,1.3463810235261917,257949696,201326592,65,68," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+1285,joint,1218,1218,boundary,328,71,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,a0c4cc846d624852ce25f2817fd967d5a65c10ae027202c25e64b1964c6c7258,0.046510547399520874,1.8470218926668167,257949696,50331648,68,70," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left to distribute. The answer is 1,218.
+
+"
+1285,full,1218,1218,boundary,328,69,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,e8b3cd543d393b9f61f726acfd3b20737a112ac9f2c1438259344a099a3f42e8,0.047291822731494904,3.1191088296473026,257949696,201326592,0,0," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+1285,shared,1218,1218,boundary,328,71,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,a0c4cc846d624852ce25f2817fd967d5a65c10ae027202c25e64b1964c6c7258,0.0469772033393383,3.090948425233364,257949696,50331648,0,0," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left to distribute. The answer is 1,218.
+
+"
+1285,pipe2,1218,1218,boundary,328,69,227639454dad5cdced2b887cf5bf5dfe49f16ab9566e4f939462de1b98c85540,e8b3cd543d393b9f61f726acfd3b20737a112ac9f2c1438259344a099a3f42e8,0.04697610065340996,1.8621268235147,257949696,201326592,67,68," Mamou started with 1,360 meals. She gave out 64 + 30 + 48 = 142 meals. So she has 1,360 - 142 = 1,218 meals left. The answer is 1,218.
+
+"
+694,joint,9,17,boundary,308,80,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,c4f95ccf04e1ba97c0bf23f4032d7e3da54fc83d94123f056044d779071c5b7c,0.048401232808828354,2.0790423825383186,242221056,50331648,77,79," There are 42 + 15 = 57 people attending the function. The restaurant has 5 times as many regular chairs as high chairs. There are 8 high chairs, so there are 5 * 8 = 40 regular chairs. The restaurant needs 57 - 40 = 17 more chairs. The answer is 17.
+
+"
+694,full,9,17,boundary,308,81,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,8d95855bd0f3746efa8f8dfec6d6fe9ef3a9ae82459cb6518e3cc1ea51a174e5,0.04686422646045685,3.6583936884999275,242221056,201326592,0,0," There are 42 + 15 = 57 people attending the function. The restaurant has 5 times as many regular chairs as high chairs. Since there are 8 high chairs, the restaurant has 5 * 8 = 40 regular chairs. The restaurant needs 57 - 40 = 17 more chairs. The answer is 17.
+
+"
+694,shared,9,17,boundary,308,80,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,c4f95ccf04e1ba97c0bf23f4032d7e3da54fc83d94123f056044d779071c5b7c,0.05049439147114754,3.488188501447439,242221056,50331648,0,0," There are 42 + 15 = 57 people attending the function. The restaurant has 5 times as many regular chairs as high chairs. There are 8 high chairs, so there are 5 * 8 = 40 regular chairs. The restaurant needs 57 - 40 = 17 more chairs. The answer is 17.
+
+"
+694,pipe2,9,17,boundary,308,81,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,8d95855bd0f3746efa8f8dfec6d6fe9ef3a9ae82459cb6518e3cc1ea51a174e5,0.04690191149711609,2.2044937312602997,242221056,201326592,78,80," There are 42 + 15 = 57 people attending the function. The restaurant has 5 times as many regular chairs as high chairs. Since there are 8 high chairs, the restaurant has 5 * 8 = 40 regular chairs. The restaurant needs 57 - 40 = 17 more chairs. The answer is 17.
+
+"
+694,pipe1,9,17,boundary,308,81,4d4c6af48dd6f2ce81a1a9a1302a7753fde3ce4dad559c30e4e6165c45c52f2f,8d95855bd0f3746efa8f8dfec6d6fe9ef3a9ae82459cb6518e3cc1ea51a174e5,0.0467807911336422,1.6640614904463291,242221056,201326592,74,80," There are 42 + 15 = 57 people attending the function. The restaurant has 5 times as many regular chairs as high chairs. Since there are 8 high chairs, the restaurant has 5 * 8 = 40 regular chairs. The restaurant needs 57 - 40 = 17 more chairs. The answer is 17.
+
+"
+318,full,123,123,boundary,304,73,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,1d1cc1760177ed4d5905bc807d7bd2aad985cc940fa61e3777922f8b79ef211b,0.049978192895650864,3.2836925573647022,239075328,201326592,0,0," If there are 30 boys, there are 3 * 30 = 90 girls. There are 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,shared,123,123,boundary,304,70,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,291cf7a67e354a139aa1919a679a3bf1edbcd8dc8d0e1ba413cae305d0d18603,0.047067586332559586,3.0602528490126133,239075328,50331648,0,0," If there are 30 boys, then there are 30 * 3 = 90 girls. There are 30 / 10 = 3 nongendered children. So there are 30 + 90 + 3 = 123 children. The answer is 123.
+
+"
+318,pipe2,123,123,boundary,304,73,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,1d1cc1760177ed4d5905bc807d7bd2aad985cc940fa61e3777922f8b79ef211b,0.04717397689819336,1.984573908150196,239075328,201326592,72,72," If there are 30 boys, there are 3 * 30 = 90 girls. There are 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,pipe1,123,123,boundary,304,73,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,1d1cc1760177ed4d5905bc807d7bd2aad985cc940fa61e3777922f8b79ef211b,0.04721202701330185,1.4820254743099213,239075328,201326592,68,72," If there are 30 boys, there are 3 * 30 = 90 girls. There are 1/10 * 30 = 3 nongendered children. The total number of children is 30 + 90 + 3 = 123. The answer is 123.
+
+"
+318,joint,123,123,boundary,304,70,fc474f954b65932cab9c5879c137f00bec075391bf52d2537f1d16080700a465,291cf7a67e354a139aa1919a679a3bf1edbcd8dc8d0e1ba413cae305d0d18603,0.04805847257375717,1.8699769489467144,239075328,50331648,66,69," If there are 30 boys, then there are 30 * 3 = 90 girls. There are 30 / 10 = 3 nongendered children. So there are 30 + 90 + 3 = 123 children. The answer is 123.
+
+"

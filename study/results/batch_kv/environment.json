@@ -1,0 +1,130 @@
+{
+  "runtime": {
+    "python": "3.11.18",
+    "torch": "2.8.0+cu126",
+    "cuda": "12.6",
+    "triton": "3.4.0",
+    "transformers": "5.24.1",
+    "tokenizers": "0.23.3"
+  },
+  "backend_revisions": {
+    "vllm_rlt": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+    "parcae": "4b86c2a34f6e8ca40d2f5e0bd3fc7925bf3db062"
+  },
+  "scheduling": "One physical GPU per checkpoint. Serial prompt prefill, simultaneous full-depth output decode, two counterbalanced layout sweeps. All timings use synchronized elapsed wall time.",
+  "process_allocator_limit_gib": 120,
+  "persistent_attention_kv_limit_gib": 4,
+  "weights": {
+    "ouro-1.4b": {
+      "repo": "ByteDance/Ouro-1.4B",
+      "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+      "sha256": {
+        "model.safetensors": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+      }
+    },
+    "ouro-2.6b": {
+      "repo": "ByteDance/Ouro-2.6B",
+      "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+      "sha256": {
+        "model.safetensors": "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+      }
+    },
+    "dory1.0-4b-bf16": {
+      "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+      "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+      "sha256": {
+        "model.safetensors": "207483664dfef54c4c4438863260d3ba423bf3d6009b43fe84264b281e9fda23"
+      }
+    },
+    "parcae-770m": {
+      "repo": "SandyResearch/parcae-770m",
+      "revision": "86c1403b16941e746ecbfbcc35885f51d060892e",
+      "sha256": {
+        "pytorch_model.bin": "4043009a598565e27e930daf6280ce19fe9462e9c35daedbf74bc83bb3363017"
+      }
+    },
+    "huginn-0125": {
+      "repo": "tomg-group-umd/huginn-0125",
+      "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+      "sha256": {
+        "model-00004-of-00004.safetensors": "40ce4f159938857dbbfa1020962045e1b96303ff902cfa76051ce54d2d51dea4",
+        "model-00003-of-00004.safetensors": "07160dce9da01918d0b0bf2159ffe11d007e1fbe661d687ad4a7b0e65bde4e84",
+        "model-00001-of-00004.safetensors": "5b461584b74249e87eabec34b59a13e188791dd8a7ccf2c7be95bb7fa8383e43",
+        "model-00002-of-00004.safetensors": "44bac332b204abb687b2820eb0fadcb5795fdb0cfc06b3b6f2ac5241eec5c591"
+      }
+    },
+    "inkling-2-mini": {
+      "repo": "thinkingmachines/inkling-2-mini",
+      "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "sha256": {
+        "model-00001-of-00001.safetensors": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
+      }
+    },
+    "tml-d24-varloop-research": {
+      "repo": "thinkingmachines/TML-d24-varloop-research",
+      "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+      "sha256": {
+        "model-00001-of-00001.safetensors": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595"
+      }
+    }
+  },
+  "devices": {
+    "ouro-1.4b": {
+      "index": 0,
+      "uuid": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "ouro-2.6b": {
+      "index": 1,
+      "uuid": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "dory1.0-4b-bf16": {
+      "index": 2,
+      "uuid": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "parcae-770m": {
+      "index": 3,
+      "uuid": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "huginn-0125": {
+      "index": 4,
+      "uuid": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "inkling-2-mini": {
+      "index": 5,
+      "uuid": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    },
+    "tml-d24-varloop-research": {
+      "index": 6,
+      "uuid": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+      "name": "NVIDIA L20X",
+      "total_mib": 143771,
+      "driver": "570.148.08"
+    }
+  },
+  "code_sha256": {
+    "batch_kv_decode.py": "4dbae367a20a00ef4b032ba963838cf81782667dd3d590fec25bc26e8321d941",
+    "bench_batch_kv.py": "bc8f6def8d16b14c2aaeb547b03a8c8c1ec46a50c0a6b1161ac6819ee10c9a4b",
+    "score_batch_kv.py": "aa7db572c4710d1dd205026b4434f5b95059a482ad8a96d3a75ffca429616a6a"
+  },
+  "local_weight_sha256_verified": true,
+  "ouro_wide_attention_kv_limit_gib": 32,
+  "gsm8k_test_sha256": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14"
+}

@@ -1,0 +1,20 @@
+{
+  "full": {
+    "verified": 1051,
+    "equal": 1051,
+    "rejected": 128,
+    "forced_mismatches": 81,
+    "replaced_slots": 5,
+    "cap_refills": 3,
+    "ticks": 592
+  },
+  "shared": {
+    "verified": 1036,
+    "equal": 1036,
+    "rejected": 143,
+    "forced_mismatches": 82,
+    "replaced_slots": 5,
+    "cap_refills": 3,
+    "ticks": 592
+  }
+}

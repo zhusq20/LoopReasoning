@@ -1,0 +1,45 @@
+{
+  "primary_points": 24,
+  "length_control_points": 0,
+  "answers": 12288,
+  "matched_profiles": 12,
+  "same_protocol": true,
+  "excluded_overlapping_trials": [
+    "inkling-2-mini/67GiB/interference/retune-full-98-1796624595.182534.json",
+    "inkling-2-mini/67GiB/interference/search-full-84-1796624271.459894.json",
+    "tml-d24-varloop-research/56GiB/interference/confirm-shared-32-0-1796619649.752515.json",
+    "tml-d24-varloop-research/56GiB/interference/confirm-shared-32-0-1796620215.532993.json",
+    "tml-d24-varloop-research/61GiB/interference/retune-shared-59-1796620096.392263.json",
+    "tml-d24-varloop-research/61GiB/interference/search-joint-48-1796620781.872300.json",
+    "tml-d24-varloop-research/61GiB/interference/search-joint-53-1796620388.722890.json"
+  ],
+  "same_budgets": true,
+  "same_physical_gpus": false,
+  "changed_device_points": [
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 67,
+      "cap": 256,
+      "arm": "full"
+    },
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 67,
+      "cap": 256,
+      "arm": "spec"
+    },
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 67,
+      "cap": 256,
+      "arm": "shared"
+    },
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 67,
+      "cap": 256,
+      "arm": "joint"
+    }
+  ],
+  "exact_validation": true
+}

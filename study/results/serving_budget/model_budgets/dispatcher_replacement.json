@@ -1,0 +1,12 @@
+{
+  "reason": "Resume evaluation-memory failures using calibration-only fallback",
+  "previous_pid": 296589,
+  "new_pid": 354729,
+  "uninterrupted_gpu_workers": [
+    298768,
+    298769,
+    326116,
+    351223
+  ],
+  "time_unix": 1796597258.0786712
+}

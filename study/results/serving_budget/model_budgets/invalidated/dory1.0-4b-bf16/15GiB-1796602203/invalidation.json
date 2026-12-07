@@ -1,0 +1,35 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budget_gib": 15,
+  "reason": "Unexplained large external-memory readings: preserve raw records and rerun with device-ownership monitoring. Parcae was also interrupted for API diagnostics.",
+  "cutoff_unix": 1796600523.297489,
+  "entire_point": false,
+  "anomalous_records": [
+    [
+      1796600608.565941,
+      "confirm-full-37-0.json",
+      63217008640
+    ],
+    [
+      1796600799.161337,
+      "confirm-spec-36-0.json",
+      37136826368
+    ],
+    [
+      1796600607.1732078,
+      "probe-joint.json",
+      11048255488
+    ],
+    [
+      1796600606.6796494,
+      "probe-shared.json",
+      8204517376
+    ],
+    [
+      1796600583.297489,
+      "retune-spec-27.json",
+      6520504320
+    ]
+  ],
+  "archive": "/ossfs/workspace/LoopReasoning/study/results/serving_budget/model_budgets/invalidated/dory1.0-4b-bf16/15GiB-1796602203"
+}

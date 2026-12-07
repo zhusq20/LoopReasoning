@@ -1,0 +1,295 @@
+{
+  "gpu": "NVIDIA L20X",
+  "compute_capability": "9.0",
+  "driver": "570.148.08",
+  "environment": {
+    "e1_e3": {
+      "python": "3.11.18",
+      "torch": "2.8.0+cu126",
+      "transformers": "5.24.1",
+      "tokenizers": "0.23.3",
+      "triton": "3.4.0"
+    },
+    "e2": {
+      "python": "3.10.16",
+      "torch": "2.6.0+cu126",
+      "transformers": "4.56.2",
+      "tokenizers": "0.22.1",
+      "triton": "3.2.0"
+    }
+  },
+  "vllm_rlt_rev": "4821d47cec92aa1d7d2ec4be5f589d19b2794ae3",
+  "flashloop_rev": "aeaadee10d75b7aa8c4a42a809f15c75d6d3bdc6",
+  "parcae_rev": "4b86c2a34f6e8ca40d2f5e0bd3fc7925bf3db062",
+  "weights": {
+    "ouro-1.4b": {
+      "repo": "ByteDance/Ouro-1.4B",
+      "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+      "sha256": {
+        "model.safetensors": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+      }
+    },
+    "ouro-2.6b": {
+      "repo": "ByteDance/Ouro-2.6B",
+      "revision": "1ed04250da1a9936042725d302e81c8fa2ab5abd",
+      "sha256": {
+        "model.safetensors": "2fdf9805a3510b7dc82959a2db4872ef767a5bdc55520c6a1b54fc3e463c1bba"
+      }
+    },
+    "huginn-0125": {
+      "repo": "tomg-group-umd/huginn-0125",
+      "revision": "bb6621b65e90b6a4b9b29ef88dc83866d450470c",
+      "sha256": {
+        "model-00004-of-00004.safetensors": "40ce4f159938857dbbfa1020962045e1b96303ff902cfa76051ce54d2d51dea4",
+        "model-00003-of-00004.safetensors": "07160dce9da01918d0b0bf2159ffe11d007e1fbe661d687ad4a7b0e65bde4e84",
+        "model-00001-of-00004.safetensors": "5b461584b74249e87eabec34b59a13e188791dd8a7ccf2c7be95bb7fa8383e43",
+        "model-00002-of-00004.safetensors": "44bac332b204abb687b2820eb0fadcb5795fdb0cfc06b3b6f2ac5241eec5c591"
+      }
+    },
+    "dory1.0-4b-bf16": {
+      "repo": "nvidia/NVIDIA-Nemotron-Labs-Dory1.0-4B-BF16",
+      "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+      "sha256": {
+        "model.safetensors": "207483664dfef54c4c4438863260d3ba423bf3d6009b43fe84264b281e9fda23"
+      }
+    },
+    "parcae-770m": {
+      "repo": "SandyResearch/parcae-770m",
+      "revision": "86c1403b16941e746ecbfbcc35885f51d060892e",
+      "sha256": {
+        "pytorch_model.bin": "4043009a598565e27e930daf6280ce19fe9462e9c35daedbf74bc83bb3363017"
+      }
+    },
+    "inkling-2-mini": {
+      "repo": "thinkingmachines/inkling-2-mini",
+      "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+      "sha256": {
+        "model-00001-of-00001.safetensors": "65e60f51aa1284d4fb022584908c315270334d991828bb774af60584523539d1"
+      }
+    },
+    "tml-d24-varloop-research": {
+      "repo": "thinkingmachines/TML-d24-varloop-research",
+      "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+      "sha256": {
+        "model-00001-of-00001.safetensors": "79e60b65c4f2a2a5acdb8e3c7b6994bf00da5477f45d18027afbfad752a64595"
+      }
+    }
+  },
+  "input_sha256": {
+    "data/gsm8k_test.jsonl": "3730d312f6e3440559ace48831e51066acaca737f6eabec99bccb9e4b3c39d14",
+    "results/draft_depth/protocol.json": "d6ce287742bf41cd2c5438ec7ef5c051bc56fc53b89caa13b0fc0baa1c5cb05b",
+    "results/kv_rounds/protocol.json": "ae93edac87116f519e3073c65d8acb11db247e67d0573b4359b0af39a83483c6",
+    "results/math_draft_transfer/protocol.json": "15b82e420bd593b7637236bc962bb36af4affd8ae066eb7ef098c7a889184b29"
+  },
+  "e2_file_gpu": {
+    "ouro-1.4b-0.csv": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "ouro-1.4b-1.csv": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "ouro-1.4b-2.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-1.4b-3.csv": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "ouro-2.6b-0.csv": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "ouro-2.6b-1.csv": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "ouro-2.6b-chunk-096.csv": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "ouro-2.6b-chunk-216.csv": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "ouro-1.4b-chunk-000.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-1.4b-chunk-048.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-2.6b-chunk-312.csv": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "ouro-1.4b-chunk-192.csv": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "ouro-2.6b-chunk-072.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-2.6b-chunk-456.csv": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "ouro-1.4b-chunk-072.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-2.6b-chunk-240.csv": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "ouro-2.6b-chunk-360.csv": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "ouro-2.6b-chunk-048.csv": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "ouro-2.6b-chunk-408.csv": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "ouro-1.4b-chunk-144.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-1.4b-chunk-168.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-2.6b-chunk-288.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-2.6b-chunk-480.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-1.4b-chunk-120.csv": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "ouro-2.6b-chunk-024.csv": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "ouro-2.6b-chunk-168.csv": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "ouro-2.6b-chunk-264.csv": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "ouro-2.6b-chunk-120.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-1.4b-chunk-024.csv": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "ouro-2.6b-chunk-000.csv": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "ouro-2.6b-chunk-384.csv": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "ouro-2.6b-chunk-192.csv": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "ouro-2.6b-chunk-336.csv": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "ouro-2.6b-chunk-432.csv": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "ouro-1.4b-chunk-096.csv": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "ouro-2.6b-chunk-144.csv": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8"
+  },
+  "e3_gpu": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+  "cost_model_gpu": {
+    "huginn-0125": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "parcae-770m": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "inkling-2-mini": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "dory1.0-4b-bf16": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "tml-d24-varloop-research": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "ouro-2.6b": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "ouro-1.4b": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60"
+  },
+  "inkling_layer_breakdown_gpu": {
+    "inkling-2-mini": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "tml-d24-varloop-research": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808"
+  },
+  "e1_file_gpu": {
+    "wave-dory1.0-4b-bf16-calibration.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-dory1.0-4b-bf16-check.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-dory1.0-4b-bf16-math-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-dory1.0-4b-bf16-math-1.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-dory1.0-4b-bf16-math-2.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-dory1.0-4b-bf16-solutions-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-dory1.0-4b-bf16-solutions-1.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-dory1.0-4b-bf16-solutions-2.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-dory1.0-4b-bf16-test-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-dory1.0-4b-bf16-test-1.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-dory1.0-4b-bf16-test-2.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-huginn-0125-calibration.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-huginn-0125-check.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-huginn-0125-math-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-huginn-0125-math-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-huginn-0125-math-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-huginn-0125-math-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-huginn-0125-solutions-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-huginn-0125-solutions-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-huginn-0125-solutions-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-huginn-0125-solutions-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-huginn-0125-test-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-huginn-0125-test-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-huginn-0125-test-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-huginn-0125-test-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-calibration.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-inkling-2-mini-check.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-math-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-inkling-2-mini-math-1.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-inkling-2-mini-math-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-inkling-2-mini-math-3.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-inkling-2-mini-math-4.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-inkling-2-mini-math-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-inkling-2-mini-math-6.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-math-7.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-inkling-2-mini-regression.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-solutions-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-inkling-2-mini-solutions-1.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-inkling-2-mini-solutions-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-inkling-2-mini-solutions-3.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-inkling-2-mini-solutions-4.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-inkling-2-mini-solutions-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-inkling-2-mini-solutions-6.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-solutions-7.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-inkling-2-mini-test-0.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-inkling-2-mini-test-1.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-inkling-2-mini-test-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-inkling-2-mini-test-3.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-inkling-2-mini-test-4.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-inkling-2-mini-test-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-inkling-2-mini-test-6.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-inkling-2-mini-test-7.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-ouro-1.4b-calibration.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-ouro-1.4b-check.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-1.4b-math-0.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-1.4b-math-1.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-1.4b-solutions-0.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-1.4b-solutions-1.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-1.4b-test-0.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-1.4b-test-1.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-2.6b-calibration.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-2.6b-check.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-2.6b-math-0.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-2.6b-math-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-2.6b-math-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-ouro-2.6b-math-3.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-ouro-2.6b-solutions-0.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-2.6b-solutions-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-2.6b-solutions-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-ouro-2.6b-solutions-3.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-ouro-2.6b-test-0.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-ouro-2.6b-test-1.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-ouro-2.6b-test-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-ouro-2.6b-test-3.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-parcae-770m-calibration.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-parcae-770m-check.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-parcae-770m-math-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-parcae-770m-math-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-parcae-770m-math-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-parcae-770m-solutions-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-parcae-770m-solutions-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-parcae-770m-solutions-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-parcae-770m-test-0.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-parcae-770m-test-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-parcae-770m-test-2.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-tml-d24-varloop-research-calibration.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-tml-d24-varloop-research-check.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-tml-d24-varloop-research-math-0.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-tml-d24-varloop-research-math-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-tml-d24-varloop-research-math-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-tml-d24-varloop-research-math-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-tml-d24-varloop-research-math-4.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-tml-d24-varloop-research-math-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-tml-d24-varloop-research-math-6.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-tml-d24-varloop-research-math-7.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-tml-d24-varloop-research-regression.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-tml-d24-varloop-research-solutions-0.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-tml-d24-varloop-research-solutions-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-tml-d24-varloop-research-solutions-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-tml-d24-varloop-research-solutions-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-tml-d24-varloop-research-solutions-4.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-tml-d24-varloop-research-solutions-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-tml-d24-varloop-research-solutions-6.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-tml-d24-varloop-research-solutions-7.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b",
+    "wave-tml-d24-varloop-research-test-0.jsonl": "GPU-05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+    "wave-tml-d24-varloop-research-test-1.jsonl": "GPU-da45f447-6176-4280-2ceb-ac47301486c0",
+    "wave-tml-d24-varloop-research-test-2.jsonl": "GPU-d0a25a0c-14f4-c617-15f3-1193f0cf7bcd",
+    "wave-tml-d24-varloop-research-test-3.jsonl": "GPU-ae07a143-2477-b3f1-b23e-088ded55b808",
+    "wave-tml-d24-varloop-research-test-4.jsonl": "GPU-a9680b88-18e2-d089-e97e-615ee93adae8",
+    "wave-tml-d24-varloop-research-test-5.jsonl": "GPU-8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+    "wave-tml-d24-varloop-research-test-6.jsonl": "GPU-78b7146d-0591-d550-c4b6-92e80cf27a13",
+    "wave-tml-d24-varloop-research-test-7.jsonl": "GPU-eacb9526-967a-7a39-eeb0-dadd798e396b"
+  },
+  "e1_engine_sha256": {
+    "dory1.0-4b-bf16": "47383799934d3a30746da3437c06aaca00f253f7327918a0ffabf06d4f6f6467",
+    "huginn-0125": "47383799934d3a30746da3437c06aaca00f253f7327918a0ffabf06d4f6f6467",
+    "inkling-2-mini": "169206fcf90176ec082073dc8a1eb6d1230fa4f4208614872b56ff59c836c984",
+    "ouro-1.4b": "47383799934d3a30746da3437c06aaca00f253f7327918a0ffabf06d4f6f6467",
+    "ouro-2.6b": "47383799934d3a30746da3437c06aaca00f253f7327918a0ffabf06d4f6f6467",
+    "parcae-770m": "47383799934d3a30746da3437c06aaca00f253f7327918a0ffabf06d4f6f6467",
+    "tml-d24-varloop-research": "169206fcf90176ec082073dc8a1eb6d1230fa4f4208614872b56ff59c836c984"
+  },
+  "e1_engine_files": {
+    "shared": [
+      "study/loop_wavefront.py",
+      "study/wavefront_norm.py"
+    ],
+    "dense": [
+      "study/wavefront_cache.py"
+    ],
+    "inkling": [
+      "study/wavefront_inkling.py",
+      "study/wavefront_inkling_cache.py",
+      "study/wavefront_inkling_ops.py"
+    ]
+  },
+  "e1_protocol": {
+    "reference_questions": 8,
+    "reference_positions": 16,
+    "all_candidate_comparisons": 3712,
+    "inkling_extra_gsm8k_ids": [
+      900,
+      356,
+      224,
+      58
+    ],
+    "inkling_extra_positions_per_question": 23,
+    "concurrency": 1,
+    "cuda_graphs": false,
+    "calibration_questions": 16,
+    "fixed_depths": {
+      "huginn-0125": 4,
+      "inkling-2-mini": 1,
+      "tml-d24-varloop-research": 1
+    },
+    "prefix_cache": "separate per loop, separate draft coda",
+    "old_results": "before_batching/"
+  }
+}

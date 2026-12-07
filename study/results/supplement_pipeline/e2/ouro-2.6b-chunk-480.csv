@@ -1,0 +1,73 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+613,full,93000,93000,boundary,293,90,2c463c071434e782f97a58a4b232948d7e3323250356433163c29995175a1698,7e47b58c34ac20f5b2d43587626c63834f083ed3e74f418aa96e36eff96cb985,0.09315506741404533,7.242501117289066,460849152,402653184,0,0," There are 1000 members in the group. Each member posts 3 posts per day. So, the group has 1000 * 3 = 3000 posts per day. There are 31 days in March. So, the group has 3000 * 31 = 93000 posts in March. The answer is 93000.
+
+"
+613,shared,93000,93000,boundary,293,88,2c463c071434e782f97a58a4b232948d7e3323250356433163c29995175a1698,6c7bf196135de98cac5c61234f564897c4705ea4d0e3fc87ef43a16b0595dfbb,0.08538993075489998,6.956700690090656,460849152,100663296,0,0," There are 1000 members in the group. Each member posts 3 posts per day. So the group has 1000 * 3 = 3000 posts per day. There are 31 days in March. So the group has 3000 * 31 = 93000 posts in March. The answer is 93000.
+
+"
+613,joint,93000,93000,boundary,293,88,2c463c071434e782f97a58a4b232948d7e3323250356433163c29995175a1698,6c7bf196135de98cac5c61234f564897c4705ea4d0e3fc87ef43a16b0595dfbb,0.0847698226571083,4.252736449241638,460849152,100663296,85,87," There are 1000 members in the group. Each member posts 3 posts per day. So the group has 1000 * 3 = 3000 posts per day. There are 31 days in March. So the group has 3000 * 31 = 93000 posts in March. The answer is 93000.
+
+"
+789,shared,4,4,boundary,335,93,c6a12854970d30a3ea788190a1720a1ecf51cfe39c2f2f1ad215d60e5052c6ed,dd2ae93426a28b6b397a81b79766a607f7e0f2c34415b80eafe4c89aa2878d09,0.0922934003174305,7.325960855931044,526909440,100663296,0,0," The temperature at night is 45 - 33 = 12 degrees. To prevent the pipes from freezing, Carson needs to heat the house up to 32 degrees. He needs to heat it up by 32 - 12 = 20 degrees. Since each log heats the house up by 5 degrees, Carson needs to burn 20 / 5 = 4 logs. The answer is 4.
+
+"
+789,joint,4,4,boundary,335,93,c6a12854970d30a3ea788190a1720a1ecf51cfe39c2f2f1ad215d60e5052c6ed,dd2ae93426a28b6b397a81b79766a607f7e0f2c34415b80eafe4c89aa2878d09,0.0951266698539257,4.318930245935917,526909440,100663296,90,92," The temperature at night is 45 - 33 = 12 degrees. To prevent the pipes from freezing, Carson needs to heat the house up to 32 degrees. He needs to heat it up by 32 - 12 = 20 degrees. Since each log heats the house up by 5 degrees, Carson needs to burn 20 / 5 = 4 logs. The answer is 4.
+
+"
+789,full,4,4,boundary,335,74,c6a12854970d30a3ea788190a1720a1ecf51cfe39c2f2f1ad215d60e5052c6ed,b9e2ff471851790f9ab3b6b4038308675ff3e82c620746f46f49b67916aa136e,0.08471620827913284,6.0634895116090775,526909440,402653184,0,0," The temperature at night is 45 - 33 = 12 degrees. Carson needs to heat the house up by 32 - 12 = 20 degrees. Since each log heats the house up by 5 degrees, Carson needs to burn 20 / 5 = 4 logs. The answer is 4.
+
+"
+676,joint,240,240,boundary,314,114,dc5c5332e8dc75bb15619683e00f53b3a66823eb70b733710171179b4d27ca37,0a4e05d7b70baf6ed14638af289a68eabfae241bef1ec0dcd0c31064661d2e4a,0.0868370346724987,5.3127565532922745,493879296,100663296,110,113," Dylan invested 2/5 of the total amount, which is 2/5 * 1200 = 480. The remaining amount is 1200 - 480 = 720. Frances invested 2/3 of the remaining amount, which is 2/3 * 720 = 480. The remaining amount is 720 - 480 = 240, which is Skyler's investment. The answer is 240.
+
+"
+676,full,240,240,boundary,314,123,dc5c5332e8dc75bb15619683e00f53b3a66823eb70b733710171179b4d27ca37,38f489dc991e81009a46e5e80c5ae7e8a9b205ad2cd6c3d789e8e29d7d454d3c,0.08454246073961258,9.99051659181714,493879296,402653184,0,0," Dylan invested 2/5 of $1200, which is (2/5) * 1200 = $480. The remaining amount is $1200 - $480 = $720. Frances invested 2/3 of $720, which is (2/3) * 720 = $480. The remaining amount is $720 - $480 = $240. So Skyler's investment was $240. The answer is $240.
+
+"
+676,shared,240,240,boundary,314,114,dc5c5332e8dc75bb15619683e00f53b3a66823eb70b733710171179b4d27ca37,0a4e05d7b70baf6ed14638af289a68eabfae241bef1ec0dcd0c31064661d2e4a,0.08577119186520576,8.920640841126442,493879296,100663296,0,0," Dylan invested 2/5 of the total amount, which is 2/5 * 1200 = 480. The remaining amount is 1200 - 480 = 720. Frances invested 2/3 of the remaining amount, which is 2/3 * 720 = 480. The remaining amount is 720 - 480 = 240, which is Skyler's investment. The answer is 240.
+
+"
+690,full,5760,5760,boundary,307,142,c98fb68e52737410499745658f1bad19778aa74dbc04014f0c0baca5a9bc2d65,4995e391b200b50534f4c32cdd732fbff0facb5397ec6de2b090710f2dd55ccb,0.08646208047866821,11.51260907202959,482869248,402653184,0,0," Rong saves 20 coins per month. Neil saves 2/5 * 20 = 8 more coins per month than Rong, so Neil saves 20 + 8 = 28 coins per month. In 10 years, there are 10 * 12 = 120 months. Rong saves 20 * 120 = 2400 coins, and Neil saves 28 * 120 = 3360 coins. Together, they have 2400 + 3360 = 5760 coins. The answer is 5760.
+
+"
+690,shared,5760,5760,boundary,307,141,c98fb68e52737410499745658f1bad19778aa74dbc04014f0c0baca5a9bc2d65,39653719577749b4bcecf575093027a6517247c3b197c98969f73a92def3a4b5,0.08483050763607025,11.343073565512896,482869248,100663296,0,0," Rong saves 20 coins per month. Neil saves 2/5 * 20 = 8 more coins per month than Rong. So Neil saves 20 + 8 = 28 coins per month. In 10 years, there are 10 * 12 = 120 months. Rong saves 20 * 120 = 2400 coins. Neil saves 28 * 120 = 3360 coins. Together, they save 2400 + 3360 = 5760 coins. The answer is 5760.
+
+"
+690,joint,5760,5760,boundary,307,142,c98fb68e52737410499745658f1bad19778aa74dbc04014f0c0baca5a9bc2d65,c6e21bc87097261a0517ba44ddc6048689102312e62ed44727886bfbfbcb560f,0.09040456637740135,6.636519856750965,482869248,100663296,139,141," Rong saves 20 coins per month. Neil saves 2/5 * 20 = 8 more coins per month than Rong. So Neil saves 20 + 8 = 28 coins per month. In 10 years, there are 10 * 12 = 120 months. Rong saves 20 * 120 = 2400 coins. Neil saves 28 * 120 = 3360 coins. In total, they save 2400 + 3360 = 5760 coins. The answer is 5760.
+
+"
+900,shared,15,15,boundary,323,91,b885d7e11affac867cad9937e5ab3ce86c26d1754b7885390e3aece32e28a395,54154fe5a900ea30003898505bba4b13ccbfd0a5161790fe506193e70629d691,0.08950817957520485,7.192102234810591,508035072,100663296,0,0," Denise read 10 pages yesterday and 13 + 5 = 18 pages today. So she read 10 + 18 = 28 pages in total. Daniel read 13 pages yesterday and 0 pages today. So he read 13 pages in total. Denise read 28 - 13 = 15 pages more than Daniel. The answer is 15.
+
+"
+900,joint,15,2,boundary,323,48,b885d7e11affac867cad9937e5ab3ce86c26d1754b7885390e3aece32e28a395,a89ca09dee21a81bb9b7dc5f7bb3684ef8c75d79f84bfe359b79a2aebf93d702,0.08478322997689247,2.2642277851700783,508035072,100663296,45,47," Denise read 10 + 5 = 15 pages. Daniel read 13 pages. Denise read 15 - 13 = 2 pages more than Daniel. The answer is 2.
+
+"
+900,full,15,10,boundary,323,51,b885d7e11affac867cad9937e5ab3ce86c26d1754b7885390e3aece32e28a395,1564838a32053419ebb5fe817f0e7af217a947eb1c47de4ccc0b36339a8a16e1,0.08458816632628441,4.120429739356041,508035072,402653184,0,0," Denise read 10 + 13 = 23 pages. Daniel read 13 pages. Denise read 23 - 13 = 10 more pages than Daniel. The answer is 10.
+
+"
+34,joint,23,23,boundary,295,49,8d08aeab55df71af4b6eb785e86461cbb3b3ca2e88d8ab13a9df209ada8b6530,55fe2addaed41805eab98e767990a3c6d5b9857cacabde2a849912c71a40a32b,0.0872659869492054,2.215825643390417,463994880,100663296,48,48," Raymond has 40 jewels. Aaron has 40 / 2 + 5 = 25 jewels. Siobhan has 25 - 2 = 23 jewels. The answer is 23.
+
+"
+34,full,23,23,boundary,295,49,8d08aeab55df71af4b6eb785e86461cbb3b3ca2e88d8ab13a9df209ada8b6530,55fe2addaed41805eab98e767990a3c6d5b9857cacabde2a849912c71a40a32b,0.08452316373586655,3.9350480549037457,463994880,402653184,0,0," Raymond has 40 jewels. Aaron has 40 / 2 + 5 = 25 jewels. Siobhan has 25 - 2 = 23 jewels. The answer is 23.
+
+"
+34,shared,23,23,boundary,295,49,8d08aeab55df71af4b6eb785e86461cbb3b3ca2e88d8ab13a9df209ada8b6530,55fe2addaed41805eab98e767990a3c6d5b9857cacabde2a849912c71a40a32b,0.08470765128731728,3.8214525915682316,463994880,100663296,0,0," Raymond has 40 jewels. Aaron has 40 / 2 + 5 = 25 jewels. Siobhan has 25 - 2 = 23 jewels. The answer is 23.
+
+"
+609,full,7,7,boundary,317,81,1a79f2544057193681eaca6685155ba980350f6c8dad616d0016bad8de0038dc,aae6c9e45922b47172227cf8d92974cf1f40b906cf3429b8799423b846f840f0,0.08666635304689407,6.595895890146494,498597888,402653184,0,0," Juan wants to make 4 dozen croissants a day for a week. That means he will make 4 * 7 = 28 dozen croissants. It takes 1/4 pound of butter to make 1 dozen croissants. So, he will need 28 * 1/4 = 7 pounds of butter. The answer is 7.
+
+"
+609,shared,7,7,boundary,317,80,1a79f2544057193681eaca6685155ba980350f6c8dad616d0016bad8de0038dc,3d581f4db1cc63ce6a6db23ac4369f41d3cf70559e6453b37d04707f82fb5986,0.08882833272218704,6.24401617795229,498597888,100663296,0,0," Juan wants to make 4 dozen croissants a day for a week. That means he will make 4 * 7 = 28 dozen croissants. Since it takes 1/4 pound of butter to make 1 dozen croissants, he will need 28 * 1/4 = 7 pounds of butter. The answer is 7.
+
+"
+609,joint,7,7,boundary,317,91,1a79f2544057193681eaca6685155ba980350f6c8dad616d0016bad8de0038dc,4624880fb830a26f0341a670a223536b6d9dbe46d4a33c4bff2f6d131a432bf9,0.0848754234611988,4.27681702002883,498597888,100663296,87,90," Juan wants to make 4 dozen croissants a day for a week. That means he wants to make 4 * 7 = 28 dozen croissants. It takes 1/4 pound of butter to make 1 dozen croissants. So, it will take 28 * 1/4 = 7 pounds of butter to make 28 dozen croissants. The answer is 7.
+
+"
+38,shared,10,10,boundary,298,93,e6fcf04f7c5c0e2f338e103143a6bc734a15abb21e12b5abec807cb0baece9a1,0ef792433a0f0d99fcaa22f57d8d5acd30e1df241fa4bd8a7e6f5d95d873017e,0.08914774656295776,7.457070603966713,468713472,100663296,0,0," John runs 60 miles a week. He runs 3 days a week. He runs 3 hours the first day and half as much the other two days. So he runs 3 + 1.5 + 1.5 = 6 hours a week. He runs 60 miles in 6 hours. So he runs 60 / 6 = 10 miles per hour. The answer is 10.
+
+"
+38,joint,10,10,boundary,298,93,e6fcf04f7c5c0e2f338e103143a6bc734a15abb21e12b5abec807cb0baece9a1,0ef792433a0f0d99fcaa22f57d8d5acd30e1df241fa4bd8a7e6f5d95d873017e,0.08543308079242706,4.453652452677488,468713472,100663296,90,92," John runs 60 miles a week. He runs 3 days a week. He runs 3 hours the first day and half as much the other two days. So he runs 3 + 1.5 + 1.5 = 6 hours a week. He runs 60 miles in 6 hours. So he runs 60 / 6 = 10 miles per hour. The answer is 10.
+
+"
+38,full,10,10,boundary,298,76,e6fcf04f7c5c0e2f338e103143a6bc734a15abb21e12b5abec807cb0baece9a1,daa0774537a37c1f9d88d6fe6cd4471ea3766bd739f83c808f55dee2f45bb8f3,0.08980672433972359,6.344153463840485,468713472,402653184,0,0," John runs 3 hours the first day and half as much the other two days he runs. So he runs 3 + 1.5 + 1.5 = 6 hours a week. He runs 60 miles a week. So he runs 60 / 6 = 10 miles per hour. The answer is 10.
+
+"

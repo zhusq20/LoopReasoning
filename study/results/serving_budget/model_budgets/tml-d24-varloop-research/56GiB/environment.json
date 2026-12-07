@@ -1,0 +1,24 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 56,
+  "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "load_peak_bytes": 57215418368,
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "python": "3.11.18 (main, Dec  1 2026, 15:54:26) [Clang 23.1.3 ]",
+  "sources": {
+    "bench_peak_serving.py": "c41301f4b66c0512892d6c0ef6417bfa0ed3dc7031ea81376866372e82acfb9b",
+    "serving_peak_protocol.py": "2b71e7cd22000b5c145fd4d8fd604b29535a5794dbdb46d68f437267dc19ac52",
+    "steady_serving.py": "d0b4472de27bd5feedf5794bfaa80e93db3c8602bd496cd1872ad457f36bdae1",
+    "search_steady_serving.py": "0ee41f883c5e0bbfcffc883a4063614bea16a5d847ba8dacab16fdd8354c9b2f",
+    "ouro_serving.py": "8c3d6008f305bc9501c0139909150a42cef110f38b2667a1cdbb1e492244a08d",
+    "recurrent_serving.py": "d49c6dff7dbe45270fcde74215e460d04333a7bfd62f79241c623e9b05d00046",
+    "inkling_continuous_stages.py": "31e57318fc4046e247d46b9ffd2fcda50626a1768023e20bea88f03a03cfce35",
+    "continuous_kv_decode.py": "15ce64c3518a31942f34ba59806dce1bdc6364d8a823fd965c8dbecf53168b1a",
+    "batch_kv_decode.py": "101c68ce06b91795b7efb8ed8a0724ab5d2fa2cb6d5a3559033edd9bcdfefa76"
+  },
+  "parameter_bytes": 52816984064
+}

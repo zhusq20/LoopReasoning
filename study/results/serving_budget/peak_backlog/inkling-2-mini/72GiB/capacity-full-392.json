@@ -1,0 +1,1 @@
+{"model":"inkling-2-mini","budget_gib":72,"gpu":"eacb9526-967a-7a39-eeb0-dadd798e396b","arm":"full","batch":392,"order":[],"feasible":false,"reason":"allocator OOM"}

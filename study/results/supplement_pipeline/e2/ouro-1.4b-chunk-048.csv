@@ -1,0 +1,353 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+428,pipe2,26,22,boundary,327,160,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,2f6a6a46aebcb35f17588c1433a88c86cb9aad6fd568205e690e53160b187482,0.056247029453516006,4.8302935510873795,257163264,201326592,140,159," The caterer prepared enough hotdogs for 36 guests to have one hotdog each, which is 36 hotdogs. He also prepared enough for half of the guests to have two hotdogs, which is 36 / 2 = 18 guests. So he prepared 18 hotdogs for the second hotdog. In total, he prepared 36 + 18 = 54 hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. So 40 guests wanted a second hotdog, but only 18 hotdogs were prepared for that. Therefore, 40 - 18 = 22 guests did not get a second hotdog. The answer is 22.
+
+"
+428,pipe1,26,22,boundary,327,160,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,2f6a6a46aebcb35f17588c1433a88c86cb9aad6fd568205e690e53160b187482,0.05086752027273178,4.034753229469061,257163264,201326592,129,159," The caterer prepared enough hotdogs for 36 guests to have one hotdog each, which is 36 hotdogs. He also prepared enough for half of the guests to have two hotdogs, which is 36 / 2 = 18 guests. So he prepared 18 hotdogs for the second hotdog. In total, he prepared 36 + 18 = 54 hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. So 40 guests wanted a second hotdog, but only 18 hotdogs were prepared for that. Therefore, 40 - 18 = 22 guests did not get a second hotdog. The answer is 22.
+
+"
+428,joint,26,4,boundary,327,112,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,4ec6b849d52fe008b930283fa271dd0eb155fe4d06b2490a68ee4bc46e5019c7,0.04466833174228668,2.7505983896553516,257163264,50331648,107,111," The caterer prepared enough hotdogs for 36 guests to have one hotdog each. He prepared enough for half of the guests to have two hotdogs each, which is 36 / 2 = 18 guests. So he prepared 18 * 2 = 36 hotdogs for these guests. However, 40 guests showed up, and everyone wanted a second hotdog. So 40 - 36 = 4 guests did not get a second hotdog. The answer is 4.
+
+"
+428,full,26,22,boundary,327,160,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,2f6a6a46aebcb35f17588c1433a88c86cb9aad6fd568205e690e53160b187482,0.04432809352874756,6.815746136009693,257163264,201326592,0,0," The caterer prepared enough hotdogs for 36 guests to have one hotdog each, which is 36 hotdogs. He also prepared enough for half of the guests to have two hotdogs, which is 36 / 2 = 18 guests. So he prepared 18 hotdogs for the second hotdog. In total, he prepared 36 + 18 = 54 hotdogs. However, 40 guests showed up, and everyone wanted a second hotdog. So 40 guests wanted a second hotdog, but only 18 hotdogs were prepared for that. Therefore, 40 - 18 = 22 guests did not get a second hotdog. The answer is 22.
+
+"
+428,shared,26,4,boundary,327,112,8e827a9a7be037b723eac2dd9584acdbe24e834556a9c2764fc30e6901592dca,4ec6b849d52fe008b930283fa271dd0eb155fe4d06b2490a68ee4bc46e5019c7,0.04562783241271973,4.587975442409515,257163264,50331648,0,0," The caterer prepared enough hotdogs for 36 guests to have one hotdog each. He prepared enough for half of the guests to have two hotdogs each, which is 36 / 2 = 18 guests. So he prepared 18 * 2 = 36 hotdogs for these guests. However, 40 guests showed up, and everyone wanted a second hotdog. So 40 - 36 = 4 guests did not get a second hotdog. The answer is 4.
+
+"
+722,pipe1,255,255,boundary,351,94,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,2eeacfc016f2c09bd61bd607f420e83e58392f15fc6d0452d462920e9fd9e60b,0.05328812822699547,2.043676383793354,276037632,201326592,80,93," Ron will have to pay $120 for unauthorized road maintenance and $25 * 3 = $75 for the asphalt. So he will have to pay $120 + $75 = $195. The pothole will do $450 worth of damage to his car. So Ron will save $450 - $195 = $255. The answer is $255.
+
+"
+722,joint,255,255,boundary,351,82,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,bf6463694534859f3aa3a9c6b6bd513f6aedef31ec444e05ab9a42c07151b75f,0.04535088688135147,2.112496167421341,276037632,50331648,74,81," Ron will have to pay $120 for unauthorized road maintenance and $75 for the asphalt. So he will have to pay $120 + $75 = $195. The damage to his car would be $450. So Ron will save $450 - $195 = $255. The answer is $255.
+
+"
+722,full,255,255,boundary,351,97,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,e0d75c8c3469f5e0204aed2a96f62b6258ce973e415b258a10cdc0817ca0d3bf,0.0452435165643692,4.25205546990037,276037632,201326592,0,0," Ron will have to pay $120 for unauthorized road maintenance and $25 * 3 = $75 for the asphalt. So he will have to pay $120 + $75 = $195. If he doesn't fix the pothole, he will have to pay $450. So he will save $450 - $195 = $255. The answer is $255.
+
+"
+722,shared,255,255,boundary,351,82,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,bf6463694534859f3aa3a9c6b6bd513f6aedef31ec444e05ab9a42c07151b75f,0.04481537640094757,3.3564008250832558,276037632,50331648,0,0," Ron will have to pay $120 for unauthorized road maintenance and $75 for the asphalt. So he will have to pay $120 + $75 = $195. The damage to his car would be $450. So Ron will save $450 - $195 = $255. The answer is $255.
+
+"
+722,pipe2,255,255,boundary,351,97,964b07c37b71875b34c39a2f816553e3b03ff2890ef68d27c4b19aa9db175ab1,e0d75c8c3469f5e0204aed2a96f62b6258ce973e415b258a10cdc0817ca0d3bf,0.044955775141716,2.5453623458743095,276037632,201326592,91,96," Ron will have to pay $120 for unauthorized road maintenance and $25 * 3 = $75 for the asphalt. So he will have to pay $120 + $75 = $195. If he doesn't fix the pothole, he will have to pay $450. So he will save $450 - $195 = $255. The answer is $255.
+
+"
+1095,shared,270,270,boundary,300,102,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,76d7b83704db804db5d99e7673a72ceb5a9404357f37ffaf9452e29abf7fa676,0.049797967076301575,4.176172144711018,235929600,50331648,0,0," The first train is traveling 60 miles per hour. The second train is traveling 60 / 2 = 30 miles per hour. After 3 hours, the first train has traveled 60 * 3 = 180 miles. The second train has traveled 30 * 3 = 90 miles. The total distance between them is 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,pipe2,270,270,boundary,300,103,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,631a34d8d20ac8e7d94028433e1e01041d026212da4f7d2ea09562b10456a058,0.04448236525058746,2.625398878008127,235929600,201326592,100,102," The first train is traveling 60 miles per hour. The second train is traveling 60 / 2 = 30 miles per hour. After 3 hours, the first train has traveled 60 * 3 = 180 miles, and the second train has traveled 30 * 3 = 90 miles. The total distance between them is 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,pipe1,270,270,boundary,300,103,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,631a34d8d20ac8e7d94028433e1e01041d026212da4f7d2ea09562b10456a058,0.044062539935112,1.8914881870150566,235929600,201326592,97,102," The first train is traveling 60 miles per hour. The second train is traveling 60 / 2 = 30 miles per hour. After 3 hours, the first train has traveled 60 * 3 = 180 miles, and the second train has traveled 30 * 3 = 90 miles. The total distance between them is 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,joint,270,270,boundary,300,102,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,76d7b83704db804db5d99e7673a72ceb5a9404357f37ffaf9452e29abf7fa676,0.04445052891969681,2.4363219179213047,235929600,50331648,100,101," The first train is traveling 60 miles per hour. The second train is traveling 60 / 2 = 30 miles per hour. After 3 hours, the first train has traveled 60 * 3 = 180 miles. The second train has traveled 30 * 3 = 90 miles. The total distance between them is 180 + 90 = 270 miles. The answer is 270.
+
+"
+1095,full,270,270,boundary,300,103,caae7819e66cc26480efb45ae3dfe88be4c661b18fc7b632641d59611924d67d,631a34d8d20ac8e7d94028433e1e01041d026212da4f7d2ea09562b10456a058,0.04425627365708351,4.353109575808048,235929600,201326592,0,0," The first train is traveling 60 miles per hour. The second train is traveling 60 / 2 = 30 miles per hour. After 3 hours, the first train has traveled 60 * 3 = 180 miles, and the second train has traveled 30 * 3 = 90 miles. The total distance between them is 180 + 90 = 270 miles. The answer is 270.
+
+"
+328,pipe2,2,2,boundary,301,110,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c3f2297cd8165a30281d8b0f8b207bf05741e653cbc35635a9ca53a70d12e66a,0.04683195799589157,2.8967419117689133,236716032,201326592,102,109," The phone is at 60% charged. It needs to be charged to 100%. So it needs to be charged by 100 - 60 = 40 percentage-points. The phone charges at the rate of 1 percentage-point per 3 minutes. So it will take 40 * 3 = 120 minutes to fully charge. 120 minutes is equal to 120 / 60 = 2 hours. The answer is 2.
+
+"
+328,pipe1,2,2,boundary,301,110,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c3f2297cd8165a30281d8b0f8b207bf05741e653cbc35635a9ca53a70d12e66a,0.04499760642647743,2.498432945460081,236716032,201326592,91,109," The phone is at 60% charged. It needs to be charged to 100%. So it needs to be charged by 100 - 60 = 40 percentage-points. The phone charges at the rate of 1 percentage-point per 3 minutes. So it will take 40 * 3 = 120 minutes to fully charge. 120 minutes is equal to 120 / 60 = 2 hours. The answer is 2.
+
+"
+328,joint,2,2,boundary,301,74,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,53793e8d21d77a8f661a20304da7bc19c6a1459b4cc2a593cc754f6ea00c54ea,0.044497307389974594,1.842641543596983,236716032,50331648,69,73," The phone is at 60% charged. It needs to charge 100 - 60 = 40%. Since it charges 1% per 3 minutes, it will take 40 * 3 = 120 minutes to charge. 120 minutes is 2 hours. The answer is 2.
+
+"
+328,full,2,2,boundary,301,110,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,c3f2297cd8165a30281d8b0f8b207bf05741e653cbc35635a9ca53a70d12e66a,0.044411636888980865,4.63241009414196,236716032,201326592,0,0," The phone is at 60% charged. It needs to be charged to 100%. So it needs to be charged by 100 - 60 = 40 percentage-points. The phone charges at the rate of 1 percentage-point per 3 minutes. So it will take 40 * 3 = 120 minutes to fully charge. 120 minutes is equal to 120 / 60 = 2 hours. The answer is 2.
+
+"
+328,shared,2,2,boundary,301,74,e2fadb2428bf3d1d3384b28375101047c2de897c470af55f74bdccd3baa255a1,53793e8d21d77a8f661a20304da7bc19c6a1459b4cc2a593cc754f6ea00c54ea,0.044396087527275085,3.009807825088501,236716032,50331648,0,0," The phone is at 60% charged. It needs to charge 100 - 60 = 40%. Since it charges 1% per 3 minutes, it will take 40 * 3 = 120 minutes to charge. 120 minutes is 2 hours. The answer is 2.
+
+"
+458,full,35,,limit,295,256,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,182cd91e811697a69c125f883de7e9b87e74cc1a02268a8b52851fd58ca2e763,0.04703845456242561,10.864936508238316,231997440,201326592,0,0, Jennifer's dog has 3/8 = 0.375 or 37.5% of puppies with spots. Brandon's dog has 4/12 = 0.333 or 33.3% of puppies with spots. The total percentage is (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/1
+458,shared,35,35,boundary,295,108,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,d42d7402f745b789769146e29dd1ad076a3184e27f5727b682b0815cf1bb5554,0.04514934867620468,4.419581290334463,231997440,50331648,0,0," Jennifer's dog has 3 puppies with spots. Brandon's dog has 4 puppies with spots. So all together, they have 3 + 4 = 7 puppies with spots. Jennifer's dog has 8 puppies, and Brandon's dog has 12 puppies. So all together, they have 8 + 12 = 20 puppies. The percentage of puppies with spots is (7/20) * 100 = 35%. The answer is 35%.
+
+"
+458,pipe2,35,70.8,boundary,295,149,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,95edbc6c1858bc5737435d29aab932896f24e21e2521bdb555be99b0d6f29071,0.04661018028855324,3.9839651472866535,231997440,201326592,136,148," Jennifer's dog has 3/8 = 0.375 or 37.5% of puppies with spots. Brandon's dog has 4/12 = 0.333 or 33.3% of puppies with spots. The total percentage is (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (1) = 0.375 + 0.333 = 0.708 or 70.8%. The answer is 70.8%.
+
+"
+458,pipe1,35,,limit,295,256,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,182cd91e811697a69c125f883de7e9b87e74cc1a02268a8b52851fd58ca2e763,0.04441239312291145,4.834649454802275,231997440,201326592,237,254, Jennifer's dog has 3/8 = 0.375 or 37.5% of puppies with spots. Brandon's dog has 4/12 = 0.333 or 33.3% of puppies with spots. The total percentage is (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/12 + 5/8 + 8/12) = (3/8 + 4/12) / (3/8 + 4/1
+458,joint,35,35,boundary,295,108,cb358361bca1a34d8e99c0c40a51fca296b35d81477881a769bd89fba9e6c7ac,d42d7402f745b789769146e29dd1ad076a3184e27f5727b682b0815cf1bb5554,0.044470518827438354,2.654050726443529,231997440,50331648,103,107," Jennifer's dog has 3 puppies with spots. Brandon's dog has 4 puppies with spots. So all together, they have 3 + 4 = 7 puppies with spots. Jennifer's dog has 8 puppies, and Brandon's dog has 12 puppies. So all together, they have 8 + 12 = 20 puppies. The percentage of puppies with spots is (7/20) * 100 = 35%. The answer is 35%.
+
+"
+407,shared,2000,4000,boundary,346,131,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,5afaa4f1e4f24a09acc763e23a78a6a42d84628cd55760f8a1352c89c4f73143,0.047405775636434555,5.373692307621241,272105472,50331648,0,0," Elliott had 10,000 steps to take. He took half of them, which is 10,000 / 2 = 5,000 steps. He also took 1,000 steps. So he had 5,000 + 1,000 = 6,000 steps left. He had 2,000 steps left after his jog, so he took 6,000 - 2,000 = 4,000 steps during his jog. The answer is 4,000.
+
+"
+407,pipe2,2000,8000,boundary,346,130,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,e88a83f57296e16ed280095ecb5f353a94ae5f8253986e66bcdf10c1b14379a3,0.04489520564675331,3.4776786006987095,272105472,201326592,119,129," Elliott had 10,000 steps to take. He took half of them, which is 10,000 / 2 = 5,000 steps. He also took 1,000 steps with his friend. So he had taken 5,000 + 1,000 = 6,000 steps. He had 2,000 steps left, so he took 6,000 + 2,000 = 8,000 steps in total. The answer is 8,000.
+
+"
+407,pipe1,2000,8000,boundary,346,130,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,e88a83f57296e16ed280095ecb5f353a94ae5f8253986e66bcdf10c1b14379a3,0.04490940272808075,2.592273063957691,272105472,201326592,117,129," Elliott had 10,000 steps to take. He took half of them, which is 10,000 / 2 = 5,000 steps. He also took 1,000 steps with his friend. So he had taken 5,000 + 1,000 = 6,000 steps. He had 2,000 steps left, so he took 6,000 + 2,000 = 8,000 steps in total. The answer is 8,000.
+
+"
+407,joint,2000,4000,boundary,346,131,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,5afaa4f1e4f24a09acc763e23a78a6a42d84628cd55760f8a1352c89c4f73143,0.04490526765584946,3.177707005292177,272105472,50331648,127,130," Elliott had 10,000 steps to take. He took half of them, which is 10,000 / 2 = 5,000 steps. He also took 1,000 steps. So he had 5,000 + 1,000 = 6,000 steps left. He had 2,000 steps left after his jog, so he took 6,000 - 2,000 = 4,000 steps during his jog. The answer is 4,000.
+
+"
+407,full,2000,2000,boundary,346,157,3b78bc6abe94a1d81d46c05aabbc90dade0832c33e1126da9f16e94f8b846051,4783b90f534634ba431d59e73ce64b99779ccfb3ccb57600fd68447d7d383bcb,0.04618518799543381,6.689390994608402,272105472,201326592,0,0," Elliott had 10,000 steps to take. He took half of them, which is 10,000 / 2 = 5,000 steps. He also took 1,000 steps with his friend. So he had taken 5,000 + 1,000 = 6,000 steps. He had 2,000 steps left, so he took 6,000 + 2,000 = 8,000 steps in total. He took 8,000 - 6,000 = 2,000 steps during his jog. The answer is 2,000.
+
+"
+703,joint,50,50,boundary,318,122,a208c2d08c575d6702f2e64ffa08bdac97e55713cf5ad506a2e110867664e481,1b7e53b85a1fdf73eda79f5f3080235b38a0e91b32f369b6b288b8e78d2a73eb,0.047942619770765305,3.0001068338751793,250085376,50331648,117,121," There are 8 males and 6 females. Each male ate 1 more dumpling than each female. Each female ate 3 dumplings. So each male ate 3 + 1 = 4 dumplings. The total number of dumplings eaten by the females is 6 * 3 = 18. The total number of dumplings eaten by the males is 8 * 4 = 32. The total number of dumplings eaten is 18 + 32 = 50. The answer is 50.
+
+"
+703,full,50,50,boundary,318,110,a208c2d08c575d6702f2e64ffa08bdac97e55713cf5ad506a2e110867664e481,c86f1f110353e5a8d072618699869187e4df79e64e6fd7c369782d65037c30f5,0.04445244371891022,4.6777592077851295,250085376,201326592,0,0," There are 8 males and 6 females. Each female ate 3 dumplings, so the females ate 6 * 3 = 18 dumplings. Each male ate 1 more dumpling than each female, so each male ate 3 + 1 = 4 dumplings. The males ate 8 * 4 = 32 dumplings. In total, they ate 18 + 32 = 50 dumplings. The answer is 50.
+
+"
+703,shared,50,50,boundary,318,122,a208c2d08c575d6702f2e64ffa08bdac97e55713cf5ad506a2e110867664e481,1b7e53b85a1fdf73eda79f5f3080235b38a0e91b32f369b6b288b8e78d2a73eb,0.044223297387361526,5.00508551299572,250085376,50331648,0,0," There are 8 males and 6 females. Each male ate 1 more dumpling than each female. Each female ate 3 dumplings. So each male ate 3 + 1 = 4 dumplings. The total number of dumplings eaten by the females is 6 * 3 = 18. The total number of dumplings eaten by the males is 8 * 4 = 32. The total number of dumplings eaten is 18 + 32 = 50. The answer is 50.
+
+"
+703,pipe2,50,50,boundary,318,110,a208c2d08c575d6702f2e64ffa08bdac97e55713cf5ad506a2e110867664e481,c86f1f110353e5a8d072618699869187e4df79e64e6fd7c369782d65037c30f5,0.04423012211918831,2.8401771672070026,250085376,201326592,105,109," There are 8 males and 6 females. Each female ate 3 dumplings, so the females ate 6 * 3 = 18 dumplings. Each male ate 1 more dumpling than each female, so each male ate 3 + 1 = 4 dumplings. The males ate 8 * 4 = 32 dumplings. In total, they ate 18 + 32 = 50 dumplings. The answer is 50.
+
+"
+703,pipe1,50,50,boundary,318,110,a208c2d08c575d6702f2e64ffa08bdac97e55713cf5ad506a2e110867664e481,c86f1f110353e5a8d072618699869187e4df79e64e6fd7c369782d65037c30f5,0.04440224915742874,2.30764327570796,250085376,201326592,96,109," There are 8 males and 6 females. Each female ate 3 dumplings, so the females ate 6 * 3 = 18 dumplings. Each male ate 1 more dumpling than each female, so each male ate 3 + 1 = 4 dumplings. The males ate 8 * 4 = 32 dumplings. In total, they ate 18 + 32 = 50 dumplings. The answer is 50.
+
+"
+1277,full,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.04704414680600166,3.082116961479187,228851712,201326592,0,0," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1277,shared,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.04447150230407715,2.980565097182989,228851712,50331648,0,0," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1277,pipe2,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.044339876621961594,1.8572969324886799,228851712,201326592,71,72," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1277,pipe1,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.044410090893507004,1.2820182219147682,228851712,201326592,70,72," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+1277,joint,48,48,boundary,291,73,ec1dffa662d512fdbd2ce0f970674625034eb2cd7e285999df8b5afb1ebe0748,a21e0f97f736a8ad1c9465b5e6bf770b3b79ca1e75ffc95d1ed133c760c684ee,0.04430133104324341,1.7810695953667164,228851712,50331648,70,72," Mia is 40 years old. Emma is 16 years older than Mia, so Emma is 40 + 16 = 56 years old. The average of their ages is (40 + 56) / 2 = 96 / 2 = 48. The answer is 48.
+
+"
+297,pipe1,55,55,boundary,338,92,c23ac51316d93faee7b6c09ff5607df877776062b6f23d848f220aae7b099512,75ca50e7e67c906c366d89232d883ac7815ab264271883394c85ee66749797bd,0.0474698431789875,1.8331638611853123,265814016,201326592,83,91," Sam's target is 120 crates. He sold 20 on the weekend, 15 on Tuesday, 12 on Wednesday, and 18 on Thursday. So he sold 20 + 15 + 12 + 18 = 65 crates. He was off by 120 - 65 = 55 crates. The answer is 55.
+
+"
+297,joint,55,55,boundary,338,117,c23ac51316d93faee7b6c09ff5607df877776062b6f23d848f220aae7b099512,68c34bcd78624939ec3bd13e9e1618d30de9c4b7d86ddb68ea45f4f548149a16,0.0452178530395031,2.848473906517029,265814016,50331648,114,116," Sam's target is 120 crates. He was closed on Monday and Friday, so he only sold on Saturday, Sunday, Tuesday, Wednesday, and Thursday. He sold 20 on Saturday and Sunday, 15 on Tuesday, 12 on Wednesday, and 18 on Thursday. So he sold 20 + 15 + 12 + 18 = 65 crates. He was off by 120 - 65 = 55 crates. The answer is 55.
+
+"
+297,full,55,55,boundary,338,92,c23ac51316d93faee7b6c09ff5607df877776062b6f23d848f220aae7b099512,75ca50e7e67c906c366d89232d883ac7815ab264271883394c85ee66749797bd,0.044698767364025116,3.945999175310135,265814016,201326592,0,0," Sam's target is 120 crates. He sold 20 on the weekend, 15 on Tuesday, 12 on Wednesday, and 18 on Thursday. So he sold 20 + 15 + 12 + 18 = 65 crates. He was off by 120 - 65 = 55 crates. The answer is 55.
+
+"
+297,shared,55,55,boundary,338,117,c23ac51316d93faee7b6c09ff5607df877776062b6f23d848f220aae7b099512,68c34bcd78624939ec3bd13e9e1618d30de9c4b7d86ddb68ea45f4f548149a16,0.045015741139650345,4.845571286976337,265814016,50331648,0,0," Sam's target is 120 crates. He was closed on Monday and Friday, so he only sold on Saturday, Sunday, Tuesday, Wednesday, and Thursday. He sold 20 on Saturday and Sunday, 15 on Tuesday, 12 on Wednesday, and 18 on Thursday. So he sold 20 + 15 + 12 + 18 = 65 crates. He was off by 120 - 65 = 55 crates. The answer is 55.
+
+"
+297,pipe2,55,55,boundary,338,92,c23ac51316d93faee7b6c09ff5607df877776062b6f23d848f220aae7b099512,75ca50e7e67c906c366d89232d883ac7815ab264271883394c85ee66749797bd,0.04431288689374924,2.357081860303879,265814016,201326592,89,91," Sam's target is 120 crates. He sold 20 on the weekend, 15 on Tuesday, 12 on Wednesday, and 18 on Thursday. So he sold 20 + 15 + 12 + 18 = 65 crates. He was off by 120 - 65 = 55 crates. The answer is 55.
+
+"
+944,joint,34,34,boundary,315,69,6b627455ec40ced58d851ae8b4005ebb40b2bd88bcfa77c7e9b1f48ae300c724,a6174f347711aadbbf08c939d880c9d728339ee6989d6dde115f46de85eb91b3,0.046697717159986496,1.6948451548814774,247726080,50331648,66,68," Jen has 6 yams, 10 sweet potatoes, and 4 carrots. The total earnings are 6 * $1.5 + 10 * $2 + 4 * $1.25 = $9 + $20 + $5 = $34. The answer is $34.
+
+"
+944,full,34,34,boundary,315,127,6b627455ec40ced58d851ae8b4005ebb40b2bd88bcfa77c7e9b1f48ae300c724,30fa1d45d7f14a9249580f320f9902db5c04bc6dec50a79b8e037fcec49715b3,0.04540097340941429,5.423500530421734,247726080,201326592,0,0," Jen has 6 yams which can be sold at $1.5 each. So she can earn 6 * $1.5 = $9 from yams. She has 10 sweet potatoes that cost $2 each. So she can earn 10 * $2 = $20 from sweet potatoes. She has 4 carrots which cost $1.25 each. So she can earn 4 * $1.25 = $5 from carrots. In total, she can earn $9 + $20 + $5 = $34. The answer is $34.
+
+"
+944,shared,34,34,boundary,315,69,6b627455ec40ced58d851ae8b4005ebb40b2bd88bcfa77c7e9b1f48ae300c724,a6174f347711aadbbf08c939d880c9d728339ee6989d6dde115f46de85eb91b3,0.04463975876569748,2.824079502373934,247726080,50331648,0,0," Jen has 6 yams, 10 sweet potatoes, and 4 carrots. The total earnings are 6 * $1.5 + 10 * $2 + 4 * $1.25 = $9 + $20 + $5 = $34. The answer is $34.
+
+"
+944,pipe2,34,34,boundary,315,127,6b627455ec40ced58d851ae8b4005ebb40b2bd88bcfa77c7e9b1f48ae300c724,30fa1d45d7f14a9249580f320f9902db5c04bc6dec50a79b8e037fcec49715b3,0.04449104145169258,3.2441698238253593,247726080,201326592,123,126," Jen has 6 yams which can be sold at $1.5 each. So she can earn 6 * $1.5 = $9 from yams. She has 10 sweet potatoes that cost $2 each. So she can earn 10 * $2 = $20 from sweet potatoes. She has 4 carrots which cost $1.25 each. So she can earn 4 * $1.25 = $5 from carrots. In total, she can earn $9 + $20 + $5 = $34. The answer is $34.
+
+"
+944,pipe1,34,34,boundary,315,127,6b627455ec40ced58d851ae8b4005ebb40b2bd88bcfa77c7e9b1f48ae300c724,30fa1d45d7f14a9249580f320f9902db5c04bc6dec50a79b8e037fcec49715b3,0.04427611082792282,2.560008928179741,247726080,201326592,114,126," Jen has 6 yams which can be sold at $1.5 each. So she can earn 6 * $1.5 = $9 from yams. She has 10 sweet potatoes that cost $2 each. So she can earn 10 * $2 = $20 from sweet potatoes. She has 4 carrots which cost $1.25 each. So she can earn 4 * $1.25 = $5 from carrots. In total, she can earn $9 + $20 + $5 = $34. The answer is $34.
+
+"
+472,pipe2,6,6,boundary,318,98,943f292e6d06ae0ab4ddf2e393b7c08967aaa3ab06a32641c13a888ea9682b9b,51f364e5b918fee642982e2d6a8b7e1da0bdc0fbc1544a488635fb3a86c28d27,0.04465462639927864,2.5139539502561092,250085376,201326592,94,97," Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. Since he wants to eat 5 cookies, we can set up the equation: (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.
+
+"
+472,pipe1,6,6,boundary,318,98,943f292e6d06ae0ab4ddf2e393b7c08967aaa3ab06a32641c13a888ea9682b9b,51f364e5b918fee642982e2d6a8b7e1da0bdc0fbc1544a488635fb3a86c28d27,0.04434280842542648,1.9974187314510345,250085376,201326592,87,97," Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. Since he wants to eat 5 cookies, we can set up the equation: (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.
+
+"
+472,joint,6,6,boundary,318,98,943f292e6d06ae0ab4ddf2e393b7c08967aaa3ab06a32641c13a888ea9682b9b,51f364e5b918fee642982e2d6a8b7e1da0bdc0fbc1544a488635fb3a86c28d27,0.044186413288116455,2.3798994831740856,250085376,50331648,95,97," Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. Since he wants to eat 5 cookies, we can set up the equation: (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.
+
+"
+472,full,6,6,boundary,318,98,943f292e6d06ae0ab4ddf2e393b7c08967aaa3ab06a32641c13a888ea9682b9b,51f364e5b918fee642982e2d6a8b7e1da0bdc0fbc1544a488635fb3a86c28d27,0.04424186423420906,4.167283236980438,250085376,201326592,0,0," Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. Since he wants to eat 5 cookies, we can set up the equation: (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.
+
+"
+472,shared,6,6,boundary,318,98,943f292e6d06ae0ab4ddf2e393b7c08967aaa3ab06a32641c13a888ea9682b9b,51f364e5b918fee642982e2d6a8b7e1da0bdc0fbc1544a488635fb3a86c28d27,0.0441938154399395,4.0274206809699535,250085376,50331648,0,0," Matt wants to eat 5 cookies. He can have half as many cookies as the number of carrot sticks he eats, plus two extra. Let's say he eats x carrot sticks. Then he can have (x/2) + 2 cookies. Since he wants to eat 5 cookies, we can set up the equation: (x/2) + 2 = 5. Solving for x, we get x = 6. The answer is 6.
+
+"
+1111,pipe1,157,157,boundary,310,97,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,4e7d07824688409bc66edd7be6fb6b530bf6a0738026252cd3b1c4718dff0550,0.04785935953259468,1.9240404404699802,243793920,201326592,88,96," The store has 3 red balls, 11 blue balls, and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total revenue from selling the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1111,joint,157,157,boundary,310,95,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,9a37cc1c3e805f9e7906a4d71f14f9e6cc820543c8baafaea840359fa566627a,0.04448390752077103,2.2955265417695045,243793920,50331648,92,94," The store has 3 red balls, 11 blue balls and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total cost of the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1111,full,157,157,boundary,310,97,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,4e7d07824688409bc66edd7be6fb6b530bf6a0738026252cd3b1c4718dff0550,0.04426487907767296,4.098512392491102,243793920,201326592,0,0," The store has 3 red balls, 11 blue balls, and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total revenue from selling the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1111,shared,157,157,boundary,310,95,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,9a37cc1c3e805f9e7906a4d71f14f9e6cc820543c8baafaea840359fa566627a,0.04439380019903183,3.8879552893340588,243793920,50331648,0,0," The store has 3 red balls, 11 blue balls and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total cost of the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1111,pipe2,157,157,boundary,310,97,cc704222102dc2a413ee22b7d6474d8d9527299fc9f0a3ef14053e6d72f0ac37,4e7d07824688409bc66edd7be6fb6b530bf6a0738026252cd3b1c4718dff0550,0.044469889253377914,2.4838367104530334,243793920,201326592,93,96," The store has 3 red balls, 11 blue balls, and 25 green balls. The total number of balls is 3 + 11 + 25 = 40. The total revenue from selling the balls is 3 * $9 + 11 * $5 + 25 * $3 = $27 + $55 + $75 = $157. The answer is $157.
+
+"
+1031,shared,5,,limit,320,256,320ea3aadc7176cf1a9dcddac68f1e29f029295e0495c7112287ebef6fa4e934,b7bbae46933875339b4a8832ad096320ccf2ae232f127895605ebb497897fd9a,0.05337163060903549,10.596362709999084,251658240,50331648,0,0," The total number of seats is 6000. The number of seats for graduates and faculty is 950 + 300 = 1250. The number of seats left for friends and family is 6000 - 1250 = 4550. If the tickets are split equally, each graduate would receive 4550 / 6000 = 0.758333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+1031,pipe2,5,5,boundary,320,102,320ea3aadc7176cf1a9dcddac68f1e29f029295e0495c7112287ebef6fa4e934,706d00ed66adbebcb845a844a3cb2fdcc3234543902e1352c4985cbb5658a690,0.045556288212537766,2.746626354753971,251658240,201326592,97,101," The total number of seats in the Fine Arts Center is 6000. 950 seats are for graduates and 300 seats are for faculty. So the number of seats left for friends and family is 6000 - 950 - 300 = 4750. If the tickets are split equally, each graduate would receive 4750 / 950 = 5 tickets. The answer is 5.
+
+"
+1031,pipe1,5,5,boundary,320,102,320ea3aadc7176cf1a9dcddac68f1e29f029295e0495c7112287ebef6fa4e934,706d00ed66adbebcb845a844a3cb2fdcc3234543902e1352c4985cbb5658a690,0.04422774538397789,2.1825795359909534,251658240,201326592,88,101," The total number of seats in the Fine Arts Center is 6000. 950 seats are for graduates and 300 seats are for faculty. So the number of seats left for friends and family is 6000 - 950 - 300 = 4750. If the tickets are split equally, each graduate would receive 4750 / 950 = 5 tickets. The answer is 5.
+
+"
+1031,joint,5,,limit,320,256,320ea3aadc7176cf1a9dcddac68f1e29f029295e0495c7112287ebef6fa4e934,b7bbae46933875339b4a8832ad096320ccf2ae232f127895605ebb497897fd9a,0.044144924730062485,6.11310676112771,251658240,50331648,254,255," The total number of seats is 6000. The number of seats for graduates and faculty is 950 + 300 = 1250. The number of seats left for friends and family is 6000 - 1250 = 4550. If the tickets are split equally, each graduate would receive 4550 / 6000 = 0.758333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333333"
+1031,full,5,5,boundary,320,102,320ea3aadc7176cf1a9dcddac68f1e29f029295e0495c7112287ebef6fa4e934,706d00ed66adbebcb845a844a3cb2fdcc3234543902e1352c4985cbb5658a690,0.04431008920073509,4.336162410676479,251658240,201326592,0,0," The total number of seats in the Fine Arts Center is 6000. 950 seats are for graduates and 300 seats are for faculty. So the number of seats left for friends and family is 6000 - 950 - 300 = 4750. If the tickets are split equally, each graduate would receive 4750 / 950 = 5 tickets. The answer is 5.
+
+"
+980,pipe2,90,90,boundary,311,76,11955e454390ef877f6c6ed7c530534860176e7365e0924989bfc345b42df3e0,c4794ed9e8874ac3d6fc7e85c265fd841e38d78e976c5de6584d5f0af314c30f,0.046148259192705154,1.8978404849767685,244580352,201326592,75,75," Adrianne's mother gave her 20 beads. Her sister gave her 20 + 10 = 30 beads. Her friend gave her 2 * 20 = 40 beads. In total, Adrianne had 20 + 30 + 40 = 90 beads. The answer is 90.
+
+"
+980,pipe1,90,90,boundary,311,76,11955e454390ef877f6c6ed7c530534860176e7365e0924989bfc345b42df3e0,c4794ed9e8874ac3d6fc7e85c265fd841e38d78e976c5de6584d5f0af314c30f,0.044317036867141724,1.3291229084134102,244580352,201326592,73,75," Adrianne's mother gave her 20 beads. Her sister gave her 20 + 10 = 30 beads. Her friend gave her 2 * 20 = 40 beads. In total, Adrianne had 20 + 30 + 40 = 90 beads. The answer is 90.
+
+"
+980,joint,90,90,boundary,311,75,11955e454390ef877f6c6ed7c530534860176e7365e0924989bfc345b42df3e0,ddda5d0b7edd35e7c2483c68043772962a860e7966a38c5031b860ac5cd5e40d,0.04424833506345749,1.8067294247448444,244580352,50331648,73,74," Adrianne's mother gave her 20 beads. Her sister gave her 20 + 10 = 30 beads. Her friend gave her 2 * 20 = 40 beads. So Adrianne had 20 + 30 + 40 = 90 beads altogether. The answer is 90.
+
+"
+980,full,90,90,boundary,311,76,11955e454390ef877f6c6ed7c530534860176e7365e0924989bfc345b42df3e0,c4794ed9e8874ac3d6fc7e85c265fd841e38d78e976c5de6584d5f0af314c30f,0.04451071843504906,3.1975195296108723,244580352,201326592,0,0," Adrianne's mother gave her 20 beads. Her sister gave her 20 + 10 = 30 beads. Her friend gave her 2 * 20 = 40 beads. In total, Adrianne had 20 + 30 + 40 = 90 beads. The answer is 90.
+
+"
+980,shared,90,90,boundary,311,75,11955e454390ef877f6c6ed7c530534860176e7365e0924989bfc345b42df3e0,ddda5d0b7edd35e7c2483c68043772962a860e7966a38c5031b860ac5cd5e40d,0.04426981508731842,3.0787601247429848,244580352,50331648,0,0," Adrianne's mother gave her 20 beads. Her sister gave her 20 + 10 = 30 beads. Her friend gave her 2 * 20 = 40 beads. So Adrianne had 20 + 30 + 40 = 90 beads altogether. The answer is 90.
+
+"
+1251,full,30,30,boundary,327,85,8836e979f412f08dbce729674e860127210bc7552816b1967c400c63042fbbe5,b19f8a00e302d211bb3c66b839e4bce0222497d23b54168b053ca754f3b68ebc,0.044594667851924896,3.5917496904730797,257163264,201326592,0,0," The first side takes 5 minutes. The second and third sides each take 2 * 5 = 10 minutes. The last 2 sides each take 5 / 2 = 2.5 minutes. So the total time is 5 + 10 + 10 + 2.5 + 2.5 = 30 minutes. The answer is 30.
+
+"
+1251,shared,30,30,boundary,327,84,8836e979f412f08dbce729674e860127210bc7552816b1967c400c63042fbbe5,ba7fa86510ad159827fcdd01524bbe94d4957f3d26f62a989d09a07e48447911,0.04437069222331047,3.430669955909252,257163264,50331648,0,0," The first side takes 5 minutes. The second and third sides each take 2 * 5 = 10 minutes. The last 2 sides each take 5 / 2 = 2.5 minutes. The total time is 5 + 10 + 10 + 2.5 + 2.5 = 30 minutes. The answer is 30.
+
+"
+1251,pipe2,30,30,boundary,327,85,8836e979f412f08dbce729674e860127210bc7552816b1967c400c63042fbbe5,b19f8a00e302d211bb3c66b839e4bce0222497d23b54168b053ca754f3b68ebc,0.044964499771595,2.1646580025553703,257163264,201326592,82,84," The first side takes 5 minutes. The second and third sides each take 2 * 5 = 10 minutes. The last 2 sides each take 5 / 2 = 2.5 minutes. So the total time is 5 + 10 + 10 + 2.5 + 2.5 = 30 minutes. The answer is 30.
+
+"
+1251,pipe1,30,30,boundary,327,85,8836e979f412f08dbce729674e860127210bc7552816b1967c400c63042fbbe5,b19f8a00e302d211bb3c66b839e4bce0222497d23b54168b053ca754f3b68ebc,0.044775690883398056,1.6291717141866684,257163264,201326592,78,84," The first side takes 5 minutes. The second and third sides each take 2 * 5 = 10 minutes. The last 2 sides each take 5 / 2 = 2.5 minutes. So the total time is 5 + 10 + 10 + 2.5 + 2.5 = 30 minutes. The answer is 30.
+
+"
+1251,joint,30,30,boundary,327,84,8836e979f412f08dbce729674e860127210bc7552816b1967c400c63042fbbe5,ba7fa86510ad159827fcdd01524bbe94d4957f3d26f62a989d09a07e48447911,0.04435446113348007,2.024172056466341,257163264,50331648,82,83," The first side takes 5 minutes. The second and third sides each take 2 * 5 = 10 minutes. The last 2 sides each take 5 / 2 = 2.5 minutes. The total time is 5 + 10 + 10 + 2.5 + 2.5 = 30 minutes. The answer is 30.
+
+"
+319,shared,15,15,boundary,320,51,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,2e18b2a677ebdf26e9e4c4ad8cfe59d853987c8ba123c92a2c31c945b7e1092e,0.04430524632334709,2.0713678188622,251658240,50331648,0,0," The ratio of electric poles and electric wires is 1:3. The number of electric wires is 45. So the number of electric poles is 45 / 3 = 15. The answer is 15.
+
+"
+319,pipe2,15,15,boundary,320,48,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,92381367d92255941fb85335080d72c371134db4972df35f533c14b492b742e8,0.04418643191456795,1.271056417375803,251658240,201326592,44,47," The ratio of electric poles to electric wires is 1:3. If there are 45 electric wires, then there are 45 / 3 = 15 electric poles. The answer is 15.
+
+"
+319,pipe1,15,15,boundary,320,48,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,92381367d92255941fb85335080d72c371134db4972df35f533c14b492b742e8,0.04452561214566231,0.8789808712899685,251658240,201326592,45,47," The ratio of electric poles to electric wires is 1:3. If there are 45 electric wires, then there are 45 / 3 = 15 electric poles. The answer is 15.
+
+"
+319,joint,15,15,boundary,320,51,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,2e18b2a677ebdf26e9e4c4ad8cfe59d853987c8ba123c92a2c31c945b7e1092e,0.04439493641257286,1.211025558412075,251658240,50331648,50,50," The ratio of electric poles and electric wires is 1:3. The number of electric wires is 45. So the number of electric poles is 45 / 3 = 15. The answer is 15.
+
+"
+319,full,15,15,boundary,320,48,1294c6845c5a4dbf36008445110fbdf546d1dd0e7b4dd6ae007a07d703b92e2d,92381367d92255941fb85335080d72c371134db4972df35f533c14b492b742e8,0.044425271451473236,2.0095769353210926,251658240,201326592,0,0," The ratio of electric poles to electric wires is 1:3. If there are 45 electric wires, then there are 45 / 3 = 15 electric poles. The answer is 15.
+
+"
+269,joint,4,4,boundary,293,66,c4fc04c9593477bf5c924172c968e1f5953c03c5b52a40d63356e58a3816c553,da58b8f2d6446bebc1d8a8c849a8f281548fa47d2fc3af6b1fa0f03ed9688ddf,0.04683405160903931,1.5980969481170177,230424576,50331648,64,65," The juggler can juggle 16 balls. Half of the balls are golf balls, so there are 16 / 2 = 8 golf balls. Half of the golf balls are blue, so there are 8 / 2 = 4 blue golf balls. The answer is 4.
+
+"
+269,full,4,4,boundary,293,66,c4fc04c9593477bf5c924172c968e1f5953c03c5b52a40d63356e58a3816c553,da58b8f2d6446bebc1d8a8c849a8f281548fa47d2fc3af6b1fa0f03ed9688ddf,0.04434722289443016,2.774736490100622,230424576,201326592,0,0," The juggler can juggle 16 balls. Half of the balls are golf balls, so there are 16 / 2 = 8 golf balls. Half of the golf balls are blue, so there are 8 / 2 = 4 blue golf balls. The answer is 4.
+
+"
+269,shared,4,4,boundary,293,66,c4fc04c9593477bf5c924172c968e1f5953c03c5b52a40d63356e58a3816c553,da58b8f2d6446bebc1d8a8c849a8f281548fa47d2fc3af6b1fa0f03ed9688ddf,0.044412363320589066,2.697084505110979,230424576,50331648,0,0," The juggler can juggle 16 balls. Half of the balls are golf balls, so there are 16 / 2 = 8 golf balls. Half of the golf balls are blue, so there are 8 / 2 = 4 blue golf balls. The answer is 4.
+
+"
+269,pipe2,4,4,boundary,293,66,c4fc04c9593477bf5c924172c968e1f5953c03c5b52a40d63356e58a3816c553,da58b8f2d6446bebc1d8a8c849a8f281548fa47d2fc3af6b1fa0f03ed9688ddf,0.04431193321943283,1.6706298030912876,230424576,201326592,64,65," The juggler can juggle 16 balls. Half of the balls are golf balls, so there are 16 / 2 = 8 golf balls. Half of the golf balls are blue, so there are 8 / 2 = 4 blue golf balls. The answer is 4.
+
+"
+269,pipe1,4,4,boundary,293,66,c4fc04c9593477bf5c924172c968e1f5953c03c5b52a40d63356e58a3816c553,da58b8f2d6446bebc1d8a8c849a8f281548fa47d2fc3af6b1fa0f03ed9688ddf,0.04425186291337013,1.172538910061121,230424576,201326592,63,65," The juggler can juggle 16 balls. Half of the balls are golf balls, so there are 16 / 2 = 8 golf balls. Half of the golf balls are blue, so there are 8 / 2 = 4 blue golf balls. The answer is 4.
+
+"
+227,full,9,9,boundary,371,183,7a1f658a81f819a063f69bbd18ef6140ed0767e251aa328d8ac552a6f99c88d4,979ca2907bf717b032ab1e077bf216626e7daec4e31c8ee306b7d0d81cd25d13,0.0516953207552433,7.775136053562164,291766272,201326592,0,0," The base burrito is $6.50. He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each. So the total cost is $6.50 + $2.00 + $1.00 + $1.00 + $0.25 + $0.25 = $11.00. He upgrades his meal for an extra $3.00, so the total cost is $11.00 + $3.00 = $14.00. He uses a gift card for $5.00, so he still owes $14.00 - $5.00 = $9.00. The answer is $9.00.
+
+"
+227,shared,9,9,boundary,371,188,7a1f658a81f819a063f69bbd18ef6140ed0767e251aa328d8ac552a6f99c88d4,508df172b35078ed1b5bbea75de63d6d8143202df8a97592da29a57ae6474d72,0.04486420378088951,7.711697440594435,291766272,50331648,0,0," The base burrito is $6.50. He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each. So the total cost of the burrito is $6.50 + $2.00 + $1.00 + $1.00 + $0.25 + $0.25 = $11.00. He upgrades his meal for an extra $3.00, so the total cost is $11.00 + $3.00 = $14.00. He has a gift card for $5.00, so he still owes $14.00 - $5.00 = $9.00. The answer is $9.00.
+
+"
+227,pipe2,9,9,boundary,371,183,7a1f658a81f819a063f69bbd18ef6140ed0767e251aa328d8ac552a6f99c88d4,979ca2907bf717b032ab1e077bf216626e7daec4e31c8ee306b7d0d81cd25d13,0.04526409134268761,4.659513454884291,291766272,201326592,178,182," The base burrito is $6.50. He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each. So the total cost is $6.50 + $2.00 + $1.00 + $1.00 + $0.25 + $0.25 = $11.00. He upgrades his meal for an extra $3.00, so the total cost is $11.00 + $3.00 = $14.00. He uses a gift card for $5.00, so he still owes $14.00 - $5.00 = $9.00. The answer is $9.00.
+
+"
+227,pipe1,9,9,boundary,371,183,7a1f658a81f819a063f69bbd18ef6140ed0767e251aa328d8ac552a6f99c88d4,979ca2907bf717b032ab1e077bf216626e7daec4e31c8ee306b7d0d81cd25d13,0.04465491324663162,3.2399731166660786,291766272,201326592,176,182," The base burrito is $6.50. He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each. So the total cost is $6.50 + $2.00 + $1.00 + $1.00 + $0.25 + $0.25 = $11.00. He upgrades his meal for an extra $3.00, so the total cost is $11.00 + $3.00 = $14.00. He uses a gift card for $5.00, so he still owes $14.00 - $5.00 = $9.00. The answer is $9.00.
+
+"
+227,joint,9,2.5,boundary,371,168,7a1f658a81f819a063f69bbd18ef6140ed0767e251aa328d8ac552a6f99c88d4,e8fc80136d0ab5776c134163481697cff28fc091cf97ee07e0587785738cb482,0.04504954069852829,4.061482649296522,291766272,50331648,164,167," The base burrito is $6.50. He adds extra meat for $2.00, extra cheese for $1.00, avocado for $1.00 and 2 sauces for $0.25 each. That's $2.00 + $1.00 + $1.00 + $0.25 + $0.25 = $4.50. He upgrades his meal for an extra $3.00, so that's $4.50 + $3.00 = $7.50. He has a gift card for $5.00, so he still owes $7.50 - $5.00 = $2.50. The answer is $2.50.
+
+"
+545,pipe1,30,30,boundary,293,61,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,e624b2d390825f4589144f618be3708f3e5810785cae475f46a15987b43702e4,0.04435654357075691,1.2379828616976738,230424576,201326592,54,60," Jeff walks 3 miles to work and 3 miles back home, for a total of 3 + 3 = 6 miles per day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,joint,30,30,boundary,293,59,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,246322dc348ab3342ea047746d8a9d888cdfd2b7c51728ba63a312cc27ad50a8,0.044282764196395874,1.435828808695078,230424576,50331648,57,58," Jeff walks 3 miles to work and 3 miles back, so he walks 3 + 3 = 6 miles each day. If he works 5 times a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,full,30,30,boundary,293,61,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,e624b2d390825f4589144f618be3708f3e5810785cae475f46a15987b43702e4,0.04444999247789383,2.5631981268525124,230424576,201326592,0,0," Jeff walks 3 miles to work and 3 miles back home, for a total of 3 + 3 = 6 miles per day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,shared,30,30,boundary,293,59,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,246322dc348ab3342ea047746d8a9d888cdfd2b7c51728ba63a312cc27ad50a8,0.04444500803947449,2.3932577185332775,230424576,50331648,0,0," Jeff walks 3 miles to work and 3 miles back, so he walks 3 + 3 = 6 miles each day. If he works 5 times a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,pipe2,30,30,boundary,293,61,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,e624b2d390825f4589144f618be3708f3e5810785cae475f46a15987b43702e4,0.04434026777744293,1.5656710974872112,230424576,201326592,58,60," Jeff walks 3 miles to work and 3 miles back home, for a total of 3 + 3 = 6 miles per day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+41,joint,200,200,boundary,382,105,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,63237be4267be0718ec41f44233942553386be588e737a463c1d285229c34138,0.046681199222803116,2.5884697027504444,300417024,50331648,100,104," Polly can throw the javelin 400 feet when not holding the gemstone. When holding the gemstone, she can throw it 3 times farther, which is 400 * 3 = 1200 feet. Since the dragon's flames reach 1000 feet, Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit it. The answer is 200.
+
+"
+41,full,200,200,boundary,382,96,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,a3ea06fc5a9e4c8f83323f232404f1a92af617cfb52493e50fcfc692e527a512,0.0450286902487278,4.046412702649832,300417024,201326592,0,0," Polly can throw the javelin 400 feet without the gemstone. With the gemstone, she can throw it 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet, so Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit the dragon. The answer is 200.
+
+"
+41,shared,200,200,boundary,382,105,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,63237be4267be0718ec41f44233942553386be588e737a463c1d285229c34138,0.04503082484006882,4.297451097518206,300417024,50331648,0,0," Polly can throw the javelin 400 feet when not holding the gemstone. When holding the gemstone, she can throw it 3 times farther, which is 400 * 3 = 1200 feet. Since the dragon's flames reach 1000 feet, Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit it. The answer is 200.
+
+"
+41,pipe2,200,200,boundary,382,96,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,a3ea06fc5a9e4c8f83323f232404f1a92af617cfb52493e50fcfc692e527a512,0.04548792913556099,2.518916491419077,300417024,201326592,91,95," Polly can throw the javelin 400 feet without the gemstone. With the gemstone, she can throw it 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet, so Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit the dragon. The answer is 200.
+
+"
+41,pipe1,200,200,boundary,382,99,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,2ff579fcce2311e644df79aae375dfba99311024d2054c7f62a830f9737dbd44,0.045106191188097,2.1643449515104294,300417024,201326592,84,98," Polly can throw the javelin 400 feet when not holding the gemstone. When holding the gemstone, she can throw it 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet, so Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames and still hit the dragon. The answer is 200.
+
+"
+513,pipe2,300,300,boundary,292,111,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,ad053b36e3c529a904b0073f2d62a4f4ad2fbcf9feac8709d90e64d046f3cf6a,0.04808637499809265,2.811185996979475,229638144,201326592,109,110," Julie spent 20% of $500 on clothes, which is 0.20 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,pipe1,300,300,boundary,292,111,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,ad053b36e3c529a904b0073f2d62a4f4ad2fbcf9feac8709d90e64d046f3cf6a,0.044546958059072495,1.932139940559864,229638144,201326592,107,110," Julie spent 20% of $500 on clothes, which is 0.20 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,joint,300,300,boundary,292,111,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,ad053b36e3c529a904b0073f2d62a4f4ad2fbcf9feac8709d90e64d046f3cf6a,0.04425628483295441,2.7066580578684807,229638144,50331648,108,110," Julie spent 20% of $500 on clothes, which is 0.20 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,full,300,300,boundary,292,111,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,ad053b36e3c529a904b0073f2d62a4f4ad2fbcf9feac8709d90e64d046f3cf6a,0.04408567398786545,4.687815234065056,229638144,201326592,0,0," Julie spent 20% of $500 on clothes, which is 0.20 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,shared,300,300,boundary,292,111,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,ad053b36e3c529a904b0073f2d62a4f4ad2fbcf9feac8709d90e64d046f3cf6a,0.044371578842401505,4.546117976307869,229638144,50331648,0,0," Julie spent 20% of $500 on clothes, which is 0.20 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+559,pipe1,16,16,boundary,325,97,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,d97031d1d6b90cc75b66c7733e07bfaaf9dee7df9467ecb5976611248fb96669,0.05010635778307915,2.1242744103074074,255590400,201326592,82,96," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan's doctor has asked him to reduce his coffee intake to 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,joint,16,16,boundary,325,92,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,915a54993c381699992de70bf5b08b5381536f8fc5d365d80ddbeb59ac234db1,0.044126156717538834,2.215792816132307,255590400,50331648,90,91," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. He needs to reduce his coffee intake to 4 cups, so he must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,full,16,16,boundary,325,97,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,d97031d1d6b90cc75b66c7733e07bfaaf9dee7df9467ecb5976611248fb96669,0.04438048228621483,4.073822323232889,255590400,201326592,0,0," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan's doctor has asked him to reduce his coffee intake to 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,shared,16,16,boundary,325,92,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,915a54993c381699992de70bf5b08b5381536f8fc5d365d80ddbeb59ac234db1,0.04409371688961983,3.7468588650226593,255590400,50331648,0,0," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. He needs to reduce his coffee intake to 4 cups, so he must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,pipe2,16,16,boundary,325,97,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,d97031d1d6b90cc75b66c7733e07bfaaf9dee7df9467ecb5976611248fb96669,0.04418330267071724,2.4572745002806187,255590400,201326592,94,96," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan's doctor has asked him to reduce his coffee intake to 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+1240,shared,2,2,boundary,334,141,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,11c4dc992c23835bd770d48dbf700be7da5f93c72b5f7466c7301c53f798a924,0.0469631552696228,5.756703820079565,262668288,50331648,0,0," The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. The middle shelves can hold 10 books each. So, the bottom shelf can hold 20 books, the top shelf can hold 15 books, and the middle shelves can hold 10 books each. In total, the shelves can hold 20 + 15 + 10 + 10 = 55 books. Since Elly has 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,pipe2,2,2,boundary,334,108,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,5a9a84e3ff634407318f96d530ed1a043f0cdec77cb80ebd63e9f263d541dc9f,0.04419726878404617,2.7756962180137634,262668288,201326592,103,107," The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. The middle shelves can hold 10 books each. So the total capacity of the shelves is 20 + 15 + 10 + 10 = 55 books. Since Elly has 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,pipe1,2,2,boundary,334,108,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,5a9a84e3ff634407318f96d530ed1a043f0cdec77cb80ebd63e9f263d541dc9f,0.044334542006254196,2.218986637890339,262668288,201326592,95,107," The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. The middle shelves can hold 10 books each. So the total capacity of the shelves is 20 + 15 + 10 + 10 = 55 books. Since Elly has 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,joint,2,2,boundary,334,144,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,a925489d8ce4ea0e0a0a792787fe8ad418147869e205f0798c6401e2b6baefbd,0.04428374394774437,3.4834180027246475,262668288,50331648,139,143," The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. The middle shelves can hold 10 books each. So, the bottom shelf can hold 20 books, the top shelf can hold 15 books, and the middle shelves can hold 10 books each. The total number of books that can be held is 20 + 15 + 10 + 10 = 55 books. Since Elly has 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,full,2,2,boundary,334,108,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,5a9a84e3ff634407318f96d530ed1a043f0cdec77cb80ebd63e9f263d541dc9f,0.04420212283730507,4.558887358754873,262668288,201326592,0,0," The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. The middle shelves can hold 10 books each. So the total capacity of the shelves is 20 + 15 + 10 + 10 = 55 books. Since Elly has 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1089,pipe2,32,32,boundary,314,69,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,d93db259e1f7b0b11ea1f5e51b7666ab24bb590c4b591d8bb334bea3f49ea55e,0.04674489051103592,1.7379864491522312,246939648,201326592,67,68," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes 72 * 2/3 = 48 feet. On the second bounce, it goes 48 * 2/3 = 32 feet. The answer is 32 feet.
+
+"
+1089,pipe1,32,32,boundary,314,69,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,d93db259e1f7b0b11ea1f5e51b7666ab24bb590c4b591d8bb334bea3f49ea55e,0.044289425015449524,1.4760898053646088,246939648,201326592,59,68," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes 72 * 2/3 = 48 feet. On the second bounce, it goes 48 * 2/3 = 32 feet. The answer is 32 feet.
+
+"
+1089,joint,32,32,boundary,314,73,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,7ebcdb0a01f62643eb0a690d13fd542bc88ba5b63fea304373a67c4fcadc9462,0.04410647228360176,1.7531222328543663,246939648,50331648,71,72," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes to 72 * (2/3) = 48 feet. On the second bounce, it goes to 48 * (2/3) = 32 feet. The answer is 32 feet.
+
+"
+1089,full,32,32,boundary,314,69,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,d93db259e1f7b0b11ea1f5e51b7666ab24bb590c4b591d8bb334bea3f49ea55e,0.045702915638685226,2.9030058160424232,246939648,201326592,0,0," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes 72 * 2/3 = 48 feet. On the second bounce, it goes 48 * 2/3 = 32 feet. The answer is 32 feet.
+
+"
+1089,shared,32,32,boundary,314,71,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,8e612646c881a9eeb5d1f1c568f511db18f416fcc07dc6626dd0d6a34a2a99d9,0.04422296956181526,2.887354973703623,246939648,50331648,0,0," The ball is dropped from 3 * 24 = 72 feet. On the first bounce, it goes to 72 * 2/3 = 48 feet. On the second bounce, it goes to 48 * 2/3 = 32 feet. The answer is 32 feet.
+
+"

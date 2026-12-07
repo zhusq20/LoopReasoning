@@ -1,0 +1,6 @@
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{study/results/continuous_kv/continuous_kv.pdf}
+  \caption{Steady-state output tokens per second with shared generated KV, relative to per-loop KV on the same L20X. Each checkpoint serves a saturated queue under a 4 GiB attention KV budget. Circles use the full-KV concurrency for both layouts. Diamonds allow each layout its largest admitted concurrency. Rates include decoding, prompt inference for replacements, and scheduling. Points pool the two request streams by total tokens and wall time. Horizontal segments span the two individually paired ratios.}
+  \label{fig:continuous-kv-serving}
+\end{figure}

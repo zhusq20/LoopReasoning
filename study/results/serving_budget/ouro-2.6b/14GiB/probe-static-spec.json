@@ -1,0 +1,1 @@
+{"model":"ouro-2.6b","budget_gib":14,"gpu":"eacb9526-967a-7a39-eeb0-dadd798e396b","arm":"static-spec","batch":1,"order":[],"peak_bytes":8020426752,"slot_bytes":805306368,"reserved_bytes":7168065536,"outside_bytes":852361216,"feasible":true}

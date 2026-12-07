@@ -1,0 +1,2 @@
+model,budget_GiB,cap,arm,answers,answers_with_complete_answer_line,capped_after_answer_line,final_number_differs_from_first,total_output_tokens,tokens_after_first_answer_line,output_after_answer_line_pct
+tml-d24-varloop-research,56,256,full,512,466,375,17,114801,62422,54.374090818024236

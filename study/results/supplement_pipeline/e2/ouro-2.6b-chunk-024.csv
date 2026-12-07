@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+310,full,2050,2050,boundary,353,198,12175e9b3eb4b7ee7dd75e5b8525027341b1bbf40ffa463c235b133213c2c4ad,ac378ae3943f1258a5b97c27dac15d6ce9fbdfdb32f20ad0a1167abddcc3e7ae,0.10000309720635414,16.956413816660643,555220992,402653184,0,0," Theo buys 6 business suits at $100 each, so he spends 6 * $100 = $600 on business suits. He buys 3 suitcases at $50 each, so he spends 3 * $50 = $150 on suitcases. The flight ticket costs $700 more than 5 times as much as the cost of a business suit, so it costs 5 * $100 + $700 = $1200. The total cost of business suits, suitcases, and the flight ticket is $600 + $150 + $1200 = $1950. Theo wishes to save $2000, so he has $6000 - $1950 - $2000 = $2050 to spend on gifts. The answer is $2050.
+
+"
+310,shared,2050,2150,boundary,353,119,12175e9b3eb4b7ee7dd75e5b8525027341b1bbf40ffa463c235b133213c2c4ad,3a88bb8e4476c6cfe38fd3e3d2fcc38ed022750716531ddd64f65c4ed21b040e,0.09101802855730057,9.86413649097085,555220992,100663296,0,0," Theo spends $600 on suits, $150 on suitcases, and $700 + 5 * $100 = $1200 on the flight ticket. He has $6000 - $600 - $150 - $1200 = $4150 left. He wants to save $2000, so he has to spend $4150 - $2000 = $2150 on gifts. The answer is $2150.
+
+"
+310,joint,2050,2050,boundary,353,119,12175e9b3eb4b7ee7dd75e5b8525027341b1bbf40ffa463c235b133213c2c4ad,d724f88c144a25b606881a57e07b03ed91634684e8ac37db9b9255f458fd977f,0.09097247943282127,5.8760033920407295,555220992,100663296,113,118," Theo spends $600 on suits, $150 on suitcases, and $700 + 5 * $100 = $1200 on the flight ticket. He has $6000 - $600 - $150 - $1200 = $4050 left. He wants to save $2000, so he has to spend $4050 - $2000 = $2050 on gifts. The answer is $2050.
+
+"
+850,shared,70,70,boundary,314,90,700dcd5b713fb1b21fe073b938c2d4753b55aaef5918afabd73cc9cfcc16dd4b,e7c065499b76f3e1ccb911207dc68f5313c235119e5be3e3d30f73a7be7bfe8e,0.09205253049731255,7.603987988084555,493879296,100663296,0,0," Initially, there were 55 + 45 = 100 goats. Mr. Smith sold 10 goats from Farm X and 2 * 10 = 20 goats from Farm Y. So, he sold 10 + 20 = 30 goats. Now, there are 100 - 30 = 70 goats left. The answer is 70.
+
+"
+850,joint,70,70,boundary,314,90,700dcd5b713fb1b21fe073b938c2d4753b55aaef5918afabd73cc9cfcc16dd4b,e7c065499b76f3e1ccb911207dc68f5313c235119e5be3e3d30f73a7be7bfe8e,0.08866814151406288,4.306899942457676,493879296,100663296,89,89," Initially, there were 55 + 45 = 100 goats. Mr. Smith sold 10 goats from Farm X and 2 * 10 = 20 goats from Farm Y. So, he sold 10 + 20 = 30 goats. Now, there are 100 - 30 = 70 goats left. The answer is 70.
+
+"
+850,full,70,70,boundary,314,90,700dcd5b713fb1b21fe073b938c2d4753b55aaef5918afabd73cc9cfcc16dd4b,e7c065499b76f3e1ccb911207dc68f5313c235119e5be3e3d30f73a7be7bfe8e,0.08978771790862083,7.679130479693413,493879296,402653184,0,0," Initially, there were 55 + 45 = 100 goats. Mr. Smith sold 10 goats from Farm X and 2 * 10 = 20 goats from Farm Y. So, he sold 10 + 20 = 30 goats. Now, there are 100 - 30 = 70 goats left. The answer is 70.
+
+"
+137,joint,29,29,boundary,330,201,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,76046b91a9ae839ad7c4c268f96ee803021f0adb863a5a1782ddc109be6556d3,0.09292937070131302,9.619556661695242,519045120,100663296,199,200," The cost of the subs is 2 * $7.50 = $15.00. The cost of the chips is 2 * $1.50 = $3.00. The cost of the cookies is 2 * $1.00 = $2.00. The total cost before the delivery fee is $15.00 + $3.00 + $2.00 = $20.00. The delivery fee is 20% of $20.00, which is 0.20 * $20.00 = $4.00. The total cost before the tip is $20.00 + $4.00 = $24.00. The total cost including the tip is $24.00 + $5.00 = $29.00. The answer is $29.00.
+
+"
+137,full,29,29,boundary,330,149,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,6a1693cfdb49aba16b2554b396ad4304d72cd6257657fdc68c9d36a10991db09,0.08996957167983055,12.743103235960007,519045120,402653184,0,0," The cost of the subs is 2 * $7.50 = $15. The cost of the chips is 2 * $1.50 = $3. The cost of the cookies is 2 * $1.00 = $2. The total cost before the delivery fee is $15 + $3 + $2 = $20. The delivery fee is 20% of $20, which is 0.2 * $20 = $4. The total cost before the tip is $20 + $4 = $24. The total cost including the tip is $24 + $5 = $29. The answer is $29.
+
+"
+137,shared,29,29,boundary,330,201,2b5a20501294bdcc0219693f68f2fc5ffe30ef995c0522506f67ffefd7b89a58,76046b91a9ae839ad7c4c268f96ee803021f0adb863a5a1782ddc109be6556d3,0.08822629228234291,16.681464437395334,519045120,100663296,0,0," The cost of the subs is 2 * $7.50 = $15.00. The cost of the chips is 2 * $1.50 = $3.00. The cost of the cookies is 2 * $1.00 = $2.00. The total cost before the delivery fee is $15.00 + $3.00 + $2.00 = $20.00. The delivery fee is 20% of $20.00, which is 0.20 * $20.00 = $4.00. The total cost before the tip is $20.00 + $4.00 = $24.00. The total cost including the tip is $24.00 + $5.00 = $29.00. The answer is $29.00.
+
+"
+412,full,5,5,boundary,326,64,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,28e25fbe2e8f14f60624f50a1112caade60ba959aec46726c806c3bcd4bf498f,0.0925685204565525,5.398497108370066,512753664,402653184,0,0," Shannon eats 2 cookies a night. In 30 days, she will eat 2 * 30 = 60 cookies. Since her recipe makes 1 dozen cookies, she will need to make 60 / 12 = 5 dozen cookies. The answer is 5.
+
+"
+412,shared,5,5,boundary,326,66,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d0ac7ac469ab68ae9d4116c899f1747967d390f361c3fff19ea51aae2568609a,0.08897124975919724,5.62118212506175,512753664,100663296,0,0," Shannon eats 2 cookies a night. She wants to have enough for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies. So she needs 60 / 12 = 5 dozen cookies. The answer is 5.
+
+"
+412,joint,5,5,boundary,326,66,d8c75c3c2bb9b91b1fbb4b51a3ea45b9cfbf0a49e25d3ac2c25f9ba854134256,d0ac7ac469ab68ae9d4116c899f1747967d390f361c3fff19ea51aae2568609a,0.09964122623205185,3.2255536317825317,512753664,100663296,64,65," Shannon eats 2 cookies a night. She wants to have enough for 30 days. So she needs 2 * 30 = 60 cookies. Her recipe makes 1 dozen cookies. So she needs 60 / 12 = 5 dozen cookies. The answer is 5.
+
+"
+315,shared,14,14,boundary,310,97,1a4759d3c3d56211546e5d952f5de1c9bee730d15a5d0a69d26d86ce009581eb,3e74d7b6953bc2276dcf06a8999d2b2457e7e214f8783938109bad7ffd82c839,0.09330590441823006,8.028835717588663,487587840,100663296,0,0," Martha invited 2 * 6 + 3 * 4 = 12 + 12 = 24 people. 8 couldn't come due to illness, and 1/4 * 8 = 2 people had previous commitments. So, 8 + 2 = 10 people didn't come. The number of people who show up is 24 - 10 = 14. The answer is 14.
+
+"
+315,joint,14,14,boundary,310,84,1a4759d3c3d56211546e5d952f5de1c9bee730d15a5d0a69d26d86ce009581eb,22345442cb5594ef233ef45d32bff882512a58af5f20ecd688d9e724c8783452,0.08900855109095573,4.069530103355646,487587840,100663296,82,83," Martha invited 2 * 6 + 3 * 4 = 12 + 12 = 24 people. 8 couldn't come due to illness, and 1/4 * 8 = 2 people had previous commitments. So, 24 - 8 - 2 = 14 people show up for Martha's party. The answer is 14.
+
+"
+315,full,14,14,boundary,310,96,1a4759d3c3d56211546e5d952f5de1c9bee730d15a5d0a69d26d86ce009581eb,eb0666c62a704cb81ac103456fe09da529ce60153603ede6d40ae0a110bb0ae7,0.09220712631940842,8.172493979334831,487587840,402653184,0,0," Martha invited 2 * 6 + 3 * 4 = 12 + 12 = 24 people. 8 couldn't come due to illness, and 1/4 * 8 = 2 had previous commitments. So, 8 + 2 = 10 people didn't come. The number of people who show up is 24 - 10 = 14. The answer is 14.
+
+"
+682,joint,80,80,boundary,328,111,6371ae869a0e84717aa30c2c038a9e8c4ef8f77087b1c18bc9e8d2137552a269,362daba73bf68688af087dd22532985a00c2485789a67bc68237d56e26a242f3,0.0939096137881279,5.302002422511578,515899392,100663296,110,110," Let x be the original length of the dress. The dress is extended by 50% of its original length, so the new length is x + 0.5x = 1.5x. Then, 20cm is added to the bottom of the dress, so the final length is 1.5x + 20 = 140. Solving for x, we get 1.5x = 120, so x = 80. The answer is 80.
+
+"
+682,full,80,80,boundary,328,108,6371ae869a0e84717aa30c2c038a9e8c4ef8f77087b1c18bc9e8d2137552a269,cda2d69ee4ece70d8dc31e9bea57ea4483fe363c378b6f81dd9290ae7162511c,0.08990013971924782,9.248912066221237,515899392,402653184,0,0," Let x be the original length of the dress. The dress is extended by 50% of its original length, so the new length is x + 0.5x = 1.5x. Then, 20cm is added to the bottom, so the final length is 1.5x + 20 = 140. Solving for x, we get 1.5x = 120, so x = 80. The answer is 80.
+
+"
+682,shared,80,80,boundary,328,111,6371ae869a0e84717aa30c2c038a9e8c4ef8f77087b1c18bc9e8d2137552a269,362daba73bf68688af087dd22532985a00c2485789a67bc68237d56e26a242f3,0.08828519657254219,9.18264952301979,515899392,100663296,0,0," Let x be the original length of the dress. The dress is extended by 50% of its original length, so the new length is x + 0.5x = 1.5x. Then, 20cm is added to the bottom of the dress, so the final length is 1.5x + 20 = 140. Solving for x, we get 1.5x = 120, so x = 80. The answer is 80.
+
+"
+793,full,250,250,boundary,323,102,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,3e0aec3fb8d56486b2eecbbb5b81d63994c43222d0217ad4a472b793e8383390,0.09101643040776253,8.64702096581459,508035072,402653184,0,0," Jamie earns $20 per hour for 8 hours of work each day. For additional hours, she is paid 150% of her regular hourly rate, which is $20 * 1.5 = $30 per hour. Last Tuesday, she worked 11 hours, so she earned $20 * 8 + $30 * 3 = $160 + $90 = $250. The answer is 250.
+
+"
+793,shared,250,250,boundary,323,122,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,b767f39a8ea559f011c367a286f27733bbdaf4587a183f14660d4f88365de6b1,0.08899788185954094,10.351125534623861,508035072,100663296,0,0," Jamie earns $20 per hour for 8 hours of work each day. For additional hours, she is paid 150% of her regular hourly rate, which is $20 * 1.5 = $30 per hour. Last Tuesday, she worked 11 hours, so she worked 11 - 8 = 3 additional hours. She was paid $20 * 8 + $30 * 3 = $160 + $90 = $250 for her work that day. The answer is 250.
+
+"
+793,joint,250,250,boundary,323,138,d63d6bc792ae376d66aa2b63fd1158518fca452069cec8294af9e1486eb78768,e5c386c57e009ce060cc4f5d99d3253bd9459055dc16c31aeed40b0602ade257,0.0885334312915802,6.710926029831171,508035072,100663296,134,137," Jamie earns $20 per hour for 8 hours of work each day. For additional hours, she is paid 150% of her regular hourly rate, which is $20 * 1.5 = $30 per hour. Last Tuesday, she worked 11 hours, so she worked 11 - 8 = 3 additional hours. She earned $20 * 8 = $160 for the regular hours and $30 * 3 = $90 for the additional hours. In total, she earned $160 + $90 = $250. The answer is 250.
+
+"
+411,shared,1110,1110,boundary,324,147,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,774d410c53644e9bec5085ccccc5116c062538eb3d0b3742e9dc163c220f8c94,0.09169791266322136,12.167450785636902,509607936,100663296,0,0," The first pack of fireworks costs $400. The second pack costs twice that, so it costs 2 * $400 = $800. The total cost of the two packs is $400 + $800 = $1200. With a 20% discount, the total cost becomes $1200 - (0.20 * $1200) = $1200 - $240 = $960. The finale firework costs $150. The total cost is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,joint,1110,1110,boundary,324,147,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,774d410c53644e9bec5085ccccc5116c062538eb3d0b3742e9dc163c220f8c94,0.08848327025771141,7.127659246325493,509607936,100663296,143,146," The first pack of fireworks costs $400. The second pack costs twice that, so it costs 2 * $400 = $800. The total cost of the two packs is $400 + $800 = $1200. With a 20% discount, the total cost becomes $1200 - (0.20 * $1200) = $1200 - $240 = $960. The finale firework costs $150. The total cost is $960 + $150 = $1110. The answer is $1110.
+
+"
+411,full,1110,1110,boundary,324,183,cf1f5e0e7b2f324e09d4f33f13e7d23961a52771ee43d7080b7af983293db863,79460d90777611002979542063b000c7e7a033df9c4ed60c0231d706b71b434c,0.0890180878341198,15.746427446603775,509607936,402653184,0,0," The first pack of fireworks costs $400. The second pack costs twice that, so it costs 2 * $400 = $800. The total cost of the two packs is $400 + $800 = $1200. Tim gets a 20% discount on the two packs, so he pays 80% of the total cost. The discount is 20% of $1200, which is 0.2 * $1200 = $240. The cost after the discount is $1200 - $240 = $960. Tim also buys a finale firework that costs $150. The total cost is $960 + $150 = $1110. The answer is $1110.
+
+"
+67,joint,595,595,boundary,308,80,0715e41595d3b59bbedc7dd94e69fbd360975be7c3090025c5baed41ca693b4b,772508481d190808f8ffe69e20b97a8bb0ad0da237e7c364501258be5dcdbdd7,0.09028368815779686,3.980795569717884,484442112,100663296,76,79," There were 175 diamonds. There were 175 - 35 = 140 rubies. There were 2 * 140 = 280 emeralds. In total, there were 175 + 140 + 280 = 595 gems. The answer is 595.
+
+"
+67,full,595,595,boundary,308,80,0715e41595d3b59bbedc7dd94e69fbd360975be7c3090025c5baed41ca693b4b,772508481d190808f8ffe69e20b97a8bb0ad0da237e7c364501258be5dcdbdd7,0.08917869627475739,6.817438889294863,484442112,402653184,0,0," There were 175 diamonds. There were 175 - 35 = 140 rubies. There were 2 * 140 = 280 emeralds. In total, there were 175 + 140 + 280 = 595 gems. The answer is 595.
+
+"
+67,shared,595,595,boundary,308,80,0715e41595d3b59bbedc7dd94e69fbd360975be7c3090025c5baed41ca693b4b,772508481d190808f8ffe69e20b97a8bb0ad0da237e7c364501258be5dcdbdd7,0.08965704217553139,6.700148604810238,484442112,100663296,0,0," There were 175 diamonds. There were 175 - 35 = 140 rubies. There were 2 * 140 = 280 emeralds. In total, there were 175 + 140 + 280 = 595 gems. The answer is 595.
+
+"
+143,full,16,16,boundary,311,122,6cc2a9c0d19e1b369105c75dc6fab26f53fbf7b87f4b4cc0f5ebc24d76eb0431,7c6e6f6dd2ba12a23fa1599d512cfe5346cca8dba1d477c99cf56899aefd94cc,0.09533039852976799,10.630283791571856,489160704,402653184,0,0," The nonfood items are light bulbs, cups, and roach traps. The cost of these items is 3 + 3 + 4 = 10 dollars. The tax on these items is 10% of 10 dollars, which is 1 dollar. The total cost of the nonfood items is 10 + 1 = 11 dollars. The cost of the food items is 2 + 3 = 5 dollars. The total cost of everything is 11 + 5 = 16 dollars. The answer is 16.
+
+"
+143,shared,16,16,boundary,311,123,6cc2a9c0d19e1b369105c75dc6fab26f53fbf7b87f4b4cc0f5ebc24d76eb0431,f670e84ed1905c4738cbea698f9dad6f90d1af83e12533b818db6bc7808aae7e,0.08901748806238174,10.263229195028543,489160704,100663296,0,0," The nonfood items are light bulbs, cups, and roach traps. The cost of these items is 3 + 3 + 4 = 10 dollars. The tax on these items is 10% of 10 dollars, which is 1 dollar. So the total cost of the nonfood items is 10 + 1 = 11 dollars. The cost of the food items is 2 + 3 = 5 dollars. The total cost of everything is 11 + 5 = 16 dollars. The answer is 16.
+
+"
+143,joint,16,16,boundary,311,123,6cc2a9c0d19e1b369105c75dc6fab26f53fbf7b87f4b4cc0f5ebc24d76eb0431,f670e84ed1905c4738cbea698f9dad6f90d1af83e12533b818db6bc7808aae7e,0.08933985233306885,6.013787508010864,489160704,100663296,119,122," The nonfood items are light bulbs, cups, and roach traps. The cost of these items is 3 + 3 + 4 = 10 dollars. The tax on these items is 10% of 10 dollars, which is 1 dollar. So the total cost of the nonfood items is 10 + 1 = 11 dollars. The cost of the food items is 2 + 3 = 5 dollars. The total cost of everything is 11 + 5 = 16 dollars. The answer is 16.
+
+"
+908,shared,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,39ec58a9485a32549f20cb5481e3bd02e47a96be416dce1f39aad51b560d306e,0.09784698486328125,8.152752295136452,452984832,100663296,0,0," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 / 5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. In total, he gives 6 + 10 = 16 marbles. So he has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,joint,14,14,boundary,288,99,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,39ec58a9485a32549f20cb5481e3bd02e47a96be416dce1f39aad51b560d306e,0.08885728940367699,4.790860567241907,452984832,100663296,96,98," Dean has 30 marbles. He gives 1/5 of them to Jamie. 1/5 of 30 is 30 / 5 = 6. So he gives 6 marbles to Jamie. He also gives 10 marbles to Donald. In total, he gives 6 + 10 = 16 marbles. So he has 30 - 16 = 14 marbles left. The answer is 14.
+
+"
+908,full,14,14,boundary,288,73,b9d29acee2340da718109373b03886bda2e0e1915f3f6ca5e2ad44e31e99d895,73cecaf2994d0155bed339292fc3613cc80fc8c4f48751161dbcfc6d4f60f4db,0.08840654417872429,6.205454666167498,452984832,402653184,0,0," Dean has 30 marbles. He gives 1/5 of them to Jamie, which is 30 * 1/5 = 6 marbles. He also gives 10 marbles to Donald. So, he has 30 - 6 - 10 = 14 marbles left. The answer is 14.
+
+"
+333,joint,100,100,boundary,337,125,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,31006e645d92e17b5794c7f413dd213f6f662acc65b573c03fb58cd8e3f836e2,0.09334391728043556,5.9796179831027985,530055168,100663296,124,124," The total cost of Furniture United's offer is $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. The total cost of Cozy Homes' offer is $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The cost difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,full,100,100,boundary,337,125,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,31006e645d92e17b5794c7f413dd213f6f662acc65b573c03fb58cd8e3f836e2,0.08838457986712456,10.771760579198599,530055168,402653184,0,0," The total cost of Furniture United's offer is $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. The total cost of Cozy Homes' offer is $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The cost difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+333,shared,100,100,boundary,337,125,90f159633b3c3274898cb63ea366232e7354b5338a4464392df172c54b06bd76,31006e645d92e17b5794c7f413dd213f6f662acc65b573c03fb58cd8e3f836e2,0.09341178461909294,10.47699373587966,530055168,100663296,0,0," The total cost of Furniture United's offer is $1,350 + 6 * $350 = $1,350 + $2,100 = $3,450. The total cost of Cozy Homes' offer is $1,100 + 9 * $250 = $1,100 + $2,250 = $3,350. The cost difference is $3,450 - $3,350 = $100. The answer is $100.
+
+"
+585,full,40,40,boundary,324,88,d140478e929534a014f3c64c7f6f16b67d274ef847ad8582a35a41f1a72cf01a,8f77949ec8a17c6c7e3ce6c53e876147dda94a30af7c4c5bc4a2a39b554fe92e,0.08993273600935936,7.539432920515537,509607936,402653184,0,0," Jill worked 2 + 1 = 3 hours. John worked 2 * 2 + 3 * 1 = 4 + 3 = 7 hours. John earned 7 * $10 = $70. Jill earned 3 * $10 = $30. John earned $70 - $30 = $40 more than Jill. The answer is $40.
+
+"
+585,shared,40,40,boundary,324,88,d140478e929534a014f3c64c7f6f16b67d274ef847ad8582a35a41f1a72cf01a,8f77949ec8a17c6c7e3ce6c53e876147dda94a30af7c4c5bc4a2a39b554fe92e,0.08876301720738411,7.336763314902782,509607936,100663296,0,0," Jill worked 2 + 1 = 3 hours. John worked 2 * 2 + 3 * 1 = 4 + 3 = 7 hours. John earned 7 * $10 = $70. Jill earned 3 * $10 = $30. John earned $70 - $30 = $40 more than Jill. The answer is $40.
+
+"
+585,joint,40,40,boundary,324,88,d140478e929534a014f3c64c7f6f16b67d274ef847ad8582a35a41f1a72cf01a,8f77949ec8a17c6c7e3ce6c53e876147dda94a30af7c4c5bc4a2a39b554fe92e,0.08881323784589767,4.264512751251459,509607936,100663296,86,87," Jill worked 2 + 1 = 3 hours. John worked 2 * 2 + 3 * 1 = 4 + 3 = 7 hours. John earned 7 * $10 = $70. Jill earned 3 * $10 = $30. John earned $70 - $30 = $40 more than Jill. The answer is $40.
+
+"
+394,shared,92,92,boundary,295,47,8dcc9c9a0284721c1047ea0a4e65df51e8ee03948018107f22ad1517bafd62ed,8bc42c21699d68df0e80e6808a4a3682849fe2923c0dbf52245c66cb2709afad,0.091646958142519,3.8680534958839417,463994880,100663296,0,0," There are 6 * 6 = 36 books in the shelving system. Wendy wants to place 2 * 36 + 20 = 92 books. The answer is 92.
+
+"
+394,joint,92,92,boundary,295,47,8dcc9c9a0284721c1047ea0a4e65df51e8ee03948018107f22ad1517bafd62ed,8bc42c21699d68df0e80e6808a4a3682849fe2923c0dbf52245c66cb2709afad,0.08859088644385338,2.260882306843996,463994880,100663296,46,46," There are 6 * 6 = 36 books in the shelving system. Wendy wants to place 2 * 36 + 20 = 92 books. The answer is 92.
+
+"
+394,full,92,92,boundary,295,75,8dcc9c9a0284721c1047ea0a4e65df51e8ee03948018107f22ad1517bafd62ed,a56b91d560094b3ddb648c7e397b06ca2ef4f53e8b2fd2cf2f9e9d0023f13f64,0.09630155935883522,6.396520730108023,463994880,402653184,0,0," There are 6 rows and 6 columns, so there are 6 * 6 = 36 books. Wendy wants to place 20 more than double the number of books, so she needs 2 * 36 + 20 = 72 + 20 = 92 books. The answer is 92.
+
+"
+1138,joint,700,700,boundary,319,138,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,6b471ab0bd99bf7a6e3d4d6cea0b9896d0c003a5f0bf23e1eae96d753245165e,0.08876663818955421,6.7805006094276905,501743616,100663296,134,137," Melanie's father starts with 50 cows and 20 chickens. He gets 20 cows per day for 3 weeks, which is 20 * 21 = 420 cows. He gets 10 chickens per day for 3 weeks, which is 10 * 21 = 210 chickens. So he has 50 + 420 = 470 cows and 20 + 210 = 230 chickens. The total number of animals is 470 + 230 = 700. The answer is 700.
+
+"
+1138,full,700,700,boundary,319,117,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,ddcbc9ea3725fec73cdfb020b031df32c98c0dad47c6612c791425f15a54b5a1,0.0891161821782589,10.105950810015202,501743616,402653184,0,0," Melanie's father starts with 50 cows and 20 chickens. He gets 20 cows per day for 21 days, so he gets 20 * 21 = 420 cows. He gets 10 chickens per day for 21 days, so he gets 10 * 21 = 210 chickens. The total number of animals is 50 + 420 + 20 + 210 = 700. The answer is 700.
+
+"
+1138,shared,700,700,boundary,319,117,c03362b3b89b356d84f59d6eded6537dbbe8ff12a1261bf7a5d237a5c519f354,ddcbc9ea3725fec73cdfb020b031df32c98c0dad47c6612c791425f15a54b5a1,0.08953870832920074,9.888374894857407,501743616,100663296,0,0," Melanie's father starts with 50 cows and 20 chickens. He gets 20 cows per day for 21 days, so he gets 20 * 21 = 420 cows. He gets 10 chickens per day for 21 days, so he gets 10 * 21 = 210 chickens. The total number of animals is 50 + 420 + 20 + 210 = 700. The answer is 700.
+
+"
+302,full,15,15,boundary,293,71,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,a00d0756cac97c373b2165d6ee23770eee9138ff3fdb86bcf5e14f2a075a3f48,0.09290855750441551,5.963765095919371,460849152,402653184,0,0," Annika spent half of $50, which is $25, on food and snacks. She also spent $10 on rides. So she spent a total of $25 + $10 = $35. She has $50 - $35 = $15 left. The answer is 15.
+
+"
+302,shared,15,15,boundary,293,68,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4b834487f7193493a64357e2c7847fabe771d57fce6c85ba116cd328a69f8772,0.08901961520314217,5.531726650893688,460849152,100663296,0,0," Annika spent half of $50, which is $25, on food and snacks. She also spent $10 on rides. So she spent $25 + $10 = $35. She has $50 - $35 = $15 left. The answer is 15.
+
+"
+302,joint,15,15,boundary,293,68,8f2191d79f7ee9c0456e94ad0bb201651a76bb770be28ed303ea4a37eec83b78,4b834487f7193493a64357e2c7847fabe771d57fce6c85ba116cd328a69f8772,0.09306283667683601,3.318159468472004,460849152,100663296,65,67," Annika spent half of $50, which is $25, on food and snacks. She also spent $10 on rides. So she spent $25 + $10 = $35. She has $50 - $35 = $15 left. The answer is 15.
+
+"
+88,shared,8000,8000,boundary,294,85,9fcb97bfd23022204f883fcfea5792d517e8ce9cbab7acebdf783c51604029f8,ee65b78a714ae8fb7691b91664e50ac5672c39ce0d54e3d0dbc95e2fd0c4394a,0.09119389951229095,6.94047038257122,462422016,100663296,0,0," Let's say Harald sold x copies. Then Marilyn sold 10x copies. Together they sold x + 10x = 11x copies. We know that 11x = 88,000. So x = 8,000. Harald sold 8,000 copies. The answer is 8,000.
+
+"
+88,joint,8000,8000,boundary,294,85,9fcb97bfd23022204f883fcfea5792d517e8ce9cbab7acebdf783c51604029f8,ee65b78a714ae8fb7691b91664e50ac5672c39ce0d54e3d0dbc95e2fd0c4394a,0.08900900185108185,4.133606359362602,462422016,100663296,82,84," Let's say Harald sold x copies. Then Marilyn sold 10x copies. Together they sold x + 10x = 11x copies. We know that 11x = 88,000. So x = 8,000. Harald sold 8,000 copies. The answer is 8,000.
+
+"
+88,full,8000,8000,boundary,294,98,9fcb97bfd23022204f883fcfea5792d517e8ce9cbab7acebdf783c51604029f8,5a5e5be4119576941bc95a1077eb721a89fc089c5f8994954510a21dd95e48ed,0.08812223747372627,8.307768873870373,462422016,402653184,0,0," Let's say Harald sold x copies. Then Marilyn sold 10x copies. Together, they sold x + 10x = 11x copies. We know that 11x = 88,000. So x = 88,000 / 11 = 8,000. Harald sold 8,000 copies. The answer is 8,000.
+
+"
+632,joint,45,45,boundary,325,70,be68f831001489c3bbd46d9badb8939f6a997fbe091b4c983554ac25ee2244ad,d74cfb32116460e42b1f3ac0a23ea80a09611fd04df873e0660b0c7d2cb8aaf5,0.09283032640814781,3.4132196940481663,511180800,100663296,68,69," Max bought 16 snowflake stamps. He bought 16 + 3 = 19 truck stamps. He bought 19 - 9 = 10 rose stamps. In total, Max bought 16 + 19 + 10 = 45 stamps. The answer is 45.
+
+"
+632,full,45,45,boundary,325,70,be68f831001489c3bbd46d9badb8939f6a997fbe091b4c983554ac25ee2244ad,d74cfb32116460e42b1f3ac0a23ea80a09611fd04df873e0660b0c7d2cb8aaf5,0.09183014184236526,5.939937684684992,511180800,402653184,0,0," Max bought 16 snowflake stamps. He bought 16 + 3 = 19 truck stamps. He bought 19 - 9 = 10 rose stamps. In total, Max bought 16 + 19 + 10 = 45 stamps. The answer is 45.
+
+"
+632,shared,45,45,boundary,325,70,be68f831001489c3bbd46d9badb8939f6a997fbe091b4c983554ac25ee2244ad,d74cfb32116460e42b1f3ac0a23ea80a09611fd04df873e0660b0c7d2cb8aaf5,0.09270956739783287,5.736628487706184,511180800,100663296,0,0," Max bought 16 snowflake stamps. He bought 16 + 3 = 19 truck stamps. He bought 19 - 9 = 10 rose stamps. In total, Max bought 16 + 19 + 10 = 45 stamps. The answer is 45.
+
+"
+1122,full,18,20,boundary,352,100,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,a1d7ea5c902ba547d8546391c37a21fc908fab58b8e679917c62e3441a9b612f,0.09432508423924446,8.753024019300938,553648128,402653184,0,0," The first 2 workers produce 2 * 6 * 10 = 120 toys. The next 2 workers produce 2 * 4 * 10 = 80 toys. The fifth worker produces 400 - 120 - 80 - 20 = 200 toys. The fifth worker produces 200 / 10 = 20 toys per hour. The answer is 20.
+
+"
+1122,shared,18,18,boundary,352,164,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,8d31a04380a41813526527eb8025fd0ac678e9c11989658012a7519c619cf9f3,0.09660211205482483,13.598455537110567,553648128,100663296,0,0," The first 2 workers produce 2 * 6 * 10 = 120 toys. The next 2 workers produce 2 * 4 * 10 = 80 toys. The total number of toys produced by the first 4 workers is 120 + 80 = 200 toys. Since the manufacturer still needs 20 toys to be able to ship the order, the total number of toys produced by all 5 workers is 400 - 20 = 380 toys. The fifth worker produces 380 - 200 = 180 toys. The fifth worker produces 180 / 10 = 18 toys per hour. The answer is 18.
+
+"
+1122,joint,18,18,boundary,352,100,c05930ff9367a1ff7198a32fb00989186d154181f65025e284b892256e00fb70,5179bd147866b8a01b0bc3f1a571e38d1dd49d06661754e3ae187933b7d75716,0.08973989635705948,4.810551691800356,553648128,100663296,97,99," The first 2 workers produce 2 * 6 * 10 = 120 toys. The next 2 workers produce 2 * 4 * 10 = 80 toys. The fifth worker produces 400 - 120 - 80 - 20 = 180 toys. The fifth worker produces 180 / 10 = 18 toys per hour. The answer is 18.
+
+"
+222,shared,140,140,boundary,283,68,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,067079cff1138a6dd270674e9f95b2cd274fefbbaca83db4443bfc8cc2232ae2,0.0938730239868164,5.56767163425684,445120512,100663296,0,0," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. He plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+222,joint,140,140,boundary,283,68,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,067079cff1138a6dd270674e9f95b2cd274fefbbaca83db4443bfc8cc2232ae2,0.08871711418032646,3.219441056251526,445120512,100663296,67,67," Andy plants 90 geraniums. He plants 40 fewer petunias than geraniums, so he plants 90 - 40 = 50 petunias. He plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+222,full,140,140,boundary,283,52,0d50f0dd5ee46ce33f95c7038c98439f12fe29617d79fb667984e327f6bd923e,6c0942f486920ac4982a2bd59e65e3cc61a01a90d510037e9ab736fabbcb7de7,0.08853781595826149,4.397288803011179,445120512,402653184,0,0," Andy plants 90 geraniums and 90 - 40 = 50 petunias. So he plants 90 + 50 = 140 flowers total. The answer is 140.
+
+"
+583,joint,120,120,boundary,314,106,9a644c0325661c64fd77bc8379eae204466cbd60f9aa45e3df206c834a5382d7,2bd5fdab1f60d2098830a855b42df56f5ae1917aa809dc79a7a9f6b80bb28a44,0.08841263502836227,5.060095060616732,493879296,100663296,105,105," Judy bought 12 cups and 2 * 12 = 24 dishes. Her friend brought 40 cups and 24 + 20 = 44 dishes. The total number of cups is 12 + 40 = 52, and the total number of dishes is 24 + 44 = 68. The total number of utensils is 52 + 68 = 120. The answer is 120.
+
+"
+583,full,120,136,boundary,314,98,9a644c0325661c64fd77bc8379eae204466cbd60f9aa45e3df206c834a5382d7,17eb9a0a508b9c8ff7ae478d1114d8c03dfbd77ec38813c20accc79764c427e3,0.08835947141051292,8.305003885179758,493879296,402653184,0,0," Judy bought 12 cups and 24 dishes. Her friend brought 40 cups and 40 + 20 = 60 dishes. The total number of cups is 12 + 40 = 52. The total number of dishes is 24 + 60 = 84. The total number of utensils is 52 + 84 = 136. The answer is 136.
+
+"
+583,shared,120,120,boundary,314,106,9a644c0325661c64fd77bc8379eae204466cbd60f9aa45e3df206c834a5382d7,2bd5fdab1f60d2098830a855b42df56f5ae1917aa809dc79a7a9f6b80bb28a44,0.09243786707520485,8.746911332011223,493879296,100663296,0,0," Judy bought 12 cups and 2 * 12 = 24 dishes. Her friend brought 40 cups and 24 + 20 = 44 dishes. The total number of cups is 12 + 40 = 52, and the total number of dishes is 24 + 44 = 68. The total number of utensils is 52 + 68 = 120. The answer is 120.
+
+"
+772,full,50,50,boundary,331,118,3a03d9627561a0561f579df62d48f232694cc4ce91812abc3046315c1ebaf40c,6b09dd6557085f7d48ccba55f121dfab5682a0e8722f4913849d031555036708,0.09185797721147537,10.315459821373224,520617984,402653184,0,0," Tatiana has 7 + 5 = 12 hours in total. She reads for 3 hours, so she has 12 - 3 = 9 hours left. She plays video games for 1/3 of the remaining time, which is 1/3 * 9 = 3 hours. So she spends 9 - 3 = 6 hours playing soccer. The percentage of her weekend she spends playing soccer is (6/12) * 100% = 50%. The answer is 50%.
+
+"
+772,shared,50,50,boundary,331,111,3a03d9627561a0561f579df62d48f232694cc4ce91812abc3046315c1ebaf40c,46f415d2965c661e26c11b817ddbd567c595b5f8ae533e4e9d850d25960027d4,0.08901040256023407,9.14522223174572,520617984,100663296,0,0," Tatiana has 7 + 5 = 12 hours in total. She reads for 3 hours, so she has 12 - 3 = 9 hours left. She plays video games for 1/3 of 9 hours, which is 3 hours. So she has 9 - 3 = 6 hours left for soccer. The percentage of her weekend she spends playing soccer is (6/12) * 100% = 50%. The answer is 50%.
+
+"
+772,joint,50,50,boundary,331,117,3a03d9627561a0561f579df62d48f232694cc4ce91812abc3046315c1ebaf40c,2eaaa2c301d291a946eeb3f982c485339fd2515eea2efe7dab0d797e5f57f20d,0.08889836445450783,5.684966675937176,520617984,100663296,113,116," Tatiana has 7 + 5 = 12 hours in total. She reads for 3 hours, so she has 12 - 3 = 9 hours left. She plays video games for 1/3 of the remaining time, which is 1/3 * 9 = 3 hours. So she spends 9 - 3 = 6 hours playing soccer. The percentage of her weekend she spends playing soccer is (6/12) * 100 = 50%. The answer is 50%.
+
+"
+1144,shared,34,34,boundary,307,104,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,1ab37b3f4ab8fdd4ccc4622cdfaad9c26aac4ffb2fc6e2edeebf5c6222cdfcdc,0.09032520279288292,8.550300695002079,482869248,100663296,0,0," The ratio of men to women is 5:9. The total number of passengers is 84. So, the number of men is 5/14 * 84 = 30, and the number of women is 9/14 * 84 = 54. If 20 women alight from the bus, the number of women remaining on the bus is 54 - 20 = 34. The answer is 34.
+
+"
+1144,joint,34,34,boundary,307,84,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,b971a07584d4d1c073a6e9a3e80c514e7af0ca17abe14bd757144fcc4a5afda9,0.08858373761177063,4.146329130977392,482869248,100663296,80,83," The ratio of men to women is 5:9. The total number of passengers is 84. So, the number of women is 9/14 * 84 = 54. 20 women alight from the bus, so the number of women remaining on the bus is 54 - 20 = 34. The answer is 34.
+
+"
+1144,full,34,34,boundary,307,82,292b7677eeeac4cf0241801102ace4504794ee4360845b6b4ea8983bc38f5528,ca2b0e70032bc8805f72be4d5716effa74e672f4a59a11a66e00fbaad40ace72,0.08867044746875763,6.9623710960149765,482869248,402653184,0,0," The ratio of men to women is 5:9. The total number of passengers is 84. So, the number of women is (9/14) * 84 = 54. 20 women alight from the bus, so the number of women remaining is 54 - 20 = 34. The answer is 34.
+
+"
+4,joint,20,20,boundary,364,94,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,de90764b2807a252a7f4c5e6b084d44ae1b113a9a94d564da8c769500822927d,0.09294942393898964,4.570991598069668,572522496,100663296,91,93," Wendi has 20 chickens. She gives them 15 cups in the morning and 25 cups in the afternoon. So she has given them 15 + 25 = 40 cups. She needs to give them 3 * 20 = 60 cups. So she needs to give them 60 - 40 = 20 cups in the final meal. The answer is 20.
+
+"
+4,full,20,20,boundary,364,89,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,f5af6ebf3de737803654fc2ce8bda09359dd13f62c868552892f8e97f6446bd6,0.08955330029129982,7.624929204583168,572522496,402653184,0,0," Wendi has 20 chickens. She gives each chicken 3 cups of feed per day. So she needs 20 * 3 = 60 cups of feed per day. She has already given 15 + 25 = 40 cups of feed. So she needs 60 - 40 = 20 cups of feed in the final meal. The answer is 20.
+
+"
+4,shared,20,20,boundary,364,94,dfd4d9aedb45ed9142595e268d0aee14672dd3c89f649916a515a40e54070f1e,de90764b2807a252a7f4c5e6b084d44ae1b113a9a94d564da8c769500822927d,0.08965925499796867,7.748717367649078,572522496,100663296,0,0," Wendi has 20 chickens. She gives them 15 cups in the morning and 25 cups in the afternoon. So she has given them 15 + 25 = 40 cups. She needs to give them 3 * 20 = 60 cups. So she needs to give them 60 - 40 = 20 cups in the final meal. The answer is 20.
+
+"

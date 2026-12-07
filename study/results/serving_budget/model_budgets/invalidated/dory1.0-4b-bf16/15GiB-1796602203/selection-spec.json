@@ -1,0 +1,42 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budget_gib": 15,
+  "gpu": "ae07a143-2477-b3f1-b23e-088ded55b808",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "spec",
+  "status": "selected",
+  "batch": 31,
+  "calibration_tokens_s": 751.0823723232655,
+  "finalists": [
+    {
+      "batch": 36,
+      "calibration_tokens_s": 767.5811429748943
+    },
+    {
+      "batch": 31,
+      "calibration_tokens_s": 751.0823723232655
+    }
+  ],
+  "largest_tested_feasible": 36,
+  "first_larger_failure": 37,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    9,
+    18,
+    27,
+    31,
+    36
+  ],
+  "initial_selection_batch": 36,
+  "confirmation_failures": [
+    {
+      "batch": 36,
+      "repeat": 0,
+      "reason": "evaluation allocation failure"
+    }
+  ]
+}

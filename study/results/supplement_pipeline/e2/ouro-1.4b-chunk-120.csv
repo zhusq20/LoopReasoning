@@ -1,0 +1,353 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+649,shared,162000,162000,boundary,322,100,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,f62c4b81b99f1ff7c7a5d4218708ad3ed65d5eb10d9e5879d5f24358fa12624d,0.049220915883779526,4.07375406101346,253231104,50331648,0,0," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She also received 20000 more likes. So the total number of likes is 2000 + 140000 + 20000 = 162000. The answer is 162000.
+
+"
+649,pipe2,162000,162000,boundary,322,100,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,f62c4b81b99f1ff7c7a5d4218708ad3ed65d5eb10d9e5879d5f24358fa12624d,0.04396534711122513,2.5583292432129383,253231104,201326592,96,99," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She also received 20000 more likes. So the total number of likes is 2000 + 140000 + 20000 = 162000. The answer is 162000.
+
+"
+649,pipe1,162000,162000,boundary,322,100,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,f62c4b81b99f1ff7c7a5d4218708ad3ed65d5eb10d9e5879d5f24358fa12624d,0.04437484219670296,2.0334972850978374,253231104,201326592,89,99," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She also received 20000 more likes. So the total number of likes is 2000 + 140000 + 20000 = 162000. The answer is 162000.
+
+"
+649,joint,162000,162000,boundary,322,100,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,f62c4b81b99f1ff7c7a5d4218708ad3ed65d5eb10d9e5879d5f24358fa12624d,0.044913750141859055,2.4269001819193363,253231104,50331648,96,99," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She also received 20000 more likes. So the total number of likes is 2000 + 140000 + 20000 = 162000. The answer is 162000.
+
+"
+649,full,162000,162000,boundary,322,100,b0b6510939bb0d89f7ae635198ace7da86cb66f637f55dd5b99be40e38ef3a38,f62c4b81b99f1ff7c7a5d4218708ad3ed65d5eb10d9e5879d5f24358fa12624d,0.04452512785792351,4.221299327909946,253231104,201326592,0,0," Fishio received 2000 likes after 1 week. Three weeks later, she received 70 * 2000 = 140000 likes. She also received 20000 more likes. So the total number of likes is 2000 + 140000 + 20000 = 162000. The answer is 162000.
+
+"
+1276,pipe2,70,70,boundary,312,63,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,21410348817b87f0bd930096767ba661cfec754e49ce4a94b2bc4fd13b9ad2b4,0.051063090562820435,1.616596918553114,245366784,201326592,59,62," The fence is a rectangle with a long side of 20 feet and a short side of 15 feet. The perimeter of the fence is 2 * (20 + 15) = 2 * 35 = 70 feet. The answer is 70.
+
+"
+1276,pipe1,70,70,boundary,312,63,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,21410348817b87f0bd930096767ba661cfec754e49ce4a94b2bc4fd13b9ad2b4,0.04376254230737686,1.2232542894780636,245366784,201326592,57,62," The fence is a rectangle with a long side of 20 feet and a short side of 15 feet. The perimeter of the fence is 2 * (20 + 15) = 2 * 35 = 70 feet. The answer is 70.
+
+"
+1276,joint,70,70,boundary,312,58,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,759cc2ba7b5ae30d45be8068045c8cfdba3cb55d1de55037909a8a58ba7d78b0,0.046219903975725174,1.4370133839547634,245366784,50331648,54,57," The fence is a rectangle. The perimeter of a rectangle is 2 * (length + width). So, the perimeter is 2 * (20 + 15) = 2 * 35 = 70 feet. The answer is 70.
+
+"
+1276,full,70,70,boundary,312,63,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,21410348817b87f0bd930096767ba661cfec754e49ce4a94b2bc4fd13b9ad2b4,0.04404137283563614,2.6301190443336964,245366784,201326592,0,0," The fence is a rectangle with a long side of 20 feet and a short side of 15 feet. The perimeter of the fence is 2 * (20 + 15) = 2 * 35 = 70 feet. The answer is 70.
+
+"
+1276,shared,70,70,boundary,312,58,870fd1968c03b77907e19b88cb180aa6a0cdf8cb0dbb23a14adf5fdd0c11c58b,759cc2ba7b5ae30d45be8068045c8cfdba3cb55d1de55037909a8a58ba7d78b0,0.04417962580919266,2.3369540236890316,245366784,50331648,0,0," The fence is a rectangle. The perimeter of a rectangle is 2 * (length + width). So, the perimeter is 2 * (20 + 15) = 2 * 35 = 70 feet. The answer is 70.
+
+"
+726,full,10,10,boundary,330,171,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,9cd3aae251200c92a414702130cabb36a9c86d1e7bde78d177d73db67a044e91,0.04697706177830696,7.245558172464371,259522560,201326592,0,0," The length of one of Topher’s shoes is 8-feet and 4-inches. 8-feet is 8 * 12 = 96 inches. So the length of one of Topher’s shoes is 96 + 4 = 100 inches. The length of one of Topher’s shoes is 10 inches longer than 9 times the length of one of Bobby’s shoes. So 100 = 9x + 10, where x is the length of one of Bobby’s shoes. 100 - 10 = 9x, 90 = 9x, x = 10. The length of one of Bobby’s shoes is 10 inches. The answer is 10.
+
+"
+726,shared,10,,boundary,330,173,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,68cbaa955678cdaa5c01a3853c4cc6f116951ebfde7ddeca1a915b7e67378357,0.04422483220696449,7.092574559152126,259522560,50331648,0,0," The length of one of Topher’s shoes is 8-feet and 4-inches. 8-feet is 8 * 12 = 96 inches. So the length of one of Topher’s shoes is 96 + 4 = 100 inches. The length of one of Topher’s shoes is 10 inches longer than 9 times the length of one of Bobby’s shoes. So 100 = 9x + 10, where x is the length of one of Bobby’s shoes. 100 - 10 = 9x, 90 = 9x, x = 90 / 9, x = 10. The length of one of Bobby’s shoes is 10 inches.
+
+"
+726,pipe2,10,10,boundary,330,152,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,3951f5badb7a65f7fbedb7107e62a576393e4f1728342e4f8facb2c61971a129,0.04480649530887604,3.895363874733448,259522560,201326592,146,151," The length of one of Topher’s shoes is 8-feet and 4-inches. 8-feet is 8 * 12 = 96 inches. So the length of one of Topher’s shoes is 96 + 4 = 100 inches. The length of one of Topher’s shoes is 10 inches longer than 9 times the length of one of Bobby’s shoes. So 100 = 9 * Bobby’s shoe length + 10. Bobby’s shoe length = (100 - 10) / 9 = 90 / 9 = 10 inches. The answer is 10.
+
+"
+726,pipe1,10,10,boundary,330,171,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,9cd3aae251200c92a414702130cabb36a9c86d1e7bde78d177d73db67a044e91,0.04466349259018898,3.469032436609268,259522560,201326592,152,170," The length of one of Topher’s shoes is 8-feet and 4-inches. 8-feet is 8 * 12 = 96 inches. So the length of one of Topher’s shoes is 96 + 4 = 100 inches. The length of one of Topher’s shoes is 10 inches longer than 9 times the length of one of Bobby’s shoes. So 100 = 9x + 10, where x is the length of one of Bobby’s shoes. 100 - 10 = 9x, 90 = 9x, x = 10. The length of one of Bobby’s shoes is 10 inches. The answer is 10.
+
+"
+726,joint,10,,boundary,330,173,0e360b69770737de9defc41396f0ccbdd01c7ce1f843e23adca787953b39df79,68cbaa955678cdaa5c01a3853c4cc6f116951ebfde7ddeca1a915b7e67378357,0.04412573203444481,4.1061006635427475,259522560,50331648,170,172," The length of one of Topher’s shoes is 8-feet and 4-inches. 8-feet is 8 * 12 = 96 inches. So the length of one of Topher’s shoes is 96 + 4 = 100 inches. The length of one of Topher’s shoes is 10 inches longer than 9 times the length of one of Bobby’s shoes. So 100 = 9x + 10, where x is the length of one of Bobby’s shoes. 100 - 10 = 9x, 90 = 9x, x = 90 / 9, x = 10. The length of one of Bobby’s shoes is 10 inches.
+
+"
+57,shared,83,83,boundary,331,85,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,8df6afb86a9dddd839a6afba450c4771a8c3bdd2e787453a74ba109b1ea7fd92,0.04680353030562401,3.447724260389805,260308992,50331648,0,0," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. So the truck can carry 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. So the truck can carry 1245 / 15 = 83 boxes. The answer is 83.
+
+"
+57,pipe2,83,83,boundary,331,86,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,f4fef173ab32b03e363cb39290a0148c450afb7a7186af175f90bfbca3753bfe,0.04441821947693825,2.154598295688629,260308992,201326592,84,85," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. The remaining weight capacity is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds, so the maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+57,pipe1,83,83,boundary,331,86,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,f4fef173ab32b03e363cb39290a0148c450afb7a7186af175f90bfbca3753bfe,0.04409743472933769,1.6232023872435093,260308992,201326592,79,85," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. The remaining weight capacity is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds, so the maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+57,joint,83,83,boundary,331,85,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,8df6afb86a9dddd839a6afba450c4771a8c3bdd2e787453a74ba109b1ea7fd92,0.04414796084165573,2.045014940202236,260308992,50331648,82,84," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. So the truck can carry 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds. So the truck can carry 1245 / 15 = 83 boxes. The answer is 83.
+
+"
+57,full,83,83,boundary,331,86,0ebdd3811ff3a1cbc4e6bfdafb62ca02a1a73a55d2c3c22f5cbecf615441f684,f4fef173ab32b03e363cb39290a0148c450afb7a7186af175f90bfbca3753bfe,0.04489549621939659,3.6089497543871403,260308992,201326592,0,0," The bridge can carry 5000 pounds. The driver and empty truck weigh 3755 pounds. The remaining weight capacity is 5000 - 3755 = 1245 pounds. Each box weighs 15 pounds, so the maximum number of boxes is 1245 / 15 = 83. The answer is 83.
+
+"
+915,joint,23,23,boundary,303,67,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,7735167ef9a984fefaa74bd50875e9d7eff476051681fdd3b437c879f01475a7,0.04678944870829582,1.5727545991539955,238288896,50331648,66,66," Bruce works 5 hours on Tuesday. On Wednesday he works 2 * 5 = 10 hours. On Thursday he works 10 - 2 = 8 hours. In total, he works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,full,23,23,boundary,303,70,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,32acddd006a6cd135fa18a734cccfdfb1d62eea75ee33d2bba223298c2ef418a,0.04420411214232445,2.935113288462162,238288896,201326592,0,0," Bruce works 5 hours on Tuesday. On Wednesday he works 2 * 5 = 10 hours. On Thursday he works 10 - 2 = 8 hours. In all these three days, Bruce works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,shared,23,23,boundary,303,67,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,7735167ef9a984fefaa74bd50875e9d7eff476051681fdd3b437c879f01475a7,0.04421195760369301,2.7213144451379776,238288896,50331648,0,0," Bruce works 5 hours on Tuesday. On Wednesday he works 2 * 5 = 10 hours. On Thursday he works 10 - 2 = 8 hours. In total, he works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,pipe2,23,23,boundary,303,70,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,32acddd006a6cd135fa18a734cccfdfb1d62eea75ee33d2bba223298c2ef418a,0.04565512388944626,1.7869233675301075,238288896,201326592,67,69," Bruce works 5 hours on Tuesday. On Wednesday he works 2 * 5 = 10 hours. On Thursday he works 10 - 2 = 8 hours. In all these three days, Bruce works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+915,pipe1,23,23,boundary,303,70,736b92edc42d043da8ab870c7928100e4b738d5153258fbd0cb00111dcd142f3,32acddd006a6cd135fa18a734cccfdfb1d62eea75ee33d2bba223298c2ef418a,0.04436929523944855,1.3402444794774055,238288896,201326592,64,69," Bruce works 5 hours on Tuesday. On Wednesday he works 2 * 5 = 10 hours. On Thursday he works 10 - 2 = 8 hours. In all these three days, Bruce works 5 + 10 + 8 = 23 hours. The answer is 23.
+
+"
+1177,full,17,17,boundary,298,96,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,b294ccd9da55a22aacd0263742352d07fa3318ef880f66d60614dc42517dc2c6,0.04687823727726936,4.036969311535358,234356736,201326592,0,0," There are 12 girls and 12 boys. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So 4 + 3 = 7 students are on varsity. The number of students not on varsity is 12 + 12 - 7 = 17. The answer is 17.
+
+"
+1177,shared,17,17,boundary,298,110,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,ccef7e3f4801b1802b28cd5d79caee86ac40ebb2808199f28a844dd94ef06895,0.04562211409211159,4.482088256627321,234356736,50331648,0,0," There are 12 girls and 12 boys. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The total number of students is 12 + 12 = 24. Therefore, 24 - 7 = 17 students are not on varsity. The answer is 17.
+
+"
+1177,pipe2,17,17,boundary,298,115,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,70c2a9762d106b4e08de702bdfd24dbcca0daf8997698664e17a1118d27b96bf,0.04393463209271431,2.896112721413374,234356736,201326592,112,114," There are 12 girls and 12 boys. One-third of the girls are on varsity, which is 12 * (1/3) = 4 girls. One-fourth of the boys are on varsity, which is 12 * (1/4) = 3 boys. So, 4 + 3 = 7 students are on varsity. The number of students not on varsity is 12 + 12 - 7 = 17. The answer is 17.
+
+"
+1177,pipe1,17,17,boundary,298,97,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,5828795659fffe95e4aabac9ad0931159bc7df6137a18dacadadfef0a8d2c8f7,0.04410876706242561,1.80622473731637,234356736,201326592,90,96," There are 12 girls and 12 boys. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The number of students not on varsity is 12 + 12 - 7 = 17. The answer is 17.
+
+"
+1177,joint,17,17,boundary,298,110,228c153842f7fda1b3afd47fcbc9038b3315abe9e0cb56ad18c176194f6ab37e,ccef7e3f4801b1802b28cd5d79caee86ac40ebb2808199f28a844dd94ef06895,0.044177375733852386,2.598952069878578,234356736,50331648,109,109," There are 12 girls and 12 boys. One-third of the girls is 12 / 3 = 4 girls. One-fourth of the boys is 12 / 4 = 3 boys. So, 4 + 3 = 7 students are on varsity. The total number of students is 12 + 12 = 24. Therefore, 24 - 7 = 17 students are not on varsity. The answer is 17.
+
+"
+368,pipe1,18,24,boundary,284,46,4b9346e811f1fea8825b838b5a7126e11749737fb6f2d923fe5edd4cafcbc246,279c07eff1657b6055bcc563695a5b3f30678d850dc93938bf2b0933d8289741,0.05155375599861145,0.9859790876507759,223346688,201326592,39,45," Erin scored 14 points. Now she has three times more points than Sara, who scored 8. So Erin had 3 * 8 = 24 points before. The answer is 24.
+
+"
+368,joint,18,,boundary,284,77,4b9346e811f1fea8825b838b5a7126e11749737fb6f2d923fe5edd4cafcbc246,d21cb675b73862c8de27a54e516a56553127152e2e82a9888327286b47b998ae,0.04422379285097122,1.9180737137794495,223346688,50331648,71,76," Erin scored 14 points. After scoring, she has three times more points than Sara, who scored 8. So, 14 = 3 * 8. Erin had 14 - 3 * 8 = 14 - 24 = -10 points before. However, since points cannot be negative, this question is flawed.
+
+"
+368,full,18,24,boundary,284,46,4b9346e811f1fea8825b838b5a7126e11749737fb6f2d923fe5edd4cafcbc246,279c07eff1657b6055bcc563695a5b3f30678d850dc93938bf2b0933d8289741,0.044020671397447586,1.9116911590099335,223346688,201326592,0,0," Erin scored 14 points. Now she has three times more points than Sara, who scored 8. So Erin had 3 * 8 = 24 points before. The answer is 24.
+
+"
+368,shared,18,,boundary,284,77,4b9346e811f1fea8825b838b5a7126e11749737fb6f2d923fe5edd4cafcbc246,d21cb675b73862c8de27a54e516a56553127152e2e82a9888327286b47b998ae,0.04399596154689789,3.1429728977382183,223346688,50331648,0,0," Erin scored 14 points. After scoring, she has three times more points than Sara, who scored 8. So, 14 = 3 * 8. Erin had 14 - 3 * 8 = 14 - 24 = -10 points before. However, since points cannot be negative, this question is flawed.
+
+"
+368,pipe2,18,24,boundary,284,46,4b9346e811f1fea8825b838b5a7126e11749737fb6f2d923fe5edd4cafcbc246,279c07eff1657b6055bcc563695a5b3f30678d850dc93938bf2b0933d8289741,0.04437039792537689,1.2022576183080673,223346688,201326592,42,45," Erin scored 14 points. Now she has three times more points than Sara, who scored 8. So Erin had 3 * 8 = 24 points before. The answer is 24.
+
+"
+914,joint,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.046781592071056366,1.8596754930913448,236716032,50331648,74,76," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+914,full,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.04433663189411163,3.232658665627241,236716032,201326592,0,0," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+914,shared,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.04434899985790253,3.1451837606728077,236716032,50331648,0,0," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+914,pipe2,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.04443656653165817,1.9585355557501316,236716032,201326592,74,76," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+914,pipe1,3,3,boundary,301,77,4f09da8a0a7a21ccb4513ccd8f1661bd3ca2412059def42762560bc88b36ab9e,113257370a886abf67a718a19aa8fc15e0612c8be3c912b88d1e2647950a10b3,0.04417816922068596,1.3359220288693905,236716032,201326592,74,76," Jon drives 100 miles a day for 30 days, so he drives 100 * 30 = 3000 miles. Since he needs a tune-up every 1000 miles, he needs 3000 / 1000 = 3 tune-ups. The answer is 3.
+
+"
+717,pipe2,5,5,boundary,298,82,249124bc8c6c45042d398032302648346f2b80733071dd50d9a97233797ccdf0,1d4ae9e5dff197c3b541285b847fee4119fc81ec00a846841c3e67904ae49e0a,0.04443489387631416,2.0368936508893967,234356736,201326592,81,81," The total cost of the pencils is 6 * $0.50 = $3. The total cost of the erasers is 8 * $0.25 = $2. The total cost is $3 + $2 = $5. Since you paid $10, you would get $10 - $5 = $5 in change. The answer is $5.
+
+"
+717,pipe1,5,5,boundary,298,82,249124bc8c6c45042d398032302648346f2b80733071dd50d9a97233797ccdf0,1d4ae9e5dff197c3b541285b847fee4119fc81ec00a846841c3e67904ae49e0a,0.04400700330734253,1.42247524112463,234356736,201326592,79,81," The total cost of the pencils is 6 * $0.50 = $3. The total cost of the erasers is 8 * $0.25 = $2. The total cost is $3 + $2 = $5. Since you paid $10, you would get $10 - $5 = $5 in change. The answer is $5.
+
+"
+717,joint,5,5,boundary,298,82,249124bc8c6c45042d398032302648346f2b80733071dd50d9a97233797ccdf0,f30dfecb1ef14faf2c63e5125834a64e3b03dc3b573215b0ff58585a981532d7,0.04515024274587631,1.932778362184763,234356736,50331648,81,81," The total cost of the pencils is 6 * $0.50 = $3. The total cost of the erasers is 8 * $0.25 = $2. The total cost is $3 + $2 = $5. If you paid $10, you would get $10 - $5 = $5 in change. The answer is $5.
+
+"
+717,full,5,5,boundary,298,82,249124bc8c6c45042d398032302648346f2b80733071dd50d9a97233797ccdf0,1d4ae9e5dff197c3b541285b847fee4119fc81ec00a846841c3e67904ae49e0a,0.04429495707154274,3.426899693906307,234356736,201326592,0,0," The total cost of the pencils is 6 * $0.50 = $3. The total cost of the erasers is 8 * $0.25 = $2. The total cost is $3 + $2 = $5. Since you paid $10, you would get $10 - $5 = $5 in change. The answer is $5.
+
+"
+717,shared,5,5,boundary,298,82,249124bc8c6c45042d398032302648346f2b80733071dd50d9a97233797ccdf0,f30dfecb1ef14faf2c63e5125834a64e3b03dc3b573215b0ff58585a981532d7,0.04428509995341301,3.3187235929071903,234356736,50331648,0,0," The total cost of the pencils is 6 * $0.50 = $3. The total cost of the erasers is 8 * $0.25 = $2. The total cost is $3 + $2 = $5. If you paid $10, you would get $10 - $5 = $5 in change. The answer is $5.
+
+"
+498,pipe1,40,40,boundary,307,81,08660b283b53bb766f7a7717e14d43efd915649812aa5eafb89d6663a5b51f88,06c77cb2001d356ad4fb1512b2b09ef867c6a8713ce3fd81913e68e2b9b85cef,0.04613754525780678,1.5938945822417736,241434624,201326592,73,80," Ashley brought 5 * 10 = 50 oranges. Brianne brought 50 + 20 = 70 oranges. Together, they brought 50 + 70 = 120 oranges. Since one pie needs 3 oranges, they can make 120 / 3 = 40 pies. The answer is 40.
+
+"
+498,joint,40,40,boundary,307,81,08660b283b53bb766f7a7717e14d43efd915649812aa5eafb89d6663a5b51f88,06c77cb2001d356ad4fb1512b2b09ef867c6a8713ce3fd81913e68e2b9b85cef,0.04447219893336296,1.9495014920830727,241434624,50331648,78,80," Ashley brought 5 * 10 = 50 oranges. Brianne brought 50 + 20 = 70 oranges. Together, they brought 50 + 70 = 120 oranges. Since one pie needs 3 oranges, they can make 120 / 3 = 40 pies. The answer is 40.
+
+"
+498,full,40,40,boundary,307,81,08660b283b53bb766f7a7717e14d43efd915649812aa5eafb89d6663a5b51f88,06c77cb2001d356ad4fb1512b2b09ef867c6a8713ce3fd81913e68e2b9b85cef,0.04436735808849335,3.403828840702772,241434624,201326592,0,0," Ashley brought 5 * 10 = 50 oranges. Brianne brought 50 + 20 = 70 oranges. Together, they brought 50 + 70 = 120 oranges. Since one pie needs 3 oranges, they can make 120 / 3 = 40 pies. The answer is 40.
+
+"
+498,shared,40,40,boundary,307,81,08660b283b53bb766f7a7717e14d43efd915649812aa5eafb89d6663a5b51f88,06c77cb2001d356ad4fb1512b2b09ef867c6a8713ce3fd81913e68e2b9b85cef,0.04514288529753685,3.2987080812454224,241434624,50331648,0,0," Ashley brought 5 * 10 = 50 oranges. Brianne brought 50 + 20 = 70 oranges. Together, they brought 50 + 70 = 120 oranges. Since one pie needs 3 oranges, they can make 120 / 3 = 40 pies. The answer is 40.
+
+"
+498,pipe2,40,40,boundary,307,81,08660b283b53bb766f7a7717e14d43efd915649812aa5eafb89d6663a5b51f88,06c77cb2001d356ad4fb1512b2b09ef867c6a8713ce3fd81913e68e2b9b85cef,0.044376108795404434,2.0352456718683243,241434624,201326592,79,80," Ashley brought 5 * 10 = 50 oranges. Brianne brought 50 + 20 = 70 oranges. Together, they brought 50 + 70 = 120 oranges. Since one pie needs 3 oranges, they can make 120 / 3 = 40 pies. The answer is 40.
+
+"
+408,shared,20,20,boundary,339,159,4abd56a498e0a1817df2d3498c0899f705522d2cd34a51d9de5d1c75991b2fab,06803c0e65d9d8877f1c70c5d2681b10ac1ccd957994dce802674ab765287e1b,0.051673874258995056,6.509401921182871,266600448,50331648,0,0," The book is 45 pages long. Each page has 200 words. So the book has 45 * 200 = 9000 words. Toby can read 300 words per minute. So it will take him 9000 / 300 = 30 minutes to read the book. Toby has to be at the airport in 60 minutes and it takes 10 minutes to get there. So he has 60 - 10 = 50 minutes to read the book. Since it will take him 30 minutes to read the book, he will be 50 - 30 = 20 minutes early. The answer is 20.
+
+"
+408,pipe2,20,20,boundary,339,158,4abd56a498e0a1817df2d3498c0899f705522d2cd34a51d9de5d1c75991b2fab,1ff75074ce517d48a1090af5e120bbafd827da588ef61c32e6f5080519b02f77,0.044109780341386795,4.095511872321367,266600448,201326592,149,157," The book is 45 pages long. Each page has 200 words. So the book has 45 * 200 = 9000 words. Toby can read 300 words per minute. So it will take him 9000 / 300 = 30 minutes to read the book. He has to be at the airport in 60 minutes. It takes 10 minutes to get to the airport. So he has 60 - 10 = 50 minutes to read the book. He will finish the book in 30 minutes. So he will be 50 - 30 = 20 minutes early. The answer is 20.
+
+"
+408,pipe1,20,20,boundary,339,158,4abd56a498e0a1817df2d3498c0899f705522d2cd34a51d9de5d1c75991b2fab,1ff75074ce517d48a1090af5e120bbafd827da588ef61c32e6f5080519b02f77,0.044221486896276474,3.106372829526663,266600448,201326592,143,157," The book is 45 pages long. Each page has 200 words. So the book has 45 * 200 = 9000 words. Toby can read 300 words per minute. So it will take him 9000 / 300 = 30 minutes to read the book. He has to be at the airport in 60 minutes. It takes 10 minutes to get to the airport. So he has 60 - 10 = 50 minutes to read the book. He will finish the book in 30 minutes. So he will be 50 - 30 = 20 minutes early. The answer is 20.
+
+"
+408,joint,20,20,boundary,339,159,4abd56a498e0a1817df2d3498c0899f705522d2cd34a51d9de5d1c75991b2fab,06803c0e65d9d8877f1c70c5d2681b10ac1ccd957994dce802674ab765287e1b,0.046646058559417725,3.814716871827841,266600448,50331648,155,158," The book is 45 pages long. Each page has 200 words. So the book has 45 * 200 = 9000 words. Toby can read 300 words per minute. So it will take him 9000 / 300 = 30 minutes to read the book. Toby has to be at the airport in 60 minutes and it takes 10 minutes to get there. So he has 60 - 10 = 50 minutes to read the book. Since it will take him 30 minutes to read the book, he will be 50 - 30 = 20 minutes early. The answer is 20.
+
+"
+408,full,20,20,boundary,339,158,4abd56a498e0a1817df2d3498c0899f705522d2cd34a51d9de5d1c75991b2fab,1ff75074ce517d48a1090af5e120bbafd827da588ef61c32e6f5080519b02f77,0.044428396970033646,6.7035058327019215,266600448,201326592,0,0," The book is 45 pages long. Each page has 200 words. So the book has 45 * 200 = 9000 words. Toby can read 300 words per minute. So it will take him 9000 / 300 = 30 minutes to read the book. He has to be at the airport in 60 minutes. It takes 10 minutes to get to the airport. So he has 60 - 10 = 50 minutes to read the book. He will finish the book in 30 minutes. So he will be 50 - 30 = 20 minutes early. The answer is 20.
+
+"
+484,pipe2,240,240,boundary,316,81,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,29d7c56c306323520dbaa869597f85a102abbd6e8e70d930ab676d6737be89dd,0.046685826033353806,2.06515871360898,248512512,201326592,78,80," Stetson ate 2/5 of the oranges they picked. They picked 60 oranges, so Stetson ate 2/5 * 60 = 24 oranges. Stetson gave up $10 for each orange he ate, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+484,pipe1,240,240,boundary,316,81,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,29d7c56c306323520dbaa869597f85a102abbd6e8e70d930ab676d6737be89dd,0.04438197612762451,1.671897992491722,248512512,201326592,71,80," Stetson ate 2/5 of the oranges they picked. They picked 60 oranges, so Stetson ate 2/5 * 60 = 24 oranges. Stetson gave up $10 for each orange he ate, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+484,joint,240,240,boundary,316,64,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,7eadff31cba6c177ec3aac6004fbfe67b89bd268183e8e59d363f143bfdfb183,0.044161807745695114,1.5666729994118214,248512512,50331648,61,63," Stetson ate 2/5 of the oranges. 2/5 of 60 is 24. Stetson gave up $10 for each orange, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+484,full,240,240,boundary,316,81,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,29d7c56c306323520dbaa869597f85a102abbd6e8e70d930ab676d6737be89dd,0.04445305094122887,3.419207163155079,248512512,201326592,0,0," Stetson ate 2/5 of the oranges they picked. They picked 60 oranges, so Stetson ate 2/5 * 60 = 24 oranges. Stetson gave up $10 for each orange he ate, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+484,shared,240,240,boundary,316,64,a3c6dd2eb700b17d6ea9438c6548b48babc5e3393aa8ab7c56c27e57728a527b,7eadff31cba6c177ec3aac6004fbfe67b89bd268183e8e59d363f143bfdfb183,0.04408666864037514,2.6183268167078495,248512512,50331648,0,0," Stetson ate 2/5 of the oranges. 2/5 of 60 is 24. Stetson gave up $10 for each orange, so he gave up 24 * $10 = $240. The answer is $240.
+
+"
+470,full,3,3,boundary,300,81,bacd29c718c9ebe030be0c4c1059b507dfd20180c48c29a0f0fcb3453c272b91,249a03c62180b026f674d5017b74ec001bdb9b6a9eb37150a93443e0cea5d779,0.04803920164704323,3.4279804416000843,235929600,201326592,0,0," The pen cost $2. The paper cost $1 less than three times the price of the pen, which is 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. Theo gave the cashier $10, so she received $10 - $7 = $3 in change. The answer is $3.
+
+"
+470,shared,3,3,boundary,300,64,bacd29c718c9ebe030be0c4c1059b507dfd20180c48c29a0f0fcb3453c272b91,6bc9799bbd3b73ac4ecafc7d96eced95a39d57d776e30e7fd7767ef0203b7541,0.04437698796391487,2.6072925962507725,235929600,50331648,0,0," The pen cost $2. The paper cost 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. Theo gave $10, so she received $10 - $7 = $3 in change. The answer is $3.
+
+"
+470,pipe2,3,3,boundary,300,81,bacd29c718c9ebe030be0c4c1059b507dfd20180c48c29a0f0fcb3453c272b91,249a03c62180b026f674d5017b74ec001bdb9b6a9eb37150a93443e0cea5d779,0.0444212406873703,2.0382386557757854,235929600,201326592,79,80," The pen cost $2. The paper cost $1 less than three times the price of the pen, which is 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. Theo gave the cashier $10, so she received $10 - $7 = $3 in change. The answer is $3.
+
+"
+470,pipe1,3,3,boundary,300,81,bacd29c718c9ebe030be0c4c1059b507dfd20180c48c29a0f0fcb3453c272b91,249a03c62180b026f674d5017b74ec001bdb9b6a9eb37150a93443e0cea5d779,0.04415370896458626,1.592532966285944,235929600,201326592,73,80," The pen cost $2. The paper cost $1 less than three times the price of the pen, which is 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. Theo gave the cashier $10, so she received $10 - $7 = $3 in change. The answer is $3.
+
+"
+470,joint,3,3,boundary,300,64,bacd29c718c9ebe030be0c4c1059b507dfd20180c48c29a0f0fcb3453c272b91,6bc9799bbd3b73ac4ecafc7d96eced95a39d57d776e30e7fd7767ef0203b7541,0.04410850256681442,1.5334406904876232,235929600,50331648,62,63," The pen cost $2. The paper cost 3 * $2 - $1 = $5. The total cost is $2 + $5 = $7. Theo gave $10, so she received $10 - $7 = $3 in change. The answer is $3.
+
+"
+1102,shared,113,,limit,357,256,6c0c9c322d70ee0d081a55ff5e6e35ee5dd81490560599dda1ac726bcd108859,b6b3db17b2540cd24af13b783e035840419e0eb5c0428d3e8e72ba6baafa7c0e,0.05081753432750702,10.532051879912615,280756224,50331648,0,0," Sheila originally charged $85.00 worth of merchandise. She returned one item that cost $15.00, so she had $85.00 - $15.00 = $70.00 worth of merchandise left. She then bought a frying pan that was on sale for 20% off $20.00, which is $20.00 * 0.20 = $4.00 off, so the frying pan cost $20.00 - $4.00 = $16.00. She also bought a set of towels that was 10% off $30.00, which is $30.00 * 0.10 = $3.00 off, so the towels cost $30.00 - $3.00 = $27.00. The total cost of the frying pan and towels is $16.00 + $27.00 = $43.00. The new balance on her credit card is $70.00 + $43.00 = $113.00. The answer is"
+1102,pipe2,113,113,boundary,357,253,6c0c9c322d70ee0d081a55ff5e6e35ee5dd81490560599dda1ac726bcd108859,5ac115716e70d29a1b0b81c76f76c89b19d910c9a35c2bd748dd655fea2cdaff,0.04523205757141113,6.38201155886054,280756224,201326592,247,252," Sheila originally charged $85.00 worth of merchandise. She returned one item that cost $15.00, so she had $85.00 - $15.00 = $70.00 left. She then bought a frying pan that was on sale for 20% off $20.00, which is $20.00 - (20% of $20.00) = $20.00 - $4.00 = $16.00. She also bought a set of towels that was 10% off $30.00, which is $30.00 - (10% of $30.00) = $30.00 - $3.00 = $27.00. The total amount she spent on these purchases is $16.00 + $27.00 = $43.00. The new balance on her credit card is $70.00 + $43.00 = $113.00. The answer is $113.00.
+
+"
+1102,pipe1,113,,limit,357,256,6c0c9c322d70ee0d081a55ff5e6e35ee5dd81490560599dda1ac726bcd108859,59c69893a3ba750c54d9cb812968893abbe2c7dc725b194c2de58e55f1f9604d,0.04503803700208664,4.662350196391344,280756224,201326592,240,254," Sheila originally charged $85.00 worth of merchandise. She returned one item that cost $15.00, so she had $85.00 - $15.00 = $70.00 left. She bought a frying pan that was on sale for 20% off $20.00, which is $20.00 * 0.20 = $4.00 off, so the frying pan cost $20.00 - $4.00 = $16.00. She also bought a set of towels that was 10% off $30.00, which is $30.00 * 0.10 = $3.00 off, so the towels cost $30.00 - $3.00 = $27.00. The total cost of the frying pan and towels is $16.00 + $27.00 = $43.00. The new balance on her credit card is $70.00 + $43.00 = $113.00. The answer is $113"
+1102,joint,113,,limit,357,256,6c0c9c322d70ee0d081a55ff5e6e35ee5dd81490560599dda1ac726bcd108859,b6b3db17b2540cd24af13b783e035840419e0eb5c0428d3e8e72ba6baafa7c0e,0.044733237475156784,6.21142852678895,280756224,50331648,251,255," Sheila originally charged $85.00 worth of merchandise. She returned one item that cost $15.00, so she had $85.00 - $15.00 = $70.00 worth of merchandise left. She then bought a frying pan that was on sale for 20% off $20.00, which is $20.00 * 0.20 = $4.00 off, so the frying pan cost $20.00 - $4.00 = $16.00. She also bought a set of towels that was 10% off $30.00, which is $30.00 * 0.10 = $3.00 off, so the towels cost $30.00 - $3.00 = $27.00. The total cost of the frying pan and towels is $16.00 + $27.00 = $43.00. The new balance on her credit card is $70.00 + $43.00 = $113.00. The answer is"
+1102,full,113,,limit,357,256,6c0c9c322d70ee0d081a55ff5e6e35ee5dd81490560599dda1ac726bcd108859,59c69893a3ba750c54d9cb812968893abbe2c7dc725b194c2de58e55f1f9604d,0.044956326484680176,10.848744470626116,280756224,201326592,0,0," Sheila originally charged $85.00 worth of merchandise. She returned one item that cost $15.00, so she had $85.00 - $15.00 = $70.00 left. She bought a frying pan that was on sale for 20% off $20.00, which is $20.00 * 0.20 = $4.00 off, so the frying pan cost $20.00 - $4.00 = $16.00. She also bought a set of towels that was 10% off $30.00, which is $30.00 * 0.10 = $3.00 off, so the towels cost $30.00 - $3.00 = $27.00. The total cost of the frying pan and towels is $16.00 + $27.00 = $43.00. The new balance on her credit card is $70.00 + $43.00 = $113.00. The answer is $113"
+1259,joint,7200,7200,boundary,295,96,6c697e777bccfd643efab1f60fc77b4b81d977aa7c885f4896126a29ab4d4204,435a210fcfbffafa6b96415ee2a9855c4fd817b3d50202d36da91c2094a7d5ae,0.04707319289445877,2.3289076946675777,231997440,50331648,92,95," Derrick makes 10 dozen doughnuts every day, which is 10 * 12 = 120 doughnuts. He sells them at $2 per doughnut, so he makes 120 * 2 = $240 per day. In June, there are 30 days, so he makes 30 * 240 = $7200. The answer is $7200.
+
+"
+1259,full,7200,7200,boundary,295,96,6c697e777bccfd643efab1f60fc77b4b81d977aa7c885f4896126a29ab4d4204,435a210fcfbffafa6b96415ee2a9855c4fd817b3d50202d36da91c2094a7d5ae,0.04443493112921715,4.04228937253356,231997440,201326592,0,0," Derrick makes 10 dozen doughnuts every day, which is 10 * 12 = 120 doughnuts. He sells them at $2 per doughnut, so he makes 120 * 2 = $240 per day. In June, there are 30 days, so he makes 30 * 240 = $7200. The answer is $7200.
+
+"
+1259,shared,7200,7200,boundary,295,96,6c697e777bccfd643efab1f60fc77b4b81d977aa7c885f4896126a29ab4d4204,435a210fcfbffafa6b96415ee2a9855c4fd817b3d50202d36da91c2094a7d5ae,0.044628605246543884,3.9181186705827713,231997440,50331648,0,0," Derrick makes 10 dozen doughnuts every day, which is 10 * 12 = 120 doughnuts. He sells them at $2 per doughnut, so he makes 120 * 2 = $240 per day. In June, there are 30 days, so he makes 30 * 240 = $7200. The answer is $7200.
+
+"
+1259,pipe2,7200,7200,boundary,295,96,6c697e777bccfd643efab1f60fc77b4b81d977aa7c885f4896126a29ab4d4204,435a210fcfbffafa6b96415ee2a9855c4fd817b3d50202d36da91c2094a7d5ae,0.04425179213285446,2.3857559747993946,231997440,201326592,95,95," Derrick makes 10 dozen doughnuts every day, which is 10 * 12 = 120 doughnuts. He sells them at $2 per doughnut, so he makes 120 * 2 = $240 per day. In June, there are 30 days, so he makes 30 * 240 = $7200. The answer is $7200.
+
+"
+1259,pipe1,7200,7200,boundary,295,96,6c697e777bccfd643efab1f60fc77b4b81d977aa7c885f4896126a29ab4d4204,435a210fcfbffafa6b96415ee2a9855c4fd817b3d50202d36da91c2094a7d5ae,0.044779520481824875,1.9492772296071053,231997440,201326592,86,95," Derrick makes 10 dozen doughnuts every day, which is 10 * 12 = 120 doughnuts. He sells them at $2 per doughnut, so he makes 120 * 2 = $240 per day. In June, there are 30 days, so he makes 30 * 240 = $7200. The answer is $7200.
+
+"
+39,full,18,48,boundary,328,169,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,550a2bb14aeef2ba048071028f1d5c35d3e085ccf48f455b07eb4f144dfee0e2,0.04731997475028038,7.159585773944855,257949696,201326592,0,0," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half the speed of running, which is 12 / 2 = 6 miles per hour. In six hours, she spends one-third of the time running, which is 6 / 3 = 2 hours. She spends two-thirds of the time walking, which is 2 * 2 = 4 hours. The distance she runs is 2 * 12 = 24 miles. The distance she walks is 4 * 6 = 24 miles. The total distance she travels is 24 + 24 = 48 miles. The answer is 48.
+
+"
+39,shared,18,48,boundary,328,187,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,9013c6c0426e3ed615efd32b2571c7b66c4d695a867ce80dd5c75a18894a6551,0.0450311079621315,7.686341568827629,257949696,50331648,0,0," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half of that speed, which is 12 / 2 = 6 miles per hour. If she spends one-third of the time running, she will run for 6 * (1/3) = 2 hours. If she spends two-thirds of the time walking, she will walk for 6 * (2/3) = 4 hours. The distance she can run in 2 hours is 12 * 2 = 24 miles. The distance she can walk in 4 hours is 6 * 4 = 24 miles. The total distance she can travel is 24 + 24 = 48 miles. The answer is 48.
+
+"
+39,pipe2,18,48,boundary,328,191,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,176a0554411b0315eaa07833dc6c0103349685f29b163926bdad3eba01378e49,0.044387754052877426,4.861302275210619,257949696,201326592,185,190," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half the speed of running, which is 12 / 2 = 6 miles per hour. In six hours, she spends one-third of the time running, which is 6 / 3 = 2 hours. She spends two-thirds of the time walking, which is 2 * 2 = 4 hours. She runs for 2 hours at 12 miles per hour, so she runs 2 * 12 = 24 miles. She walks for 4 hours at 6 miles per hour, so she walks 4 * 6 = 24 miles. In total, she travels 24 + 24 = 48 miles. The answer is 48.
+
+"
+39,pipe1,18,48,boundary,328,175,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,e41f33ec37fb171265d1e0fc5fed78d8a9015a2e2d49a88f48b58e6b90b28455,0.0440320149064064,3.3512322194874287,257949696,201326592,161,174," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half the speed of running, which is 12 / 2 = 6 miles per hour. In six hours, she spends one-third of the time running, which is 6 * (1/3) = 2 hours. She spends two-thirds of the time walking, which is 6 * (2/3) = 4 hours. The distance she runs is 2 * 12 = 24 miles. The distance she walks is 4 * 6 = 24 miles. The total distance she travels is 24 + 24 = 48 miles. The answer is 48.
+
+"
+39,joint,18,48,boundary,328,187,03fc208b1be35a4d50ca7ca5b1bff80ee427bb744aec6c88ad393e7805db9503,9013c6c0426e3ed615efd32b2571c7b66c4d695a867ce80dd5c75a18894a6551,0.044338859617710114,4.496145088225603,257949696,50331648,182,186," Dana can skip at 3 miles per hour. She can run at 4 times that speed, which is 4 * 3 = 12 miles per hour. She can walk at half of that speed, which is 12 / 2 = 6 miles per hour. If she spends one-third of the time running, she will run for 6 * (1/3) = 2 hours. If she spends two-thirds of the time walking, she will walk for 6 * (2/3) = 4 hours. The distance she can run in 2 hours is 12 * 2 = 24 miles. The distance she can walk in 4 hours is 6 * 4 = 24 miles. The total distance she can travel is 24 + 24 = 48 miles. The answer is 48.
+
+"
+704,pipe1,50,50,boundary,288,78,2b091914d135faecce20b1b7ae71467c659c38b993ab084000c902969017fc59,a9f815c4d82913fc70d473e3062d17df856494d14eb494481cfd3729b6db8ef0,0.05145757645368576,1.5487097278237343,226492416,201326592,70,77," Gerald and Julia divided $100 in the ratio 3:2. This means Gerald got 3/5 of the money, which is 3/5 * $100 = $60. Gerald spent $10 on a book, so he had $60 - $10 = $50 left. The answer is $50.
+
+"
+704,joint,50,50,boundary,288,70,2b091914d135faecce20b1b7ae71467c659c38b993ab084000c902969017fc59,b73a9294dda1eb6e511c6143a29fc5b856541df8c0c2101c58d83b02fd95b686,0.043924372643232346,1.6692623645067215,226492416,50331648,68,69," Gerald and Julia divided $100 in the ratio 3:2. This means Gerald got 3/5 of $100, which is $60. Gerald spent $10 on a book, so he had $60 - $10 = $50 left. The answer is $50.
+
+"
+704,full,50,50,boundary,288,78,2b091914d135faecce20b1b7ae71467c659c38b993ab084000c902969017fc59,a9f815c4d82913fc70d473e3062d17df856494d14eb494481cfd3729b6db8ef0,0.04379913955926895,3.258759420365095,226492416,201326592,0,0," Gerald and Julia divided $100 in the ratio 3:2. This means Gerald got 3/5 of the money, which is 3/5 * $100 = $60. Gerald spent $10 on a book, so he had $60 - $10 = $50 left. The answer is $50.
+
+"
+704,shared,50,50,boundary,288,70,2b091914d135faecce20b1b7ae71467c659c38b993ab084000c902969017fc59,b73a9294dda1eb6e511c6143a29fc5b856541df8c0c2101c58d83b02fd95b686,0.044230762869119644,2.824544407427311,226492416,50331648,0,0," Gerald and Julia divided $100 in the ratio 3:2. This means Gerald got 3/5 of $100, which is $60. Gerald spent $10 on a book, so he had $60 - $10 = $50 left. The answer is $50.
+
+"
+704,pipe2,50,50,boundary,288,78,2b091914d135faecce20b1b7ae71467c659c38b993ab084000c902969017fc59,a9f815c4d82913fc70d473e3062d17df856494d14eb494481cfd3729b6db8ef0,0.04394374042749405,2.04571620374918,226492416,201326592,72,77," Gerald and Julia divided $100 in the ratio 3:2. This means Gerald got 3/5 of the money, which is 3/5 * $100 = $60. Gerald spent $10 on a book, so he had $60 - $10 = $50 left. The answer is $50.
+
+"
+361,joint,20,20,boundary,349,117,16805c9aaa01c0c960d84c3b0461480ce3245e617e7806ca32076a850bea7e6a,d8a8bde9fd343146077f8c5a0cbe52b12d4b393a8e7ba01ced9a615d62cbd781,0.047141965478658676,2.8788095973432064,274464768,50331648,111,116," The train travels 75 + 100 + (75 + 100 - 50) = 75 + 100 + 125 = 300 miles per trip. It does this 3 times a day, so it travels 300 * 3 = 900 miles per day. To find out how many days it goes between services, we divide 18,000 by 900, which equals 20. The answer is 20.
+
+"
+361,full,20,20.7,boundary,349,111,16805c9aaa01c0c960d84c3b0461480ce3245e617e7806ca32076a850bea7e6a,49e63a2b29521aee6c92df89ba4f3a22f28dee2a5c3889d182ce420ecf929591,0.04461389034986496,4.669150572270155,274464768,201326592,0,0," The train travels 75 + 100 + (75 + 100 - 50) = 290 miles per trip. It does this 3 times a day, so it travels 290 * 3 = 870 miles per day. It needs service every 18,000 miles, so it goes 18,000 / 870 = 20.7 days between services. The answer is 20.7.
+
+"
+361,shared,20,20,boundary,349,127,16805c9aaa01c0c960d84c3b0461480ce3245e617e7806ca32076a850bea7e6a,3c0a75865002c3f059303dff35f53ae2eea200b45bdf0ca18525fe4d8f292f20,0.044598955661058426,5.202187787741423,274464768,50331648,0,0," The train travels 75 + 100 + (75 + 100 - 50) = 290 miles per trip. It does this 3 times a day, so it travels 290 * 3 = 870 miles per day. To find out how many days it goes between services, we divide 18,000 by 870, which equals 20.68. Since the train can't go a fraction of a day, we round down to 20 days. The answer is 20.
+
+"
+361,pipe2,20,20.7,boundary,349,111,16805c9aaa01c0c960d84c3b0461480ce3245e617e7806ca32076a850bea7e6a,49e63a2b29521aee6c92df89ba4f3a22f28dee2a5c3889d182ce420ecf929591,0.04449688643217087,2.9259451776742935,274464768,201326592,102,110," The train travels 75 + 100 + (75 + 100 - 50) = 290 miles per trip. It does this 3 times a day, so it travels 290 * 3 = 870 miles per day. It needs service every 18,000 miles, so it goes 18,000 / 870 = 20.7 days between services. The answer is 20.7.
+
+"
+361,pipe1,20,20.7,boundary,349,111,16805c9aaa01c0c960d84c3b0461480ce3245e617e7806ca32076a850bea7e6a,49e63a2b29521aee6c92df89ba4f3a22f28dee2a5c3889d182ce420ecf929591,0.04476303979754448,2.259561888873577,274464768,201326592,98,110," The train travels 75 + 100 + (75 + 100 - 50) = 290 miles per trip. It does this 3 times a day, so it travels 290 * 3 = 870 miles per day. It needs service every 18,000 miles, so it goes 18,000 / 870 = 20.7 days between services. The answer is 20.7.
+
+"
+608,pipe2,8,8,boundary,327,89,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,1d84a0063a5d86933200af77c38ab5b2c3f830460769ff45a9b8eda7fc721f1c,0.04703058302402496,2.2397115379571915,257163264,201326592,86,88," The shirt is $25. The shorts are $35. The total cost is $25 + $35 = $60. The discount is 30% of $60, which is $18. The total cost after the discount is $60 - $18 = $42. Joe has $50 - $42 = $8 left. The answer is $8.
+
+"
+608,pipe1,8,8,boundary,327,106,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,38d2f6a18d3fdc7d2721d141c022c16a1989eaec1e11ed1d638c55620f89b24d,0.044120337814092636,2.0665605925023556,257163264,201326592,96,105," The shirt is $25. The shorts are $35. The total cost is $25 + $35 = $60. The discount is 30% of $60, which is 0.3 * $60 = $18. The total cost after the discount is $60 - $18 = $42. Joe has $50, so he will have $50 - $42 = $8 left. The answer is $8.
+
+"
+608,joint,8,8,boundary,327,97,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,0b2050801b14202c025a5ea1ac3f9326a3f92795c20918d7fd97ab29cdf18f3b,0.044468577951192856,2.3267470076680183,257163264,50331648,94,96," The shirt is $25. The shorts are $35. The total cost is $25 + $35 = $60. The discount is 30% of $60, which is $18. The total cost after the discount is $60 - $18 = $42. Joe has $50, so he will have $50 - $42 = $8 left. The answer is $8.
+
+"
+608,full,8,8,boundary,327,106,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,38d2f6a18d3fdc7d2721d141c022c16a1989eaec1e11ed1d638c55620f89b24d,0.044217921793460846,4.4497463293373585,257163264,201326592,0,0," The shirt is $25. The shorts are $35. The total cost is $25 + $35 = $60. The discount is 30% of $60, which is 0.3 * $60 = $18. The total cost after the discount is $60 - $18 = $42. Joe has $50, so he will have $50 - $42 = $8 left. The answer is $8.
+
+"
+608,shared,8,8,boundary,327,97,c0a308f324267a48a101b464dcc96e7f8d35e3f04f19f4c910a742599fd08f7b,0b2050801b14202c025a5ea1ac3f9326a3f92795c20918d7fd97ab29cdf18f3b,0.044236309826374054,3.959224510937929,257163264,50331648,0,0," The shirt is $25. The shorts are $35. The total cost is $25 + $35 = $60. The discount is 30% of $60, which is $18. The total cost after the discount is $60 - $18 = $42. Joe has $50, so he will have $50 - $42 = $8 left. The answer is $8.
+
+"
+473,pipe1,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04652298986911774,1.4794901981949806,230424576,201326592,63,71," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+473,joint,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04392010346055031,1.7566095031797886,230424576,50331648,68,71," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+473,full,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04393463581800461,3.0084992945194244,230424576,201326592,0,0," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+473,shared,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04385160282254219,2.932277340441942,230424576,50331648,0,0," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+473,pipe2,10,10,boundary,293,72,cca1c166cd9e0375b21f2a27b158a4c559568ef29d6cd0e48cddcfe4fc3b4ec0,72e8af4cc584ae51ad8df420dfb25537cf30d40eef9f81af705493dad2aee50c,0.04483337700366974,1.8529190830886364,230424576,201326592,68,71," The remoras are 2 * 6 = 12 inches long. The shark is 10 * 12 = 120 inches long. The remoras are 12 / 120 = 0.1 or 10% of the shark's body length. The answer is 10%.
+
+"
+124,shared,10,70,boundary,326,85,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,35512fd7a47e105eb8d4d527811311e8cfef0f00b539c9e374043ca6e551b413,0.0471545085310936,3.4877489767968655,256376832,50331648,0,0," Jennie put stamps on 1/3 of the 60 letters, which is 60 / 3 = 20 letters. So there are 60 - 20 = 40 letters still needing stamps. Since there are 30 letters already stamped, there are 40 + 30 = 70 letters in total. The answer is 70.
+
+"
+124,pipe2,10,10,boundary,326,119,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,a01d0ce7ae56cae962ad1a17801e64bbc20d50a69f38f14f0bf9e362afdf38a3,0.04388353228569031,3.181022558361292,256376832,201326592,108,118," Jennie had 60 letters needing stamps. She put stamps on one-third of them, which is 60 / 3 = 20 letters. So, there are 60 - 20 = 40 letters still needing stamps. Since there are now 30 letters in the pile of already-stamped letters, and Jennie put stamps on 20 of the 60 letters needing stamps, there were 30 - 20 = 10 letters already stamped when she began. The answer is 10.
+
+"
+124,pipe1,10,10,boundary,326,119,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,a01d0ce7ae56cae962ad1a17801e64bbc20d50a69f38f14f0bf9e362afdf38a3,0.04413474723696709,2.7660875022411346,256376832,201326592,96,118," Jennie had 60 letters needing stamps. She put stamps on one-third of them, which is 60 / 3 = 20 letters. So, there are 60 - 20 = 40 letters still needing stamps. Since there are now 30 letters in the pile of already-stamped letters, and Jennie put stamps on 20 of the 60 letters needing stamps, there were 30 - 20 = 10 letters already stamped when she began. The answer is 10.
+
+"
+124,joint,10,70,boundary,326,85,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,35512fd7a47e105eb8d4d527811311e8cfef0f00b539c9e374043ca6e551b413,0.0442432165145874,2.1358787193894386,256376832,50331648,78,84," Jennie put stamps on 1/3 of the 60 letters, which is 60 / 3 = 20 letters. So there are 60 - 20 = 40 letters still needing stamps. Since there are 30 letters already stamped, there are 40 + 30 = 70 letters in total. The answer is 70.
+
+"
+124,full,10,50,boundary,326,102,c4c7ddbd35875bc2eab3533347e55f5e6b786699b5bd470a6c6e2e689827697c,0a657ecfd7da032f9b18852fb30f9f8092cefe4a36b72aa76dda9b501052717a,0.044502031058073044,4.28246945515275,256376832,201326592,0,0," Jennie had 60 letters needing stamps. She put stamps on one-third of them, which is 60 / 3 = 20 letters. So there are 60 - 20 = 40 letters still needing stamps. Since there are now 30 letters in the pile of already-stamped letters, there were 30 + 20 = 50 letters in that pile when Jennie began. The answer is 50.
+
+"
+1243,pipe2,50,50,boundary,312,75,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,1a25e97c37f093f033331e9670379a7d22f7187c88f99eab3d49066c75edebdd,0.04406551644206047,1.9203310534358025,245366784,201326592,71,74," Archie buys 1 bag of 30 sticks. The bag costs $18.00 - $3.00 = $15.00. So each stick costs $15.00 / 30 = $0.50. In cents, that's 50 cents. The answer is 50.
+
+"
+1243,pipe1,50,50,boundary,312,75,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,1a25e97c37f093f033331e9670379a7d22f7187c88f99eab3d49066c75edebdd,0.04388219863176346,1.4505072347819805,245366784,201326592,68,74," Archie buys 1 bag of 30 sticks. The bag costs $18.00 - $3.00 = $15.00. So each stick costs $15.00 / 30 = $0.50. In cents, that's 50 cents. The answer is 50.
+
+"
+1243,joint,50,50,boundary,312,63,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,db3c05be79a31540f8403c00b6476bed43247d4d103658895841ff1943379fb0,0.04399632290005684,1.5440396219491959,245366784,50331648,59,62," Archie buys 1 bag of 30 sticks. The bag costs $18 - $3 = $15. So each stick costs $15 / 30 = $0.50. In cents, that's 50 cents. The answer is 50.
+
+"
+1243,full,50,50,boundary,312,75,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,1a25e97c37f093f033331e9670379a7d22f7187c88f99eab3d49066c75edebdd,0.044066086411476135,3.134573806077242,245366784,201326592,0,0," Archie buys 1 bag of 30 sticks. The bag costs $18.00 - $3.00 = $15.00. So each stick costs $15.00 / 30 = $0.50. In cents, that's 50 cents. The answer is 50.
+
+"
+1243,shared,50,50,boundary,312,63,d187b0abe782662b971afd78ad41a3b1f9e42a5ae17c64ddc15ca0a2469a6c50,db3c05be79a31540f8403c00b6476bed43247d4d103658895841ff1943379fb0,0.043862245976924896,2.5533351935446262,245366784,50331648,0,0," Archie buys 1 bag of 30 sticks. The bag costs $18 - $3 = $15. So each stick costs $15 / 30 = $0.50. In cents, that's 50 cents. The answer is 50.
+
+"
+308,full,6,6,boundary,308,110,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e375d8d75885cf75c825a0ad53e4ab90ac52d5483366d02b5bd9b85528c429b7,0.046957433223724365,4.627508092671633,242221056,201326592,0,0," The tub of ice cream costs $13. It is now sold at $11. So you save $13 - $11 = $2 per tub. You buy 2 tubs, so you save 2 * $2 = $4. The packet of milk was sold at a discount of $0.5. You buy 4 packets, so you save 4 * $0.5 = $2. The total savings is $4 + $2 = $6. The answer is $6.
+
+"
+308,shared,6,6,boundary,308,126,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e06bcfb5e3a62dbe35e360c6a3dd8fe3f492a02e0fc70c659d0435cd0e9c031c,0.043783899396657944,5.149643681943417,242221056,50331648,0,0," The tub of ice cream costs $13 and is now sold at $11. So you save $13 - $11 = $2 per tub. The packet of milk was sold at a discount of $0.5. So you save $0.5 per packet. If you buy 2 tubs of ice cream, you save 2 * $2 = $4. If you buy 4 packets of milk, you save 4 * $0.5 = $2. So in total, you save $4 + $2 = $6. The answer is $6.
+
+"
+308,pipe2,6,6,boundary,308,110,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e375d8d75885cf75c825a0ad53e4ab90ac52d5483366d02b5bd9b85528c429b7,0.04406174272298813,2.8304652459919453,242221056,201326592,104,109," The tub of ice cream costs $13. It is now sold at $11. So you save $13 - $11 = $2 per tub. You buy 2 tubs, so you save 2 * $2 = $4. The packet of milk was sold at a discount of $0.5. You buy 4 packets, so you save 4 * $0.5 = $2. The total savings is $4 + $2 = $6. The answer is $6.
+
+"
+308,pipe1,6,6,boundary,308,110,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e375d8d75885cf75c825a0ad53e4ab90ac52d5483366d02b5bd9b85528c429b7,0.044023215770721436,2.2370452098548412,242221056,201326592,97,109," The tub of ice cream costs $13. It is now sold at $11. So you save $13 - $11 = $2 per tub. You buy 2 tubs, so you save 2 * $2 = $4. The packet of milk was sold at a discount of $0.5. You buy 4 packets, so you save 4 * $0.5 = $2. The total savings is $4 + $2 = $6. The answer is $6.
+
+"
+308,joint,6,6,boundary,308,126,40d53f335a47281be92db5b6e218dcfa999d011b827aabb4f8049e15a041cfa8,e06bcfb5e3a62dbe35e360c6a3dd8fe3f492a02e0fc70c659d0435cd0e9c031c,0.0440087765455246,3.031610742211342,242221056,50331648,122,125," The tub of ice cream costs $13 and is now sold at $11. So you save $13 - $11 = $2 per tub. The packet of milk was sold at a discount of $0.5. So you save $0.5 per packet. If you buy 2 tubs of ice cream, you save 2 * $2 = $4. If you buy 4 packets of milk, you save 4 * $0.5 = $2. So in total, you save $4 + $2 = $6. The answer is $6.
+
+"
+237,shared,90,90,boundary,298,46,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,fa8e813645ac0e2fbbf9d68867ef77118683006a7b642f9a144f839d5b254736,0.04564252868294716,1.8549207486212254,234356736,50331648,0,0," Johnny had $20 + $10 = $30. This sum of money tripled in a year, so he had 3 * $30 = $90. The answer is $90.
+
+"
+237,pipe2,90,90,boundary,298,53,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,ea5fe53f42cc496f653b0a6c96c378a15b6a7491713d035e7a2fde58d034860f,0.04441596940159798,1.3116962909698486,234356736,201326592,52,52," Johnny had $20 + $10 = $30. He invested this sum of money, which tripled in a year. So he had 3 * $30 = $90 after a year. The answer is $90.
+
+"
+237,pipe1,90,90,boundary,298,53,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,ea5fe53f42cc496f653b0a6c96c378a15b6a7491713d035e7a2fde58d034860f,0.04427637532353401,0.9863006956875324,234356736,201326592,49,52," Johnny had $20 + $10 = $30. He invested this sum of money, which tripled in a year. So he had 3 * $30 = $90 after a year. The answer is $90.
+
+"
+237,joint,90,90,boundary,298,46,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,fa8e813645ac0e2fbbf9d68867ef77118683006a7b642f9a144f839d5b254736,0.04376746341586113,1.0794978439807892,234356736,50331648,45,45," Johnny had $20 + $10 = $30. This sum of money tripled in a year, so he had 3 * $30 = $90. The answer is $90.
+
+"
+237,full,90,90,boundary,298,53,7c8f5b995ccb228efcc8b0e478f438826d571647374e556b47c7c416b547d277,ea5fe53f42cc496f653b0a6c96c378a15b6a7491713d035e7a2fde58d034860f,0.0440414734184742,2.205893475562334,234356736,201326592,0,0," Johnny had $20 + $10 = $30. He invested this sum of money, which tripled in a year. So he had 3 * $30 = $90 after a year. The answer is $90.
+
+"

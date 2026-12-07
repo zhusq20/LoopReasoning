@@ -1,0 +1,22 @@
+{
+  "full": {
+    "feasible": 722,
+    "first_failure": 731,
+    "largest_stream_feasible": 722
+  },
+  "spec": {
+    "feasible": 716,
+    "first_failure": 726,
+    "largest_stream_feasible": 716
+  },
+  "shared": {
+    "feasible": 827,
+    "first_failure": 838,
+    "largest_stream_feasible": 827
+  },
+  "joint": {
+    "feasible": 822,
+    "first_failure": 832,
+    "largest_stream_feasible": 822
+  }
+}

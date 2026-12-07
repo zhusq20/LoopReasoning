@@ -1,0 +1,50 @@
+{
+  "reason": "Another compute process overlapped this older unguarded control. Preserve earlier clean calibration; resume with GPU ownership checks.",
+  "cutoff_unix": 1796602625.684079,
+  "first_conflict": {
+    "gpu": 5,
+    "unix": 1796602685.684079,
+    "device_used_bytes": 62604247040,
+    "own_used_bytes": 0,
+    "foreign": [
+      {
+        "pid": 484163,
+        "used_bytes": 61941481472
+      },
+      {
+        "pid": 4277,
+        "used_bytes": 14680064
+      }
+    ]
+  },
+  "last_conflict": {
+    "gpu": 5,
+    "unix": 1796602838.1984203,
+    "device_used_bytes": 123946074112,
+    "own_used_bytes": 0,
+    "foreign": [
+      {
+        "pid": 484163,
+        "used_bytes": 63107497984
+      },
+      {
+        "pid": 4276,
+        "used_bytes": 541065216
+      },
+      {
+        "pid": 4277,
+        "used_bytes": 59219378176
+      }
+    ]
+  },
+  "moved_files": [
+    "probe-joint.json",
+    "probe-shared.json",
+    "retune-spec-27.json",
+    "retune-spec-31.json",
+    "selection-full.json",
+    "selection-joint.json",
+    "selection-shared.json",
+    "selection-spec.json"
+  ]
+}

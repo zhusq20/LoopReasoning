@@ -1,0 +1,27 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "budget_gib": 25,
+  "gpu": "05f98f26-9390-6bde-0db8-5593ba4c1b1f",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "spec",
+  "batch": 91,
+  "order": [],
+  "peak_bytes": 24829100032,
+  "slot_bytes": 161480704,
+  "tail_slot_bytes": 58720256,
+  "reserved_bytes": 23951572992,
+  "outside_bytes": 877527040,
+  "feasible": true,
+  "started_unix": 1796610644.4417436,
+  "finished_unix": 1796610644.9414823,
+  "gpu_activity": {
+    "pid": 117093,
+    "interval_seconds": 0.25,
+    "samples": 3,
+    "peak_device_used_bytes": 25462636544,
+    "peak_own_used_bytes": 24819793920,
+    "foreign_samples": []
+  }
+}

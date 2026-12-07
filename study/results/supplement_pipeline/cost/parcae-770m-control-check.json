@@ -1,0 +1,48 @@
+{
+  "control": "packed_norm",
+  "draft": 2,
+  "checks": [
+    {
+      "id": 0,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 1,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 2,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 4,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 5,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 6,
+      "mismatch_positions": [
+        7
+      ],
+      "positions": 16
+    },
+    {
+      "id": 9,
+      "mismatch_positions": [],
+      "positions": 16
+    },
+    {
+      "id": 10,
+      "mismatch_positions": [],
+      "positions": 16
+    }
+  ]
+}

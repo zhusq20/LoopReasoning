@@ -1,0 +1,40 @@
+{
+  "recorded_unix": 1796613307.4628646,
+  "environment_count": 25,
+  "core_files_unchanged_from_initial_snapshot": {
+    "steady_serving.py": "d0b4472de27bd5feedf5794bfaa80e93db3c8602bd496cd1872ad457f36bdae1",
+    "ouro_serving.py": "8c3d6008f305bc9501c0139909150a42cef110f38b2667a1cdbb1e492244a08d",
+    "recurrent_serving.py": "d49c6dff7dbe45270fcde74215e460d04333a7bfd62f79241c623e9b05d00046",
+    "inkling_continuous_stages.py": "31e57318fc4046e247d46b9ffd2fcda50626a1768023e20bea88f03a03cfce35",
+    "continuous_kv_decode.py": "15ce64c3518a31942f34ba59806dce1bdc6364d8a823fd965c8dbecf53168b1a",
+    "batch_kv_decode.py": "101c68ce06b91795b7efb8ed8a0724ab5d2fa2cb6d5a3559033edd9bcdfefa76"
+  },
+  "current_sources": {
+    "batch_kv_decode.py": "101c68ce06b91795b7efb8ed8a0724ab5d2fa2cb6d5a3559033edd9bcdfefa76",
+    "bench_peak_serving.py": "7bad13cab69f4f99a0d579754b550280ecfad31f006594973b453e7d47619e8c",
+    "bench_serving_budget.py": "c5581e1acd66d447cbbc6290084d381c6c429f392de70e43d5a913f97d320f34",
+    "check_peak_serving_protocol.py": "f5db4d80303855d884813dfd97dfde1e1f8e4d1cdd4d65de37a523599bbbee9d",
+    "check_recurrent_serving.py": "b50d802bffe361802f6ff68b1ee8af22f6b203f614be6a1134e7c7916fc0deca",
+    "check_serving_budget.py": "04c0be88e96cc97634413d790e7db113c8c40b8ae8fa8bd9e8a5485fd9da4153",
+    "continuous_kv_decode.py": "15ce64c3518a31942f34ba59806dce1bdc6364d8a823fd965c8dbecf53168b1a",
+    "convergence_infra_engine.py": "2d46fa57de3b19669ce72a648c1606e8ff42be83ded2dc98f26f3f4478a6c15a",
+    "gpu_activity.py": "3c4460d10a1018abcdbb63752c0a6990371ee4a950acb8658ca075d09f0f5461",
+    "inkling_continuous_stages.py": "31e57318fc4046e247d46b9ffd2fcda50626a1768023e20bea88f03a03cfce35",
+    "kv_rounds.py": "702f8686727ddaaaa9909b14e63d83ea142b0df5c5a2e34544d1e2abea78c0ee",
+    "ouro_serving.py": "8c3d6008f305bc9501c0139909150a42cef110f38b2667a1cdbb1e492244a08d",
+    "profile_inkling_serving_peak.py": "582fe7ebb2745d49100ada6c956f0d3acbab08f870af83cdf75e02748dfc2cd3",
+    "recurrent_serving.py": "d49c6dff7dbe45270fcde74215e460d04333a7bfd62f79241c623e9b05d00046",
+    "run_peak_serving.py": "5dd329cdb6882c10c55018f4bbd66c3e14326f0c617d7db77e33ff6b4ebdc623",
+    "score_model_budget_serving.py": "c4417da2ffa9bfa783d2b75be1151b60afba62b9d26eac882d6a2f26356bcbec",
+    "search_steady_serving.py": "90b47f2dcac3b89f338c2b569637d4318ace378cde511254aa552169d9a0df5d",
+    "serving_peak_protocol.py": "ca7e5dc241ecf5c13509212676b954fe0b901781651079a49c4ec15abd60b544",
+    "steady_serving.py": "d0b4472de27bd5feedf5794bfaa80e93db3c8602bd496cd1872ad457f36bdae1"
+  },
+  "metadata_sha256": {
+    "protocol.json": "93cfe08ace5bd87268ca6b677a014a0bb7fdba34ee5f89c8798f692208a1877f",
+    "measurement_policy.json": "f9b17f1f55b09291782964f01eb77614005c4ad1d98e9becb680d1a0ae6a7b94",
+    "checkpoint_provenance.json": "ea71af57a0c2d9cf26085056fc8d68a29f75c7c2622296d7dbab98059c4a23d5",
+    "hardware.json": "548462378d6e3a283e0e5fd5ad87ffc019cec2422d87369074492460f324caa7"
+  },
+  "note": "Current analysis and orchestration sources are archived by SHA256. Per-point environment records and environment_history preserve the source versions used at each launch. Core decoding, KV layout and queue code remained unchanged."
+}

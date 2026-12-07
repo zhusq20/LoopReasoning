@@ -1,0 +1,2 @@
+# Keep uncompressed Chrome traces locally; track adjacent .trace.json.gz archives.
+**/*.trace.json

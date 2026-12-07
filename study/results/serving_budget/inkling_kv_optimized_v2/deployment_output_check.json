@@ -1,0 +1,61 @@
+{
+  "checks": [
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 56,
+      "cap": 256,
+      "arm": "full",
+      "concurrency": 37,
+      "same_answers": 512,
+      "total_answers": 512,
+      "old_correct": 475,
+      "new_correct": 475
+    },
+    {
+      "model": "inkling-2-mini",
+      "budget_GiB": 59,
+      "cap": 256,
+      "arm": "shared",
+      "concurrency": 63,
+      "same_answers": 512,
+      "total_answers": 512,
+      "old_correct": 460,
+      "new_correct": 460
+    },
+    {
+      "model": "tml-d24-varloop-research",
+      "budget_GiB": 56,
+      "cap": 256,
+      "arm": "full",
+      "concurrency": 24,
+      "same_answers": 512,
+      "total_answers": 512,
+      "old_correct": 471,
+      "new_correct": 471
+    },
+    {
+      "model": "tml-d24-varloop-research",
+      "budget_GiB": 56,
+      "cap": 256,
+      "arm": "shared",
+      "concurrency": 32,
+      "same_answers": 512,
+      "total_answers": 512,
+      "old_correct": 464,
+      "new_correct": 464
+    },
+    {
+      "model": "tml-d24-varloop-research",
+      "budget_GiB": 61,
+      "cap": 256,
+      "arm": "full",
+      "concurrency": 48,
+      "same_answers": 512,
+      "total_answers": 512,
+      "old_correct": 467,
+      "new_correct": 467
+    }
+  ],
+  "same_answers": 2560,
+  "total_answers": 2560
+}

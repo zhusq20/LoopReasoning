@@ -1,0 +1,1 @@
+{"model":"parcae-770m","budget_gib":72,"gpu":"d0a25a0c-14f4-c617-15f3-1193f0cf7bcd","arm":"shared","batch":1,"order":[],"peak_bytes":2924347392,"slot_bytes":129761280,"reserved_bytes":2095054848,"outside_bytes":829292544,"feasible":true}

@@ -1,0 +1,4907 @@
+{
+  "arm": "full",
+  "batch": 8,
+  "ticks": 8,
+  "mode": "eager operator diagnostic",
+  "layout": {
+    "pre_layers": 6,
+    "recurrent_layers": 12,
+    "post_layers": 6,
+    "depth": 5,
+    "draft_depth": 3,
+    "baseline_layer_rows_per_request": 72,
+    "speculative_layer_rows_per_tick_per_request": 78,
+    "baseline_serial_layer_stages": 72,
+    "speculative_serial_layer_stages": 48,
+    "baseline_output_head_rows": 1,
+    "speculative_output_head_rows": 2,
+    "interpretation": "Layer-row counts describe work scheduled per tick. A speculative repair tick emits no output. These counts are not FLOP estimates or measured times."
+  },
+  "observed_layer_rows": 4608,
+  "observed_output_head_rows": 64,
+  "self_gpu_us": 592781.3510000147,
+  "operators": [
+    {
+      "name": "aten::_grouped_mm",
+      "count": 576,
+      "self_gpu_us": 80122.71900000266,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        [
+          128,
+          2304,
+          2304
+        ],
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 48550.542999996185,
+      "shapes": [
+        [
+          8,
+          8,
+          3,
+          704,
+          128
+        ],
+        [
+          8,
+          8,
+          3,
+          704,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_grouped_mm",
+      "count": 576,
+      "self_gpu_us": 48047.15300000789,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          128,
+          1152,
+          2304
+        ],
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 5072,
+      "self_gpu_us": 24189.36599999649,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 384,
+      "self_gpu_us": 22905.204000001133,
+      "shapes": [
+        [
+          8,
+          4,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::cat",
+      "count": 6144,
+      "self_gpu_us": 20659.718000000226,
+      "shapes": [
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 6112,
+      "self_gpu_us": 12133.704000013917,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 5072,
+      "self_gpu_us": 10954.282000003894,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 576,
+      "self_gpu_us": 10311.736999997687,
+      "shapes": [
+        [
+          192,
+          1,
+          128
+        ],
+        [
+          192,
+          128,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1536,
+      "self_gpu_us": 10103.721000009871,
+      "shapes": [
+        [
+          8,
+          4608
+        ],
+        [
+          4608,
+          64
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 3072,
+      "self_gpu_us": 10073.966999994416,
+      "shapes": [
+        [
+          8,
+          64
+        ],
+        [
+          64,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 2000,
+      "self_gpu_us": 9796.221000004447,
+      "shapes": [
+        [
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 5072,
+      "self_gpu_us": 8627.95699999527,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1152,
+      "self_gpu_us": 7941.168000016069,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 3744,
+      "self_gpu_us": 7723.756999989863,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 576,
+      "self_gpu_us": 7623.106999999498,
+      "shapes": [
+        [
+          192,
+          1,
+          704
+        ],
+        [
+          192,
+          704,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 1152,
+      "self_gpu_us": 6880.992000004836,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          1024
+        ]
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 5072,
+      "self_gpu_us": 6710.355000006477,
+      "shapes": [
+        [
+          8,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1728,
+      "self_gpu_us": 6393.675000003677,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 5072,
+      "self_gpu_us": 6170.981999999641,
+      "shapes": [
+        [
+          8,
+          1,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 3072,
+      "self_gpu_us": 6047.453000006295,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 5960.099000000156,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 3072,
+      "self_gpu_us": 5730.349999990314,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          1,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 5177.404999992584,
+      "shapes": [
+        [
+          8,
+          3072
+        ],
+        [
+          3072,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::sort",
+      "count": 576,
+      "self_gpu_us": 5023.984000005348,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 4610.277999991453,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 4533.13999999619,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1728,
+      "self_gpu_us": 4220.797999997579,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ],
+        [
+          8,
+          1,
+          3072
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_conv_depthwise2d",
+      "count": 1152,
+      "self_gpu_us": 3926.331000002022,
+      "shapes": [
+        [
+          8,
+          2304,
+          1,
+          5
+        ],
+        [
+          2304,
+          1,
+          1,
+          4
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1536,
+      "self_gpu_us": 3914.977000003011,
+      "shapes": [
+        [
+          8,
+          1,
+          64
+        ],
+        [
+          8,
+          1,
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::topk",
+      "count": 576,
+      "self_gpu_us": 3512.192000002725,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 512,
+      "self_gpu_us": 3464.3759999957047,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 480,
+      "self_gpu_us": 3424.4039999985034,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 3396.2710000013435,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          384
+        ]
+      ]
+    },
+    {
+      "name": "aten::gather",
+      "count": 576,
+      "self_gpu_us": 3265.307999997397,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          1024
+        ],
+        [],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 3256.0290000024606,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        [
+          64,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 448,
+      "self_gpu_us": 3205.1699999976045,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_conv_depthwise2d",
+      "count": 960,
+      "self_gpu_us": 3194.3720000070475,
+      "shapes": [
+        [
+          8,
+          1024,
+          1,
+          5
+        ],
+        [
+          1024,
+          1,
+          1,
+          4
+        ],
+        [],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 3182.811999999941,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          24
+        ]
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 576,
+      "self_gpu_us": 3063.7440000033566,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1344,
+      "self_gpu_us": 2951.498000001635,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2783.127999995564,
+      "shapes": [
+        [
+          8,
+          2304,
+          4
+        ],
+        [
+          8,
+          2304,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 576,
+      "self_gpu_us": 2752.346999996398,
+      "shapes": [
+        [
+          8,
+          8,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2694.972999999175,
+      "shapes": [
+        [
+          8,
+          1024,
+          4
+        ],
+        [
+          8,
+          1024,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2667.9250000072543,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 2304,
+      "self_gpu_us": 2614.6770000002107,
+      "shapes": [
+        [
+          64
+        ],
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1152,
+      "self_gpu_us": 2604.0790000005427,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          8,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1344,
+      "self_gpu_us": 2552.063000000956,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 2510.1559999930964,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 2398.517000004124,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 8,
+      "self_gpu_us": 2385.086000000243,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          200058
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 2378.809999999379,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 2322.170000000493,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 1536,
+      "self_gpu_us": 2195.541999997542,
+      "shapes": [
+        [
+          8,
+          1,
+          4608
+        ],
+        [
+          8,
+          1,
+          4608
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 2050.749999999257,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 1536,
+      "self_gpu_us": 2024.9649999959656,
+      "shapes": [
+        [],
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 1152,
+      "self_gpu_us": 1997.1799999992945,
+      "shapes": [
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1889.809999995041,
+      "shapes": [
+        [
+          24,
+          128
+        ],
+        [
+          24,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::reciprocal",
+      "count": 1152,
+      "self_gpu_us": 1861.0240000006215,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1811.938999999275,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1805.266999999827,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        [
+          8,
+          24,
+          1,
+          705
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 440,
+      "self_gpu_us": 1778.9760000021633,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "aten::masked_fill_",
+      "count": 576,
+      "self_gpu_us": 1778.7709999996332,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 576,
+      "self_gpu_us": 1767.6719999979414,
+      "shapes": [
+        [
+          192,
+          16
+        ],
+        [
+          16,
+          1024
+        ]
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1729.1549999987324,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1711.4199999939028,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::linalg_vector_norm",
+      "count": 576,
+      "self_gpu_us": 1710.2059999953594,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 576,
+      "self_gpu_us": 1696.9600000021728,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 408,
+      "self_gpu_us": 1661.8529999988314,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1644.9140000036368,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::cumsum",
+      "count": 576,
+      "self_gpu_us": 1625.4850000012866,
+      "shapes": [
+        [
+          128
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 1152,
+      "self_gpu_us": 1623.1380000032304,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 576,
+      "self_gpu_us": 1622.515999997423,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1616.9209999945006,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 384,
+      "self_gpu_us": 1607.7309999988502,
+      "shapes": [
+        [
+          8,
+          4,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1583.8179999973863,
+      "shapes": [
+        [
+          64,
+          1152
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 1549.6830000061204,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_index_put_impl_",
+      "count": 576,
+      "self_gpu_us": 1528.1849999955493,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        [
+          64
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 576,
+      "self_gpu_us": 1516.0790000036668,
+      "shapes": [
+        [
+          24,
+          16
+        ],
+        [
+          24,
+          16
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 1152,
+      "self_gpu_us": 1505.6440000001558,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 1152,
+      "self_gpu_us": 1468.811999997121,
+      "shapes": [
+        [
+          8,
+          1,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 464,
+      "self_gpu_us": 1434.469999999109,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 1152,
+      "self_gpu_us": 1408.5129999923934,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 1366.0880000068637,
+      "shapes": [
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 512,
+      "self_gpu_us": 1323.4599999981547,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        [
+          8,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1310.1839999992917,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          24,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::histc",
+      "count": 576,
+      "self_gpu_us": 1286.234000000606,
+      "shapes": [
+        [
+          64
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::arange",
+      "count": 1184,
+      "self_gpu_us": 1262.0869999978586,
+      "shapes": [
+        [],
+        [],
+        [],
+        [
+          0
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1249.8839999990869,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          24,
+          16
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 480,
+      "self_gpu_us": 1224.7619999957824,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [
+          8,
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1221.6699999977527,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 960,
+      "self_gpu_us": 1218.9879999937148,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 1217.1449999974657,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::gather",
+      "count": 576,
+      "self_gpu_us": 1209.815000001514,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [],
+        [
+          8,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 440,
+      "self_gpu_us": 1173.8749999993597,
+      "shapes": [
+        [
+          8,
+          1,
+          3
+        ],
+        [
+          8,
+          3,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 1170.7180000001536,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          24,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 576,
+      "self_gpu_us": 1162.5599999989508,
+      "shapes": [
+        [
+          8,
+          128
+        ],
+        [
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 1153.2499999998045,
+      "shapes": [
+        [
+          64,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 448,
+      "self_gpu_us": 1144.373000002386,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [
+          8,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 408,
+      "self_gpu_us": 1095.8149999968955,
+      "shapes": [
+        [
+          8,
+          1,
+          4
+        ],
+        [
+          8,
+          4,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 576,
+      "self_gpu_us": 1066.0060000088251,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mm",
+      "count": 192,
+      "self_gpu_us": 1064.2830000003523,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        [
+          2304,
+          32
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 1042.2930000011684,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 1031.3049999992063,
+      "shapes": [
+        [
+          64,
+          1152
+        ]
+      ]
+    },
+    {
+      "name": "aten::index",
+      "count": 576,
+      "self_gpu_us": 997.6710000024668,
+      "shapes": [
+        [
+          8,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 576,
+      "self_gpu_us": 981.946000003627,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::lt",
+      "count": 576,
+      "self_gpu_us": 976.3540000013518,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::floor_divide",
+      "count": 576,
+      "self_gpu_us": 960.2640000044667,
+      "shapes": [
+        [
+          64
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 910.7339999980395,
+      "shapes": [
+        [
+          8,
+          24,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bitwise_or",
+      "count": 576,
+      "self_gpu_us": 910.106000001746,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [
+          1,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::sigmoid",
+      "count": 576,
+      "self_gpu_us": 883.551000000537,
+      "shapes": [
+        [
+          8,
+          128
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 848.0340000020487,
+      "shapes": [
+        [
+          8,
+          1,
+          3072
+        ],
+        [
+          8,
+          1,
+          3072
+        ]
+      ]
+    },
+    {
+      "name": "aten::reciprocal",
+      "count": 576,
+      "self_gpu_us": 845.589999994067,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::ge",
+      "count": 576,
+      "self_gpu_us": 812.3189999990382,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 576,
+      "self_gpu_us": 776.5450000051842,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 576,
+      "self_gpu_us": 767.7119999981055,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 240,
+      "self_gpu_us": 762.1170000034617,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 512,
+      "self_gpu_us": 728.6410000034411,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 576,
+      "self_gpu_us": 719.9050000051884,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 701.9109999944062,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 480,
+      "self_gpu_us": 692.55300000032,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 576,
+      "self_gpu_us": 688.163000000739,
+      "shapes": [
+        [
+          8,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 512,
+      "self_gpu_us": 687.049000002703,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mean",
+      "count": 96,
+      "self_gpu_us": 675.6169999996782,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 208,
+      "self_gpu_us": 657.0510000039649,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 448,
+      "self_gpu_us": 653.5029999995095,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 480,
+      "self_gpu_us": 642.8389999988649,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 636.6050000014366,
+      "shapes": [
+        [
+          4,
+          1024
+        ],
+        [
+          4,
+          1024
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 512,
+      "self_gpu_us": 629.8200000043316,
+      "shapes": [
+        [
+          8,
+          1,
+          2,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 440,
+      "self_gpu_us": 622.9079999986861,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          3
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 448,
+      "self_gpu_us": 599.0729999991672,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 480,
+      "self_gpu_us": 590.8509999998496,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 576,
+      "self_gpu_us": 584.1650000004902,
+      "shapes": [
+        [
+          128
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::flip",
+      "count": 192,
+      "self_gpu_us": 580.4849999976468,
+      "shapes": [
+        [
+          8,
+          1024,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sum",
+      "count": 192,
+      "self_gpu_us": 569.342000002729,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ],
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 408,
+      "self_gpu_us": 569.2229999995034,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          4
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 448,
+      "self_gpu_us": 551.4530000019586,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 440,
+      "self_gpu_us": 541.2559999935402,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 384,
+      "self_gpu_us": 525.2450000044482,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 408,
+      "self_gpu_us": 503.3990000044214,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 120,
+      "self_gpu_us": 486.0519999974531,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 474.14400000008754,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 192,
+      "self_gpu_us": 471.9390000012754,
+      "shapes": [
+        [
+          8,
+          128,
+          4
+        ],
+        [
+          8,
+          1,
+          8,
+          1,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 384,
+      "self_gpu_us": 471.2669999955833,
+      "shapes": [
+        [
+          8,
+          1,
+          4,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 192,
+      "self_gpu_us": 468.57799999902636,
+      "shapes": [
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ],
+        [
+          8,
+          1,
+          8,
+          128,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 465.34300000039366,
+      "shapes": [
+        [
+          8,
+          3,
+          2304
+        ],
+        [
+          8,
+          2304,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 438.2030000010345,
+      "shapes": [
+        [
+          8,
+          1024,
+          5
+        ],
+        [
+          8,
+          1024,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 341.5599999996084,
+      "shapes": [
+        [
+          8,
+          1,
+          32
+        ],
+        [
+          8,
+          1,
+          32
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 88,
+      "self_gpu_us": 341.27499999903375,
+      "shapes": [
+        [
+          8,
+          1,
+          2304
+        ],
+        [
+          8,
+          2304,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 120,
+      "self_gpu_us": 297.7340000005188,
+      "shapes": [
+        [
+          8,
+          1,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::log",
+      "count": 192,
+      "self_gpu_us": 278.01099999940925,
+      "shapes": [
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 192,
+      "self_gpu_us": 271.39399999448506,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp",
+      "count": 192,
+      "self_gpu_us": 257.0569999986765,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 248.79199999955017,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [
+          8,
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 88,
+      "self_gpu_us": 238.49900000053458,
+      "shapes": [
+        [
+          8,
+          1,
+          5
+        ],
+        [
+          8,
+          5,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 192,
+      "self_gpu_us": 236.51300000163246,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 192,
+      "self_gpu_us": 235.29399999929956,
+      "shapes": [
+        [
+          8,
+          1
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 192,
+      "self_gpu_us": 224.63200000084908,
+      "shapes": [
+        [
+          8,
+          1024,
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 219.03899999963323,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          128
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 96,
+      "self_gpu_us": 206.49900000141133,
+      "shapes": [
+        [
+          8,
+          1,
+          24,
+          16
+        ],
+        [
+          8,
+          1,
+          1,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 164.0920000011247,
+      "shapes": [
+        [
+          8,
+          3,
+          4
+        ],
+        [
+          8,
+          4,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 120,
+      "self_gpu_us": 163.22999999893727,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 40,
+      "self_gpu_us": 163.16699999977573,
+      "shapes": [
+        [
+          8,
+          3,
+          3
+        ],
+        [
+          8,
+          3,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 48,
+      "self_gpu_us": 150.39999999880092,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 120,
+      "self_gpu_us": 147.45500000228094,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::pow",
+      "count": 96,
+      "self_gpu_us": 143.68800000072224,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          2304
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::rsqrt",
+      "count": 96,
+      "self_gpu_us": 128.029999998922,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 88,
+      "self_gpu_us": 127.04200000100536,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          5
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "cuLaunchKernelEx",
+      "count": 6912,
+      "self_gpu_us": 126.65699999911885,
+      "shapes": []
+    },
+    {
+      "name": "aten::mul",
+      "count": 88,
+      "self_gpu_us": 122.90700000163633,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 96,
+      "self_gpu_us": 117.88400000013644,
+      "shapes": [
+        [
+          8,
+          1,
+          5,
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "Unrecognized",
+      "count": 32,
+      "self_gpu_us": 99.64800000027822,
+      "shapes": []
+    },
+    {
+      "name": "aten::argmax",
+      "count": 8,
+      "self_gpu_us": 87.16800000023795,
+      "shapes": [
+        [
+          8,
+          200058
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 8,
+      "self_gpu_us": 56.63899999955902,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 40,
+      "self_gpu_us": 56.51799999994546,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          3
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 40,
+      "self_gpu_us": 56.09499999943364,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          4
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::index_select",
+      "count": 8,
+      "self_gpu_us": 52.86299999962057,
+      "shapes": [
+        [
+          201024,
+          2304
+        ],
+        [],
+        [
+          8
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 40,
+      "self_gpu_us": 49.28099999976257,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 40,
+      "self_gpu_us": 49.15299999972922,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "name": "Buffer Flush",
+      "count": 33,
+      "self_gpu_us": 36.76999999927648,
+      "shapes": []
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 33.855999999155756,
+      "shapes": [
+        [
+          8,
+          3,
+          5
+        ],
+        [
+          8,
+          5,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::bmm",
+      "count": 8,
+      "self_gpu_us": 33.43999999996231,
+      "shapes": [
+        [
+          8,
+          3,
+          2
+        ],
+        [
+          8,
+          2,
+          2304
+        ]
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 16,
+      "self_gpu_us": 31.551999999994678,
+      "shapes": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::div",
+      "count": 8,
+      "self_gpu_us": 27.423999999358784,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::tanh",
+      "count": 8,
+      "self_gpu_us": 25.857000000192784,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ]
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 24.220999999553896,
+      "shapes": [
+        [
+          8,
+          1,
+          200058
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::ge",
+      "count": 8,
+      "self_gpu_us": 23.33000000063248,
+      "shapes": [
+        [
+          1,
+          704
+        ],
+        [
+          8,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 16,
+      "self_gpu_us": 23.137000000228454,
+      "shapes": [
+        [
+          704
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 16,
+      "self_gpu_us": 19.87199999974837,
+      "shapes": [
+        [
+          1
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::bitwise_not",
+      "count": 8,
+      "self_gpu_us": 15.488999999866792,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ]
+      ]
+    },
+    {
+      "name": "aten::add_",
+      "count": 8,
+      "self_gpu_us": 13.502999999676831,
+      "shapes": [
+        [
+          8
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::masked_fill_",
+      "count": 8,
+      "self_gpu_us": 12.543999999938023,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::clamp_",
+      "count": 8,
+      "self_gpu_us": 11.968999999779726,
+      "shapes": [
+        [
+          8
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::add",
+      "count": 8,
+      "self_gpu_us": 11.648000000003776,
+      "shapes": [
+        [
+          8
+        ],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 8,
+      "self_gpu_us": 11.553000000014435,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          5
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::_softmax",
+      "count": 8,
+      "self_gpu_us": 10.78500000072745,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2
+        ],
+        [],
+        []
+      ]
+    },
+    {
+      "name": "aten::copy_",
+      "count": 8,
+      "self_gpu_us": 10.655999999842606,
+      "shapes": [
+        [
+          8
+        ],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::sub",
+      "count": 8,
+      "self_gpu_us": 9.98500000027525,
+      "shapes": [
+        [],
+        [
+          8
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 9.824000000255182,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          5
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::mul",
+      "count": 8,
+      "self_gpu_us": 9.759999999972933,
+      "shapes": [
+        [
+          8,
+          1,
+          3,
+          2
+        ],
+        []
+      ]
+    },
+    {
+      "name": "aten::fill_",
+      "count": 8,
+      "self_gpu_us": 8.989999999622341,
+      "shapes": [
+        [
+          8,
+          1,
+          1,
+          704
+        ],
+        []
+      ]
+    }
+  ],
+  "stages": [
+    {
+      "name": "stage/prefix/rows=8",
+      "count": 48,
+      "inclusive_gpu_us": 39898.89199998748
+    },
+    {
+      "name": "stage/recurrent/rows=8",
+      "count": 480,
+      "inclusive_gpu_us": 477108.0340000497
+    },
+    {
+      "name": "stage/suffix/rows=8",
+      "count": 48,
+      "inclusive_gpu_us": 38657.41599998099
+    },
+    {
+      "name": "stage/output_head/rows=8",
+      "count": 8,
+      "inclusive_gpu_us": 2385.086000000243
+    }
+  ],
+  "gpu_activity": {
+    "pid": 513024,
+    "interval_seconds": 0.25,
+    "samples": 186,
+    "peak_device_used_bytes": 93441359872,
+    "peak_own_used_bytes": 56954454016,
+    "foreign_samples": [
+      {
+        "unix": 1796602693.3030136,
+        "device_used_bytes": 91878981632,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 10108272640
+          }
+        ]
+      },
+      {
+        "unix": 1796602693.569921,
+        "device_used_bytes": 91878981632,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602695.1978369,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602695.4650254,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602696.9894998,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602697.3370004,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602697.7010677,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602698.1229124,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602698.3930767,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602698.6729608,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602698.940144,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602699.3610883,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602699.6284733,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602700.1814706,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602700.4481273,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602700.7168238,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602701.1691358,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602701.5220065,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602701.790395,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602702.5177639,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602702.7873683,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602703.0556006,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602703.3225155,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602704.0188203,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602704.2902172,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602704.5636582,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602704.8303146,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602705.1000736,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602705.9002223,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602706.1673243,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602706.4338253,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602706.7001076,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602706.968838,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602707.2352252,
+        "device_used_bytes": 93441359872,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35831939072
+          }
+        ]
+      },
+      {
+        "unix": 1796602708.2234178,
+        "device_used_bytes": 92409561088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34277949440
+          }
+        ]
+      },
+      {
+        "unix": 1796602708.4980996,
+        "device_used_bytes": 92931751936,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35322331136
+          }
+        ]
+      },
+      {
+        "unix": 1796602708.7647128,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602709.0321217,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602709.2991838,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602709.5665696,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602709.8339875,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602711.1007733,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602711.3670523,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602711.633329,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602711.8997679,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602712.1699278,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602712.4532993,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602712.7194035,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602712.9859796,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602713.25221,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602714.6798854,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602714.94639,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602715.2124891,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602715.4909806,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602715.7580554,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602716.0306866,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602716.297598,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602716.5639987,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602716.8317614,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602717.1007254,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602717.3694837,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602719.1788456,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602719.4457726,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602719.7126818,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602719.9796338,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602720.2466393,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602720.513696,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602720.7896266,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602721.0562763,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602722.1069577,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602722.3741832,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602722.651211,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602722.9176698,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602723.18415,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602723.4502733,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602723.7173076,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602725.7158103,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602725.9827287,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602726.2815495,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602726.5478756,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602726.8140752,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602727.1097474,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602727.386662,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602727.6567147,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602727.923986,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602728.191594,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602728.4606798,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602728.7269673,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602728.9931648,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602729.2598228,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602729.5259097,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602729.7920501,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602730.06185,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602730.328816,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602730.5951428,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602730.861352,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602731.1279788,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602731.394278,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602731.6614876,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602731.9288654,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602732.1962051,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602732.4661622,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602732.73258,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602732.9988656,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602733.2649796,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602733.531523,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602733.857942,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602734.124188,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602734.3907456,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602734.6569312,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602734.9231496,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602735.1893845,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602735.4558983,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602735.7224512,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602735.9895606,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602736.256652,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602736.523252,
+        "device_used_bytes": 93240033280,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 35630612480
+          }
+        ]
+      },
+      {
+        "unix": 1796602736.7929807,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602737.0624,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602737.3304348,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602737.600985,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602737.9004478,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602738.2057948,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602738.4819453,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602738.750578,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602739.0185587,
+        "device_used_bytes": 91885273088,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602739.286643,
+        "device_used_bytes": 91889467392,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602739.5588803,
+        "device_used_bytes": 91889467392,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602739.825547,
+        "device_used_bytes": 91889467392,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602740.0932539,
+        "device_used_bytes": 91889467392,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602740.3647287,
+        "device_used_bytes": 91893661696,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602740.6362214,
+        "device_used_bytes": 91893661696,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602740.9027116,
+        "device_used_bytes": 91893661696,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602741.1712072,
+        "device_used_bytes": 91893661696,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602741.4375196,
+        "device_used_bytes": 91897856000,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602741.7038178,
+        "device_used_bytes": 91897856000,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602741.9711862,
+        "device_used_bytes": 91897856000,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602742.273908,
+        "device_used_bytes": 91902050304,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602742.547819,
+        "device_used_bytes": 91902050304,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602742.8148396,
+        "device_used_bytes": 91902050304,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602743.0818708,
+        "device_used_bytes": 91902050304,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602743.3484707,
+        "device_used_bytes": 91906244608,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602743.6148443,
+        "device_used_bytes": 91906244608,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602743.8817177,
+        "device_used_bytes": 91906244608,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602744.1487715,
+        "device_used_bytes": 91906244608,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602744.4246585,
+        "device_used_bytes": 91910438912,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602744.69077,
+        "device_used_bytes": 91910438912,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602744.9568183,
+        "device_used_bytes": 91910438912,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602745.2536197,
+        "device_used_bytes": 91914633216,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602745.5198858,
+        "device_used_bytes": 91914633216,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602745.7870111,
+        "device_used_bytes": 91914633216,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602746.054243,
+        "device_used_bytes": 91914633216,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602746.3214192,
+        "device_used_bytes": 91918827520,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602746.5878532,
+        "device_used_bytes": 91918827520,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602746.8541322,
+        "device_used_bytes": 91918827520,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602747.1216128,
+        "device_used_bytes": 91918827520,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602747.3897705,
+        "device_used_bytes": 91923021824,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602747.6687205,
+        "device_used_bytes": 91923021824,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602747.935975,
+        "device_used_bytes": 91923021824,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      },
+      {
+        "unix": 1796602748.0168695,
+        "device_used_bytes": 91923021824,
+        "own_used_bytes": 56954454016,
+        "foreign": [
+          {
+            "pid": 4276,
+            "used_bytes": 34275852288
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+535,full,16,16,boundary,285,35,aff6937d217bc85a5371af69fcb87fa8af7d427c0a700086624ceb82b96b8b5c,8f3113abd0f6f73c4bab9bf5b2512d63012d0ba4c95898cd80f3b7453edca6be,0.0924154482781887,2.7794054076075554,448266240,402653184,0,0," George had 3 + 5 = 8 candies originally. Nick had 2 * 8 = 16 candies. The answer is 16.
+
+"
+535,shared,16,16,boundary,285,35,aff6937d217bc85a5371af69fcb87fa8af7d427c0a700086624ceb82b96b8b5c,8f3113abd0f6f73c4bab9bf5b2512d63012d0ba4c95898cd80f3b7453edca6be,0.0845748670399189,2.8433192931115627,448266240,100663296,0,0," George had 3 + 5 = 8 candies originally. Nick had 2 * 8 = 16 candies. The answer is 16.
+
+"
+535,joint,16,16,boundary,285,35,aff6937d217bc85a5371af69fcb87fa8af7d427c0a700086624ceb82b96b8b5c,8f3113abd0f6f73c4bab9bf5b2512d63012d0ba4c95898cd80f3b7453edca6be,0.0875837579369545,1.6776373572647572,448266240,100663296,33,34," George had 3 + 5 = 8 candies originally. Nick had 2 * 8 = 16 candies. The answer is 16.
+
+"
+1201,shared,42,42,boundary,302,115,d58d0665c16dae0b3b354d115979bc665743be67e23a9049042d9ebf85373c11,bfe4b4a8a3e511afb475b4f6cee9d970ae98be5602dfda809a2a6392668f3dd4,0.089021235704422,8.931210849434137,475004928,100663296,0,0," There are 66 fish in the fish tank. One-third of the fish have red stripes, so 66 / 3 = 22 fish have red stripes. 5/11 of the remaining fish have blue stripes, so 5/11 * (66 - 22) = 5/11 * 44 = 20 fish have blue stripes. Altogether, 22 + 20 = 42 fish have red stripes and blue stripes. The answer is 42.
+
+"
+1201,joint,42,42,boundary,302,115,d58d0665c16dae0b3b354d115979bc665743be67e23a9049042d9ebf85373c11,bfe4b4a8a3e511afb475b4f6cee9d970ae98be5602dfda809a2a6392668f3dd4,0.08460860699415207,5.220008227974176,475004928,100663296,114,114," There are 66 fish in the fish tank. One-third of the fish have red stripes, so 66 / 3 = 22 fish have red stripes. 5/11 of the remaining fish have blue stripes, so 5/11 * (66 - 22) = 5/11 * 44 = 20 fish have blue stripes. Altogether, 22 + 20 = 42 fish have red stripes and blue stripes. The answer is 42.
+
+"
+1201,full,42,42,boundary,302,118,d58d0665c16dae0b3b354d115979bc665743be67e23a9049042d9ebf85373c11,cf016e34483e513db9b9ede77b12d36ebf4736f7a6cb1a909a0b0643405010c1,0.08427612856030464,9.596948880702257,475004928,402653184,0,0," There are 66 fish in the fish tank. One-third of the fish have red stripes, so 1/3 * 66 = 22 fish have red stripes. The remaining fish are 66 - 22 = 44. 5/11 of the remaining fish have blue stripes, so 5/11 * 44 = 20 fish have blue stripes. Altogether, 22 + 20 = 42 fish have red stripes and blue stripes. The answer is 42.
+
+"
+545,joint,30,30,boundary,293,59,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,515467b18842d0cc571f6363589fad8b7cc2b87f19ebbec051349a0b1b5a0093,0.08652874082326889,2.698118716478348,460849152,100663296,57,58," Jeff walks 3 miles to work and 3 miles back, so he walks 3 + 3 = 6 miles each day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,full,30,30,boundary,293,62,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,360da7a66ace58c595397c01a611c8c45a727d28571771ded20eeebbdda283c2,0.08831778541207314,4.971284624189138,460849152,402653184,0,0," Jeff walks 3 miles to work and 3 miles back home each day. So he walks 3 + 3 = 6 miles each day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+545,shared,30,30,boundary,293,59,ded36dd9c49d5b67fa4044c8fb4fe4af10681697b45c83566f34a574d05386dc,515467b18842d0cc571f6363589fad8b7cc2b87f19ebbec051349a0b1b5a0093,0.08332069590687752,4.550849411636591,460849152,100663296,0,0," Jeff walks 3 miles to work and 3 miles back, so he walks 3 + 3 = 6 miles each day. If he works 5 days a week, he walks 6 * 5 = 30 miles. The answer is 30.
+
+"
+41,full,200,200,boundary,382,92,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,02c304ac8b0fb41fb9a886e9c6b7e8612b5a4a68f93c41480034237d720ebac2,0.09261760860681534,7.412958241999149,600834048,402653184,0,0," Polly can throw the javelin 400 feet without the gemstone. With the gemstone, she can throw it 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet. So, Polly can stand 1200 - 1000 = 200 feet outside the reach of the dragon's flames. The answer is 200.
+
+"
+41,shared,200,200,boundary,382,87,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,dc2ed3e17f3ef09516cbf10e277b1c676e1d15adea9f12c87b9850776056a952,0.0861172266304493,6.779925521463156,600834048,100663296,0,0," Polly can throw the javelin 400 feet. With the gemstone, she can throw it 3 times farther, so 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet. So Polly can stand 1200 - 1000 = 200 feet away. The answer is 200.
+
+"
+41,joint,200,200,boundary,382,87,ae67209dc5643401ba1704e92f0cc1339ea5e4986e656148fde86399b66bfeb4,dc2ed3e17f3ef09516cbf10e277b1c676e1d15adea9f12c87b9850776056a952,0.08485057204961777,4.06503576412797,600834048,100663296,83,86," Polly can throw the javelin 400 feet. With the gemstone, she can throw it 3 times farther, so 400 * 3 = 1200 feet. The dragon's flames reach 1000 feet. So Polly can stand 1200 - 1000 = 200 feet away. The answer is 200.
+
+"
+846,shared,11,11,boundary,325,90,60db109b1b41ccf7362dff6e7f71900f4b1109c578e18cc6dc4a3a0c8de61ab4,748b4fa537bb5eef10f0058dc6c53a5d8a63b1eb38884c94b55d8e2e614fc608,0.08993180841207504,7.301832374185324,511180800,100663296,0,0," Each group takes 2 + 6 + 2 = 10 minutes. There are 2 * 60 = 120 minutes in the concert. With a 10-minute intermission, there are 120 - 10 = 110 minutes left. So, 110 / 10 = 11 groups can perform. The answer is 11.
+
+"
+846,joint,11,11,boundary,325,90,60db109b1b41ccf7362dff6e7f71900f4b1109c578e18cc6dc4a3a0c8de61ab4,748b4fa537bb5eef10f0058dc6c53a5d8a63b1eb38884c94b55d8e2e614fc608,0.09123055636882782,4.104751739650965,511180800,100663296,88,89," Each group takes 2 + 6 + 2 = 10 minutes. There are 2 * 60 = 120 minutes in the concert. With a 10-minute intermission, there are 120 - 10 = 110 minutes left. So, 110 / 10 = 11 groups can perform. The answer is 11.
+
+"
+846,full,11,11,boundary,325,88,60db109b1b41ccf7362dff6e7f71900f4b1109c578e18cc6dc4a3a0c8de61ab4,fb6f1c5668576916782105ff18ca467c169dfbb11cc7aae927d29e3e018dffd6,0.08388630673289299,7.105365678668022,511180800,402653184,0,0," Each group takes 2 + 6 + 2 = 10 minutes. The concert is 2 hours, which is 120 minutes. With a 10-minute intermission, there are 120 - 10 = 110 minutes for performances. So, 110 / 10 = 11 groups can perform. The answer is 11.
+
+"
+198,joint,320,320,boundary,335,110,f679a30959b0b10d018092c7694c8f0bb32b5098bfe3f3be3e7c60c660e0a52e,af5718265a7ba4d58c04d5c1d0e9d1a4dc0cb24f53e90af67dd65eefd562b47e,0.08790446445345879,5.057381320744753,526909440,100663296,107,109," Elaine initially had 20 Pokemon cards. After a month, she collected 3 * 20 = 60 cards. In the second month, she collected 60 - 20 = 40 cards. In the third month, she collected 2 * (60 + 40) = 200 cards. Now she has 20 + 60 + 40 + 200 = 320 cards. The answer is 320.
+
+"
+198,full,320,320,boundary,335,163,f679a30959b0b10d018092c7694c8f0bb32b5098bfe3f3be3e7c60c660e0a52e,b9d2fff5edc5f8368466293528003b4ec1cefc9db3a05247704f21cf4c594f92,0.08468622714281082,13.166911408305168,526909440,402653184,0,0," Elaine initially had 20 Pokemon cards. After a month, she collected three times that number, which is 3 * 20 = 60 cards. In the second month, she collected 20 fewer cards than those she collected in the first month, which is 60 - 20 = 40 cards. In the third month, she collected twice the combined number of pokemon cards she collected in the first and second months, which is 2 * (60 + 40) = 2 * 100 = 200 cards. Now she has 20 + 60 + 40 + 200 = 320 Pokemon cards. The answer is 320.
+
+"
+198,shared,320,320,boundary,335,110,f679a30959b0b10d018092c7694c8f0bb32b5098bfe3f3be3e7c60c660e0a52e,af5718265a7ba4d58c04d5c1d0e9d1a4dc0cb24f53e90af67dd65eefd562b47e,0.0836849957704544,8.607752237468958,526909440,100663296,0,0," Elaine initially had 20 Pokemon cards. After a month, she collected 3 * 20 = 60 cards. In the second month, she collected 60 - 20 = 40 cards. In the third month, she collected 2 * (60 + 40) = 200 cards. Now she has 20 + 60 + 40 + 200 = 320 cards. The answer is 320.
+
+"
+513,full,300,300,boundary,292,110,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,6d2a8559442b441f5506aa456dc5c4089a754d3c2c0a7d7a35fa3ceb515f030a,0.0875370055437088,8.812768634408712,459276288,402653184,0,0," Julie spent 20% of $500 on clothes, which is 0.2 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,shared,300,300,boundary,292,110,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,6d2a8559442b441f5506aa456dc5c4089a754d3c2c0a7d7a35fa3ceb515f030a,0.08371788263320923,8.609044969081879,459276288,100663296,0,0," Julie spent 20% of $500 on clothes, which is 0.2 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+513,joint,300,300,boundary,292,110,a664c3fb9ac5e7a09f3442a7dae5cd6fc3d7110313224a40edc208a925de7132,6d2a8559442b441f5506aa456dc5c4089a754d3c2c0a7d7a35fa3ceb515f030a,0.0837494432926178,5.017625197768211,459276288,100663296,109,109," Julie spent 20% of $500 on clothes, which is 0.2 * $500 = $100. She had $500 - $100 = $400 left. Then she spent 25% of $400 on CDs, which is 0.25 * $400 = $100. She had $400 - $100 = $300 left. The answer is $300.
+
+"
+559,shared,16,16,boundary,325,102,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,8f2ad9f1068342ce54f972d53b45e6870bb1f8d7254553c987a977109b642c95,0.09173568710684776,8.114141121506691,511180800,100663296,0,0," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan’s doctor has asked him to reduce his coffee intake to the daily recommendation of 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,joint,16,16,boundary,325,102,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,8f2ad9f1068342ce54f972d53b45e6870bb1f8d7254553c987a977109b642c95,0.08570712059736252,4.640343748033047,511180800,100663296,100,101," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan’s doctor has asked him to reduce his coffee intake to the daily recommendation of 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+559,full,16,16,boundary,325,102,9e610f926c7fff3da623f9fb955c95ac9edb41c62e286e1a117c39078eea81c2,8f2ad9f1068342ce54f972d53b45e6870bb1f8d7254553c987a977109b642c95,0.08375772833824158,8.218349546194077,511180800,402653184,0,0," Octavia drinks half the daily recommended cups of coffee, which is 4 / 2 = 2 cups. Juan drinks 10 times the amount of coffee she drinks, which is 10 * 2 = 20 cups. Juan’s doctor has asked him to reduce his coffee intake to the daily recommendation of 4 cups. So, Juan must reduce his daily coffee intake by 20 - 4 = 16 cups. The answer is 16.
+
+"
+553,joint,92,92,boundary,327,58,3cf558026b11e8b324b25fc1d9fbe7809bc417b50fde86b00a2d5a8d4b702f89,562fe6de1ffb32f3f6e7d20b07cf77181e125527fab9ae12d5e3f47fc1929b27,0.0864231027662754,2.6594367772340775,514326528,100663296,56,57," Bill has 2 * 24 = 48 bottles of water. He needs 70 * 2 = 140 bottles. So he needs 140 - 48 = 92 additional bottles. The answer is 92.
+
+"
+553,full,92,92,boundary,327,58,3cf558026b11e8b324b25fc1d9fbe7809bc417b50fde86b00a2d5a8d4b702f89,562fe6de1ffb32f3f6e7d20b07cf77181e125527fab9ae12d5e3f47fc1929b27,0.08429762348532677,4.646292384713888,514326528,402653184,0,0," Bill has 2 * 24 = 48 bottles of water. He needs 70 * 2 = 140 bottles. So he needs 140 - 48 = 92 additional bottles. The answer is 92.
+
+"
+553,shared,92,92,boundary,327,58,3cf558026b11e8b324b25fc1d9fbe7809bc417b50fde86b00a2d5a8d4b702f89,562fe6de1ffb32f3f6e7d20b07cf77181e125527fab9ae12d5e3f47fc1929b27,0.08353006467223167,4.503687135875225,514326528,100663296,0,0," Bill has 2 * 24 = 48 bottles of water. He needs 70 * 2 = 140 bottles. So he needs 140 - 48 = 92 additional bottles. The answer is 92.
+
+"
+185,full,30,30,boundary,295,58,1e21d809a90a5c0db4934efb847c4c985468f62ec5c396198fc89194dcef0622,939103d3691e19ec8247fe17f43c0ebb57fe0d5c575593e9b5b89c0d1106dbec,0.0859808474779129,4.616799887269735,463994880,402653184,0,0," Jenna's mom picked 20 apples. Jenna picked half as many, so she picked 20 / 2 = 10 apples. Together, they picked 20 + 10 = 30 apples. The answer is 30.
+
+"
+185,shared,30,30,boundary,295,58,1e21d809a90a5c0db4934efb847c4c985468f62ec5c396198fc89194dcef0622,939103d3691e19ec8247fe17f43c0ebb57fe0d5c575593e9b5b89c0d1106dbec,0.08350900933146477,4.485523160547018,463994880,100663296,0,0," Jenna's mom picked 20 apples. Jenna picked half as many, so she picked 20 / 2 = 10 apples. Together, they picked 20 + 10 = 30 apples. The answer is 30.
+
+"
+185,joint,30,30,boundary,295,58,1e21d809a90a5c0db4934efb847c4c985468f62ec5c396198fc89194dcef0622,939103d3691e19ec8247fe17f43c0ebb57fe0d5c575593e9b5b89c0d1106dbec,0.08443652093410492,2.6523903980851173,463994880,100663296,56,57," Jenna's mom picked 20 apples. Jenna picked half as many, so she picked 20 / 2 = 10 apples. Together, they picked 20 + 10 = 30 apples. The answer is 30.
+
+"
+1240,shared,2,2,boundary,334,107,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,6859a2ea8f65e77d2a483b11e2a6e8d0fe360689ca9050d3af69de5aac9fa88d,0.08748260512948036,8.367122299969196,525336576,100663296,0,0," The middle shelves can hold 2 * 10 = 20 books. The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. So, each bookcase can hold 20 + 20 + 15 = 55 books. To hold 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,joint,2,2,boundary,334,107,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,6859a2ea8f65e77d2a483b11e2a6e8d0fe360689ca9050d3af69de5aac9fa88d,0.0839502178132534,4.93473169580102,525336576,100663296,104,106," The middle shelves can hold 2 * 10 = 20 books. The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. So, each bookcase can hold 20 + 20 + 15 = 55 books. To hold 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1240,full,2,2,boundary,334,107,006e2639c6614d953f3069135034a9db77400fc72d27609aaac37ce2f8b1d617,6859a2ea8f65e77d2a483b11e2a6e8d0fe360689ca9050d3af69de5aac9fa88d,0.08609125390648842,8.891476336866617,525336576,402653184,0,0," The middle shelves can hold 2 * 10 = 20 books. The bottom shelf can hold 2 * 10 = 20 books. The top shelf can hold 20 - 5 = 15 books. So, each bookcase can hold 20 + 20 + 15 = 55 books. To hold 110 books, she needs 110 / 55 = 2 bookcases. The answer is 2.
+
+"
+1089,joint,32,32,boundary,314,114,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,fefde07eee0b356dfe1d5be85291127b76c0c918848db6f01b383cd3a924d9eb,0.0854865275323391,5.196078140288591,493879296,100663296,111,113," The third-floor balcony is 3 * 24 = 72 feet high. The ball bounces to 2/3rds of its starting height with each bounce. So the ball bounces to 2/3 * 72 = 48 feet on its first bounce. The ball bounces to 2/3rds of its starting height with each bounce. So the ball bounces to 2/3 * 48 = 32 feet on its second bounce. The answer is 32.
+
+"
+1089,full,32,32,boundary,314,94,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,8204ee477341c5e63fda92fe9c37551595c4bc71fec02952acaecb4cf8a69cdf,0.08347368240356445,7.50327106192708,493879296,402653184,0,0," The third-floor balcony is 3 * 24 = 72 feet high. The ball bounces to 2/3rds of its starting height with each bounce. So, on the first bounce, it goes to 2/3 * 72 = 48 feet. On the second bounce, it goes to 2/3 * 48 = 32 feet. The answer is 32 feet.
+
+"
+1089,shared,32,32,boundary,314,114,e28c6884891bebd722c3c2226abf6214a4a663d555fe3a81b34ebc88990c7f19,fefde07eee0b356dfe1d5be85291127b76c0c918848db6f01b383cd3a924d9eb,0.08705966547131538,8.875319942831993,493879296,100663296,0,0," The third-floor balcony is 3 * 24 = 72 feet high. The ball bounces to 2/3rds of its starting height with each bounce. So the ball bounces to 2/3 * 72 = 48 feet on its first bounce. The ball bounces to 2/3rds of its starting height with each bounce. So the ball bounces to 2/3 * 48 = 32 feet on its second bounce. The answer is 32.
+
+"
+777,full,4400,4400,boundary,344,183,0eddb271971141b0a559c6546c013cea7a369f533cfd171988371036ad4cc908,c6ac0fc01924fc0b8d36ca4b48343e36fdec1d952fa258db2ce467fa0731e453,0.09554461762309074,14.808576881885529,541065216,402653184,0,0," Mike has 600 movies. A third of them are in series, so he can get 600 / 3 = 200 movies for $6 each. The remaining movies are 600 - 200 = 400. 40% of these are older movies, so he can get 400 * 0.4 = 160 movies for $5 each. The remaining movies are 400 - 160 = 240, which cost $10 each. The total cost is (200 * 6) + (160 * 5) + (240 * 10) = 1200 + 800 + 2400 = 4400. The answer is 4400.
+
+"
+777,shared,4400,4400,boundary,344,188,0eddb271971141b0a559c6546c013cea7a369f533cfd171988371036ad4cc908,8112514b8a4db82481a356989f5446e67ecbdeec24a2ccc676e0a10efbd9887f,0.08471369370818138,14.704576283693314,541065216,100663296,0,0," Mike has 600 movies. A third of them are in series, so he can get 600 / 3 = 200 movies for $6 each. The remaining movies are 600 - 200 = 400. 40% of these are older movies, so he can get 400 * 0.4 = 160 movies for $5 each. The rest are normal movies, so he can get 400 - 160 = 240 movies for $10 each. The total cost is (200 * 6) + (160 * 5) + (240 * 10) = 1200 + 800 + 2400 = 4400. The answer is 4400.
+
+"
+777,joint,4400,4400,boundary,344,188,0eddb271971141b0a559c6546c013cea7a369f533cfd171988371036ad4cc908,8112514b8a4db82481a356989f5446e67ecbdeec24a2ccc676e0a10efbd9887f,0.08457174897193909,8.699438694864511,541065216,100663296,185,187," Mike has 600 movies. A third of them are in series, so he can get 600 / 3 = 200 movies for $6 each. The remaining movies are 600 - 200 = 400. 40% of these are older movies, so he can get 400 * 0.4 = 160 movies for $5 each. The rest are normal movies, so he can get 400 - 160 = 240 movies for $10 each. The total cost is (200 * 6) + (160 * 5) + (240 * 10) = 1200 + 800 + 2400 = 4400. The answer is 4400.
+
+"
+702,shared,2800,2800,boundary,357,139,a562446962f355103f4de16affcd2ff2cc48887a70302fd97ef131db4507e969,d5b2d7caafa2afe4412f9a37d9733d6f1a1e8e8265897f6fcf25df8b1cfb72cf,0.0969458557665348,10.906989376991987,561512448,100663296,0,0," Gissela's truck can haul 4,000 pounds. Gordy's truck can haul 4,000 + 800 = 4,800 pounds. Together, Gissela and Gordy can haul 4,000 + 4,800 = 8,800 pounds. Together, Gissela, Gordy, and Gary can haul 11,600 pounds. So Gary's truck can haul 11,600 - 8,800 = 2,800 pounds. The answer is 2,800.
+
+"
+702,joint,2800,2800,boundary,357,139,a562446962f355103f4de16affcd2ff2cc48887a70302fd97ef131db4507e969,d5b2d7caafa2afe4412f9a37d9733d6f1a1e8e8265897f6fcf25df8b1cfb72cf,0.08614538609981537,6.303463187068701,561512448,100663296,137,138," Gissela's truck can haul 4,000 pounds. Gordy's truck can haul 4,000 + 800 = 4,800 pounds. Together, Gissela and Gordy can haul 4,000 + 4,800 = 8,800 pounds. Together, Gissela, Gordy, and Gary can haul 11,600 pounds. So Gary's truck can haul 11,600 - 8,800 = 2,800 pounds. The answer is 2,800.
+
+"
+702,full,2800,2800,boundary,357,104,a562446962f355103f4de16affcd2ff2cc48887a70302fd97ef131db4507e969,88b6a11a5fafb25c37823ab7fa92c50b58729c141fede9b4d781dc3f27a5a7c9,0.08490949496626854,8.387315273284912,561512448,402653184,0,0," Gissela's truck can haul 4,000 pounds. Gordy's truck can haul 4,000 + 800 = 4,800 pounds. The three trucks can haul 11,600 pounds. So Gary's truck can haul 11,600 - 4,000 - 4,800 = 2,800 pounds. The answer is 2,800.
+
+"
+1263,joint,500,500,boundary,367,169,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,6cb9729bb28a92ed5f314bda092c83930bc3f0c4dabd0531313d925a03ac3a4d,0.08777698501944542,7.704289216548204,577241088,100663296,166,168," On the first day, there were 50 people. On the second day, there were 50 + 20 = 70 people. On the third day, there were 2 * 70 = 140 people. The total number of people for the first three days is 50 + 70 + 140 = 260. Since Conor saw an average of 60 people each day for the rest of the week, and there are 7 days in a week, he saw 60 * 4 = 240 people on the remaining days. The total number of people Conor saw at the beach that week is 260 + 240 = 500. The answer is 500.
+
+"
+1263,full,500,500,boundary,367,161,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,be89f7a51b0aae40e2cfe482ca15c4021e2e6880a555f1733e214a3e485baf61,0.08471532166004181,12.947397083044052,577241088,402653184,0,0," On the first day, there were 50 people. On the second day, there were 50 + 20 = 70 people. On the third day, there were 2 * 70 = 140 people. The total number of people for the first three days is 50 + 70 + 140 = 260. For the rest of the week, there were 60 people per day, so the total number of people for the rest of the week is 60 * 4 = 240. The total number of people Conor saw at the beach that week is 260 + 240 = 500. The answer is 500.
+
+"
+1263,shared,500,500,boundary,367,171,fbfb8e084897e22492a863fbd776d44142a7854795d3c5dd2a49b3b1520f1ef3,bad6c8292cd2e84c81e83f22b4ee3e57b7aa7cf81c804ea6683dc7d8b24797e7,0.08437548577785492,13.345510385930538,577241088,100663296,0,0," On the first day, there were 50 people. On the second day, there were 50 + 20 = 70 people. On the third day, there were 2 * 70 = 140 people. The total number of people for the first three days is 50 + 70 + 140 = 260. Since Conor saw an average of 60 people each day for the rest of the week, and there are 7 days in a week, he saw 60 * 4 = 240 people for the rest of the week. The total number of people Conor saw at the beach that week is 260 + 240 = 500. The answer is 500.
+
+"
+242,full,3,3,boundary,321,155,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,223c018f27f60c2463f4cc5d35a475c735563d44b2f70fc987c271b8f7d49810,0.08604464307427406,12.706192452460527,504889344,402653184,0,0," Mike was a pen pal with 5 people. He stopped being penpals with 2 of them. So he is a pen pal with 5 - 2 = 3 people. Each of them sends 2 letters a week that are 5 pages long. So he receives 3 * 2 * 5 = 30 pages a week. He responds in kind, so he writes 30 pages a week. He can write a page every 6 minutes, so he spends 30 * 6 = 180 minutes a week writing. There are 60 minutes in an hour, so he spends 180 / 60 = 3 hours a week writing. The answer is 3.
+
+"
+242,shared,3,1,boundary,321,151,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,9103cd2ec1212f43e9af905b1346aa516cca4085b708b565014227d9dd49572e,0.08390399068593979,11.789571046829224,504889344,100663296,0,0," Mike was a pen pal with 5 people. He stopped being penpals with 2 of them. So he is now a pen pal with 5 - 2 = 3 people. Each of them sends 2 letters a week that are 5 pages long. So they send 2 * 5 = 10 pages a week. Mike responds in kind, so he writes 10 pages a week. He can write a page every 6 minutes, so he spends 10 * 6 = 60 minutes a week writing. There are 60 minutes in an hour, so he spends 60 / 60 = 1 hour a week writing. The answer is 1.
+
+"
+242,joint,3,1,boundary,321,151,f72d2abcefb043aea7d3c030a18f120c7de3f5a1b0eb34c526c6313f0218690f,9103cd2ec1212f43e9af905b1346aa516cca4085b708b565014227d9dd49572e,0.0844305008649826,6.9852727726101875,504889344,100663296,146,150," Mike was a pen pal with 5 people. He stopped being penpals with 2 of them. So he is now a pen pal with 5 - 2 = 3 people. Each of them sends 2 letters a week that are 5 pages long. So they send 2 * 5 = 10 pages a week. Mike responds in kind, so he writes 10 pages a week. He can write a page every 6 minutes, so he spends 10 * 6 = 60 minutes a week writing. There are 60 minutes in an hour, so he spends 60 / 60 = 1 hour a week writing. The answer is 1.
+
+"
+281,shared,2450,2450,boundary,307,134,fe9117c46f7be5039c8e8956aae00f1b23474f4fab21e306d8ea7284971b3940,ea69156d4034748f2711b044a979d89c505d0a137961a20d64cfd69fe849cf43,0.08527187630534172,10.51394360512495,482869248,100663296,0,0," A cobra has 70 spots. A mamba has 70 / 2 = 35 spots. There are 40 cobras and 60 mambas. So there are 40 * 70 = 2800 spots on cobras and 60 * 35 = 2100 spots on mambas. In total, there are 2800 + 2100 = 4900 spots. Half of that is 4900 / 2 = 2450. The answer is 2450.
+
+"
+281,joint,2450,2450,boundary,307,134,fe9117c46f7be5039c8e8956aae00f1b23474f4fab21e306d8ea7284971b3940,ea69156d4034748f2711b044a979d89c505d0a137961a20d64cfd69fe849cf43,0.08376822993159294,6.131661798804998,482869248,100663296,131,133," A cobra has 70 spots. A mamba has 70 / 2 = 35 spots. There are 40 cobras and 60 mambas. So there are 40 * 70 = 2800 spots on cobras and 60 * 35 = 2100 spots on mambas. In total, there are 2800 + 2100 = 4900 spots. Half of that is 4900 / 2 = 2450. The answer is 2450.
+
+"
+281,full,2450,2450,boundary,307,111,fe9117c46f7be5039c8e8956aae00f1b23474f4fab21e306d8ea7284971b3940,af90dbde6d2272c0737ef0e81214bb582497108d521b5e8ec9f42f4e8023df9d,0.08373826742172241,8.94263793900609,482869248,402653184,0,0," A cobra has 70 spots. A mamba has 70 / 2 = 35 spots. There are 40 cobras and 60 mambas. So the total number of spots is 40 * 70 + 60 * 35 = 2800 + 2100 = 4900. Half of this is 4900 / 2 = 2450. The answer is 2450.
+
+"
+655,joint,10,10,boundary,292,69,0a141da0cb1b88063a2d62f35f65ad26b84d04a201cbb7f4f4a6276b84d80f12,80c4be19e30947df06e462f228c46469536f3ca53d1f62cfb6791851d7dc47aa,0.08366291970014572,3.128870405256748,459276288,100663296,68,68," Shiela has already written 1/3 of the paper. So she has 1 - 1/3 = 2/3 of the paper left to write. 2/3 of 15 pages is 15 * 2/3 = 10 pages. The answer is 10.
+
+"
+655,full,10,10,boundary,292,60,0a141da0cb1b88063a2d62f35f65ad26b84d04a201cbb7f4f4a6276b84d80f12,7b9e8b6e92c1d505746aaaf277e8f8cb9306e0dc75d82fcb0d43d568b0343d2c,0.08369345590472221,4.8502923510968685,459276288,402653184,0,0," Shiela has already written 1/3 of the paper. So she has 1 - 1/3 = 2/3 of the paper left to write. 2/3 of 15 pages is 10 pages. The answer is 10.
+
+"
+655,shared,10,10,boundary,292,69,0a141da0cb1b88063a2d62f35f65ad26b84d04a201cbb7f4f4a6276b84d80f12,80c4be19e30947df06e462f228c46469536f3ca53d1f62cfb6791851d7dc47aa,0.08637883141636848,5.441434610635042,459276288,100663296,0,0," Shiela has already written 1/3 of the paper. So she has 1 - 1/3 = 2/3 of the paper left to write. 2/3 of 15 pages is 15 * 2/3 = 10 pages. The answer is 10.
+
+"
+272,full,5,5,boundary,304,59,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,f8e2c66aeb548f864bdb0c11f61c4da6791f67b9fe55f358927c35a317ca07fb,0.0867169015109539,4.752663072198629,478150656,402653184,0,0," The mother spent $4.20 + $9.45 + $1.35 = $15.00. She paid $20, so the cashier gave her $20 - $15 = $5. The answer is $5.
+
+"
+272,shared,5,5,boundary,304,59,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,53d042652031403cdb262171147c6204cb65c805327f0df9e46ecb7d839e9351,0.08337743952870369,4.626029282808304,478150656,100663296,0,0," The mother spent $4.20 + $9.45 + $1.35 = $15.00. She paid $20, so the cashier gives her $20 - $15 = $5. The answer is $5.
+
+"
+272,joint,5,5,boundary,304,59,4a6e230d21a175dabf6b622bec63f389233f6a3b6dec9a83e1291d2cfcfe73a3,53d042652031403cdb262171147c6204cb65c805327f0df9e46ecb7d839e9351,0.0843525379896164,2.710301086306572,478150656,100663296,57,58," The mother spent $4.20 + $9.45 + $1.35 = $15.00. She paid $20, so the cashier gives her $20 - $15 = $5. The answer is $5.
+
+"
+881,shared,16,16,boundary,284,75,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,83ac97573af575d562a2bc2260b5df1489b86ac16be2730948a8a4ac9d100e7f,0.08603853359818459,5.795332573354244,446693376,100663296,0,0," Melanie is 18 - 10 = 8 years old now. Her age will be thrice her present age when she is 3 * 8 = 24 years old. So, in 24 - 8 = 16 years, her age will be thrice her present age. The answer is 16.
+
+"
+881,joint,16,16,boundary,284,75,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,83ac97573af575d562a2bc2260b5df1489b86ac16be2730948a8a4ac9d100e7f,0.08397051319479942,3.390878040343523,446693376,100663296,74,74," Melanie is 18 - 10 = 8 years old now. Her age will be thrice her present age when she is 3 * 8 = 24 years old. So, in 24 - 8 = 16 years, her age will be thrice her present age. The answer is 16.
+
+"
+881,full,16,16,boundary,284,87,02cf3d2470c428cc25ecd5c1ce727942b569467b9ed67c5512d46034f1b3fefa,47d2e0e5e9aff17f434a42738367055bfc91cd48a586fc82e4f755d081260eac,0.08364920690655708,6.9976331405341625,446693376,402653184,0,0," Melanie will be 18 in 10 years. So she is 18 - 10 = 8 years old now. Her age will be thrice her present age when she is 3 * 8 = 24 years old. So in 24 - 8 = 16 years, her age will be thrice her present age. The answer is 16.
+
+"
+1134,joint,7,7,boundary,301,73,e2d24ca32cf54dae8272b2f65d246f071e4bac76a1b1140b57a2a3290a97f992,0a6d7a8a3ffcea0b2aee4656f2f12ee7bff223e952ae5d109368f64bee7d5517,0.08610061183571815,3.3829102143645287,473432064,100663296,70,72," Jane has saved $4 * 8 = $32 so far. She wants to save $60, so she needs to save $60 - $32 = $28 more. Since she saves $4 per week, it will take her $28 / $4 = 7 more weeks. The answer is 7.
+
+"
+1134,full,7,7,boundary,301,64,e2d24ca32cf54dae8272b2f65d246f071e4bac76a1b1140b57a2a3290a97f992,d99fdbfacde9924140329d364aac03a49fa9b3cfd772df4d3764a6001f599b32,0.08352934941649437,5.09941765293479,473432064,402653184,0,0," Jane has saved $4 * 8 = $32 so far. She needs to save $60 - $32 = $28 more. Since she saves $4 each week, it will take her $28 / $4 = 7 more weeks. The answer is 7.
+
+"
+1134,shared,7,7,boundary,301,73,e2d24ca32cf54dae8272b2f65d246f071e4bac76a1b1140b57a2a3290a97f992,0a6d7a8a3ffcea0b2aee4656f2f12ee7bff223e952ae5d109368f64bee7d5517,0.08840401843190193,5.664532877504826,473432064,100663296,0,0," Jane has saved $4 * 8 = $32 so far. She wants to save $60, so she needs to save $60 - $32 = $28 more. Since she saves $4 per week, it will take her $28 / $4 = 7 more weeks. The answer is 7.
+
+"
+671,full,4,4,boundary,322,109,c0343da624b81ce6c3333bd20f5301e60c00579537faf0171716f43ff12dffb7,70695f206a62f35713cff3875784368ca82929e587aa9c2aa0e5454d755922fe,0.08698737621307373,8.813736654818058,506462208,402653184,0,0," Adam bought 7 candies of type A, so he spent 7 * 0.5 = $3.5 on them. He bought 10 candies of type B, so he spent 10 * 0.75 = $7.5 on them. In total, he spent 3.5 + 7.5 = $11. He paid the cashier $15, so he got 15 - 11 = $4 in change. The answer is 4.
+
+"
+671,shared,4,4,boundary,322,106,c0343da624b81ce6c3333bd20f5301e60c00579537faf0171716f43ff12dffb7,203aa61b0adbe2837a034afb2a0867059f445edb53ba4c65b6989a800db405ed,0.08487993106245995,8.532859701663256,506462208,100663296,0,0," Adam bought 7 candies of type A, so he spent 7 * 0.5 = $3.5 on them. He bought 10 candies of type B, so he spent 10 * 0.75 = $7.5 on them. In total, he spent 3.5 + 7.5 = $11. He paid $15, so he got 15 - 11 = $4 in change. The answer is 4.
+
+"
+671,joint,4,4,boundary,322,106,c0343da624b81ce6c3333bd20f5301e60c00579537faf0171716f43ff12dffb7,203aa61b0adbe2837a034afb2a0867059f445edb53ba4c65b6989a800db405ed,0.08475588634610176,4.876987840980291,506462208,100663296,103,105," Adam bought 7 candies of type A, so he spent 7 * 0.5 = $3.5 on them. He bought 10 candies of type B, so he spent 10 * 0.75 = $7.5 on them. In total, he spent 3.5 + 7.5 = $11. He paid $15, so he got 15 - 11 = $4 in change. The answer is 4.
+
+"
+964,shared,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.08369456231594086,5.217738628387451,478150656,100663296,0,0," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,joint,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.08383585885167122,3.0183977223932743,478150656,100663296,66,66," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+964,full,200,200,boundary,304,67,bb0351c7b927abbc3421e754f207a0c49ae36091734649bf9a46a3ca42ae04d4,0d7175f29557a1ca3b14cd9ad94cb8421f382d84662a9fe2b11039df15be8c10,0.0841151773929596,5.376775335520506,478150656,402653184,0,0," There are 20 minutes per episode. There are half as many episodes as there are minutes per episode, so there are 20 / 2 = 10 episodes. John will spend 20 * 10 = 200 minutes watching the show. The answer is 200.
+
+"
+115,joint,90,90,boundary,347,230,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,1e9ea0987d378832af1faf90277f98d1e8a4de496d638cb229900b6aefbe2f48,0.08740916475653648,10.48319198563695,545783808,100663296,227,229," Sasha bought 10 boards for $10 each, so she spent 10 * $10 = $100. She bought 5 boards for $16 each, so she spent 5 * $16 = $80. In total, she spent $100 + $80 = $180. The boards are now worth 1.5 * $10 = $15 each for the 2 x 4 x 10 boards and 1.5 * $16 = $24 each for the 4 x 4 x 10 boards. She sells 10 boards for $15 each, so she gets 10 * $15 = $150. She sells 5 boards for $24 each, so she gets 5 * $24 = $120. In total, she gets $150 + $120 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,full,90,90,boundary,347,244,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,81f94146f4a2749b41e5064e84044750ec0629bcb964514e520a1041e719d4d3,0.08499519899487495,19.764077834784985,545783808,402653184,0,0," Sasha bought 10 boards for $10 each, so she spent 10 * $10 = $100. She bought 5 boards for $16 each, so she spent 5 * $16 = $80. In total, she spent $100 + $80 = $180. The prices have gone up 50%, so the new price of the 2 x 4 x 10 boards is $10 * 1.5 = $15 each, and the new price of the 4 x 4 x 10 boards is $16 * 1.5 = $24 each. She sells 10 boards for $15 each, so she gets 10 * $15 = $150. She sells 5 boards for $24 each, so she gets 5 * $24 = $120. In total, she gets $150 + $120 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"
+115,shared,90,90,boundary,347,230,f1094f688d0d390099187545ab0c5a34d00d418f76453b4d1c6fe4025dd6568f,1e9ea0987d378832af1faf90277f98d1e8a4de496d638cb229900b6aefbe2f48,0.08447360619902611,18.13049264624715,545783808,100663296,0,0," Sasha bought 10 boards for $10 each, so she spent 10 * $10 = $100. She bought 5 boards for $16 each, so she spent 5 * $16 = $80. In total, she spent $100 + $80 = $180. The boards are now worth 1.5 * $10 = $15 each for the 2 x 4 x 10 boards and 1.5 * $16 = $24 each for the 4 x 4 x 10 boards. She sells 10 boards for $15 each, so she gets 10 * $15 = $150. She sells 5 boards for $24 each, so she gets 5 * $24 = $120. In total, she gets $150 + $120 = $270. Her profit is $270 - $180 = $90. The answer is $90.
+
+"

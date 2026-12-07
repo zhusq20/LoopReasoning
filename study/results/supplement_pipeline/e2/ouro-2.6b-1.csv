@@ -1,0 +1,118 @@
+item,mode,gold,answer,reason,prompt_tokens,out_tokens,prompt_sha256,output_sha256,prefill_s,decode_s,kv_prompt_bytes,kv_decode_capacity_bytes,accepted,proposed,text
+1070,full,18,18,boundary,329,139,7fd437f701c2edb68cef8a817db622023eb2fcd271b1dc2cb946338276b7ed2e,e1124a06a349e3bdaeae50b609f1ec213f04c0ac967534d29f3fa585b2bec9ed,0.09697763994336128,12.472185429185629,517472256,402653184,0,0," Dennis needs 6 pounds of butter. The grocery store has a promotion for buy one pound of butter get one half off. So, he can buy 3 pounds of butter at full price and 3 pounds of butter at half price. The cost of 3 pounds of butter at full price is 3 * $4.00 = $12.00. The cost of 3 pounds of butter at half price is 3 * $2.00 = $6.00. The total cost is $12.00 + $6.00 = $18.00. The answer is $18.00.
+
+"
+1070,shared,18,16,boundary,329,114,7fd437f701c2edb68cef8a817db622023eb2fcd271b1dc2cb946338276b7ed2e,a963cde575d0a5f982938569a0bf8927c70a797b5695b5d6e6d011a208e90249,0.09232180938124657,9.697573725134134,517472256,100663296,0,0," Dennis needs 6 pounds of butter. The grocery store has a promotion for buy one pound of butter get one half off. So, he will pay $4.00 for the first pound and $2.00 for the second pound, and so on. The total cost will be $4.00 + $2.00 + $4.00 + $2.00 + $4.00 + $2.00 = $16.00. The answer is $16.00.
+
+"
+1070,joint,18,16,boundary,329,114,7fd437f701c2edb68cef8a817db622023eb2fcd271b1dc2cb946338276b7ed2e,a963cde575d0a5f982938569a0bf8927c70a797b5695b5d6e6d011a208e90249,0.09042977914214134,5.6239306181669235,517472256,100663296,112,113," Dennis needs 6 pounds of butter. The grocery store has a promotion for buy one pound of butter get one half off. So, he will pay $4.00 for the first pound and $2.00 for the second pound, and so on. The total cost will be $4.00 + $2.00 + $4.00 + $2.00 + $4.00 + $2.00 = $16.00. The answer is $16.00.
+
+"
+496,shared,38,38,boundary,286,78,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,5252dbd872c88df287607193719d6411bf3ca4fb89e5ada404d95aacb0953d5c,0.09909292310476303,6.552559409290552,449839104,100663296,0,0," In four years, Brett will be 14 + 4 = 18 years old. At that time, Angela will be three times as old as Brett is now, which is 3 * 14 = 42 years old. So Angela is 42 - 4 = 38 years old right now. The answer is 38.
+
+"
+496,joint,38,38,boundary,286,78,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,5252dbd872c88df287607193719d6411bf3ca4fb89e5ada404d95aacb0953d5c,0.09029863402247429,3.8140932954847813,449839104,100663296,77,77," In four years, Brett will be 14 + 4 = 18 years old. At that time, Angela will be three times as old as Brett is now, which is 3 * 14 = 42 years old. So Angela is 42 - 4 = 38 years old right now. The answer is 38.
+
+"
+496,full,38,38,boundary,286,67,04777d569ff9e7f3cc7684cdcb60a3cc4da4e3f60b130b5992b6aa766dceb6cf,a35b9b2b6eb66b43ab21fdc9c4d4e2a999401d6ca691a05758d7346fb10711df,0.09050517529249191,5.811344973742962,449839104,402653184,0,0," In four years, Brett will be 14 + 4 = 18 years old. At that time, Angela will be 3 * 14 = 42 years old. So Angela is 42 - 4 = 38 years old right now. The answer is 38.
+
+"
+970,joint,33,33,boundary,290,53,de0600686ba2943a0f8eb37e4aae8ed90fe60b4b7e0369a01ba2dfb6c83d0875,ae1a34d07df11d428e36d55a414bd5d5245f35335c15c2c26c062206bbefe8ff,0.097260482609272,2.653859555721283,456130560,100663296,51,52," Carlton's team has 13 players. Zeke's team has 13 + 7 = 20 players. Together, they have 13 + 20 = 33 players. The answer is 33.
+
+"
+970,full,33,33,boundary,290,65,de0600686ba2943a0f8eb37e4aae8ed90fe60b4b7e0369a01ba2dfb6c83d0875,970b51dc7902e9da1aa3079ea71ea4b490b5448c6f9c3c567f0e03e4435550c0,0.09027830511331558,5.657590441405773,456130560,402653184,0,0," Carlton's team has 13 players. Zeke's team has 7 more players, so it has 13 + 7 = 20 players. The total number of players in both teams is 13 + 20 = 33. The answer is 33.
+
+"
+970,shared,33,33,boundary,290,53,de0600686ba2943a0f8eb37e4aae8ed90fe60b4b7e0369a01ba2dfb6c83d0875,ae1a34d07df11d428e36d55a414bd5d5245f35335c15c2c26c062206bbefe8ff,0.09063394740223885,4.423103030771017,456130560,100663296,0,0," Carlton's team has 13 players. Zeke's team has 13 + 7 = 20 players. Together, they have 13 + 20 = 33 players. The answer is 33.
+
+"
+652,full,75,105,boundary,305,75,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,fad106bf7c1e44772be6e0b442a5cc7aea58621b2028a5c4174890419745456a,0.09292894974350929,6.629635386168957,479723520,402653184,0,0," James paid for 4 hours of carriage service. The first hour cost $15. The next 3 hours cost 2 * $15 = $30 each. So the total cost is $15 + 3 * $30 = $15 + $90 = $105. The answer is $105.
+
+"
+652,shared,75,105,boundary,305,66,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,6756a0aeec16d522b03df9527498549401da1c3aa220b96dce7bb35a4353a2d4,0.09123586118221283,5.810393705964088,479723520,100663296,0,0," James paid for 4 hours of carriage service. The first hour cost $15, and the next 3 hours cost $30 each. So the total cost is $15 + $30 + $30 + $30 = $105. The answer is $105.
+
+"
+652,joint,75,105,boundary,305,66,4a75d01b15ac5b0f02bb114fa33504c195283b6a9341ef802a3b1de95e6f6a5a,6756a0aeec16d522b03df9527498549401da1c3aa220b96dce7bb35a4353a2d4,0.09489573165774345,3.4059928730130196,479723520,100663296,61,65," James paid for 4 hours of carriage service. The first hour cost $15, and the next 3 hours cost $30 each. So the total cost is $15 + $30 + $30 + $30 = $105. The answer is $105.
+
+"
+23,shared,8,8,boundary,292,37,b929c615572d750a40e649f17c38677dc0b5a8a5579beb6dd4965ae19c049826,6ac52c79d36b5c9b28b719d96616469c61c6c13a12d74c2d28be22483ff660e0,0.09266073629260063,3.0477469973266125,459276288,100663296,0,0," The candle burns for 4 hours. It melts 2 centimeters every hour. So it melts 4 * 2 = 8 centimeters. The answer is 8.
+
+"
+23,joint,8,8,boundary,292,37,b929c615572d750a40e649f17c38677dc0b5a8a5579beb6dd4965ae19c049826,6ac52c79d36b5c9b28b719d96616469c61c6c13a12d74c2d28be22483ff660e0,0.09045786783099174,1.8138511441648006,459276288,100663296,36,36," The candle burns for 4 hours. It melts 2 centimeters every hour. So it melts 4 * 2 = 8 centimeters. The answer is 8.
+
+"
+23,full,8,8,boundary,292,37,b929c615572d750a40e649f17c38677dc0b5a8a5579beb6dd4965ae19c049826,6ac52c79d36b5c9b28b719d96616469c61c6c13a12d74c2d28be22483ff660e0,0.0899326428771019,3.1388497576117516,459276288,402653184,0,0," The candle burns for 4 hours. It melts 2 centimeters every hour. So it melts 4 * 2 = 8 centimeters. The answer is 8.
+
+"
+369,joint,1198,1198,boundary,346,117,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,810f53db4876af1bc75ecfd7df904c6a7254dc12cd5783afadf4994e469dccbb,0.09808148443698883,5.712342593818903,544210944,100663296,116,116," The total cost of the picture frames is 44 * ($20 + $20 * 0.2) = 44 * $24 = $1056. The total cost of the pins is 2 * $5 = $10. The total cost of the cords is 11 * $12 = $132. The total cost of the senior gifts is $1056 + $10 + $132 = $1198. The answer is $1198.
+
+"
+369,full,1198,1198,boundary,346,131,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,8aae3996e6835df53fec61060ea47f4744ab401f2ec59d5f443dca8355e54032,0.09126880019903183,11.465654268860817,544210944,402653184,0,0," The total cost of the picture frames is 44 * ($20 + $20 * 0.2) = 44 * $24 = $1056. The total cost of the pins is 2 * $5 = $10. The total cost of the cords is (1/4) * 44 * $12 = 11 * $12 = $132. The total cost of the senior gifts is $1056 + $10 + $132 = $1198. The answer is $1198.
+
+"
+369,shared,1198,1198,boundary,346,117,2182ae71bdfd482c04c58514be28ab1cdae044732d49fdc033bd929603f17287,810f53db4876af1bc75ecfd7df904c6a7254dc12cd5783afadf4994e469dccbb,0.09277045726776123,9.795218259096146,544210944,100663296,0,0," The total cost of the picture frames is 44 * ($20 + $20 * 0.2) = 44 * $24 = $1056. The total cost of the pins is 2 * $5 = $10. The total cost of the cords is 11 * $12 = $132. The total cost of the senior gifts is $1056 + $10 + $132 = $1198. The answer is $1198.
+
+"
+999,full,25,25,boundary,300,78,883df5fb536638b7f513b3a5425d2aaa845153cf6a422a74bcd9fe9c166262ab,94840c90d5a626503800bab177d4945ba7222e728c245e2ae31233bcb786769f,0.09219016879796982,6.725484870374203,471859200,402653184,0,0," Let's say each kid gets 1 unit of the watermelon. Then each adult gets 2 units. The total amount of watermelon is 2 * 2 + 4 * 1 = 8 units. Each adult gets 2 units, so the percentage is (2/8) * 100 = 25%. The answer is 25%.
+
+"
+999,shared,25,25,boundary,300,74,883df5fb536638b7f513b3a5425d2aaa845153cf6a422a74bcd9fe9c166262ab,f3d099c20067094897631d0b36bc66f30308b6a70b8335c8569b07e3f537add6,0.08994200453162193,6.218839906156063,471859200,100663296,0,0," Let's say each kid gets 1 slice. Then each adult gets 2 slices. The total number of slices is 2 * 2 + 4 * 1 = 8. Each adult gets 2 slices, so the percentage is (2/8) * 100 = 25%. The answer is 25%.
+
+"
+999,joint,25,25,boundary,300,77,883df5fb536638b7f513b3a5425d2aaa845153cf6a422a74bcd9fe9c166262ab,e7b61e68edbc78a113f7b07e192beaa86afe8aa682b789850ece02b792b39791,0.08978338539600372,3.8536969870328903,471859200,100663296,74,76," Let's say each kid gets 1 slice. Then each adult gets 2 slices. The total number of slices is 2 * 2 + 4 * 1 = 8. Each adult gets 2 slices, so each adult gets 2/8 = 1/4 = 25% of the watermelon. The answer is 25%.
+
+"
+419,shared,3000,3000,boundary,367,107,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,45fd97c87d24021fce278c80703940b766f975fba833ca0a4e6fc7a15c59a951,0.09799082577228546,9.227567922323942,577241088,100663296,0,0," Stanley's comb fell 4,000 feet from Stanley's original elevation of 10,000 feet. So the comb is at 10,000 - 4,000 = 6,000 feet. Oliver is at 3,000 feet. So Oliver must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+419,joint,3000,3000,boundary,367,107,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,45fd97c87d24021fce278c80703940b766f975fba833ca0a4e6fc7a15c59a951,0.09432550519704819,5.34174869582057,577241088,100663296,103,106," Stanley's comb fell 4,000 feet from Stanley's original elevation of 10,000 feet. So the comb is at 10,000 - 4,000 = 6,000 feet. Oliver is at 3,000 feet. So Oliver must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+419,full,3000,3000,boundary,367,106,9232061df4c8395c332167945c16cff13d90501e819a93e1dec36480c5e79d36,81a0a85ffb3b8b8fa281cb6c677103018b119f3b7dcdd3811f142c8ffe2da724,0.09068096429109573,9.338959958404303,577241088,402653184,0,0," Stanley's comb fell 4,000 feet from Stanley's original elevation of 10,000 feet, so it landed at 10,000 - 4,000 = 6,000 feet. Oliver is at 3,000 feet, so he must climb 6,000 - 3,000 = 3,000 feet to reach the comb. The answer is 3,000.
+
+"
+1083,joint,2,2,boundary,314,79,b4326ca6a495e39462f1f13ce1c58abd47fc44d21cba8f18f973158d147081ee,a3dc86fefa910b3d53332a256fb671d715e7e8cf903b2fc0ea703a56a4510064,0.09248009324073792,3.888629674911499,493879296,100663296,77,78," If Jenny bought the bananas individually, she would have spent 10 * 4 * 0.80 = 32 dollars. If she bought them in bunches, she would have spent 10 * 3.00 = 30 dollars. So she saved 32 - 30 = 2 dollars. The answer is 2.
+
+"
+1083,full,2,2,boundary,314,91,b4326ca6a495e39462f1f13ce1c58abd47fc44d21cba8f18f973158d147081ee,ed2af114951fd031b0b468d1e215b26f73af12029dd7c1b18873b2890277ac7e,0.08948138728737831,7.858357354998589,493879296,402653184,0,0," If Jenny bought the bananas individually, she would have spent 10 * 4 * $0.80 = $32.00. If she bought them in bunches, she would have spent 10 * $3.00 = $30.00. So she saved $32.00 - $30.00 = $2.00. The answer is 2.
+
+"
+1083,shared,2,2,boundary,314,79,b4326ca6a495e39462f1f13ce1c58abd47fc44d21cba8f18f973158d147081ee,a3dc86fefa910b3d53332a256fb671d715e7e8cf903b2fc0ea703a56a4510064,0.08976000547409058,6.611102741211653,493879296,100663296,0,0," If Jenny bought the bananas individually, she would have spent 10 * 4 * 0.80 = 32 dollars. If she bought them in bunches, she would have spent 10 * 3.00 = 30 dollars. So she saved 32 - 30 = 2 dollars. The answer is 2.
+
+"
+271,full,20,20,boundary,301,106,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,3a72cc4350c9d4b52a3e53cded196637da13cf9ef63527d2b9b95bc696ec3cbf,0.10677361860871315,9.21068536862731,473432064,402653184,0,0," John has 2 houses with 3 bedrooms each. So he has 2 * 3 = 6 bedrooms. Each bedroom has 2 windows. So there are 6 * 2 = 12 windows in the bedrooms. There are an additional 4 windows in each house not connected to bedrooms. So there are 2 * 4 = 8 windows not connected to bedrooms. In total, there are 12 + 8 = 20 windows. The answer is 20.
+
+"
+271,shared,20,20,boundary,301,104,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,60fa44519d0acaf4783e35a5a75f9d6a815a62a99633fb116467fe38774f0538,0.09132827445864677,8.845211327075958,473432064,100663296,0,0," John has 2 houses with 3 bedrooms each. So he has 2 * 3 = 6 bedrooms. Each bedroom has 2 windows. So there are 6 * 2 = 12 windows in the bedrooms. There are 4 windows in each house not connected to bedrooms. So there are 2 * 4 = 8 windows not connected to bedrooms. In total, there are 12 + 8 = 20 windows. The answer is 20.
+
+"
+271,joint,20,20,boundary,301,104,8f2e6b1433ff5c48c9069bc3c1adf4c30f9f6217f6701cb26c2fcae7598d1c16,60fa44519d0acaf4783e35a5a75f9d6a815a62a99633fb116467fe38774f0538,0.09216893091797829,5.154911793768406,473432064,100663296,102,103," John has 2 houses with 3 bedrooms each. So he has 2 * 3 = 6 bedrooms. Each bedroom has 2 windows. So there are 6 * 2 = 12 windows in the bedrooms. There are 4 windows in each house not connected to bedrooms. So there are 2 * 4 = 8 windows not connected to bedrooms. In total, there are 12 + 8 = 20 windows. The answer is 20.
+
+"
+673,shared,9,9,boundary,285,61,cc585855fc611a41e26e4a84053b715000ec606e8ac97da76d2e249669d55a59,ecf7aeecd78d7ff37d316242c6b36fd8cf75d117e7dd915fb18298338e668534,0.10062681883573532,5.260541252791882,448266240,100663296,0,0," Let's say Sally has x books. Then Janey has 2x + 3 books. We know Janey has 21 books, so 2x + 3 = 21. Solving for x, we get x = 9. The answer is 9.
+
+"
+673,joint,9,9,boundary,285,61,cc585855fc611a41e26e4a84053b715000ec606e8ac97da76d2e249669d55a59,ecf7aeecd78d7ff37d316242c6b36fd8cf75d117e7dd915fb18298338e668534,0.0900011956691742,3.005374852567911,448266240,100663296,59,60," Let's say Sally has x books. Then Janey has 2x + 3 books. We know Janey has 21 books, so 2x + 3 = 21. Solving for x, we get x = 9. The answer is 9.
+
+"
+673,full,9,9,boundary,285,86,cc585855fc611a41e26e4a84053b715000ec606e8ac97da76d2e249669d55a59,aed0bf0cc333991b68bb0d6107b89f344b2cba512d8a9bff9bce4d6de79e05ac,0.08977355435490608,7.41393106803298,448266240,402653184,0,0," Let's say Sally has x books. Then Janey has 2x + 3 books. We know Janey has 21 books, so 2x + 3 = 21. Subtracting 3 from both sides gives 2x = 18. Dividing both sides by 2 gives x = 9. Sally has 9 books. The answer is 9.
+
+"
+360,joint,25,25,boundary,289,68,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,545052a5818389693d89c584858ccd74ff555a8fedc475ea6d7a8ade54c51b00,0.09277671203017235,3.3788693845272064,454557696,100663296,65,67," Carver is 45 years old. He is 5 years less than twice the age of his son. So twice the age of his son is 45 + 5 = 50. The age of his son is 50 / 2 = 25. The answer is 25.
+
+"
+360,full,25,25,boundary,289,69,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,de4d1ae3d0bd02627f2c12981e790718334ba048078be2b01ee9857dc5b0ce3f,0.09025765582919121,5.945101004093885,454557696,402653184,0,0," Carver is 45 years old. He is 5 years less than twice the age of his son. So, twice the age of his son is 45 + 5 = 50. The age of his son is 50 / 2 = 25. The answer is 25.
+
+"
+360,shared,25,25,boundary,289,68,dd03aeddf2984b235c600be39cd5bf8fadbd514142d487ad784cdb853d60fe1d,545052a5818389693d89c584858ccd74ff555a8fedc475ea6d7a8ade54c51b00,0.08968469500541687,5.657420068979263,454557696,100663296,0,0," Carver is 45 years old. He is 5 years less than twice the age of his son. So twice the age of his son is 45 + 5 = 50. The age of his son is 50 / 2 = 25. The answer is 25.
+
+"
+491,full,16,16,boundary,297,66,70c41f09fb17c6b243df28a54d7d0a7f5e2b709e688b90970078408257aad8db,508c75800ed271aaf7f3a7f9e3a3520ca47449e0063771f966399effc5004aba,0.0925564207136631,5.682336393743753,467140608,402653184,0,0," Jaime has 64 eggs and 2 trays. Each tray can hold 24 eggs. So he can place 24 + 24 = 48 eggs on the tray. He has 64 - 48 = 16 eggs left. The answer is 16.
+
+"
+491,shared,16,16,boundary,297,55,70c41f09fb17c6b243df28a54d7d0a7f5e2b709e688b90970078408257aad8db,79feaaa5877cffc98d86b119481ed854570fbbe7c3fd8e9438c4421a17ba3ed9,0.09046337753534317,4.572777155786753,467140608,100663296,0,0," Jaime has 24 * 2 = 48 places on the tray. He has 64 eggs. So he can't place 64 - 48 = 16 eggs on the tray. The answer is 16.
+
+"
+491,joint,16,16,boundary,297,55,70c41f09fb17c6b243df28a54d7d0a7f5e2b709e688b90970078408257aad8db,8f13d5bab6f3a6de4a47351ef4dab65e6b77b4333a8df75501b5eb13dd3d138a,0.09095761179924011,2.8076002076268196,467140608,100663296,51,54," Jaime has 24 * 2 = 48 places on the trays. He has 64 eggs. So he can't place 64 - 48 = 16 eggs on the tray. The answer is 16.
+
+"

@@ -1,0 +1,55 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 61,
+  "gpu": "eacb9526-967a-7a39-eeb0-dadd798e396b",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "load_peak_bytes": 57647431680,
+  "recorded_unix": 1796618310.833788,
+  "torch": "2.8.0+cu126",
+  "cuda": "12.6",
+  "python": "3.11.18 (main, Dec  1 2026, 15:54:26) [Clang 23.1.3 ]",
+  "sources": {
+    "bench_peak_serving.py": "76d07b1b98e3a32b9951d2817fcfd4a4346bdf19b2bc676216d04dd0c9b67ef0",
+    "serving_peak_protocol.py": "ca7e5dc241ecf5c13509212676b954fe0b901781651079a49c4ec15abd60b544",
+    "steady_serving.py": "d0b4472de27bd5feedf5794bfaa80e93db3c8602bd496cd1872ad457f36bdae1",
+    "search_steady_serving.py": "90b47f2dcac3b89f338c2b569637d4318ace378cde511254aa552169d9a0df5d",
+    "ouro_serving.py": "8c3d6008f305bc9501c0139909150a42cef110f38b2667a1cdbb1e492244a08d",
+    "recurrent_serving.py": "d49c6dff7dbe45270fcde74215e460d04333a7bfd62f79241c623e9b05d00046",
+    "inkling_continuous_stages.py": "942bfb8bc893a7d4c8663c0506b0c6569ca8163dd94e18afcf671ec0eb305ed6",
+    "continuous_kv_decode.py": "12f0abf9e9bdd89d9fc560f9e7d045129a3eaef39c9889bed077645a2d36d8c3",
+    "batch_kv_decode.py": "101c68ce06b91795b7efb8ed8a0724ab5d2fa2cb6d5a3559033edd9bcdfefa76",
+    "profile_inkling_serving_peak.py": "582fe7ebb2745d49100ada6c956f0d3acbab08f870af83cdf75e02748dfc2cd3",
+    "convergence_infra_engine.py": "2d46fa57de3b19669ce72a648c1606e8ff42be83ded2dc98f26f3f4478a6c15a",
+    "bench_serving_budget.py": "c5581e1acd66d447cbbc6290084d381c6c429f392de70e43d5a913f97d320f34",
+    "kv_rounds.py": "702f8686727ddaaaa9909b14e63d83ea142b0df5c5a2e34544d1e2abea78c0ee",
+    "gpu_activity.py": "3c4460d10a1018abcdbb63752c0a6990371ee4a950acb8658ca075d09f0f5461"
+  },
+  "load_gpu_activity": {
+    "pid": 212069,
+    "interval_seconds": 0.25,
+    "samples": 63,
+    "peak_device_used_bytes": 58280968192,
+    "peak_own_used_bytes": 57638125568,
+    "foreign_samples": []
+  },
+  "measurement_policy": {
+    "confirmation_repeats": 1,
+    "primary_repeat": 0,
+    "changed_unix": 1796599513.715906,
+    "reason": "User authorized dropping additional confirmation repeats to reduce runtime.",
+    "preserved": "All completed repeats remain on disk. Every primary operating point uses repeat zero, including points completed before this change.",
+    "unchanged": [
+      "model-specific budgets",
+      "four methods",
+      "concurrency search",
+      "calibration pool",
+      "evaluation pool",
+      "minimum timed duration",
+      "Inkling diagnostics and output-cap controls"
+    ],
+    "transition_script_sha256": "e3c416f419b72d5a1ccefd824212c27cc4fad75042f409cb527f98188e2cccb5"
+  },
+  "parameter_bytes": 52816984064
+}

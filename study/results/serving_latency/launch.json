@@ -1,0 +1,22 @@
+{
+  "pid": 193100,
+  "report_pid": 193101,
+  "started_unix": 1796616866.366743,
+  "gpu_owner_watch_pid": 326711,
+  "recovery_pid": 267470,
+  "recovery_started_unix": 1796629194.0998273,
+  "supplemental_pid": 375492,
+  "supplemental_started_unix": 1796633341.7799346,
+  "supplemental_command": [
+    "/tmp/lr-supp/e1/bin/python",
+    "-u",
+    "/ossfs/workspace/LoopReasoning/study/run_latency_serving.py",
+    "--gpus",
+    "0,1",
+    "--models",
+    "ouro-1.4b,parcae-770m",
+    "--status-file",
+    "supplemental_run_status.json"
+  ],
+  "supplemental_driver_sha256": "4c3a7c2707c746d582bf057c41571ce2038cac9cf1e6ca617947e1e513c4d606"
+}

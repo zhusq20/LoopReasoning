@@ -1,0 +1,2304 @@
+{
+  "model": "ouro-1.4b",
+  "budget_gib": 55,
+  "gpu": "8dde8cfa-d08a-20aa-6f26-d2defccabb60",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "57d42a43af9e23a294abfd7b66514734f21007dc7e48137f6bad6a9297ea4f0f",
+  "arm": "shared",
+  "batch": 134,
+  "order": [
+    260,
+    740,
+    406,
+    85,
+    218,
+    369,
+    1092,
+    758,
+    83,
+    606,
+    641,
+    796,
+    489,
+    749,
+    89,
+    1240,
+    958,
+    92,
+    394,
+    1227,
+    1205,
+    151,
+    994,
+    300,
+    9,
+    262,
+    498,
+    1,
+    786,
+    4,
+    327,
+    318,
+    438,
+    747,
+    1292,
+    97,
+    503,
+    495,
+    46,
+    42,
+    892,
+    361,
+    471,
+    130,
+    714,
+    468,
+    74,
+    1288,
+    1239,
+    203,
+    1291,
+    534,
+    1266,
+    309,
+    1312,
+    466,
+    1136,
+    707,
+    47,
+    736,
+    629,
+    273,
+    434,
+    931,
+    1228,
+    661,
+    789,
+    799,
+    560,
+    633,
+    54,
+    1108,
+    11,
+    353,
+    717,
+    858,
+    984,
+    77,
+    1144,
+    1294,
+    881,
+    1236,
+    17,
+    64,
+    1176,
+    603,
+    244,
+    752,
+    792,
+    288,
+    1199,
+    694,
+    625,
+    1002,
+    1122,
+    268,
+    957,
+    1023,
+    1244,
+    171,
+    513,
+    500,
+    477,
+    894,
+    111,
+    352,
+    610,
+    139,
+    695,
+    581,
+    1202,
+    337,
+    1146,
+    508,
+    949,
+    250,
+    1031,
+    424,
+    867,
+    486,
+    127,
+    385,
+    511,
+    98,
+    1016,
+    586,
+    540,
+    383,
+    365,
+    187,
+    241,
+    1271,
+    1148,
+    1219,
+    612,
+    1024,
+    996,
+    602,
+    1102,
+    392,
+    45,
+    249,
+    225,
+    1212,
+    125,
+    104,
+    323,
+    826,
+    1192,
+    832,
+    1060,
+    1105,
+    248,
+    742,
+    546,
+    141,
+    916,
+    656,
+    1131,
+    37,
+    458,
+    63,
+    1032,
+    1109,
+    899,
+    329,
+    209,
+    470,
+    474,
+    138,
+    613,
+    295,
+    617,
+    1281,
+    1186,
+    844,
+    869,
+    1216,
+    179,
+    1152,
+    1250,
+    24,
+    228,
+    934,
+    912,
+    697,
+    588,
+    505,
+    849,
+    539,
+    928,
+    643,
+    953,
+    841,
+    23,
+    1101,
+    915,
+    1285,
+    79,
+    108,
+    2,
+    597,
+    558,
+    738,
+    520,
+    370,
+    1209,
+    1217,
+    851,
+    821,
+    823,
+    889,
+    479,
+    350,
+    904,
+    1104,
+    379,
+    935,
+    1053,
+    358,
+    1074,
+    831,
+    805,
+    745,
+    744,
+    611,
+    548,
+    1316,
+    420,
+    497,
+    975,
+    1124,
+    325,
+    737,
+    103,
+    1095,
+    870,
+    65,
+    787,
+    442,
+    194,
+    48,
+    843,
+    91,
+    607,
+    549,
+    533,
+    1224,
+    644,
+    252,
+    621,
+    261,
+    963,
+    185,
+    452,
+    1184
+  ],
+  "peak_bytes": 58488389632,
+  "slot_bytes": 402653184,
+  "tail_slot_bytes": 50331648,
+  "reserved_bytes": 57640222720,
+  "outside_bytes": 848166912,
+  "feasible": true,
+  "seconds": 12.033092848956585,
+  "tokens": 15029,
+  "requests": 155,
+  "ticks": 111,
+  "first_arrival": 434,
+  "next_arrival": 589,
+  "start_slots": [
+    [
+      394,
+      30
+    ],
+    [
+      365,
+      49
+    ],
+    [
+      384,
+      39
+    ],
+    [
+      261,
+      126
+    ],
+    [
+      304,
+      92
+    ],
+    [
+      406,
+      22
+    ],
+    [
+      389,
+      34
+    ],
+    [
+      360,
+      55
+    ],
+    [
+      366,
+      49
+    ],
+    [
+      289,
+      104
+    ],
+    [
+      337,
+      71
+    ],
+    [
+      358,
+      57
+    ],
+    [
+      404,
+      23
+    ],
+    [
+      265,
+      121
+    ],
+    [
+      266,
+      121
+    ],
+    [
+      378,
+      42
+    ],
+    [
+      403,
+      25
+    ],
+    [
+      387,
+      35
+    ],
+    [
+      336,
+      72
+    ],
+    [
+      338,
+      69
+    ],
+    [
+      413,
+      14
+    ],
+    [
+      420,
+      11
+    ],
+    [
+      361,
+      55
+    ],
+    [
+      302,
+      95
+    ],
+    [
+      417,
+      12
+    ],
+    [
+      424,
+      7
+    ],
+    [
+      354,
+      59
+    ],
+    [
+      316,
+      84
+    ],
+    [
+      342,
+      67
+    ],
+    [
+      357,
+      58
+    ],
+    [
+      396,
+      29
+    ],
+    [
+      330,
+      76
+    ],
+    [
+      331,
+      76
+    ],
+    [
+      350,
+      61
+    ],
+    [
+      308,
+      89
+    ],
+    [
+      223,
+      149
+    ],
+    [
+      288,
+      105
+    ],
+    [
+      372,
+      46
+    ],
+    [
+      385,
+      37
+    ],
+    [
+      321,
+      79
+    ],
+    [
+      408,
+      18
+    ],
+    [
+      397,
+      29
+    ],
+    [
+      376,
+      43
+    ],
+    [
+      334,
+      75
+    ],
+    [
+      414,
+      14
+    ],
+    [
+      409,
+      17
+    ],
+    [
+      332,
+      76
+    ],
+    [
+      418,
+      12
+    ],
+    [
+      344,
+      66
+    ],
+    [
+      386,
+      37
+    ],
+    [
+      291,
+      103
+    ],
+    [
+      138,
+      208
+    ],
+    [
+      429,
+      2
+    ],
+    [
+      381,
+      40
+    ],
+    [
+      422,
+      8
+    ],
+    [
+      341,
+      68
+    ],
+    [
+      379,
+      41
+    ],
+    [
+      272,
+      115
+    ],
+    [
+      271,
+      119
+    ],
+    [
+      411,
+      15
+    ],
+    [
+      421,
+      11
+    ],
+    [
+      423,
+      8
+    ],
+    [
+      398,
+      29
+    ],
+    [
+      415,
+      14
+    ],
+    [
+      427,
+      4
+    ],
+    [
+      335,
+      74
+    ],
+    [
+      382,
+      40
+    ],
+    [
+      277,
+      113
+    ],
+    [
+      369,
+      47
+    ],
+    [
+      399,
+      29
+    ],
+    [
+      305,
+      92
+    ],
+    [
+      412,
+      15
+    ],
+    [
+      317,
+      83
+    ],
+    [
+      377,
+      43
+    ],
+    [
+      303,
+      94
+    ],
+    [
+      428,
+      3
+    ],
+    [
+      410,
+      16
+    ],
+    [
+      407,
+      21
+    ],
+    [
+      426,
+      5
+    ],
+    [
+      348,
+      62
+    ],
+    [
+      430,
+      1
+    ],
+    [
+      405,
+      23
+    ],
+    [
+      252,
+      131
+    ],
+    [
+      393,
+      31
+    ],
+    [
+      355,
+      59
+    ],
+    [
+      353,
+      60
+    ],
+    [
+      363,
+      52
+    ],
+    [
+      400,
+      28
+    ],
+    [
+      362,
+      53
+    ],
+    [
+      343,
+      67
+    ],
+    [
+      388,
+      35
+    ],
+    [
+      375,
+      44
+    ],
+    [
+      380,
+      41
+    ],
+    [
+      286,
+      106
+    ],
+    [
+      364,
+      50
+    ],
+    [
+      370,
+      47
+    ],
+    [
+      314,
+      85
+    ],
+    [
+      225,
+      147
+    ],
+    [
+      401,
+      27
+    ],
+    [
+      346,
+      63
+    ],
+    [
+      347,
+      63
+    ],
+    [
+      359,
+      57
+    ],
+    [
+      391,
+      33
+    ],
+    [
+      431,
+      1
+    ],
+    [
+      318,
+      82
+    ],
+    [
+      432,
+      1
+    ],
+    [
+      329,
+      77
+    ],
+    [
+      301,
+      97
+    ],
+    [
+      340,
+      69
+    ],
+    [
+      368,
+      48
+    ],
+    [
+      392,
+      32
+    ],
+    [
+      383,
+      40
+    ],
+    [
+      349,
+      62
+    ],
+    [
+      367,
+      49
+    ],
+    [
+      315,
+      85
+    ],
+    [
+      390,
+      34
+    ],
+    [
+      433,
+      1
+    ],
+    [
+      221,
+      151
+    ],
+    [
+      395,
+      30
+    ],
+    [
+      217,
+      155
+    ],
+    [
+      373,
+      46
+    ],
+    [
+      298,
+      101
+    ],
+    [
+      351,
+      61
+    ],
+    [
+      232,
+      144
+    ],
+    [
+      322,
+      79
+    ],
+    [
+      297,
+      102
+    ],
+    [
+      425,
+      6
+    ],
+    [
+      246,
+      135
+    ],
+    [
+      356,
+      59
+    ],
+    [
+      416,
+      14
+    ],
+    [
+      402,
+      26
+    ],
+    [
+      371,
+      47
+    ],
+    [
+      345,
+      65
+    ],
+    [
+      419,
+      12
+    ]
+  ],
+  "end_slots": [
+    [
+      394,
+      141
+    ],
+    [
+      499,
+      61
+    ],
+    [
+      460,
+      94
+    ],
+    [
+      582,
+      3
+    ],
+    [
+      560,
+      23
+    ],
+    [
+      528,
+      42
+    ],
+    [
+      583,
+      3
+    ],
+    [
+      506,
+      57
+    ],
+    [
+      543,
+      32
+    ],
+    [
+      544,
+      32
+    ],
+    [
+      485,
+      69
+    ],
+    [
+      466,
+      91
+    ],
+    [
+      572,
+      15
+    ],
+    [
+      522,
+      50
+    ],
+    [
+      500,
+      61
+    ],
+    [
+      456,
+      96
+    ],
+    [
+      567,
+      18
+    ],
+    [
+      535,
+      37
+    ],
+    [
+      336,
+      183
+    ],
+    [
+      512,
+      55
+    ],
+    [
+      480,
+      74
+    ],
+    [
+      579,
+      4
+    ],
+    [
+      443,
+      104
+    ],
+    [
+      557,
+      26
+    ],
+    [
+      417,
+      123
+    ],
+    [
+      514,
+      54
+    ],
+    [
+      584,
+      3
+    ],
+    [
+      529,
+      42
+    ],
+    [
+      515,
+      54
+    ],
+    [
+      526,
+      45
+    ],
+    [
+      525,
+      46
+    ],
+    [
+      531,
+      41
+    ],
+    [
+      549,
+      31
+    ],
+    [
+      517,
+      52
+    ],
+    [
+      507,
+      57
+    ],
+    [
+      551,
+      29
+    ],
+    [
+      537,
+      36
+    ],
+    [
+      372,
+      157
+    ],
+    [
+      540,
+      35
+    ],
+    [
+      474,
+      85
+    ],
+    [
+      534,
+      39
+    ],
+    [
+      568,
+      18
+    ],
+    [
+      564,
+      20
+    ],
+    [
+      467,
+      91
+    ],
+    [
+      575,
+      11
+    ],
+    [
+      510,
+      56
+    ],
+    [
+      332,
+      187
+    ],
+    [
+      538,
+      36
+    ],
+    [
+      561,
+      21
+    ],
+    [
+      462,
+      93
+    ],
+    [
+      555,
+      27
+    ],
+    [
+      491,
+      64
+    ],
+    [
+      429,
+      113
+    ],
+    [
+      587,
+      2
+    ],
+    [
+      573,
+      14
+    ],
+    [
+      518,
+      52
+    ],
+    [
+      479,
+      75
+    ],
+    [
+      468,
+      91
+    ],
+    [
+      492,
+      64
+    ],
+    [
+      411,
+      126
+    ],
+    [
+      519,
+      52
+    ],
+    [
+      511,
+      56
+    ],
+    [
+      463,
+      93
+    ],
+    [
+      415,
+      125
+    ],
+    [
+      427,
+      115
+    ],
+    [
+      335,
+      185
+    ],
+    [
+      545,
+      32
+    ],
+    [
+      556,
+      27
+    ],
+    [
+      457,
+      96
+    ],
+    [
+      536,
+      37
+    ],
+    [
+      477,
+      79
+    ],
+    [
+      580,
+      4
+    ],
+    [
+      578,
+      7
+    ],
+    [
+      489,
+      65
+    ],
+    [
+      558,
+      26
+    ],
+    [
+      546,
+      32
+    ],
+    [
+      554,
+      28
+    ],
+    [
+      407,
+      132
+    ],
+    [
+      547,
+      32
+    ],
+    [
+      542,
+      33
+    ],
+    [
+      548,
+      32
+    ],
+    [
+      569,
+      18
+    ],
+    [
+      252,
+      242
+    ],
+    [
+      481,
+      74
+    ],
+    [
+      523,
+      50
+    ],
+    [
+      588,
+      1
+    ],
+    [
+      469,
+      91
+    ],
+    [
+      493,
+      64
+    ],
+    [
+      505,
+      58
+    ],
+    [
+      552,
+      29
+    ],
+    [
+      570,
+      18
+    ],
+    [
+      571,
+      17
+    ],
+    [
+      380,
+      152
+    ],
+    [
+      521,
+      51
+    ],
+    [
+      562,
+      21
+    ],
+    [
+      446,
+      103
+    ],
+    [
+      504,
+      59
+    ],
+    [
+      585,
+      3
+    ],
+    [
+      559,
+      24
+    ],
+    [
+      508,
+      57
+    ],
+    [
+      539,
+      36
+    ],
+    [
+      359,
+      168
+    ],
+    [
+      574,
+      13
+    ],
+    [
+      431,
+      112
+    ],
+    [
+      553,
+      29
+    ],
+    [
+      532,
+      41
+    ],
+    [
+      533,
+      40
+    ],
+    [
+      490,
+      65
+    ],
+    [
+      501,
+      61
+    ],
+    [
+      516,
+      54
+    ],
+    [
+      530,
+      42
+    ],
+    [
+      550,
+      30
+    ],
+    [
+      524,
+      48
+    ],
+    [
+      488,
+      67
+    ],
+    [
+      484,
+      70
+    ],
+    [
+      541,
+      35
+    ],
+    [
+      433,
+      112
+    ],
+    [
+      494,
+      64
+    ],
+    [
+      498,
+      62
+    ],
+    [
+      563,
+      21
+    ],
+    [
+      520,
+      52
+    ],
+    [
+      487,
+      69
+    ],
+    [
+      495,
+      64
+    ],
+    [
+      483,
+      71
+    ],
+    [
+      586,
+      3
+    ],
+    [
+      473,
+      87
+    ],
+    [
+      566,
+      19
+    ],
+    [
+      527,
+      45
+    ],
+    [
+      502,
+      60
+    ],
+    [
+      565,
+      20
+    ],
+    [
+      513,
+      55
+    ],
+    [
+      576,
+      8
+    ],
+    [
+      581,
+      4
+    ],
+    [
+      577,
+      8
+    ]
+  ],
+  "proposed": 0,
+  "accepted": 0,
+  "repair_row_ticks": 0,
+  "completions": [
+    {
+      "serial": 246,
+      "item": 533,
+      "length": 136,
+      "reason": "boundary"
+    },
+    {
+      "serial": 338,
+      "item": 17,
+      "length": 72,
+      "reason": "boundary"
+    },
+    {
+      "serial": 266,
+      "item": 641,
+      "length": 125,
+      "reason": "boundary"
+    },
+    {
+      "serial": 344,
+      "item": 792,
+      "length": 70,
+      "reason": "boundary"
+    },
+    {
+      "serial": 345,
+      "item": 288,
+      "length": 69,
+      "reason": "boundary"
+    },
+    {
+      "serial": 291,
+      "item": 97,
+      "length": 108,
+      "reason": "boundary"
+    },
+    {
+      "serial": 349,
+      "item": 1002,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 330,
+      "item": 717,
+      "length": 82,
+      "reason": "boundary"
+    },
+    {
+      "serial": 315,
+      "item": 736,
+      "length": 92,
+      "reason": "boundary"
+    },
+    {
+      "serial": 361,
+      "item": 352,
+      "length": 63,
+      "reason": "boundary"
+    },
+    {
+      "serial": 385,
+      "item": 187,
+      "length": 45,
+      "reason": "boundary"
+    },
+    {
+      "serial": 367,
+      "item": 337,
+      "length": 57,
+      "reason": "boundary"
+    },
+    {
+      "serial": 370,
+      "item": 949,
+      "length": 56,
+      "reason": "boundary"
+    },
+    {
+      "serial": 318,
+      "item": 434,
+      "length": 92,
+      "reason": "boundary"
+    },
+    {
+      "serial": 217,
+      "item": 935,
+      "length": 165,
+      "reason": "boundary"
+    },
+    {
+      "serial": 223,
+      "item": 745,
+      "length": 160,
+      "reason": "boundary"
+    },
+    {
+      "serial": 221,
+      "item": 831,
+      "length": 163,
+      "reason": "boundary"
+    },
+    {
+      "serial": 331,
+      "item": 858,
+      "length": 89,
+      "reason": "boundary"
+    },
+    {
+      "serial": 348,
+      "item": 625,
+      "length": 75,
+      "reason": "boundary"
+    },
+    {
+      "serial": 343,
+      "item": 752,
+      "length": 80,
+      "reason": "boundary"
+    },
+    {
+      "serial": 289,
+      "item": 747,
+      "length": 118,
+      "reason": "boundary"
+    },
+    {
+      "serial": 388,
+      "item": 1148,
+      "length": 49,
+      "reason": "boundary"
+    },
+    {
+      "serial": 378,
+      "item": 511,
+      "length": 58,
+      "reason": "boundary"
+    },
+    {
+      "serial": 369,
+      "item": 508,
+      "length": 63,
+      "reason": "boundary"
+    },
+    {
+      "serial": 376,
+      "item": 127,
+      "length": 60,
+      "reason": "boundary"
+    },
+    {
+      "serial": 347,
+      "item": 694,
+      "length": 80,
+      "reason": "boundary"
+    },
+    {
+      "serial": 384,
+      "item": 365,
+      "length": 57,
+      "reason": "boundary"
+    },
+    {
+      "serial": 390,
+      "item": 612,
+      "length": 52,
+      "reason": "boundary"
+    },
+    {
+      "serial": 386,
+      "item": 241,
+      "length": 56,
+      "reason": "boundary"
+    },
+    {
+      "serial": 398,
+      "item": 225,
+      "length": 48,
+      "reason": "boundary"
+    },
+    {
+      "serial": 375,
+      "item": 486,
+      "length": 64,
+      "reason": "boundary"
+    },
+    {
+      "serial": 304,
+      "item": 1239,
+      "length": 113,
+      "reason": "boundary"
+    },
+    {
+      "serial": 358,
+      "item": 477,
+      "length": 78,
+      "reason": "boundary"
+    },
+    {
+      "serial": 334,
+      "item": 1144,
+      "length": 96,
+      "reason": "boundary"
+    },
+    {
+      "serial": 272,
+      "item": 958,
+      "length": 136,
+      "reason": "boundary"
+    },
+    {
+      "serial": 363,
+      "item": 139,
+      "length": 73,
+      "reason": "boundary"
+    },
+    {
+      "serial": 277,
+      "item": 151,
+      "length": 135,
+      "reason": "boundary"
+    },
+    {
+      "serial": 286,
+      "item": 327,
+      "length": 131,
+      "reason": "boundary"
+    },
+    {
+      "serial": 364,
+      "item": 695,
+      "length": 75,
+      "reason": "boundary"
+    },
+    {
+      "serial": 297,
+      "item": 361,
+      "length": 127,
+      "reason": "boundary"
+    },
+    {
+      "serial": 321,
+      "item": 661,
+      "length": 106,
+      "reason": "boundary"
+    },
+    {
+      "serial": 419,
+      "item": 1109,
+      "length": 39,
+      "reason": "boundary"
+    },
+    {
+      "serial": 265,
+      "item": 606,
+      "length": 153,
+      "reason": "boundary"
+    },
+    {
+      "serial": 305,
+      "item": 203,
+      "length": 125,
+      "reason": "boundary"
+    },
+    {
+      "serial": 322,
+      "item": 789,
+      "length": 115,
+      "reason": "boundary"
+    },
+    {
+      "serial": 379,
+      "item": 98,
+      "length": 78,
+      "reason": "boundary"
+    },
+    {
+      "serial": 413,
+      "item": 656,
+      "length": 52,
+      "reason": "boundary"
+    },
+    {
+      "serial": 393,
+      "item": 602,
+      "length": 69,
+      "reason": "boundary"
+    },
+    {
+      "serial": 317,
+      "item": 273,
+      "length": 123,
+      "reason": "boundary"
+    },
+    {
+      "serial": 232,
+      "item": 325,
+      "length": 185,
+      "reason": "boundary"
+    },
+    {
+      "serial": 442,
+      "item": 588,
+      "length": 36,
+      "reason": "boundary"
+    },
+    {
+      "serial": 337,
+      "item": 1236,
+      "length": 114,
+      "reason": "boundary"
+    },
+    {
+      "serial": 381,
+      "item": 586,
+      "length": 83,
+      "reason": "boundary"
+    },
+    {
+      "serial": 298,
+      "item": 471,
+      "length": 144,
+      "reason": "boundary"
+    },
+    {
+      "serial": 445,
+      "item": 539,
+      "length": 38,
+      "reason": "boundary"
+    },
+    {
+      "serial": 377,
+      "item": 385,
+      "length": 90,
+      "reason": "boundary"
+    },
+    {
+      "serial": 301,
+      "item": 468,
+      "length": 144,
+      "reason": "boundary"
+    },
+    {
+      "serial": 138,
+      "item": 1102,
+      "length": 256,
+      "reason": "limit"
+    },
+    {
+      "serial": 271,
+      "item": 1240,
+      "length": 167,
+      "reason": "boundary"
+    },
+    {
+      "serial": 400,
+      "item": 125,
+      "length": 76,
+      "reason": "boundary"
+    },
+    {
+      "serial": 450,
+      "item": 23,
+      "length": 37,
+      "reason": "boundary"
+    },
+    {
+      "serial": 351,
+      "item": 268,
+      "length": 109,
+      "reason": "boundary"
+    },
+    {
+      "serial": 389,
+      "item": 1219,
+      "length": 83,
+      "reason": "boundary"
+    },
+    {
+      "serial": 353,
+      "item": 1023,
+      "length": 110,
+      "reason": "boundary"
+    },
+    {
+      "serial": 395,
+      "item": 392,
+      "length": 80,
+      "reason": "boundary"
+    },
+    {
+      "serial": 365,
+      "item": 581,
+      "length": 100,
+      "reason": "boundary"
+    },
+    {
+      "serial": 436,
+      "item": 1250,
+      "length": 48,
+      "reason": "boundary"
+    },
+    {
+      "serial": 340,
+      "item": 1176,
+      "length": 120,
+      "reason": "boundary"
+    },
+    {
+      "serial": 356,
+      "item": 513,
+      "length": 111,
+      "reason": "boundary"
+    },
+    {
+      "serial": 354,
+      "item": 1244,
+      "length": 112,
+      "reason": "boundary"
+    },
+    {
+      "serial": 314,
+      "item": 47,
+      "length": 138,
+      "reason": "boundary"
+    },
+    {
+      "serial": 362,
+      "item": 610,
+      "length": 107,
+      "reason": "boundary"
+    },
+    {
+      "serial": 360,
+      "item": 111,
+      "length": 110,
+      "reason": "boundary"
+    },
+    {
+      "serial": 308,
+      "item": 1266,
+      "length": 144,
+      "reason": "boundary"
+    },
+    {
+      "serial": 346,
+      "item": 1199,
+      "length": 118,
+      "reason": "boundary"
+    },
+    {
+      "serial": 420,
+      "item": 899,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 409,
+      "item": 742,
+      "length": 73,
+      "reason": "boundary"
+    },
+    {
+      "serial": 423,
+      "item": 470,
+      "length": 64,
+      "reason": "boundary"
+    },
+    {
+      "serial": 435,
+      "item": 1152,
+      "length": 55,
+      "reason": "boundary"
+    },
+    {
+      "serial": 402,
+      "item": 323,
+      "length": 83,
+      "reason": "boundary"
+    },
+    {
+      "serial": 424,
+      "item": 474,
+      "length": 65,
+      "reason": "boundary"
+    },
+    {
+      "serial": 342,
+      "item": 244,
+      "length": 125,
+      "reason": "boundary"
+    },
+    {
+      "serial": 368,
+      "item": 1146,
+      "length": 106,
+      "reason": "boundary"
+    },
+    {
+      "serial": 350,
+      "item": 1122,
+      "length": 121,
+      "reason": "boundary"
+    },
+    {
+      "serial": 341,
+      "item": 603,
+      "length": 128,
+      "reason": "boundary"
+    },
+    {
+      "serial": 421,
+      "item": 329,
+      "length": 71,
+      "reason": "boundary"
+    },
+    {
+      "serial": 373,
+      "item": 424,
+      "length": 106,
+      "reason": "boundary"
+    },
+    {
+      "serial": 471,
+      "item": 1104,
+      "length": 37,
+      "reason": "boundary"
+    },
+    {
+      "serial": 476,
+      "item": 1074,
+      "length": 31,
+      "reason": "boundary"
+    },
+    {
+      "serial": 355,
+      "item": 171,
+      "length": 121,
+      "reason": "boundary"
+    },
+    {
+      "serial": 440,
+      "item": 912,
+      "length": 60,
+      "reason": "boundary"
+    },
+    {
+      "serial": 396,
+      "item": 45,
+      "length": 95,
+      "reason": "boundary"
+    },
+    {
+      "serial": 357,
+      "item": 500,
+      "length": 125,
+      "reason": "boundary"
+    },
+    {
+      "serial": 434,
+      "item": 179,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 406,
+      "item": 1060,
+      "length": 92,
+      "reason": "boundary"
+    },
+    {
+      "serial": 316,
+      "item": 629,
+      "length": 154,
+      "reason": "boundary"
+    },
+    {
+      "serial": 392,
+      "item": 996,
+      "length": 102,
+      "reason": "boundary"
+    },
+    {
+      "serial": 441,
+      "item": 697,
+      "length": 66,
+      "reason": "boundary"
+    },
+    {
+      "serial": 432,
+      "item": 869,
+      "length": 72,
+      "reason": "boundary"
+    },
+    {
+      "serial": 329,
+      "item": 353,
+      "length": 149,
+      "reason": "boundary"
+    },
+    {
+      "serial": 408,
+      "item": 248,
+      "length": 91,
+      "reason": "boundary"
+    },
+    {
+      "serial": 387,
+      "item": 1271,
+      "length": 110,
+      "reason": "boundary"
+    },
+    {
+      "serial": 399,
+      "item": 1212,
+      "length": 104,
+      "reason": "boundary"
+    },
+    {
+      "serial": 288,
+      "item": 438,
+      "length": 181,
+      "reason": "boundary"
+    },
+    {
+      "serial": 418,
+      "item": 1032,
+      "length": 88,
+      "reason": "boundary"
+    },
+    {
+      "serial": 459,
+      "item": 738,
+      "length": 60,
+      "reason": "boundary"
+    },
+    {
+      "serial": 444,
+      "item": 849,
+      "length": 70,
+      "reason": "boundary"
+    },
+    {
+      "serial": 461,
+      "item": 370,
+      "length": 60,
+      "reason": "boundary"
+    },
+    {
+      "serial": 452,
+      "item": 915,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 366,
+      "item": 1202,
+      "length": 129,
+      "reason": "boundary"
+    },
+    {
+      "serial": 454,
+      "item": 79,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 382,
+      "item": 540,
+      "length": 120,
+      "reason": "boundary"
+    },
+    {
+      "serial": 428,
+      "item": 617,
+      "length": 83,
+      "reason": "boundary"
+    },
+    {
+      "serial": 426,
+      "item": 613,
+      "length": 85,
+      "reason": "boundary"
+    },
+    {
+      "serial": 430,
+      "item": 1186,
+      "length": 81,
+      "reason": "boundary"
+    },
+    {
+      "serial": 451,
+      "item": 1101,
+      "length": 69,
+      "reason": "boundary"
+    },
+    {
+      "serial": 383,
+      "item": 383,
+      "length": 122,
+      "reason": "boundary"
+    },
+    {
+      "serial": 449,
+      "item": 841,
+      "length": 73,
+      "reason": "boundary"
+    },
+    {
+      "serial": 453,
+      "item": 1285,
+      "length": 71,
+      "reason": "boundary"
+    },
+    {
+      "serial": 447,
+      "item": 643,
+      "length": 74,
+      "reason": "boundary"
+    },
+    {
+      "serial": 410,
+      "item": 546,
+      "length": 100,
+      "reason": "boundary"
+    },
+    {
+      "serial": 439,
+      "item": 934,
+      "length": 81,
+      "reason": "boundary"
+    },
+    {
+      "serial": 470,
+      "item": 904,
+      "length": 64,
+      "reason": "boundary"
+    },
+    {
+      "serial": 302,
+      "item": 74,
+      "length": 181,
+      "reason": "boundary"
+    },
+    {
+      "serial": 303,
+      "item": 1288,
+      "length": 180,
+      "reason": "boundary"
+    },
+    {
+      "serial": 401,
+      "item": 104,
+      "length": 115,
+      "reason": "boundary"
+    },
+    {
+      "serial": 465,
+      "item": 821,
+      "length": 69,
+      "reason": "boundary"
+    },
+    {
+      "serial": 437,
+      "item": 24,
+      "length": 88,
+      "reason": "boundary"
+    },
+    {
+      "serial": 472,
+      "item": 379,
+      "length": 67,
+      "reason": "boundary"
+    },
+    {
+      "serial": 448,
+      "item": 953,
+      "length": 82,
+      "reason": "boundary"
+    },
+    {
+      "serial": 458,
+      "item": 558,
+      "length": 76,
+      "reason": "boundary"
+    },
+    {
+      "serial": 416,
+      "item": 458,
+      "length": 106,
+      "reason": "boundary"
+    },
+    {
+      "serial": 425,
+      "item": 138,
+      "length": 99,
+      "reason": "boundary"
+    },
+    {
+      "serial": 403,
+      "item": 826,
+      "length": 119,
+      "reason": "boundary"
+    },
+    {
+      "serial": 397,
+      "item": 249,
+      "length": 123,
+      "reason": "boundary"
+    },
+    {
+      "serial": 405,
+      "item": 832,
+      "length": 117,
+      "reason": "boundary"
+    },
+    {
+      "serial": 455,
+      "item": 108,
+      "length": 81,
+      "reason": "boundary"
+    },
+    {
+      "serial": 464,
+      "item": 851,
+      "length": 76,
+      "reason": "boundary"
+    },
+    {
+      "serial": 404,
+      "item": 1192,
+      "length": 120,
+      "reason": "boundary"
+    },
+    {
+      "serial": 422,
+      "item": 209,
+      "length": 106,
+      "reason": "boundary"
+    },
+    {
+      "serial": 391,
+      "item": 1024,
+      "length": 132,
+      "reason": "boundary"
+    },
+    {
+      "serial": 414,
+      "item": 1131,
+      "length": 115,
+      "reason": "boundary"
+    },
+    {
+      "serial": 371,
+      "item": 250,
+      "length": 151,
+      "reason": "boundary"
+    },
+    {
+      "serial": 475,
+      "item": 358,
+      "length": 78,
+      "reason": "boundary"
+    },
+    {
+      "serial": 482,
+      "item": 548,
+      "length": 66,
+      "reason": "boundary"
+    },
+    {
+      "serial": 509,
+      "item": 185,
+      "length": 53,
+      "reason": "boundary"
+    },
+    {
+      "serial": 412,
+      "item": 916,
+      "length": 123,
+      "reason": "boundary"
+    },
+    {
+      "serial": 438,
+      "item": 228,
+      "length": 105,
+      "reason": "boundary"
+    },
+    {
+      "serial": 261,
+      "item": 369,
+      "length": 235,
+      "reason": "boundary"
+    },
+    {
+      "serial": 496,
+      "item": 194,
+      "length": 61,
+      "reason": "boundary"
+    },
+    {
+      "serial": 503,
+      "item": 1224,
+      "length": 57,
+      "reason": "boundary"
+    },
+    {
+      "serial": 225,
+      "item": 611,
+      "length": 256,
+      "reason": "limit"
+    },
+    {
+      "serial": 478,
+      "item": 805,
+      "length": 74,
+      "reason": "boundary"
+    },
+    {
+      "serial": 486,
+      "item": 975,
+      "length": 68,
+      "reason": "boundary"
+    },
+    {
+      "serial": 497,
+      "item": 48,
+      "length": 62,
+      "reason": "boundary"
+    }
+  ],
+  "requested_min_seconds": 12,
+  "requested_min_ticks": 64,
+  "requested_min_completions": 33,
+  "started_unix": 1796612225.073223,
+  "finished_unix": 1796612268.7898757,
+  "gpu_activity": {
+    "pid": 125938,
+    "interval_seconds": 0.25,
+    "samples": 175,
+    "peak_device_used_bytes": 59121926144,
+    "peak_own_used_bytes": 58479083520,
+    "foreign_samples": []
+  }
+}

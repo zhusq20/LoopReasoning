@@ -4,6 +4,12 @@
 
 [Seven-checkpoint paper figures, English captions and LaTeX](results/infra_figures/README.md) cover shallow prediction on GSM8K and MATH-500, and four prompt and output KV layouts on 128 GSM8K questions.
 
+[同一显存预算下四种方法的峰值吞吐与并发](results/serving_budget/model_budgets/README.md) 汇总七份权重各三档预算的 84 个主实验点：每组用 256 题搜索并发、用 512 道独立题评分，持续满载，正式评测统一一次。另含 Inkling 的同并发计时、显存开销和 512-token 长度对照。[Inkling 回退原因](results/serving_budget/model_budgets/inkling_diagnosis.md) · [完整数据](results/serving_budget/model_budgets/peaks.csv)
+
+[Inkling 临时 KV 优化与同预算重测](results/serving_budget/inkling_kv_optimized_v2/README.md) 单列两份 Inkling 优化后的 24 个主实验点，保留原显存预算、题目划分和 256-token 上限，并在原诊断并发下比较前后显存与执行时间。实现直接写入最终注意力布局，删除 KV 和卷积输入的批次拼接，并利用 CUDA Graph 内存池复用临时存储。上面的七模型报告保留优化前数值。[实现与复现](results/serving_budget/inkling_kv_optimized_v2/IMPLEMENTATION.md) · [逐项前后比较](results/serving_budget/inkling_kv_optimized_v2/before_after.csv)
+
+[七模型从单请求到容量上限的吞吐与延迟补测](results/serving_latency/README.md) 已完成并通过审计：四种方法在统一 120 GiB 预算下测量 393 个负载点，形成 186 组同并发对照。每点同时记录吞吐、首 token 延迟、逐 token 延迟和整条回答延迟，同一批 128 道题全部完成后统计分位数。报告同时比较相同并发与达到目标吞吐时的延迟。[新版图表](results/serving_latency/figures_readable/README.md) 将四种方法分到独立子图，并分别展示完整 KV、共享 KV 下的百分比收益，附英文图注和 LaTeX。[结果解读](results/serving_latency/INTERPRETATION.md) · [完整数据](results/serving_latency/metrics.csv) · [冻结协议](results/serving_latency/protocol.json)
+
 
 [逐模型选择草拟深度及纯解码收益](CONVERGENCE_INFRA_zh.md) 比较 16 道校准题选出的轮数在 32 道留出题上的接受率、每 T 个串行循环步产生的 token 数和解码加速。同一批 128 道 GSM8K 另测每轮独立、只共享生成历史、只共享题文和两者均共享四种配置，比较终答准确率与实际注意力 KV 显存。[草拟深度数据](results/draft_depth/README.md) · [四种 KV 配置及逐题数据](results/infra_figures/README.md#terminal-kv-sharing)
 

@@ -1,0 +1,21 @@
+{
+  "model": "ouro-1.4b",
+  "budget_gib": 120,
+  "gpu": "78b7146d-0591-d550-c4b6-92e80cf27a13",
+  "cap": 256,
+  "protocol_hash": "524ba3fa6bd829d3675c98b1566707ddb674d3aca19cb36cd218c559c99dd2bf",
+  "arm": "spec",
+  "batch": 237,
+  "feasible": false,
+  "reason": "allocator OOM",
+  "started_unix": 1796633431.4886584,
+  "finished_unix": 1796633431.982006,
+  "gpu_activity": {
+    "pid": 380104,
+    "interval_seconds": 0.25,
+    "samples": 3,
+    "peak_device_used_bytes": 129057751040,
+    "peak_own_used_bytes": 128414908416,
+    "foreign_samples": []
+  }
+}
