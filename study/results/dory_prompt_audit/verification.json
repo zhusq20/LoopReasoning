@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "direct_integer_answers": 11424,
+  "reference_paired_rows": 1584,
+  "rollout_positions": 2048,
+  "source_manifests_match": true,
+  "summaries_recomputed": true,
+  "artifacts": {
+    "alignment.json": "7ca4c3c31da0e9eb84f017a376fdd09e487f151455e9cbb51335f55cd03df499",
+    "direct_extra_newline.json.gz": "f335bebf519f6599e25a71c2e5cb4d784476067769f7c138f09414b5e696e28d",
+    "direct_native_boundary.json.gz": "683699104f2f76dd0cace89ef49775b255f174f048742db4f7fd5957be0c865e",
+    "direct_summary.csv": "8cea435078ff60675c1f548f46854773e0a5dbca8b473c378ce5ef485b994749",
+    "extra_newline/dory1.0-4b-bf16_rollout.jsonl.gz": "c066c0fbff47c08cd06e1d9f6c45064d49d1480247d25bec8184386a1b37790a",
+    "native_boundary/dory1.0-4b-bf16_rollout.jsonl.gz": "6ba741712217b21c14bf1128953cb2f244ceb4c1444e01cc8423e5a4e39172ee",
+    "reference_positions.csv": "673788e39f7869cd2ba0066b671299b3322b4f16050ee4781bb460354dd41275",
+    "rollout_summary.csv": "ef45c4dfc655baea4bfcf12fe4b77b133e28ead0cc9796c952c72ce53a2d97be",
+    "run.json": "aeea91ddb7859f4dbf2dda5330e66efb9d31ba88a9ae790eeeddb2f54b4df866",
+    "templates_and_positions.json": "3017ef6e06cb62977fd4d0a1ecfac22f2ae51f52880e2993bffa4abdc0059c4a"
+  }
+}

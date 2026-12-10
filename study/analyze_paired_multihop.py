@@ -14,6 +14,7 @@ DEPTHS = {
     "ouro-2.6b": 4,
     "huginn-0125": 32,
     "parcae-770m": 8,
+    "dory1.0-4b-bf16": 2,
     "tml-d24-varloop-research": 5,
     "inkling-2-mini": 3,
 }
@@ -235,16 +236,20 @@ def main():
             if hop:
                 old = archive[
                     (archive.model == model) & (archive.k == hop) & (archive.depth == r)
-                ].iloc[0]
-                checks.append(
-                    dict(
-                        model=model,
-                        hop=hop,
-                        archive=old.accuracy,
-                        rerun=compare,
-                        difference=compare - old.accuracy,
+                ]
+                # Dory has no independent historical fact-chain run to compare.
+                # Its later addition to the hop table is derived from this run.
+                if model != "dory1.0-4b-bf16":
+                    old = old.iloc[0]
+                    checks.append(
+                        dict(
+                            model=model,
+                            hop=hop,
+                            archive=old.accuracy,
+                            rerun=compare,
+                            difference=compare - old.accuracy,
+                        )
                     )
-                )
         gain = (end.ok - ref.ok).to_numpy()
         flips = end.pred.ne(ref.pred).astype(int).to_numpy()
         for hop in [0, 2, 3, 4]:
@@ -290,6 +295,8 @@ def main():
             )
         second = comp[comp.loop.eq(2)].set_index("case_id").loc[ref.index]
         for window, early, late in [("2_to_R", second, ref), ("R_to_2R", ref, end)]:
+            if window == "2_to_R" and r == 2:
+                continue  # No prediction interval exists when R is already loop 2.
             prospective.extend(
                 prospective_effects(model, window, early, late, resamples)
             )

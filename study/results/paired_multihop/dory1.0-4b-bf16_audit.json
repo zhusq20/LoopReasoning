@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "baseline_commit": "2bc6fe6ab8532a0730287131a4e89f22ad2fd466",
+  "dataset_sha256": "fcff897df73d8809681e4e78ccce4db2fd6f51c97798edac7401a0d1ac1a6009",
+  "prompts": 1084,
+  "rows": 31616,
+  "composed_rows": 28160,
+  "control_rows": 3456,
+  "unchanged_original_raw_sha256": {
+    "ouro-1.4b": "8dece0c05c8ff98dc4cdbda5b2363d8a62b6c5748236af346d5380d6eab3d115",
+    "ouro-2.6b": "233ca07634649beea430c0fb7ea9b54638b3cf81a263d96fc99c713ea911b13c",
+    "huginn-0125": "485b346860fc5cf98f05f3405f45503b76e2f9172358d7d96c5907a995a8e8e8",
+    "parcae-770m": "e6c3f0898dd36d198b89680b2d2d1d83fb9ab174320819ade21b6e909f065307",
+    "tml-d24-varloop-research": "086cd9132e117076dfdc12ca7f4f4fa0573f05b6d2b32ac965f3355d80b7c698",
+    "inkling-2-mini": "47fdd9a9b4df7f2591a635dd4475bb224048a55644bee3272b6ef54fe2c882df"
+  },
+  "unchanged_original_summary_tables": [
+    "trajectories",
+    "thresholds",
+    "reference",
+    "prospective",
+    "transitions",
+    "archive_check",
+    "online_stops",
+    "early_contraction",
+    "known_components"
+  ],
+  "original_hop_rows_preserved": true,
+  "new_hop_rows": 12,
+  "native_logit_checks": "exact at loops 1, 2, 4, 128 on four prompts",
+  "independent_reference_predictions_matching": 1084,
+  "unrestricted_letter_top1": 1082,
+  "unrestricted_letter_top1_composed": 218,
+  "cross_checkpoint_weights": 7,
+  "dory_2_to_R": "omitted: identical endpoints"
+}

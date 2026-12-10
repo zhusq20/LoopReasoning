@@ -1,5 +1,7 @@
 # 冻结 Looped LM 的深度实验
 
+[Dory 提示与读出审计](DORY_PROMPT_AUDIT_zh.md) 区分官方模板换行与手动追加换行，核对历史位置并提供有无换行的配对复测；同时列出新增 fact chain 的 1,084 个提示、31,616 条正式观测及诊断数据。
+
 [第五节计划：轮内和轮间，共享层各干什么，和普通 LLM 差多少](SECTION5_LAYER_LOOP_PLAN_zh.md) 已启动。[本次实验报告](results/section5_grid/README.md)与[逐模型进度](results/section5_grid/progress.csv)记录正式测量。它在七份发布权重和三份普通 LLM 的每次层执行上量注意力、更新幅度和跳过后的损失变化。[先导核对](results/section5_grid/prelim/README.md)
 
 [Seven-checkpoint paper figures, English captions and LaTeX](results/infra_figures/README.md) cover shallow prediction on GSM8K and MATH-500, and four prompt and output KV layouts on 128 GSM8K questions.
@@ -146,13 +148,15 @@ Parcae 的独立长期复核命令为 `PYTHONPATH=/tmp/lk_parcae/src "$PY" study
 
 ## 收敛速度与能力的检查点层面关联
 
-[同题扩展与二维预算实验](MULTIHOP_CONVERGENCE_AND_BUDGETS_zh.md) 在 220 道 MQuAKE 题上逐轮同步测状态与答案，并比较可变 Inkling 在真实草稿和固定题后点号下的深度收益。
+[同题扩展与二维预算实验](MULTIHOP_CONVERGENCE_AND_BUDGETS_zh.md) 在七份发布权重（含 Dory）和同一批 220 道 MQuAKE 题上逐轮同步测状态与答案，并比较可变 Inkling 在真实草稿和固定题后点号下的深度收益。
 
 [关联报告](CONVERGENCE_ASSOCIATION_zh.md) 统一比较参考轮数 R 与 2R。固定版 Inkling 的补充同题推理使用 `inkling_batch.py --model inkling-2-mini --model-path "$fixed" --batch 12 --dataset DATASET`，依次取 `pilot_arc`、`csqa`、`fictional1000` 和 `natural_chains`。数值复核使用 `--batch 1 --dataset regular_check`。固定版探针使用 `inkling_probe_bank.py --model inkling-2-mini --model-path "$fixed"` 和 `bank_readout.py --model inkling-2-mini`。随后运行 `depth_association.py`、`association_checks.py` 和 `plot_depth_association.py` 生成统计表、复核表和图。相关表中速度全部按“越快越大”编码，`t05` 是 5% 受限平均时间的负数，`t05_passes` 给出原始正轮数。
 
 ## 按题目跳数比较停止深度
 
 [逐跳报告](KHOP_zh.md) 使用合成查表的 1–10 跳，以及 MQuAKE 编辑前事实链的 2、3、4 跳。运行 `study/natural_khop.py` 生成真实题和单事实、已给桥接事实两个对照。随后按照各模型原有权重路径、环境和入口，将数据集参数设为 `--dataset natural_khop`。六份输出齐全后运行 `study/score_khop.py` 生成逐跳准确率、与同题参考深度比较的配对区间以及探索性相关。运行 `study/plot_khop.py` 用存档的官方图表数值和本地贪心解码逐跳正确率生成对照图。
+
+Dory 的补测复用保存的 `study/data/natural_khop.jsonl`，不重新抽题。先运行 `paired_multihop_convergence.py dory1.0-4b-bf16 "$DORY_WEIGHTS" --check-only`，再去掉该参数、加 `--batch 8` 采集。执行 `analyze_paired_multihop.py` 更新七模型同题统计，`score_khop.py --append-dory` 按原末步事实等权口径补入 Dory 的 1–4 轮结果，`audit_dory_fact_chain.py` 核对题单、覆盖范围及原六模型结果未变，最后 `plot_paired_multihop.py convergence` 更新论文图。旧的六模型独立收敛相关保留为历史分析；七模型的同题相关见 `results/paired_multihop/cross_checkpoint.csv`。环境与校验记录见[补测说明](MULTIHOP_CONVERGENCE_AND_BUDGETS_zh.md)。
 
 ## 数学应用题的逐轮原生 coda 读出
 

@@ -1,0 +1,86 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "revision": "ee517dd388a9b348890ae1e00dacc5eb4d0c750d",
+  "weights": "/tmp/lr-supp/models/dory1.0-4b-bf16",
+  "files_sha256": {
+    "chat_template.jinja": "a0d00f1c12035773c95fe370ef27da2f29da3f8210be3cea5e9d19dcdd56a302",
+    "config.json": "d2d086f5949598a043a00d70e2c28c45305bca7703682de3e4f990a7fd3279a4",
+    "generation_config.json": "55535fcf0e43be7b7968d51a4223182316000b2799c46d75037c23dcca2e467d",
+    "model.safetensors": "207483664dfef54c4c4438863260d3ba423bf3d6009b43fe84264b281e9fda23",
+    "special_tokens_map.json": "e9435fefd6d838fd9fcbbc44b97a8e3ff322be7f6dfb7e4fd2468586574bb52b",
+    "tokenizer.json": "623c34567aebb18582765289fbe23d901c62704d6518d71866e0e58db892b5b7",
+    "tokenizer_config.json": "0f5c10ba0a8ab4dbd331fd54959f4c41b9fa6807ebf0d9d1056b4676acd302f1"
+  },
+  "dataset_sha256": "fcff897df73d8809681e4e78ccce4db2fd6f51c97798edac7401a0d1ac1a6009",
+  "prompts": 1084,
+  "composed": 220,
+  "facts": 644,
+  "bridges": 220,
+  "reference": 2,
+  "composed_loops": 128,
+  "control_loops": 4,
+  "precision": "bfloat16",
+  "attention": "sdpa",
+  "prompt": "Native chat template, enable_thinking=False, add_generation_prompt=True, newline; reply with the letter only.",
+  "candidate_ids": [
+    1065,
+    1066,
+    1067,
+    1068,
+    1069
+  ],
+  "checks": [
+    {
+      "loop": 1,
+      "ids": [
+        2,
+        291,
+        752,
+        843
+      ],
+      "max_abs_logit_error": 0.0,
+      "exact_full_prefix_logits": true
+    },
+    {
+      "loop": 2,
+      "ids": [
+        2,
+        291,
+        752,
+        843
+      ],
+      "max_abs_logit_error": 0.0,
+      "exact_full_prefix_logits": true
+    },
+    {
+      "loop": 4,
+      "ids": [
+        2,
+        291,
+        752,
+        843
+      ],
+      "max_abs_logit_error": 0.0,
+      "exact_full_prefix_logits": true
+    },
+    {
+      "loop": 128,
+      "ids": [
+        2,
+        291,
+        752,
+        843
+      ],
+      "max_abs_logit_error": 0.0,
+      "exact_full_prefix_logits": true
+    }
+  ],
+  "prompt_tokens_min": 49,
+  "prompt_tokens_max": 120,
+  "python": "3.11.18",
+  "torch": "2.8.0+cu126",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA L20X",
+  "modeling_sha256": "c1662e0403db8ed3df38b28c66ae49a8e8fd241f8925f119bc3b26eff6a9cb0a",
+  "seconds": 19.05370407924056
+}

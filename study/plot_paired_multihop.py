@@ -12,8 +12,8 @@ import pandas as pd
 
 OUT = Path(__file__).resolve().parent / "results/paired_multihop"
 FIG = OUT / "figures"
-COLORS = ["#176aa3", "#be5419", "#1b836e", "#89549b", "#654535", "#333843"]
-STYLES = ["-", "--", "-.", ":", (0, (5, 1)), (0, (3, 1, 1, 1))]
+COLORS = ["#176aa3", "#be5419", "#1b836e", "#89549b", "#654535", "#333843", "#c43e88"]
+STYLES = ["-", "--", "-.", ":", (0, (5, 1)), (0, (3, 1, 1, 1)), "-"]
 NAMES = {
     "ouro-1.4b": "Ouro-1.4B",
     "ouro-2.6b": "Ouro-2.6B",
@@ -21,6 +21,7 @@ NAMES = {
     "parcae-770m": "Parcae",
     "tml-d24-varloop-research": "Inkling varloop",
     "inkling-2-mini": "Inkling fixed",
+    "dory1.0-4b-bf16": "Dory-4B",
 }
 plt.rcParams.update(
     {
@@ -37,8 +38,8 @@ plt.rcParams.update(
 
 def convergence():
     df = pd.read_csv(OUT / "trajectories.csv").query("hop == 0")
-    fig = plt.figure(figsize=(6.8, 2.75), layout="constrained")
-    grid = fig.add_gridspec(2, 2, height_ratios=[1, 0.19], hspace=0.02, wspace=0.03)
+    fig = plt.figure(figsize=(6.8, 3.0), layout="constrained")
+    grid = fig.add_gridspec(2, 2, height_ratios=[1, 0.28], hspace=0.02, wspace=0.03)
     axes = [fig.add_subplot(grid[0, i]) for i in range(2)]
     for (model, label), color, ls in zip(NAMES.items(), COLORS, STYLES):
         sub = df[df.model == model].sort_values("loop")
@@ -64,12 +65,13 @@ def convergence():
     key.legend(
         *axes[1].get_legend_handles_labels(),
         loc="center",
-        ncol=6,
+        ncol=4,
         frameon=False,
         handlelength=2.2,
         columnspacing=1.1,
     )
     fig.savefig(FIG / "state_and_accuracy.pdf")
+    fig.savefig(FIG / "state_and_accuracy.png", dpi=180)
     plt.close(fig)
 
 

@@ -1,0 +1,14 @@
+{
+  "model": "dory1.0-4b-bf16",
+  "batch": 8,
+  "rows": 31616,
+  "seconds": 187.26625241339207,
+  "output": "dory1.0-4b-bf16.csv.gz",
+  "output_sha256": "e50f64b17f8a3f94ef2edc4bf3e6e643a60d6bb88aaf48aee963eccbd5c5055b",
+  "dataset_sha256": "fcff897df73d8809681e4e78ccce4db2fd6f51c97798edac7401a0d1ac1a6009",
+  "source_sha256": {
+    "paired_multihop_convergence.py": "1e7cd4cb3c12d3b9f1cfe8a5769e4a5786820e32e4c3bc4a522f1b8480e2e6d0",
+    "loop_roles_engine.py": "9527d18708f0bede1bb30f30de761c4b26536593347c3a998a742246afa36b2a",
+    "token_positions.py": "ccf8f9646600ca43663d31884a0ca9ccad3ef8c533bad92cd0fc7fb60ca422c3"
+  }
+}

@@ -1,6 +1,8 @@
 """Estimate hop-specific depth gains with paired question or terminal-fact resampling."""
 from collections import defaultdict
+import argparse
 import csv
+import gzip
 from itertools import permutations
 
 import numpy as np
@@ -30,8 +32,8 @@ def hits(model, dataset, meta):
     return result
 
 
-def real(model, ref, meta):
-    scores = hits(model, "natural_khop", meta)
+def real(model, ref, meta, scores=None):
+    scores = hits(model, "natural_khop", meta) if scores is None else scores
     by_hop = defaultdict(lambda: defaultdict(dict))
     for i, r in enumerate(meta):
         by_hop[r["k"]][r["group"], r["case_id"]][r["arm"]] = i
@@ -111,7 +113,42 @@ def main():
         rows = [r for model,ref in zip(MODELS,REF) for r in run(model,ref,meta)]
         dump(OUT / (name + "_by_hop.csv"),rows)
         dump(OUT / (name + "_correlations.csv"),correlations(rows,speeds,name=="real"))
+    if (ROOT / "results/paired_multihop/dory1.0-4b-bf16.csv.gz").exists():
+        append_dory()
+
+
+def append_dory():
+    """Add Dory using the original terminal-fact weighting and bootstrap.
+
+    The old six-checkpoint correlations use separate convergence measurements
+    and remain historical; seven-checkpoint correlations are computed by
+    analyze_paired_multihop.py on the matched MQuAKE forwards.
+    """
+    model = "dory1.0-4b-bf16"
+    meta = lines(ROOT / "data/natural_khop.jsonl")
+    with gzip.open(ROOT / f"results/paired_multihop/{model}.csv.gz", "rt") as stream:
+        raw = list(csv.DictReader(stream))
+    scores = {}
+    for depth in range(1, 5):
+        selected = {int(r["id"]): r for r in raw if int(r["loop"]) == depth}
+        assert len(selected) == len(meta) == 1084
+        assert all(int(selected[r["id"]]["gold"]) == r["gold"] for r in meta)
+        scores[depth] = np.array([float(int(selected[r["id"]]["pred"]) == r["gold"]) for r in meta])
+    path = OUT / "real_by_hop.csv"
+    with path.open() as stream:
+        old = [r for r in csv.DictReader(stream) if r["model"] != model]
+    combined = old + real(model, 2, meta, scores)
+    with path.open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=combined[0], lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(combined)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--append-dory", action="store_true",
+                        help="Use the archived paired Dory run; preserve the original six-model rows.")
+    if parser.parse_args().append_dory:
+        append_dory()
+    else:
+        main()

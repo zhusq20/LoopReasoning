@@ -1,0 +1,133 @@
+{
+  "template_sha256": "a0d00f1c12035773c95fe370ef27da2f29da3f8210be3cea5e9d19dcdd56a302",
+  "boundary_examples": {
+    "native_no_thinking": {
+      "suffix": "s two plus three?<|im_end|>\n<|im_start|>assistant\n<think></think>",
+      "last_ids": [
+        3300,
+        1063,
+        11,
+        1010,
+        10,
+        1503,
+        19464,
+        1010,
+        12,
+        13
+      ]
+    },
+    "native_thinking": {
+      "suffix": "\nWhat is two plus three?<|im_end|>\n<|im_start|>assistant\n<think>\n",
+      "last_ids": [
+        3300,
+        1063,
+        11,
+        1010,
+        10,
+        1503,
+        19464,
+        1010,
+        12,
+        1010
+      ]
+    },
+    "legacy_direct": {
+      "suffix": "r.<|im_end|>\n<|im_start|>assistant\n<think></think>\nThe answer is ",
+      "last_ids": [
+        1503,
+        19464,
+        1010,
+        12,
+        13,
+        1010,
+        1784,
+        4832,
+        1395,
+        1032
+      ]
+    },
+    "legacy_worked": {
+      "suffix": "em step by step.<|im_end|>\n<|im_start|>assistant\n<think></think>\n",
+      "last_ids": [
+        1046,
+        11,
+        1010,
+        10,
+        1503,
+        19464,
+        1010,
+        12,
+        13,
+        1010
+      ]
+    },
+    "legacy_short_answer": {
+      "suffix": "er.<|im_end|>\n<|im_start|>assistant\n<think></think>\nThe answer is",
+      "last_ids": [
+        10,
+        1503,
+        19464,
+        1010,
+        12,
+        13,
+        1010,
+        1784,
+        4832,
+        1395
+      ]
+    }
+  },
+  "arithmetic_transfer": {
+    "pairs": 50,
+    "arms_per_pair": 10,
+    "question_side_prefix_checks": 450,
+    "digit_extension_aligned": true
+  },
+  "early_late_archived_prompts_and_targets_exact": {
+    "2Wiki": 2048,
+    "MuSiQue": 1249,
+    "GSM8K": 1319
+  },
+  "early_late_first_target_is_whitespace": {
+    "2Wiki": 260,
+    "MuSiQue": 216,
+    "GSM8K": 1317
+  },
+  "section5_plain_text_corpus_rows": {
+    "GSM8K": 8677,
+    "WikiText": 4096,
+    "2Wiki": 4096,
+    "MuSiQue": 4096
+  },
+  "frozen_plain_text_protocols": {
+    "kv_rounds/dory1.0-4b-bf16": {
+      "template": "Q: {question}\nA:",
+      "sha256": "3a4964af7efcea9463be8901e963872a8eb5d236ff42a5a32c1df2c0311abbd7"
+    },
+    "serving_budget/model_budgets": {
+      "template": "Q: {question}\nA:",
+      "sha256": "93cfe08ace5bd87268ca6b677a014a0bb7fdba34ee5f89c8798f692208a1877f"
+    },
+    "serving_latency": {
+      "template": "Q: {question}\nA:",
+      "sha256": "f47f113141750af3dd8332f126091d519d4434a4c956dfe3beb71689a6220f00"
+    }
+  },
+  "limits": [
+    "Original MQuAKE-CF-3k-v2 source is absent; two-hop steering has source-level checks only.",
+    "Natural-profile responses.jsonl is absent; its template and label/replay indexing were inspected in source.",
+    "This is a boundary/index audit, not an independent rerun of historical intervention effects."
+  ],
+  "source_sha256": {
+    "check_dory_prompt_positions.py": "d5b284a50dd464194e2b0e1dac5a64d47c160add0509ac61846c9515127dd199",
+    "arithmetic_transfer.py": "db026eef44084cb40c0e04149e264c4288a13c3861e09ea31b79389c76cb5e53",
+    "loop_steer2.py": "4b58180828c6fcc420fae73830ebd87cea49676ceaf89491e869c3f422e4d815",
+    "latent_positions.py": "17e06ab66446a585c4d4de525ee1fe88ab29f99dbf46c67a7cf88279e73d47a4",
+    "natural_roles.py": "dc8d5fb79dea4c5f1b22efed1468fcdb195613bcce1d8f92e080508444bcbd62",
+    "early_late_extended.py": "3d2979431b09018ae88f6ed2c5283b862b83471e3652dc4f371304cb2d71686c",
+    "early_late_inputs.py": "28ab4cfbd27aee0e0ca90a192f6cc367a95cbff2f7c32d857c693d639ed909af",
+    "section5_grid_measure.py": "1e75090bed197519152ceb58844c7354071536608101a4f8e9953d27a957f8dc",
+    "section5_corpus_training.py": "86f1126be56d5ef10b2665ab06b21285a4066aef9f738d10fd41ba44b9f1a785",
+    "serving_quality.py": "f4b0d259b21a8d545bc53c666c70c6db58f2f81e47af0cb8894c92f24d28ca93"
+  }
+}

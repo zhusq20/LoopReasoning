@@ -1,0 +1,41 @@
+{
+  "weights": "/tmp/lr-supp/models/dory1.0-4b-bf16",
+  "torch": "2.8.0+cu126",
+  "transformers": "5.24.1",
+  "batch": 8,
+  "source_sha256": {
+    "audit_dory_prompts.py": "bb405efbc65dcc3d0b7a2b9a25d7fe765956fd8cbca834f193d15500f043e166",
+    "token_positions.py": "ccf8f9646600ca43663d31884a0ca9ccad3ef8c533bad92cd0fc7fb60ca422c3",
+    "token_rollout.py": "b16316aa24b57ba7836f0e9f0ff71c2e4616a12c79b22d915e6a634e844ca602",
+    "loop_roles.py": "445c9eed92ab74d23715d9fd201686602edf5300c1ed267cd081e10eb1514faa",
+    "loop_roles_engine.py": "9527d18708f0bede1bb30f30de761c4b26536593347c3a998a742246afa36b2a"
+  },
+  "conditions": [
+    "historical extra newline",
+    "remove only the newline after </think>"
+  ],
+  "direct_loops": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "reference_loops": [
+    1,
+    2
+  ],
+  "rollout": {
+    "questions": 32,
+    "max_new_tokens": 32,
+    "question_seed": 219,
+    "sampling_seed": 17892,
+    "batch": 4,
+    "temperature": 1,
+    "appended_sample_loop": 2
+  },
+  "status": "complete"
+}
