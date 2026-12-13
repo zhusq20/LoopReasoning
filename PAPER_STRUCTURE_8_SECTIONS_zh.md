@@ -31,11 +31,11 @@
 | 节与文件 | 建议展示标题 | 读完应得到的答案 | 正文份额建议 |
 |---|---|---|---:|
 | 01_intro | Introduction | 为什么应研究迭代的实际计算作用 | 12% |
-| 02_preliminary | Models and Experimental Setup | 一轮计算、状态、读出和外推分别指什么 | 10% |
+| 02_preliminary | Preliminary | 一轮计算、状态、读出和外推分别指什么 | 10% |
 | 03_multihop | Multi-Hop Reasoning Across Loops（逐轮多跳推理） | 额外循环能推进哪些中间步骤，能否支持更长的推理链 | 23% |
 | 04_fixedpoint | Fixed Points and Iterative Refinement（不动点与迭代优化） | 状态怎样演化，哪些更新提高了预测质量或答题正确率 | 18% |
-| 05_loop_roles | Do Shared Layers Play Different Roles Across Loops?（共享层是否存在跨轮分工？） | 同一层在早晚轮分别支持哪些信息，哪次更新影响了后续回答 | 17% |
-| 06_scalingdimension | KV Sharing and Speculative Decoding Across Loops（逐轮 KV 共享与推测解码） | 留哪一轮的记录能支持后文，共享后同一张卡每秒能生成多少文字，浅轮草拟能节省多少整题时间 | 12% |
+| 05_loop_roles | How Do Layers Specialize Within and Across Loops?（一轮内部和不同轮次之间，层怎样分工？） | 同一层在早晚轮分别支持哪些信息，哪次更新影响了后续回答 | 17% |
+| 06_scalingdimension | Looping as a Cost-Efficient Dimension of Test-Time Scaling（循环是测试时扩展中一个高性价比的维度） | 留哪一轮的记录能支持后文，共享后同一张卡每秒能生成多少文字，浅轮草拟能节省多少整题时间 | 12% |
 | 07_relatedwork | Related Work | 与算法任务、循环动力学、推理加速分别有什么区别 | 5% |
 | 08_conclusion | Conclusion | 迭代计算画像及其使用含义 | 3% |
 
@@ -53,7 +53,7 @@
 
 **第五段提出意义。** Loop 可以在同一文字位置内改善预测，并与把中间结果写入前文的 CoT 配合。用同一份草稿上的分叉续写，说明一次选词怎样改变后续检查。第六节再用实际解码比较，浅轮草拟能让模型快多少，共享早一轮留下的记录会怎样改变终答。
 
-## 第二节 Models and Experimental Setup
+## 第二节 Preliminary
 
 **第一段和一张小示意图定义一轮。** 模型先读到题面或某段已生成的文字，在选下一个片段前重复运行共享层，循环之后可能还有输出前的普通层。用“第几轮”标记共享层执行的次数，用“第几层”标记该轮内部执行到的位置。
 
@@ -185,7 +185,7 @@ Dory、Parcae 和多数 Huginn 题目在有限轮次内数值趋稳，两份 Our
 
 再用真实百科段落和参考解法中间的计算结果，把每条固定前缀的状态移动和梯度配起来。Huginn 与 Parcae 的晚轮状态越接近，相邻轮的梯度方向越一致，梯度长度变化的证据较弱。固定版 Inkling 每隔三轮的状态和梯度比相邻轮更相近，分析训练监督位置时要考虑轮次所处相位。[逐样本梯度、状态与门控](study/results/section5_gradient_gate_correlations/README.md)
 
-## 第六节 KV Sharing and Speculative Decoding Across Loops（逐轮 KV 共享与推测解码）
+## 第六节 Looping as a Cost-Efficient Dimension of Test-Time Scaling（循环是测试时扩展中一个高性价比的维度）
 
 生成解法时，一个位置要预测下一个片段，也要留下供后文读取的记录。两件事可以分开检验。先让每个位置算满全部轮数，只改变后文读哪一轮的记录。再让浅轮提前提出下一个片段，由深轮决定是否采用。最后把草拟与核验、生成 KV 共享和连续批处理放进同一个服务，测量总显存预算相同时，每秒能给用户交付多少个输出片段，并用同题答案检验质量。
 
