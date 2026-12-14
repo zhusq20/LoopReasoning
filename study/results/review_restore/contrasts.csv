@@ -1,0 +1,5 @@
+goal,reference,subtract,n,diff_pp,low_pp,high_pp
+cf,none,mention,176,-2.27272727,-5.11363636,0
+cf,instruction,mention,176,-2.84090909,-5.68181818,0
+orig,none,mention,176,2.27272727,-1.70454545,6.25
+orig,instruction,mention,176,1.13636364,-2.84090909,5.11363636

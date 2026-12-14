@@ -2,6 +2,8 @@
 
 ## Inkling 官方测了哪些跳数
 
+后续的 [Inkling-V 复跑](LOOKUP_REPLAY_zh.md)保留下面的旧结果作对照，并按 Think Fast 附录重建题目。在每表 50 行的 5,000 道新题中，六跳 5→10 轮从 19.8% 升至 22.6%，5–8 跳平均从 23.45% 升至 25.40%。官方未公开逐题输入，重建结果与官方图分列。
+
 TML-d24-varloop-research 在 Think Fast 的 N-Hop Lookup 上横跨 1–10 跳，每题提供新生成的虚构映射表，五选一，直接回答。官方固定题目跳数，分别运行 1、2、3、5、10 轮。以 50% 正确率为门槛，这五条曲线连续达到门槛的最长链分别为 2、3、4、5、5 跳。在六跳题上，5 到 10 轮从 32.1% 提至 43.4%。中期训练轮数为 1–5，强化学习用 3 轮，因而 5→10 检验超过训练轮数的行为。该图给出了终答准确率，无法据此定位第几轮计算了哪个中间节点。[官方图](https://thinkingmachines.ai/news/inkling-2-mini/#mini-multi-hop-lookup) · [Think Fast 附录 D.25](https://arxiv.org/html/2606.07157v4#A4.SS25) · [官方图中各点及区间](results/khop/official_varloop.csv)
 
 ![同一 varloop 检查点在两套查表题上分跳数的准确率](results/khop/varloop_lookup.png)

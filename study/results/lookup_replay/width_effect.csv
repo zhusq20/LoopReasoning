@@ -1,0 +1,3 @@
+full,reduced,n,additional_gain,lo,hi
+new100,half,400,0.04,-0.0025,0.0825
+new,half500,500,0.018,-0.02,0.056

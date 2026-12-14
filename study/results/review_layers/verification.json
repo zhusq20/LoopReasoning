@@ -1,0 +1,13 @@
+{
+  "batches": 375,
+  "tables": 3000,
+  "shards": [
+    2,
+    4
+  ],
+  "initial_extractor": "6864123a528a1345d0a73e4f13c937d99d1c2f50cf99df52199f3204afcac67a",
+  "repeated_extractor": "9019b58235901555a18e50ec24b1a374663f8cabc5e95691938c3a2b88cab7d2",
+  "change": "Renamed local l to choices",
+  "identical_archives": true,
+  "concatenated_state_files_sha256": "898b0abb389a61246e27663cb64ae91163838333692aaead6ee9134cd736b1f8"
+}

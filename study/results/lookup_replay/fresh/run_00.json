@@ -1,0 +1,21 @@
+{
+  "input_sha256": "d40b529d6d285aaf49c8aab0e88a3cdfbbd38eec060f8dacb3bc0ec5decb845c",
+  "torch": "2.8.0+cu128",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA L20X",
+  "depths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "limit": 6,
+  "shards": 8,
+  "batch": 28,
+  "tokens": 11600,
+  "source_sha256": "79cb9edec81086f65cbacb9d73e714f256246833f21ba09cf110eaacfc58ae17"
+}

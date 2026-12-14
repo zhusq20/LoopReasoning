@@ -1,0 +1,5 @@
+arm,restore,initial_cf,retained,to_original,to_other,new_cf
+target,instruction,85,85,0,0,1
+target,mention,85,85,0,0,5
+orthogonal,instruction,17,16,0,1,3
+orthogonal,mention,17,16,0,1,2

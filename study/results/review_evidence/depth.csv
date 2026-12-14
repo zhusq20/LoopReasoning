@@ -1,0 +1,5 @@
+model,task,first,last,n,groups,correct_first,correct_last,fixed,lost,gain_pp,low_pp,high_pp
+tml-d24-varloop-research,math,3,5,714,714,435,443,31,23,1.120448,-0.840336,3.081232
+tml-d24-varloop-research,math,5,10,714,714,443,431,17,29,-1.680672,-3.501401,0.140056
+tml-d24-varloop-research,MQuAKE,3,5,220,152,168,173,12,7,2.272727,-1.923077,6.542056
+tml-d24-varloop-research,MQuAKE,5,10,220,152,173,165,2,10,-3.636364,-7.075576,-0.462963

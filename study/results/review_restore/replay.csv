@@ -1,0 +1,7 @@
+task,arm,n,agreement,old_cf,rerun_cf
+bridge,clean,176,176,4,4
+bridge,orthogonal,176,176,9,9
+bridge,target,176,176,112,112
+final,clean,176,176,16,16
+final,orthogonal,176,176,17,17
+final,target,176,176,85,85

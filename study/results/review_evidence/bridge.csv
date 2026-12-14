@@ -1,0 +1,5 @@
+arm,subset,n,both,bridge_only,final_only,neither,final_if_bridge,final_if_no_bridge,gap_pp,low_pp,high_pp,valid_draws
+target,all,176,76,36,9,55,0.678571,0.140625,53.794643,41.228089,65.650921,10000
+target,both_clean_correct,134,61,26,3,44,0.701149,0.063830,63.731964,51.162324,75.298191,10000
+orthogonal,all,176,2,7,15,152,0.222222,0.089820,13.240186,-10.912769,45.375915,9999
+orthogonal,both_clean_correct,134,0,2,3,129,0.000000,0.022727,-2.272727,-5.147059,0.000000,8658

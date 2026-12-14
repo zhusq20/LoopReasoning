@@ -1,5 +1,7 @@
 # 冻结 Looped LM 的深度实验
 
+[审稿意见 W1 与 W2 的逐项实验结果](REVIEW_RESULTS_zh.md)涵盖候选基线、三跳题逐轮逐层读出与干预、自然两跳题的下游恢复，以及 N-Hop Lookup 的 12 跳补测。[复现命令](results/review_layers/README.md)
+
 [Dory 提示与读出审计](DORY_PROMPT_AUDIT_zh.md) 区分官方模板换行与手动追加换行，核对历史位置并提供有无换行的配对复测；同时列出新增 fact chain 的 1,084 个提示、31,616 条正式观测及诊断数据。
 
 [第五节计划：轮内和轮间，共享层各干什么，和普通 LLM 差多少](SECTION5_LAYER_LOOP_PLAN_zh.md) 已启动。[本次实验报告](results/section5_grid/README.md)与[逐模型进度](results/section5_grid/progress.csv)记录正式测量。它在七份发布权重和三份普通 LLM 的每次层执行上量注意力、更新幅度和跳过后的损失变化。[先导核对](results/section5_grid/prelim/README.md)
@@ -153,6 +155,8 @@ Parcae 的独立长期复核命令为 `PYTHONPATH=/tmp/lk_parcae/src "$PY" study
 [关联报告](CONVERGENCE_ASSOCIATION_zh.md) 统一比较参考轮数 R 与 2R。固定版 Inkling 的补充同题推理使用 `inkling_batch.py --model inkling-2-mini --model-path "$fixed" --batch 12 --dataset DATASET`，依次取 `pilot_arc`、`csqa`、`fictional1000` 和 `natural_chains`。数值复核使用 `--batch 1 --dataset regular_check`。固定版探针使用 `inkling_probe_bank.py --model inkling-2-mini --model-path "$fixed"` 和 `bank_readout.py --model inkling-2-mini`。随后运行 `depth_association.py`、`association_checks.py` 和 `plot_depth_association.py` 生成统计表、复核表和图。相关表中速度全部按“越快越大”编码，`t05` 是 5% 受限平均时间的负数，`t05_passes` 给出原始正轮数。
 
 ## 按题目跳数比较停止深度
+
+[Inkling-V 的 N-Hop Lookup 复跑](LOOKUP_REPLAY_zh.md)对照官方图、旧题和按 Think Fast 附录重建的 5,000 道新题，分别报告 3→5 和 5→10 轮的同题变化。另有[逐题记录、复算和运行说明](results/lookup_replay/README.md)。
 
 [逐跳报告](KHOP_zh.md) 使用合成查表的 1–10 跳，以及 MQuAKE 编辑前事实链的 2、3、4 跳。运行 `study/natural_khop.py` 生成真实题和单事实、已给桥接事实两个对照。随后按照各模型原有权重路径、环境和入口，将数据集参数设为 `--dataset natural_khop`。六份输出齐全后运行 `study/score_khop.py` 生成逐跳准确率、与同题参考深度比较的配对区间以及探索性相关。运行 `study/plot_khop.py` 用存档的官方图表数值和本地贪心解码逐跳正确率生成对照图。
 
