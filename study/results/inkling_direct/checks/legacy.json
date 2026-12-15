@@ -1,0 +1,6 @@
+{
+  "history_cases": 8,
+  "convolution_cases": 4,
+  "exact": true,
+  "graph_replays_per_history_case": 3
+}

@@ -59,7 +59,7 @@ def sites(tk, specs, rows):
 
 
 @torch.inference_mode()
-def execute(model, tk, rows, setting):
+def execute(model, tk, rows, setting, *, passes=5):
     specs = old.batch_specs(tk, rows)["clean"]
     indices = sites(tk, specs, rows)
     model.capture = []
@@ -74,7 +74,7 @@ def execute(model, tk, rows, setting):
         if rec["read_loop"] == 1:
             first[rec["arm"]] = h
     for r in original:
-        if r["read_loop"] == 5 and r["arm"] != "input" and r["view"] == "ordinary":
+        if r["read_loop"] == passes and r["arm"] != "input" and r["view"] == "ordinary":
             expected[r["arm"], r["id"], r["task"]] = r["pred"]
     assert set(first) == {"clean", "target", "orthogonal"}
     n = model.length
@@ -100,13 +100,13 @@ def execute(model, tk, rows, setting):
             handles = [m.register_forward_hook(restore) for m in model.tm.layers[6:]]
             try:
                 h = first[arm]
-                for _ in range(4):
+                for _ in range(passes - 1):
                     h, _ = model.recurrent_prepared(h, meta, None)
                 z = old.read(model, h, meta, ends, letters).tolist()
             finally:
                 for handle in handles:
                     handle.remove()
-            assert step == 4 * 12 + 6
+            assert step == (passes - 1) * 12 + 6
             for row, logits in zip(rows, z, strict=True):
                 pred = max(range(5), key=logits.__getitem__)
                 if scope == "none" or row["task"] == "bridge":

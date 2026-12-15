@@ -2,6 +2,7 @@
 import csv
 import json
 from pathlib import Path
+from paper_depths import VAR_LOOPS
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
@@ -24,7 +25,7 @@ def main():
         dest=results/model
         raw=read(dest/"behavior.csv")
         baseline={"ouro-1.4b":4,"ouro-2.6b":4,"huginn-0125":32,"parcae-770m":8,
-                  "tml-d24-varloop-research":5,"inkling-2-mini":3}[model]
+                  "tml-d24-varloop-research":VAR_LOOPS,"inkling-2-mini":3}[model]
         sets={"ARC-Challenge":[r for r in raw if r["task"]=="arc"]}
         for file,title in (("fictional","Fictional lookup"),("csqa","CommonsenseQA")):
             if (dest/(file+".csv")).exists():sets[title]=[r for r in read(dest/(file+".csv")) if r["k"]=="all"]

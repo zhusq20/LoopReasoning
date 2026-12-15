@@ -12,9 +12,10 @@ import numpy as np
 from scipy.stats import rankdata
 from tokenizers import Tokenizer
 from latent_positions import DEPTH, DEST, ROOT, COUNT
+from paper_depths import VAR
 from natural_roles import generated_number_starts, number_value, output_stages
 
-NAMES={"ouro-1.4b":"Ouro-1.4B","ouro-2.6b":"Ouro-2.6B","huginn-0125":"Huginn","parcae-770m":"Parcae",
+NAMES={"inkling-2-mini-base":"Inkling 2 Mini Base","ouro-1.4b":"Ouro-1.4B","ouro-2.6b":"Ouro-2.6B","huginn-0125":"Huginn","parcae-770m":"Parcae",
        "dory1.0-4b-bf16":"Dory","inkling-2-mini":"Inkling 固定版","tml-d24-varloop-research":"Inkling varloop"}
 GROUP={"word":"一般词","connective":"推理连接词","unit":"单位词","math_word":"数量关系词","operand":"算式操作数",
        "equation_result":"等号后数字","asserted_number":"明确报答案","closing_number":"收尾数字","other_number":"其他数字",
@@ -185,6 +186,8 @@ def cross(long):
 
 
 def score_one(root,name,tk):
+    if root == DEST and name == VAR:
+        root = DEST.parent / "varloop3/natural_profile"
     rows,checks,lives,replays,layers=[],[],[],[],[]
     for d in sorted((root/name).glob("batch_*")):
         if not (d/"layers.npz").exists():

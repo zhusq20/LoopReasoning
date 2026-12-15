@@ -43,7 +43,7 @@ def summarize(scores,labels,bs):
     return dict(acc=right.mean(),lo=lo,hi=hi,swapped=wrong.mean(),assignment=(np.mean(paired>0)+.5*np.mean(paired==0)))
 
 
-def main(dest=DEST):
+def main(dest=DEST, *, plot=True):
     files=sorted(dest.glob("group_*.npz"))
     assert len(files)==375 and [int(p.stem.split("_")[1]) for p in files]==list(range(0,3000,8))
     def read(f):
@@ -79,6 +79,7 @@ def main(dest=DEST):
                 for t,td in enumerate(D[1:],1):
                     rows.append(dict(split=split,position=pos,groups=2000,train_depth="permuted",test_depth=td,hop=j+1,**summarize(out[:,t,j],target[:,j],bs)))
     dump(dest/"readouts.csv",rows)
+    if not plot:return
     fig,axes=plt.subplots(1,2,figsize=(8.5,3.2),layout="constrained")
     for ax,pos in zip(axes,("query_end","answer_prefix")):
         rr=[r for r in rows if r["split"]=="test" and r["groups"]==2000 and r["position"]==pos and r["train_depth"]=="shared"]
@@ -95,5 +96,6 @@ def main(dest=DEST):
 if __name__=="__main__":
     import argparse
     p=argparse.ArgumentParser()
-    p.add_argument("--model",choices=["tml-d24-varloop-research","inkling-2-mini"],default="tml-d24-varloop-research")
-    main(ROOT/"results"/p.parse_args().model/"probe_bank")
+    p.add_argument("--model",choices=["inkling-2-mini-base","tml-d24-varloop-research","inkling-2-mini"],default="tml-d24-varloop-research")
+    name=p.parse_args().model
+    main(ROOT/"results"/name/"probe_bank", plot=name!="inkling-2-mini-base")

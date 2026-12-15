@@ -1,0 +1,67 @@
+{
+  "gpu": "84ab4a5f-fb3f-af0d-2f04-d001919b3579",
+  "budget": 56,
+  "model": "tml-d24-varloop-research",
+  "width": 448,
+  "cap": 256,
+  "cases": [
+    {
+      "arm": "shared",
+      "size": 47,
+      "direct": true,
+      "peak": 59956396032,
+      "feasible": true,
+      "allocated": 58781718016,
+      "reserved": 59041120256,
+      "kv": 5322571776,
+      "tail": 1182793728,
+      "pack": 0
+    },
+    {
+      "arm": "shared",
+      "size": 48,
+      "direct": true,
+      "feasible": false,
+      "oom": true
+    },
+    {
+      "arm": "joint",
+      "size": 42,
+      "direct": true,
+      "peak": 59847344128,
+      "feasible": true,
+      "allocated": 58469160448,
+      "reserved": 58932068352,
+      "kv": 4756340736,
+      "tail": 1056964608,
+      "pack": 0
+    },
+    {
+      "arm": "joint",
+      "size": 43,
+      "direct": true,
+      "peak": 59945910272,
+      "feasible": true,
+      "allocated": 58619939328,
+      "reserved": 59030634496,
+      "kv": 4869586944,
+      "tail": 1082130432,
+      "pack": 0
+    },
+    {
+      "arm": "joint",
+      "size": 44,
+      "direct": true,
+      "feasible": false,
+      "oom": true
+    }
+  ],
+  "activity": {
+    "pid": 192458,
+    "interval_seconds": 0.25,
+    "samples": 97,
+    "peak_device_used_bytes": 60579446784,
+    "peak_own_used_bytes": 59936604160,
+    "foreign_samples": []
+  }
+}

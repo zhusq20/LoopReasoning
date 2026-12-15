@@ -1,0 +1,2 @@
+model,checkpoint,revision,parameters,expert_parameters,routed_experts,selected_experts,pre,core,post,hidden,default_loops,executions
+inkling-2-mini-base,thinkingmachines/Inkling-2-Mini-Base,b733a3f3232b24bf3f8015d80ca16705d972d40a,26386412544,24461180928,128,8,6,12,6,2304,3,48

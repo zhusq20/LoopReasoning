@@ -1,0 +1,12 @@
+model,budget_GiB,arm,batch,repeat,packed_tokens_s,direct_tokens_s,gain_pct,saved_GiB,same_completion_metadata,common_completions
+inkling-2-mini,59,joint,58,0,384.626,530.129,37.83,1.0742,156,156
+inkling-2-mini-base,59,joint,58,0,306.115,390.765,27.653,1.0273,205,205
+tml-d24-varloop-research,56,joint,37,0,376.662,499.126,32.513,0.6855,106,106
+tml-d24-varloop-research,56,shared,44,0,403.413,516.024,27.914,0.2285,106,106
+tml-d24-varloop-research,59,joint,55,0,457.904,611.616,33.568,0.9844,107,107
+tml-d24-varloop-research,59,shared,69,0,476.737,653.058,36.985,0.3398,124,124
+tml-d24-varloop-research,67,joint,113,0,551.116,853.479,54.864,2.0664,130,130
+tml-d24-varloop-research,67,shared,119,0,581.29,853.682,46.86,0.6367,136,136
+tml-d24-varloop-research,120,joint,64,0,453.768,637.893,40.577,1.1582,126,126
+tml-d24-varloop-research,120,joint,64,1,494.831,674.38,36.285,1.1719,110,110
+tml-d24-varloop-research,120,shared,64,0,465.651,629.354,35.156,0.3574,122,122

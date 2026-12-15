@@ -7,17 +7,10 @@ import numpy as np
 import pandas as pd
 from scipy.stats import rankdata, spearmanr
 
+from paper_depths import DEFAULTS as DEPTHS
+
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "results/paired_multihop"
-DEPTHS = {
-    "ouro-1.4b": 4,
-    "ouro-2.6b": 4,
-    "huginn-0125": 32,
-    "parcae-770m": 8,
-    "dory1.0-4b-bf16": 2,
-    "tml-d24-varloop-research": 5,
-    "inkling-2-mini": 3,
-}
 
 
 def check(raw, r):
@@ -100,7 +93,8 @@ def prospective_effects(model, window, early, late, resamples):
     return rows
 
 
-def main():
+def main(output=OUT):
+    output.mkdir(exist_ok=True, parents=True)
     trajectories, thresholds, reference, prospective, rates, checks = (
         [],
         [],
@@ -115,6 +109,7 @@ def main():
     archive = pd.read_csv(ROOT / "results/khop/real_by_hop.csv")
     for model, r in DEPTHS.items():
         raw = pd.read_csv(OUT / f"{model}.csv.gz")
+        raw = raw[raw.arm.eq("composed") | (raw.loop <= 2 * r)].copy()
         check(raw, r)
         raw["ok"] = raw.gold.eq(raw.pred).astype(int)
         comp = raw[raw.arm.eq("composed")]
@@ -239,7 +234,7 @@ def main():
                 ]
                 # Dory has no independent historical fact-chain run to compare.
                 # Its later addition to the hop table is derived from this run.
-                if model != "dory1.0-4b-bf16":
+                if model not in ("dory1.0-4b-bf16", "inkling-2-mini-base"):
                     old = old.iloc[0]
                     checks.append(
                         dict(
@@ -331,7 +326,7 @@ def main():
         early_contraction=early_fits,
         known_components=known_facts,
     ).items():
-        pd.DataFrame(rows).to_csv(OUT / f"{filename}.csv", index=False)
+        pd.DataFrame(rows).to_csv(output / f"{filename}.csv", index=False)
     cross = []
     groups = [
         (hop, t, "sustained_entry", df, -df.restricted_mean.to_numpy())
@@ -341,20 +336,18 @@ def main():
         (hop, np.nan, "early_contraction", df, df.median_early_contraction.to_numpy())
         for hop, df in pd.DataFrame(early_fits).groupby("hop")
     )
+    orders = np.array(list(permutations(range(len(DEPTHS)))))
     for hop, t, measure, df, x in groups:
         for col in ["acc_r", "fact_r"]:
             y = df[col].to_numpy()
-            if np.unique(x).size < 2:
+            if np.unique(x).size < 2 or np.unique(y).size < 2:
                 rho = p = np.nan
             else:
                 a, b = rankdata(x), rankdata(y)
                 rho = np.corrcoef(a, b)[0, 1]
-                p = np.mean(
-                    [
-                        abs(np.corrcoef(a, b[list(i)])[0, 1]) >= abs(rho) - 1e-10
-                        for i in permutations(range(len(df)))
-                    ]
-                )
+                ac, bc = a - a.mean(), b - b.mean()
+                null = bc[orders] @ ac / (np.linalg.norm(ac) * np.linalg.norm(bc))
+                p = np.mean(abs(null) >= abs(rho) - 1e-10)
             cross.append(
                 dict(
                     hop=hop,
@@ -366,7 +359,7 @@ def main():
                     weights=len(df),
                 )
             )
-    pd.DataFrame(cross).to_csv(OUT / "cross_checkpoint.csv", index=False)
+    pd.DataFrame(cross).to_csv(output / "cross_checkpoint.csv", index=False)
 
 
 if __name__ == "__main__":

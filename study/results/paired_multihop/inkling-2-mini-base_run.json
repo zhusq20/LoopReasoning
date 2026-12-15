@@ -1,0 +1,14 @@
+{
+  "model": "inkling-2-mini-base",
+  "batch": 8,
+  "rows": 33344,
+  "seconds": 561.9496089816093,
+  "output": "inkling-2-mini-base.csv.gz",
+  "output_sha256": "0b7c7eaf2b814833eb39ecd223930fe520b59c46818c38196c2b48b234a3c85a",
+  "dataset_sha256": "fcff897df73d8809681e4e78ccce4db2fd6f51c97798edac7401a0d1ac1a6009",
+  "source_sha256": {
+    "paired_multihop_convergence.py": "ecc939e80688aacb861e849faffad798b5c35c1691e55ff99d1308d8f70a210a",
+    "loop_roles_engine.py": "17b26f93c0b0655a93c7b37ce97de0819a4dbff4e3242f1815ddd0aa2ca7eb7b",
+    "token_positions.py": "02bce9a48142137c2858f0aa637e7f309141163bec41f1ff8064f3da329330df"
+  }
+}

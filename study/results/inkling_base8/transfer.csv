@@ -1,0 +1,13 @@
+task,arm,restore,size,sum,changed_to_target,original_to_target
+bridge,clean,none,176,3,0,0
+bridge,orthogonal,none,176,5,2,1
+bridge,target,none,176,119,116,111
+bridge,text,none,176,165,163,158
+final,clean,none,176,13,0,0
+final,orthogonal,instruction,176,15,5,4
+final,orthogonal,mention,176,17,5,4
+final,orthogonal,none,176,16,6,5
+final,target,instruction,176,95,83,71
+final,target,mention,176,91,79,68
+final,target,none,176,95,83,71
+final,text,none,176,132,124,104

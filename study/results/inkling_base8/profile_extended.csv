@@ -1,0 +1,2 @@
+model,n,questions,early_step,late_step,late_change,late_sharpen,late_sharpen_1pp,late_quiet,sustained_5,sustained_1,early_abs,late_abs,norm_growth,cos_late
+inkling-2-mini-base,3811,48,0.4853283,0.13969451,0.04329572290737339,0.4223300970873786,0.18597480976121752,0.5505116767252689,0.030438205195486748,0.0,159.99611,37.526917,0.8297294,0.99043465

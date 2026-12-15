@@ -8,6 +8,7 @@ from pathlib import Path
 import numpy as np
 import torch
 from token_positions import DEPTH, ROOT, load, records, ink_steps, rlt_steps
+from paper_depths import BASE, VAR
 
 DEST = ROOT / "results/natural_profile"
 COUNT = 48
@@ -52,6 +53,8 @@ def dory_steps(model, rows, depth, pad, verify):
 
 
 def prompt_for(question, name, tk):
+    if name == BASE:
+        return question+"\n"
     messages = [dict(role="user",content=question)]
     if name.startswith(("tml","inkling","dory")):
         return tk.apply_chat_template(messages, tokenize=False, add_generation_prompt=True)
@@ -202,14 +205,16 @@ def replay(name, model, tk, rows, path, verify):
 
 
 @torch.inference_mode()
-def run(a):
-    model,tk=load(a.model,a.weights)
+def run(a, *, loaded=None, out=DEST):
+    if out == DEST and a.model == VAR:
+        out = DEST.parent / "varloop3/natural_profile"
+    model,tk=loaded if loaded is not None else load(a.model,a.weights)
     backend=getattr(tk,"backend_tokenizer",tk)
     stops=stops_for(tk,backend,a.weights)
     samples=random.Random(SEED).sample(list(records()),COUNT)
     for j in range(0,COUNT,a.batch):
         batch_no=j//a.batch
-        path=DEST/a.model/f"batch_{batch_no:02d}"
+        path=out/a.model/f"batch_{batch_no:02d}"
         path.mkdir(parents=True,exist_ok=True)
         if not (path/"responses.jsonl").exists():
             rows=[]

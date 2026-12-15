@@ -1,0 +1,113 @@
+{
+  "gpu": "b10a45e1-70bd-3014-517c-e4447d5a390d",
+  "budget": 120,
+  "model": "tml-d24-varloop-research",
+  "width": 448,
+  "cap": 256,
+  "cases": [
+    {
+      "arm": "full",
+      "size": 64,
+      "direct": false,
+      "peak": 63972442112,
+      "feasible": true,
+      "allocated": 62661877760,
+      "reserved": 63057166336,
+      "kv": 8858370048,
+      "tail": 3221225472,
+      "pack": 553648128
+    },
+    {
+      "arm": "spec",
+      "size": 64,
+      "direct": false,
+      "peak": 65595637760,
+      "feasible": true,
+      "allocated": 63751120896,
+      "reserved": 64680361984,
+      "kv": 8858370048,
+      "tail": 3221225472,
+      "pack": 1107296256
+    },
+    {
+      "arm": "shared",
+      "size": 64,
+      "direct": false,
+      "peak": 62361829376,
+      "feasible": true,
+      "allocated": 61051265024,
+      "reserved": 61446553600,
+      "kv": 7247757312,
+      "tail": 1610612736,
+      "pack": 553648128
+    },
+    {
+      "arm": "joint",
+      "size": 64,
+      "direct": false,
+      "peak": 63985025024,
+      "feasible": true,
+      "allocated": 62140508160,
+      "reserved": 63069749248,
+      "kv": 7247757312,
+      "tail": 1610612736,
+      "pack": 1107296256
+    },
+    {
+      "arm": "full",
+      "size": 64,
+      "direct": true,
+      "peak": 63603343360,
+      "feasible": true,
+      "allocated": 62348818432,
+      "reserved": 62688067584,
+      "kv": 8858370048,
+      "tail": 3221225472,
+      "pack": 0
+    },
+    {
+      "arm": "spec",
+      "size": 64,
+      "direct": true,
+      "peak": 64337346560,
+      "feasible": true,
+      "allocated": 62913092096,
+      "reserved": 63422070784,
+      "kv": 8858370048,
+      "tail": 3221225472,
+      "pack": 0
+    },
+    {
+      "arm": "shared",
+      "size": 64,
+      "direct": true,
+      "peak": 61992730624,
+      "feasible": true,
+      "allocated": 60738205696,
+      "reserved": 61077454848,
+      "kv": 7247757312,
+      "tail": 1610612736,
+      "pack": 0
+    },
+    {
+      "arm": "joint",
+      "size": 64,
+      "direct": true,
+      "peak": 62726733824,
+      "feasible": true,
+      "allocated": 61302479360,
+      "reserved": 61811458048,
+      "kv": 7247757312,
+      "tail": 1610612736,
+      "pack": 0
+    }
+  ],
+  "activity": {
+    "pid": 192461,
+    "interval_seconds": 0.25,
+    "samples": 112,
+    "peak_device_used_bytes": 66229174272,
+    "peak_own_used_bytes": 65586331648,
+    "foreign_samples": []
+  }
+}

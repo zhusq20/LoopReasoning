@@ -9,12 +9,9 @@ from types import SimpleNamespace
 import torch
 from tokenizers import Tokenizer
 
-from early_late_ifm import read_entropy
 from ifm_loop_vs_depth import MODELS as PRIMARY
 from early_late_loop_data import rank
 from loop_roles_engine import DEPTHS
-from xllm.modules.causal_attention import CausalSoftmaxAttention
-from xllm.paper_part1.native_inference import load_native_model
 
 IFM = {
     "ouro": PRIMARY["ouro"],
@@ -43,6 +40,9 @@ def seed_for(key, alternate=False):
 
 class IFMFamily:
     def __init__(self, name, path):
+        from xllm.modules.causal_attention import CausalSoftmaxAttention
+        from xllm.paper_part1.native_inference import load_native_model
+
         self.m, self.tk, cfg = load_native_model(path)
         self.name = name
         self.R = self.m.loop_times
@@ -111,6 +111,8 @@ class IFMFamily:
         return self.m.output(v[:, pos], None, None)[0]
 
     def entropy(self, enabled):
+        from early_late_ifm import read_entropy
+
         return read_entropy(enabled)
 
 

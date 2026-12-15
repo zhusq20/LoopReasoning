@@ -1,0 +1,13 @@
+model,window,field,target,estimate,rho,low,high,valid_draws
+inkling-2-mini-base,R_to_2R,prefix_step,flip,raw,0.1164552633,-0.008848801911,0.2381428636,1200
+inkling-2-mini-base,R_to_2R,prefix_step,flip,adjusted,0.001096206846,-0.1369759769,0.1408018125,1200
+inkling-2-mini-base,R_to_2R,prefix_step,net_correct_gain,raw,0.00982676763,-0.1233807481,0.1411635524,1200
+inkling-2-mini-base,R_to_2R,prefix_step,net_correct_gain,adjusted,-0.1057986396,-0.2308049999,0.02493506309,1200
+inkling-2-mini-base,R_to_2R,prefix_step,change_gold_logp,raw,0.05419270496,-0.0885813614,0.1922593534,1200
+inkling-2-mini-base,R_to_2R,prefix_step,change_gold_logp,adjusted,-0.07502735909,-0.2060938982,0.06531811629,1200
+inkling-2-mini-base,R_to_2R,answer_step,flip,raw,0.08877327447,-0.04568386877,0.2158183507,1200
+inkling-2-mini-base,R_to_2R,answer_step,flip,adjusted,0.03109996469,-0.09566868805,0.1552211402,1200
+inkling-2-mini-base,R_to_2R,answer_step,net_correct_gain,raw,0.1769407043,0.05279729776,0.30251973,1200
+inkling-2-mini-base,R_to_2R,answer_step,net_correct_gain,adjusted,0.1643866457,0.03579816823,0.2878519357,1200
+inkling-2-mini-base,R_to_2R,answer_step,change_gold_logp,raw,0.1309827964,-0.001547062998,0.2572719211,1200
+inkling-2-mini-base,R_to_2R,answer_step,change_gold_logp,adjusted,0.1126870173,-0.01529388553,0.2493258174,1200

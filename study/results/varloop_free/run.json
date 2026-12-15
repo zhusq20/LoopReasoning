@@ -1,0 +1,15 @@
+{
+  "model": "tml-d24-varloop-research",
+  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "batch": 96,
+  "cap": 768,
+  "width": 155,
+  "stops": [
+    199999,
+    200006,
+    200010
+  ],
+  "torch": "2.8.0+cu128",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA L20X"
+}

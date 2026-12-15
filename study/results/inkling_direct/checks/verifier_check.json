@@ -1,0 +1,36 @@
+{
+  "spec": {
+    "verified": 90,
+    "equal": 90,
+    "hits": 77,
+    "misses": 13,
+    "forced_guesses": 8,
+    "slot_replacements": 2,
+    "disagreements": []
+  },
+  "joint": {
+    "verified": 90,
+    "equal": 89,
+    "hits": 78,
+    "misses": 12,
+    "forced_guesses": 8,
+    "slot_replacements": 2,
+    "disagreements": [
+      {
+        "item": 48,
+        "step": 17,
+        "picked": 149884,
+        "reference": 196977,
+        "speculative_top2_ids": [
+          196977,
+          149884
+        ],
+        "speculative_top2_scores": [
+          28.828874588012695,
+          28.828874588012695
+        ],
+        "reference_margin": 0.019292831420898438
+      }
+    ]
+  }
+}

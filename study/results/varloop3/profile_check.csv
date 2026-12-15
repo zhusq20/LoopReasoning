@@ -1,0 +1,2 @@
+model,positions,questions,stopped,limit_reached,top_agreement,step_error_median,step_error_p95,layers,state_width
+tml-d24-varloop-research,5850,48,14,34,0.9911111111,0.003862038255,0.04078975692,12,4608

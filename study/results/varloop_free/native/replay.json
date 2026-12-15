@@ -1,0 +1,15 @@
+{
+  "batch": 6,
+  "position_fields": [
+    "top_id",
+    "top_probability",
+    "entropy_nats",
+    "margin_logits",
+    "emitted_probability"
+  ],
+  "native_max_errors": [
+    0.0,
+    0.0,
+    0.0
+  ]
+}

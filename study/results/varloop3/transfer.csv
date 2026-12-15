@@ -1,0 +1,13 @@
+task,arm,restore,n,matched
+bridge,clean,none,176,6
+bridge,orthogonal,none,176,7
+bridge,target,none,176,109
+final,clean,none,176,17
+final,orthogonal,instruction,176,19
+final,orthogonal,mention,176,18
+final,orthogonal,none,176,18
+final,target,instruction,176,91
+final,target,mention,176,88
+final,target,none,176,89
+bridge,text,none,176,163
+final,text,none,176,139

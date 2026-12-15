@@ -1,0 +1,2 @@
+model,positions,questions,stopped,limit_reached,top_agreement,step_error_median,step_error_p95,layers,state_width
+inkling-2-mini-base,3811,48,29,19,0.980932388699379,0.0033489019,0.023246901,12,4608

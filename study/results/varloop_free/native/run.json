@@ -1,0 +1,21 @@
+{
+  "model": "tml-d24-varloop-research",
+  "native": true,
+  "special": {
+    "message_model": 200001,
+    "content_thinking": 200008,
+    "content_text": 200004,
+    "end_message": 200010,
+    "content_model_end_sampling": 200006
+  },
+  "revision": "657b53ba5da7baefe9ff15dca5cd25f5bd3dbaa2",
+  "batch": 96,
+  "cap": 768,
+  "width": 155,
+  "stops": [
+    200006
+  ],
+  "torch": "2.8.0+cu128",
+  "transformers": "5.24.1",
+  "gpu": "NVIDIA L20X"
+}

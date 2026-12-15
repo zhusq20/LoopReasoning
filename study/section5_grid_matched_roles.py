@@ -119,10 +119,10 @@ def open_completed(root, name, stack, corpus_sha):
     return con, meta, keys
 
 
-def run(root, dest, draws=2000):
+def run(root, dest, draws=2000, *, names=MODELS, loader=open_completed, write_notes=True, references=PLAIN):
     grids = {}
-    means = {name: [] for name in MODELS}
-    later_means = {name: [] for name in MODELS}
+    means = {name: [] for name in names}
+    later_means = {name: [] for name in names}
     later_grids = {}
     planned, used = Counter(), Counter()
     later_units = 0
@@ -135,7 +135,7 @@ def run(root, dest, draws=2000):
     common_units = 0
     with ExitStack() as stack:
         sha = json.loads((OUT / "corpus/manifest.json").read_text())["sha256"]
-        models = {name: open_completed(root, name, stack, sha) for name in MODELS}
+        models = {name: loader(root, name, stack, sha) for name in names}
         keys = sorted(set.intersection(*(v[2] for v in models.values())))
         for ds, idx in keys:
             per_model = {}
@@ -170,7 +170,7 @@ def run(root, dest, draws=2000):
                         front[name] = (ids, data["front"][core])
                         later_grids[name] = grid
                     per_model[name] = (ids, effects[: len(grid)][core])
-            if len(front) == len(MODELS):
+            if len(front) == len(names):
                 planned[ds] += 1
                 n_units = collect_text(front, back_masks[ds, idx], later_means)
                 later_units += n_units
@@ -215,9 +215,11 @@ def run(root, dest, draws=2000):
                     )
                 )
     for (name, first), v in boot_shares.items():
-        if name in PLAIN:
+        if name in references:
             continue
-        for ref in PLAIN:
+        for ref in references:
+            if ref not in names:
+                continue
             for j, k in enumerate(("layer", "loop", "interaction")):
                 diffs.append(
                     dict(
@@ -243,8 +245,9 @@ def run(root, dest, draws=2000):
         )
         for ds, limit in SOURCE_LIMIT.items()
     }
-    summarize(dest, later_means, later_grids, planned, used, later_units, draws, PLAIN)
-    write_comparison(dest, parts, diffs)
+    summarize(dest, later_means, later_grids, planned, used, later_units, draws, PLAIN, write_notes=write_notes)
+    if write_notes:
+        write_comparison(dest, parts, diffs)
 
 
 if __name__ == "__main__":

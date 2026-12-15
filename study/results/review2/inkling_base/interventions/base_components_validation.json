@@ -1,0 +1,9 @@
+{
+  "bridge": {
+    "n": 8,
+    "max_error": 0.0,
+    "choices_changed": 0,
+    "max_letter_error": 0.0,
+    "input_sha256": "02207f690d947095d19e18b04beb767bad9ca47a3980901c780724c624d5ad35"
+  }
+}

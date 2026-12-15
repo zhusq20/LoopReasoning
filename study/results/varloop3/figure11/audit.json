@@ -1,0 +1,20 @@
+{
+  "model": "tml-d24-varloop-research",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "latency_points_by_method": {
+    "full": 16,
+    "spec": 15,
+    "shared": 17,
+    "joint": 15
+  },
+  "matched_full_spec_pairs": 14,
+  "latency_requests_per_point": 128,
+  "budget_conditions": 12,
+  "held_out_per_condition": 512,
+  "foreign_gpu_samples": 0,
+  "latency_protocol_sha256": "1f9442679dda79fcf7fe83a7b4a9edb0550dc440d68042b1456b98c9fe5bb9dd",
+  "peak_protocol_sha256": "4cff37c33f082773cdd3746917c778f30a1d2796906f1e1d886a3784c682d6ba",
+  "verified": true
+}

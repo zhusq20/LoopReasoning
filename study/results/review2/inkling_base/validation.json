@@ -1,0 +1,24 @@
+{
+  "base": {
+    "repo": "thinkingmachines/Inkling-2-Mini-Base",
+    "revision": "b733a3f3232b24bf3f8015d80ca16705d972d40a",
+    "max_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "input_sha256": "4d51a8f5f2b52dfad22fdab7feda34d2b4c3cdd82242901b9b0b24c6f45d2d74",
+    "pad": 199998
+  },
+  "post": {
+    "repo": "thinkingmachines/Inkling-2-Mini",
+    "revision": "c9d028302cd0f035fdf8e7e91f089a4ce94d2195",
+    "max_error": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "input_sha256": "4d51a8f5f2b52dfad22fdab7feda34d2b4c3cdd82242901b9b0b24c6f45d2d74",
+    "pad": 199998
+  }
+}

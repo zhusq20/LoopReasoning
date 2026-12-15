@@ -1,0 +1,19 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budgets_gib": [
+    56,
+    59,
+    67
+  ],
+  "fixed_bound_gib": 53.6883544921875,
+  "full_slot_mib": 132.0,
+  "shared_slot_mib": 108.0,
+  "prompt_width": 448,
+  "cap": 256,
+  "target_slots": [
+    8,
+    32,
+    96
+  ],
+  "selection": "ceil(fixed bound + target slots * full KV slot bytes + 0.75 GiB), capped at 120 GiB"
+}

@@ -1,0 +1,2 @@
+model,n,questions,early_step,late_step,late_change,late_sharpen,late_sharpen_1pp,late_quiet,sustained_5,sustained_1,early_abs,late_abs,norm_growth,cos_late
+tml-d24-varloop-research,5850,48,0.3645819724,0.05598508567,0.00594017094,0.3617948718,0.06752136752,0.8497863248,0.3512820513,0.001538461538,133.7261658,18.77290726,0.9208159447,0.9984576702

@@ -1,0 +1,7 @@
+# Figure 10b · 2026-12-15
+
+Use only existing generated CoTs and their recorded final answers on the same 128 GSM8K items (seed 50419). For each of 1, 3 and 5 loops, use the 0, 32, 96, 192 and natural conditions. Natural is the 2,048 ceiling conditional on every draft ending before the ceiling. Use archived correctness, verified with the original numeric scoring rule. Recover missing answer lengths with the pinned tokenizer after checking the short answers. Exclude matched dots, batch padding and work on other conditions. No fresh generation or timing.
+
+Measure algorithmic inference FLOPs per standalone question, averaged over all 128 questions. Use a single KV-cached stream through the forced switch, counting valid causal attention pairs and all executed projections including the routed experts and the vocabulary readouts used for generation. Count two FLOPs per multiply-accumulate. As a check, also count a separate draft call followed by fresh answer prefill, the way the original data collection helper starts a new cache. Keep the same units in both cases.
+
+Compare every multi-loop point with the best one-loop accuracy attainable at or below that mean budget. Check the original illustrative pair (one loop at 192 and three at 32) directly, without assuming equal cost. Compare the natural endpoints and the same cap at each depth. Resample question IDs jointly for paired differences, 10,000 replicates, seed 50419, percentile 95% intervals. These are descriptive comparisons of a finite grid, with no interpolation.

@@ -20,13 +20,15 @@ from serving_peak_protocol import ARMS, MODELS, Workload, digest, read, write
 @torch.inference_mode()
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
-    ap.add_argument("model",choices=MODELS)
+    ap.add_argument("model",choices=(*MODELS, "inkling-2-mini-base"))
     ap.add_argument("--weights",type=Path,default=Path("/tmp/lr-supp/models"))
     ap.add_argument("--out",type=Path,required=True)
     ap.add_argument("--smoke",action="store_true")
     a = ap.parse_args()
     protocol = read(a.out/"protocol.json")
     plan = protocol["models"][a.model]
+    if a.model == "tml-d24-varloop-research" and plan.get("loops") != POLICY[a.model][0]:
+        ap.error("Inkling-V needs a new three-pass protocol. Do not resume the archived sweep.")
     directory = a.out / ("smoke" if a.smoke else "measurements") / a.model
     directory.mkdir(parents=True,exist_ok=True)
     # Every runtime module must come from the pinned snapshot. Never silently
@@ -48,6 +50,9 @@ def main():
         (limit-idle-GIB/2)/torch.cuda.get_device_properties(0).total_memory)
     metadata = dict(model=a.model,budget_gib=plan["budget_gib"],gpu=card,
                     cap=protocol["cap"],protocol_hash=digest(protocol))
+    if a.model == "tml-d24-varloop-research":
+        depth, donor = POLICY[a.model]
+        metadata.update(loops=depth, draft_loop=(depth+1)//2, kv_loop=donor)
     env_path = directory/"environment.json"
     if env_path.exists():
         old = read(env_path)

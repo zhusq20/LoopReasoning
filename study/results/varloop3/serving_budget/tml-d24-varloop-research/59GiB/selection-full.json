@@ -1,0 +1,43 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 59,
+  "gpu": "e7172bc3-fe9a-6c04-341b-4dc701d1ff39",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "4cff37c33f082773cdd3746917c778f30a1d2796906f1e1d886a3784c682d6ba",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "arm": "full",
+  "status": "selected",
+  "batch": 54,
+  "calibration_tokens_s": 447.829189282572,
+  "finalists": [
+    {
+      "batch": 54,
+      "calibration_tokens_s": 447.829189282572
+    },
+    {
+      "batch": 50,
+      "calibration_tokens_s": 446.68196432925265
+    },
+    {
+      "batch": 52,
+      "calibration_tokens_s": 440.2415148055385
+    }
+  ],
+  "largest_tested_feasible": 57,
+  "first_larger_failure": 58,
+  "sampled_batches": [
+    1,
+    3,
+    7,
+    14,
+    28,
+    48,
+    50,
+    52,
+    54,
+    57
+  ]
+}

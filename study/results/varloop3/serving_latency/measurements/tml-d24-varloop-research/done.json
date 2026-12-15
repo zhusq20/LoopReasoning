@@ -1,0 +1,105 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 120,
+  "gpu": "8f243daa-ea6f-69a0-8521-f58c2a1b4281",
+  "cap": 256,
+  "protocol_hash": "1f9442679dda79fcf7fe83a7b4a9edb0550dc440d68042b1456b98c9fe5bb9dd",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "grids": {
+    "full": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      113,
+      128,
+      192,
+      256,
+      384,
+      416,
+      481
+    ],
+    "spec": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      98,
+      128,
+      192,
+      256,
+      384,
+      416
+    ],
+    "shared": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      119,
+      128,
+      192,
+      256,
+      384,
+      481,
+      512,
+      580
+    ],
+    "joint": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      32,
+      48,
+      64,
+      96,
+      113,
+      128,
+      192,
+      256,
+      384,
+      481
+    ]
+  },
+  "capacities": {
+    "full": {
+      "feasible": 481,
+      "first_failure": 487,
+      "largest_stream_feasible": 481
+    },
+    "spec": {
+      "feasible": 416,
+      "first_failure": 421,
+      "largest_stream_feasible": 416
+    },
+    "shared": {
+      "feasible": 580,
+      "first_failure": 588,
+      "largest_stream_feasible": 580
+    },
+    "joint": {
+      "feasible": 481,
+      "first_failure": 487,
+      "largest_stream_feasible": 481
+    }
+  }
+}

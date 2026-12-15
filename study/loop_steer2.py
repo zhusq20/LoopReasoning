@@ -44,7 +44,7 @@ def dev(key):
 
 def twohop_prompt(question, name, tk):
     content = question+"\nGive only the short answer."
-    if name.startswith(("tml", "inkling")):
+    if name != "inkling-2-mini-base" and name.startswith(("tml", "inkling")):
         return tk.apply_chat_template([dict(role="user", content=content)], tokenize=False,
                                       reasoning_effort="none")+"<|message_model|><|content_text|>The answer is"
     if name.startswith("dory"):
@@ -66,8 +66,9 @@ def token_end(offsets, char_end):
     return next(i for i, (a, b) in enumerate(offsets) if b >= char_end and b > a)
 
 
-def twohop_items(e):
-    data = json.load(open(MQUAKE))
+def twohop_items(e, source=MQUAKE):
+    with source.open() as stream:
+        data = json.load(stream)
     rows = []
     for c in data:
         tri = c["orig"]["triples_labeled"]
@@ -332,10 +333,11 @@ def run_math(e, a, out):
     print("math rows", len(meta), flush=True)
 
 
-def run_span(e, a, out):
+def run_span(e, a, out, *, source=MQUAKE, cohort=None):
     """Replace the subject's states with the paired question's, last token or whole name, once or every loop."""
-    rows = {r["key"]: r for r in twohop_items(e)}
-    base = [json.loads(l) for l in gzip.open(out/"steer2_twohop.jsonl.gz", "rt")]
+    rows = {r["key"]: r for r in twohop_items(e, source)}
+    with gzip.open(cohort or out/"steer2_twohop.jsonl.gz", "rt") as stream:
+        base = [json.loads(l) for l in stream]
     test = [rows[m["key"]] for m in base if m["direction"] == "none"]
     donors = {rows[r["donor"]]["key"]: rows[r["donor"]] for r in test}
     ks = k_grid(e)

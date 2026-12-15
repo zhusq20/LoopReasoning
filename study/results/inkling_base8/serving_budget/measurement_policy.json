@@ -1,0 +1,17 @@
+{
+  "confirmation_repeats": 1,
+  "primary_repeat": 0,
+  "changed_unix": 1796599513.715906,
+  "reason": "User authorized dropping additional confirmation repeats to reduce runtime.",
+  "preserved": "All completed repeats remain on disk. Every primary operating point uses repeat zero, including points completed before this change.",
+  "unchanged": [
+    "model-specific budgets",
+    "four methods",
+    "concurrency search",
+    "calibration pool",
+    "evaluation pool",
+    "minimum timed duration",
+    "Inkling diagnostics and output-cap controls"
+  ],
+  "transition_script_sha256": "e3c416f419b72d5a1ccefd824212c27cc4fad75042f409cb527f98188e2cccb5"
+}

@@ -1,5 +1,15 @@
 # 冻结 Looped LM 的深度实验
 
+[VarLoop 自生成解题过程的逐轮统计](results/varloop_free/README.md)在 714 道数学题上分别测量草稿和正式解答中，额外一轮让模型更确信原来首选或改变首选的频率。
+
+[Inkling 可变版三轮的同预算并发搜索与长度对照](results/inkling_direct_retuned/README_zh.md)在新内核上为四种方案独立选择并发，并比较 256 和 512 两种输出上限下的吞吐、完成题数和正确率。
+
+[Inkling 草拟与验证直接读取共享 KV 的吞吐复测](results/inkling_direct/README_zh.md)比较了相同并发下新旧实现的速度，以及在同一套新内核上开启推测解码的额外收益。
+
+[VarLoop 默认三轮的复跑与审稿核查](results/varloop3/README.md) · [Figure 10b 的推理 FLOPs 和配套文件](results/review2/flops/README.md)
+
+[第二轮审稿实验](results/review2/README.md)汇总已完成的结果、逐题记录与复现命令。[实验计划](REVIEW2_EXPERIMENTS_zh.md)
+
 [审稿意见 W1 与 W2 的逐项实验结果](REVIEW_RESULTS_zh.md)涵盖候选基线、三跳题逐轮逐层读出与干预、自然两跳题的下游恢复，以及 N-Hop Lookup 的 12 跳补测。[复现命令](results/review_layers/README.md)
 
 [Dory 提示与读出审计](DORY_PROMPT_AUDIT_zh.md) 区分官方模板换行与手动追加换行，核对历史位置并提供有无换行的配对复测；同时列出新增 fact chain 的 1,084 个提示、31,616 条正式观测及诊断数据。

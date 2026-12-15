@@ -319,7 +319,8 @@ def analyze(name):
         )
         + "\n"
     )
-    fig(rows, out, proto)
+    if name != "inkling-2-mini-base":
+        fig(rows, out, proto)
     for r in rows:
         print(
             r["source"],

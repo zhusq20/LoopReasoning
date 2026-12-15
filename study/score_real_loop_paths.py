@@ -3,6 +3,7 @@
 import csv
 import json
 from pathlib import Path
+from paper_depths import VAR_LOOPS
 
 import numpy as np
 import matplotlib
@@ -17,7 +18,7 @@ ORIGINAL = {
     "ouro-2.6b": 4,
     "huginn-0125": 32,
     "inkling-2-mini": 3,
-    "tml-d24-varloop-research": 5,
+    "tml-d24-varloop-research": VAR_LOOPS,
 }
 PAIRS = [
     ("ifm-ouro", "ifm-ouro-raw-injection"),

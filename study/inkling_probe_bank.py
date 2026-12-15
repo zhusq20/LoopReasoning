@@ -15,7 +15,7 @@ from inkling_batch import PackedPrompt
 def main(args):
     path=args.model_path or ROOT.parent.parent/"models"/args.model
     dest=ROOT/"results"/args.model/"probe_bank"
-    dest.mkdir(exist_ok=True)
+    dest.mkdir(exist_ok=True, parents=True)
     tk=AutoTokenizer.from_pretrained(path)
     model=PackedPrompt(path)
     for group in range(args.shard*args.groups,3000,args.shards*args.groups):
@@ -26,7 +26,10 @@ def main(args):
         query=[]
         for r in rr:
             question=r["prompt"].removesuffix("\nAnswer:")+"\nReply with the letter only."
-            text=tk.apply_chat_template([dict(role="user",content=question)],tokenize=False,reasoning_effort="none")+"<|message_model|><|content_text|>"
+            if args.model == "inkling-2-mini-base":
+                text=question+"\nAnswer:"
+            else:
+                text=tk.apply_chat_template([dict(role="user",content=question)],tokenize=False,reasoning_effort="none")+"<|message_model|><|content_text|>"
             enc=tk(text,add_special_tokens=False,return_offsets_mapping=True)
             seqs.append(enc.input_ids)
             stop=text.index(question)+r["query_end"]
@@ -52,7 +55,7 @@ def main(args):
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
-    p.add_argument("--model",choices=["tml-d24-varloop-research","inkling-2-mini"],default="tml-d24-varloop-research")
+    p.add_argument("--model",choices=["inkling-2-mini-base","tml-d24-varloop-research","inkling-2-mini"],default="tml-d24-varloop-research")
     p.add_argument("--model-path",type=Path)
     p.add_argument("--shards",type=int,default=1)
     p.add_argument("--shard",type=int,default=0)

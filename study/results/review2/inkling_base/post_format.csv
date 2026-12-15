@@ -1,0 +1,80 @@
+variant,key,loop,gold,first,token_ids,status,number,correct
+post,GSM8K:82,3,623,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:105,1,20,1377,1377 94272,nonnumeric,,False
+post,GSM8K:105,3,20,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:116,3,42,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:120,3,240,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:190,3,360,196979,196979 59,nonnumeric,,False
+post,GSM8K:225,3,9,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:231,3,50,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:374,3,45,196979,196979 59,nonnumeric,,False
+post,GSM8K:496,3,38,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:616,3,10,1377,1377 1377 88027,nonnumeric,,False
+post,GSM8K:693,3,68,196979,196979 59,nonnumeric,,False
+post,GSM8K:800,3,428,68619,68619 68014 131553,nonnumeric,,False
+post,GSM8K:885,3,500,1377,1377 1377 36741,nonnumeric,,False
+post,GSM8K:939,3,650,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:973,3,79,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:991,3,15,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:1273,3,27,196979,196979 59,nonnumeric,,False
+post,GSM8K:1278,3,665,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:30,3,109,81362,81362 198 69329,nonnumeric,,False
+post,GSM8K:45,2,104,220,220 19 151976,done,4,False
+post,GSM8K:45,3,104,196979,196979 59,nonnumeric,,False
+post,GSM8K:80,3,10,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:101,3,6,196979,196979 59,nonnumeric,,False
+post,GSM8K:111,3,16,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:219,3,54,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:238,3,68,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:267,3,91,196979,196979 59,nonnumeric,,False
+post,GSM8K:276,3,9,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:290,3,390,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:323,3,75,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:353,3,20,196979,196979 59,nonnumeric,,False
+post,GSM8K:371,3,50,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:392,1,34,196979,196979 68273 13,done,60,False
+post,GSM8K:392,2,34,196979,196979 68273 13,done,60,False
+post,GSM8K:392,3,34,196979,196979 68243,nonnumeric,,False
+post,GSM8K:429,3,13,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:506,1,144,196979,196979 68040 13,done,12,False
+post,GSM8K:521,3,39,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:532,3,25,196979,196979 59,nonnumeric,,False
+post,GSM8K:564,3,240,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:632,3,45,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:696,3,145,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:762,2,85,196979,196979 68058 196973,done,200,False
+post,GSM8K:871,3,48,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:878,3,5,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:905,3,5,196979,196979 59,nonnumeric,,False
+post,GSM8K:909,3,38,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:915,3,23,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:954,3,34,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:984,2,342,196979,196979 21 13,done,6,False
+post,GSM8K:1039,3,160,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:1040,3,736,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:1120,3,560,196979,196979 59,nonnumeric,,False
+post,GSM8K:1124,3,64,196979,196979 59,nonnumeric,,False
+post,GSM8K:1189,3,6,138891,138891 59,nonnumeric,,False
+post,GSM8K:1211,3,448,1377,1377 76,nonnumeric,,False
+post,GSM8K:1218,3,225,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:1253,3,120,196979,196979 59,nonnumeric,,False
+post,GSM8K:1286,3,105,1377,1377 1377 1377 1377,format_limit,,False
+post,GSM8K:1292,3,67,196979,196979 59,nonnumeric,,False
+post,GSM8K:1310,3,64,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-14,3,255,1377,1377 1377 30815,nonnumeric,,False
+post,SVAMP:chal-44,3,1,196979,196979 59,nonnumeric,,False
+post,SVAMP:chal-58,3,31,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-87,3,1,196979,196979 59,nonnumeric,,False
+post,SVAMP:chal-122,3,25,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-151,3,12,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-159,3,638,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-300,3,45,1377,1377 1377 88027,nonnumeric,,False
+post,SVAMP:chal-413,3,98,68619,68619 68014 75685,nonnumeric,,False
+post,SVAMP:chal-426,3,2,196979,196979 59,nonnumeric,,False
+post,SVAMP:chal-459,3,71,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-513,3,20,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-517,3,5,196979,196979 59,nonnumeric,,False
+post,SVAMP:chal-614,3,153,68619,68619 68014 96022,nonnumeric,,False
+post,SVAMP:chal-754,3,298,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-914,3,53,1377,1377 1377 1377 1377,format_limit,,False
+post,SVAMP:chal-991,3,81,1377,1377 1377 30815,nonnumeric,,False

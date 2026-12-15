@@ -7,7 +7,7 @@ from itertools import islice
 from pathlib import Path
 
 import torch
-from token_positions import DEPTH, DEST, dory_steps, ink_steps, load, rlt_steps
+from token_positions import DEPTH, input_dir, dory_steps, ink_steps, load, rlt_steps
 
 
 @torch.inference_mode()
@@ -17,7 +17,7 @@ def run(name,path,batch,loaded=None):
     filler=getattr(tk,"eos_token_id",None)
     if filler is None:
         filler=0
-    with gzip.open(DEST/(name+".jsonl.gz"),"rt") as f:
+    with gzip.open(input_dir(name)/(name+".jsonl.gz"),"rt") as f:
         data=list(islice((r for line in f if (r:=json.loads(line))["mode"]=="worked"),
                          ((24+batch-1)//batch)*batch))
     assert len(data)>=24
@@ -54,7 +54,7 @@ def run(name,path,batch,loaded=None):
                 for r,t,k,p in zip(data[i:min(i+batch,24)],targets,top,probs):
                     checks.append(dict(id=r["id"],role=role,loop=d,top_equal=k==t["top"][d-1],
                                        prob_change=p-t["target_p"][d-1],replaced=len(r["ids"])-(t["at"]+1-int(anchored))))
-    with (DEST/(name+"_suffix_check.csv")).open("w") as f:
+    with (input_dir(name)/(name+"_suffix_check.csv")).open("w") as f:
         w=csv.DictWriter(f,fieldnames=checks[0])
         w.writeheader()
         w.writerows(checks)

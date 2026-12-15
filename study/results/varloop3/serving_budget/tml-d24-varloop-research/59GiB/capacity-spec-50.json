@@ -1,0 +1,33 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 59,
+  "gpu": "e7172bc3-fe9a-6c04-341b-4dc701d1ff39",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "4cff37c33f082773cdd3746917c778f30a1d2796906f1e1d886a3784c682d6ba",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "arm": "spec",
+  "batch": 50,
+  "order": [],
+  "peak_bytes": 63179718656,
+  "slot_bytes": 138412032,
+  "tail_slot_bytes": 50331648,
+  "reserved_bytes": 62262345728,
+  "outside_bytes": 917372928,
+  "allocated_peak_bytes": 61467204608,
+  "kv_pack_max_bytes": 865075200,
+  "convolution_scratch_bytes": 4608000,
+  "feasible": true,
+  "started_unix": 1797324413.8223672,
+  "finished_unix": 1797324414.8902123,
+  "gpu_activity": {
+    "pid": 90199,
+    "interval_seconds": 0.25,
+    "samples": 6,
+    "peak_device_used_bytes": 63800672256,
+    "peak_own_used_bytes": 63157829632,
+    "foreign_samples": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "file": "twelve",
+  "sha256": "5173af4c457bf192b71d0fdf92b4adb663673c2f7e4e61d344a1d2bab7f75ed4",
+  "depth": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10
+  ],
+  "limit": 6,
+  "inputs": 500,
+  "shards": 1,
+  "tokens": 9000,
+  "batch": 28
+}

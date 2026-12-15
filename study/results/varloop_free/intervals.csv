@@ -1,0 +1,10 @@
+cohort,metric,transition,estimate,low,high
+complete,refined,1-2,61.31059,60.83131,61.77838
+complete,refined,2-3,56.9477,56.50306,57.40411
+complete,refined,2-3 minus 1-2,-4.36289,-5.02915,-3.68931
+complete,changed,1-2,5.67249,5.4565,5.88231
+complete,changed,2-3,3.89523,3.72143,4.05943
+complete,changed,2-3 minus 1-2,-1.77726,-1.92974,-1.62857
+complete,other,1-2,33.01692,32.54618,33.48767
+complete,other,2-3,39.15707,38.71224,39.6128
+complete,other,2-3 minus 1-2,6.14015,5.4562,6.8072

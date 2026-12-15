@@ -10,8 +10,9 @@ from review_layers import GROUPS, OUT, ROOT, arguments, load, run_layers, sample
 
 
 @torch.inference_mode()
-def batch(model, tk, start, cache, sites, coefs):
+def batch(model, tk, start, cache, sites, coefs, *, passes=5):
     ids, ends, letters, y, gold = sample(tk, start)
+    endpoint = passes * 12 - 1
     other = torch.arange(len(ids), device="cuda") ^ 1
     records = []
     with np.load(cache / f"states_{start:04d}.npz") as f:
@@ -52,14 +53,14 @@ def batch(model, tk, start, cache, sites, coefs):
                     if d is not None:
                         out[rows, pos] = (clean + d).to(out.dtype)
                     read["hop"] = evaluate(out[rows, pos], j, h)
-                if step == 59:
+                if step == endpoint:
                     if d is None:
                         torch.testing.assert_close(
                             out[rows, pos].float(), original[:, step], atol=0, rtol=0
                         )
-                    read["next"] = evaluate(out[rows, pos], 59, h + 1)
+                    read["next"] = evaluate(out[rows, pos], endpoint, h + 1)
 
-            logits = run_layers(model, ids, ends, letters, 5, change)
+            logits = run_layers(model, ids, ends, letters, passes, change)
             pred = logits.argmax(-1).tolist()
             for i, z in enumerate(logits.tolist()):
                 if start + i // 2 < 2500:

@@ -13,6 +13,7 @@ from pathlib import Path
 
 import torch
 from tokenizers import Tokenizer
+from paper_depths import BASE, VAR, VAR_LOOPS
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "results/kv_rounds"
@@ -21,6 +22,7 @@ DATA = ROOT / "data/gsm8k_test.jsonl"
 SEED, COUNT, LIMIT = 11292027, 128, 256
 BLOCK = 16
 NAMES = {
+    BASE: "Inkling 2 Mini Base",
     "ouro-2.6b": "Ouro-2.6B",
     "ouro-1.4b": "Ouro-1.4B",
     "parcae-770m": "Parcae-770M",
@@ -30,6 +32,7 @@ NAMES = {
     "tml-d24-varloop-research-r3": "Inkling 可变版",
 }
 DEPTH = {
+    BASE: 3,
     "ouro-2.6b": 4,
     "ouro-1.4b": 4,
     "parcae-770m": 8,
@@ -45,6 +48,9 @@ def output_dir(name):
 
 
 def model_path(name):
+    if name == BASE:
+        from loop_roles_engine import path_of
+        return path_of(name)
     name = name.removesuffix("-r3")
     if name == "inkling-2-mini":
         return Path("/dev/shm/siqizhu4-loopstudy/inkling-2-mini")
@@ -114,6 +120,10 @@ def protocol(rows, name="ouro-2.6b"):
         revision = "86c1403b16941e746ecbfbcc35885f51d060892e"
         with (path / "pytorch_model.bin").open("rb") as f:
             weight_hash = hashlib.file_digest(f, "sha256").hexdigest()
+    elif name == BASE:
+        record = json.loads((ROOT / "results/inkling_base8/weights.json").read_text())
+        revision = record["revision"]
+        weight_hash = record["files_sha256"]["model-00001-of-00001.safetensors"]
     elif name == "inkling-2-mini":
         revision = (path / "REVISION").read_text().strip()
         with (path / "model-00001-of-00001.safetensors").open("rb") as f:
@@ -484,7 +494,8 @@ def main():
     p.add_argument("--model", choices=NAMES, default="ouro-2.6b")
     p.add_argument("--init", action="store_true")
     args = p.parse_args()
-    name = args.model
+    # The unsuffixed on-disk directory is a frozen five-pass run.
+    name = f"{VAR}-r{VAR_LOOPS}" if args.model == VAR else args.model
     path = model_path(name)
     out = output_dir(name)
     rows = dataset()

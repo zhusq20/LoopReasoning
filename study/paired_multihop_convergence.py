@@ -14,9 +14,11 @@ from types import SimpleNamespace
 import torch
 from data import ROOT
 from loop_roles_engine import Engine
+from paper_depths import BASE
 
 OUT = ROOT / "results/paired_multihop"
 MODELS = (
+    BASE,
     "ouro-1.4b",
     "ouro-2.6b",
     "huginn-0125",
@@ -46,7 +48,7 @@ FIELDS = [
 
 def prepare(engine, row):
     prompt = row["prompt"]
-    if engine.family in ("ink", "dory"):
+    if engine.name != BASE and engine.family in ("ink", "dory"):
         content = prompt.removesuffix("\nAnswer:") + "\nReply with the letter only."
         if engine.family == "dory":
             prompt = engine.tk.apply_chat_template(
@@ -64,7 +66,7 @@ def prepare(engine, row):
             )
         assert not row.get("answer_lead")
     ids = engine.backend.encode(prompt, add_special_tokens=False).ids
-    suffix = "" if engine.family in ("ink", "dory") else " "
+    suffix = "" if engine.name != BASE and engine.family in ("ink", "dory") else " "
     exts = [
         engine.backend.encode(prompt + suffix + c, add_special_tokens=False).ids
         for c in "ABCDE"
@@ -133,6 +135,12 @@ def run(args):
         for line in (ROOT / "data/natural_khop.jsonl").read_text().splitlines()
     ]
     OUT.mkdir(exist_ok=True)
+    if args.model == BASE:
+        assert len(rows)==1084 and len({r["id"] for r in rows})==1084
+        sample=[next(r["ids"] for r in rows if r["k"]==k) for k in (2,3,4)]
+        errors=[e.verify_ink(sample,t) for t in (1,3,6)]
+        assert max(errors)<1e-4, errors
+        (OUT / f"{BASE}_check.json").write_text(json.dumps(dict(max_error=errors, loops=[1,3,6], prompt="plain", letters=rows[0]["choices"]),indent=2)+"\n")
     if args.check_only:
         assert e.family == "dory", "The independent Dory check uses its official forward."
         selected = [next(r for r in rows if r["arm"] == "composed" and r["k"] == k)

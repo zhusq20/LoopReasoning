@@ -1,10 +1,11 @@
-"""Run one of seven frozen looped LMs to K loops and read each loop at chosen positions.
+"""Run one of eight frozen looped LMs to K loops and read each loop at chosen positions.
 
 Every position runs the same number of loops, so the readout after loop k equals the output of a
 k-loop run. Position p of a sequence means the distribution of token p+1. Steering adds a vector to
 the loop state of one position right after a chosen loop; later loops and the exit see the edit.
 """
 import math
+import os
 from contextlib import contextmanager
 from pathlib import Path
 from types import SimpleNamespace
@@ -12,26 +13,31 @@ from types import SimpleNamespace
 import torch
 
 from data import ROOT
+from paper_depths import BASE, VAR_LOOPS
 
 MODELS = ROOT.parent.parent/"models"
 PATHS = {"parcae-770m": Path("/tmp/lk_parcae"),
          "inkling-2-mini": Path("/dev/shm/siqizhu4-loopstudy/inkling-2-mini")}
-DEPTHS = {"ouro-1.4b": (4, 16), "ouro-2.6b": (4, 16), "huginn-0125": (32, 128),
+DEPTHS = {BASE: (3, 12), "ouro-1.4b": (4, 16), "ouro-2.6b": (4, 16), "huginn-0125": (32, 128),
           "parcae-770m": (8, 32), "dory1.0-4b-bf16": (2, 8),
-          "tml-d24-varloop-research": (5, 20), "inkling-2-mini": (3, 12)}
+          "tml-d24-varloop-research": (VAR_LOOPS, 20), "inkling-2-mini": (3, 12)}
 INIT_ROWS = 1024
 
 
 def path_of(name):
+    if name == BASE:
+        return Path(os.environ.get("INKLING_BASE_PATH", MODELS / BASE))
     return PATHS.get(name, MODELS/name)
 
 
 class Engine:
-    def __init__(self, name, weights=None):
+    def __init__(self, name, weights=None, *, loaded=None):
         from token_positions import load
         self.name = name
         self.R, self.K = DEPTHS[name]
-        self.model, self.tk = load(name, weights if weights is not None else path_of(name))
+        if loaded is None:
+            loaded = load(name, weights if weights is not None else path_of(name))
+        self.model, self.tk = loaded
         self.backend = getattr(self.tk, "backend_tokenizer", self.tk)
         self.family = ("ink" if name.startswith(("tml", "inkling")) else
                        "dory" if name.startswith("dory") else "rlt")

@@ -4,12 +4,13 @@ import json
 import re
 from collections import defaultdict
 from pathlib import Path
+from paper_depths import VAR_LOOPS
 
 import numpy as np
 
 OUT = Path(__file__).resolve().parent/"results/coda_more_math"
 INK = "tml-d24-varloop-research"
-REF = {INK:5, "parcae-770m":8, "ouro-2.6b":4}
+REF = {INK:VAR_LOOPS, "parcae-770m":8, "ouro-2.6b":4}
 GROUPS = ["GSM2","SVAMP2","GSM3","GSM4+"]
 
 

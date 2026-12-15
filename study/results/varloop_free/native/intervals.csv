@@ -1,0 +1,37 @@
+cohort,metric,transition,estimate,low,high
+answer,refined,1-2,58.95219,58.44933,59.481
+answer,refined,2-3,46.92323,46.34129,47.49403
+answer,refined,2-3 minus 1-2,-12.02896,-12.61451,-11.44807
+answer,changed,1-2,2.51674,2.38681,2.64671
+answer,changed,2-3,1.84863,1.73897,1.96169
+answer,changed,2-3 minus 1-2,-0.66811,-0.80839,-0.52943
+answer,other,1-2,38.53107,37.98751,39.04906
+answer,other,2-3,51.22814,50.6304,51.82859
+answer,other,2-3 minus 1-2,12.69707,12.11737,13.27337
+complete,refined,1-2,59.03352,58.71713,59.35309
+complete,refined,2-3,52.97997,52.643,53.31223
+complete,refined,2-3 minus 1-2,-6.05355,-6.47056,-5.63782
+complete,changed,1-2,4.75498,4.61444,4.89725
+complete,changed,2-3,3.73202,3.62651,3.84019
+complete,changed,2-3 minus 1-2,-1.02296,-1.13328,-0.90568
+complete,other,1-2,36.2115,35.87814,36.55055
+complete,other,2-3,43.28801,42.92365,43.65634
+complete,other,2-3 minus 1-2,7.07651,6.66271,7.49249
+draft,refined,1-2,59.07655,58.68956,59.45457
+draft,refined,2-3,56.18418,55.82999,56.54255
+draft,refined,2-3 minus 1-2,-2.89237,-3.41764,-2.36115
+draft,changed,1-2,5.93908,5.7631,6.12102
+draft,changed,2-3,4.7284,4.60006,4.8623
+draft,changed,2-3 minus 1-2,-1.21069,-1.36008,-1.05397
+draft,other,1-2,34.98437,34.61528,35.35359
+draft,other,2-3,39.08743,38.72023,39.44935
+draft,other,2-3 minus 1-2,4.10306,3.56082,4.62884
+draft minus answer,refined,1-2,0.12436,-0.50861,0.72108
+draft minus answer,refined,2-3,9.26095,8.59958,9.92207
+draft minus answer,refined,2-3 minus 1-2,9.13659,8.384,9.89116
+draft minus answer,changed,1-2,3.42234,3.21183,3.6298
+draft minus answer,changed,2-3,2.87976,2.72368,3.03622
+draft minus answer,changed,2-3 minus 1-2,-0.54258,-0.743,-0.33645
+draft minus answer,other,1-2,-3.5467,-4.13568,-2.95022
+draft minus answer,other,2-3,-12.14071,-12.80504,-11.48242
+draft minus answer,other,2-3 minus 1-2,-8.59401,-9.3672,-7.84132

@@ -1,0 +1,48 @@
+{
+  "model": "tml-d24-varloop-research",
+  "budget_gib": 67,
+  "gpu": "8f243daa-ea6f-69a0-8521-f58c2a1b4281",
+  "cap": 256,
+  "prompt_width": 448,
+  "protocol_hash": "4cff37c33f082773cdd3746917c778f30a1d2796906f1e1d886a3784c682d6ba",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "arm": "shared",
+  "status": "measured",
+  "batch": 119,
+  "calibration_tokens_s": 602.8012385690113,
+  "finalists": [
+    {
+      "batch": 119,
+      "calibration_tokens_s": 602.8012385690113
+    },
+    {
+      "batch": 136,
+      "calibration_tokens_s": 598.4597838735226
+    },
+    {
+      "batch": 102,
+      "calibration_tokens_s": 578.5556527348772
+    }
+  ],
+  "largest_tested_feasible": 136,
+  "first_larger_failure": 138,
+  "sampled_batches": [
+    1,
+    2,
+    4,
+    8,
+    17,
+    34,
+    48,
+    68,
+    102,
+    119,
+    136
+  ],
+  "output_tokens_s": 599.4261002736506,
+  "confirmation_repeats": 1,
+  "min_tokens_s": 599.4261002736506,
+  "max_tokens_s": 599.4261002736506
+}

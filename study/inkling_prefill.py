@@ -23,7 +23,9 @@ class FullPrompt(Inkling2ForCausalLM):
         torch.nn.Module.__init__(self)
         self.config = Inkling2Config.from_dict(json.loads((path/"config.json").read_text()))
         self.lm, info = AutoModelForImageTextToText.from_pretrained(
-            path, dtype=torch.bfloat16, attn_implementation="eager", output_loading_info=True)
+            path, dtype=torch.bfloat16, attn_implementation="eager", output_loading_info=True,
+            **({"device_map": "cuda", "experts_implementation": "grouped_mm"}
+               if path.name == "inkling-2-mini-base" else {}))
         for key in ("missing_keys","mismatched_keys","error_msgs"):
             if info.get(key):
                 raise RuntimeError(f"Incomplete checkpoint loading: {key} {str(info[key])[:500]}")

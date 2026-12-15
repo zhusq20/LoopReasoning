@@ -1,0 +1,25 @@
+{
+  "joint": {
+    "answers": 512,
+    "batch": 55,
+    "correct_packed": 471,
+    "correct_direct": 471,
+    "identical_sequences_and_stops": 512
+  },
+  "shared": {
+    "answers": 512,
+    "batch": 69,
+    "correct_packed": 469,
+    "correct_direct": 469,
+    "identical_sequences_and_stops": 512
+  },
+  "windows": 32,
+  "matched": 11,
+  "verifier_matches_archive": true,
+  "model_replay": {
+    "tml-d24-varloop-research": true,
+    "inkling-2-mini": true,
+    "inkling-2-mini-base": true
+  },
+  "attention_tests": 9
+}

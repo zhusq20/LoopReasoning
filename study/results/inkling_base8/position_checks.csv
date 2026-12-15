@@ -1,0 +1,2 @@
+model,R,questions,steps,stops,greedy_same,greedy_rate,greedy_lo,greedy_hi,draw_same,draw_rate,expected_collision,sampling_lo,sampling_hi,suffix_checks,top_equal,max_change
+inkling-2-mini-base,3,32,1020,1,687,0.6735294117647059,0.6337890625,0.7127450980392157,395,0.3872549019607843,0.397156081422159,0.35558067785249253,0.43811799267082635,144,144,3.5762786865234375e-07

@@ -23,6 +23,7 @@ from torch.nn import functional as F
 
 from early_late_families import ReleasedFamily
 from early_late_loop_data import ROOT
+from paper_depths import BASE, VAR_LOOPS
 
 GRID = ROOT / "results/section5_grid"
 LAYOUT = {
@@ -32,7 +33,8 @@ LAYOUT = {
     "parcae-770m": (6, 6, 8),
     "dory1.0-4b-bf16": (16, 40, 2),
     "inkling-2-mini": (6, 12, 3),
-    "tml-d24-varloop-research": (6, 12, 5),
+    BASE: (6, 12, 3),
+    "tml-d24-varloop-research": (6, 12, VAR_LOOPS),
 }
 SUBSETS = (
     "all",
@@ -293,6 +295,12 @@ class Runner:
         return z, cache, exit_losses
 
     def masked(self, original, value):
+        if isinstance(self.where, torch.Tensor):
+            assert (
+                self.where.shape == self.text.back.shape
+                and self.where.dtype == torch.bool
+            )
+            return torch.where(self.where[:, None], original.reshape_as(value), value)
         if self.where == "all":
             return original
         mask = self.text.back if self.where == "back" else ~self.text.back

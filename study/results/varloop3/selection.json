@@ -1,0 +1,32 @@
+{
+  "run": {
+    "extract": "9019b58235901555a18e50ec24b1a374663f8cabc5e95691938c3a2b88cab7d2",
+    "data": "539991bbae3165a9a0ddb497b4464508d2abdd4d625b91064ba8f91611fbab7f",
+    "replay": "79cb9edec81086f65cbacb9d73e714f256246833f21ba09cf110eaacfc58ae17",
+    "protocol": "db594ae64190fa112d5a2877690435fe05e677c4c3ce6fbc7428db079d38c98e",
+    "torch": "2.8.0+cu128",
+    "transformers": "5.24.1",
+    "groups": 8,
+    "passes": 10,
+    "gpu": "NVIDIA L20X"
+  },
+  "fit_code": "98ddc814a2126b9c0b3833401fa8ad96088ccb968bd92f9b6685bde9be1a3742",
+  "sites": [
+    {
+      "hop": 1,
+      "loop": 1,
+      "layer": 1,
+      "step": 0,
+      "rule": "two_at_50",
+      "dev_accuracy": 0.931
+    },
+    {
+      "hop": 2,
+      "loop": 3,
+      "layer": 10,
+      "step": 33,
+      "rule": "two_at_50",
+      "dev_accuracy": 0.577
+    }
+  ]
+}

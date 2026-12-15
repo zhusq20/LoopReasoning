@@ -1,0 +1,4 @@
+loop,n,max_projection_error,ties,different,different_without_tie,projection,normalization,k_in_batch,k_single,batch_at5,batch_at10,argmax_vs_five,argmax_vs_ten
+1,714,0.0,32,22,0,0,0,22,22,0,0,7,22
+2,714,0.0,49,35,0,0,0,35,35,0,0,22,28
+3,714,0.0,22,15,0,0,0,15,15,0,0,7,16

@@ -1,0 +1,8 @@
+model,n,valid,corrected,first_mismatch,tied_in_archive,shared_candidates,median_abs_logp_diff,p95_abs_logp_diff,possible_miss_corrected,possible_miss,rank_1,rank_2,rank_3,rank_4,rank_5,outside
+dory1.0-4b-bf16,714,714,67,27,5,989,0,0.17964,0,5,228,82,48,35,26,295
+huginn-0125,714,635,50,18,10,653,0.02107,0.07816,0,23,19,12,18,18,20,627
+inkling-2-mini,714,714,446,18,9,1852,0.037725,0.168609,1,1,18,34,26,46,32,558
+ouro-1.4b,714,714,141,16,16,1057,0,0,1,37,39,44,39,35,31,526
+ouro-2.6b,714,714,190,23,23,990,0,0,0,0,41,34,32,19,24,564
+parcae-770m,714,713,9,45,36,1664,0,0.0902935,0,0,16,27,23,22,18,608
+tml-d24-varloop-research,714,714,138,64,6,1201,0.07331,0.46131,1,5,332,74,43,34,15,216

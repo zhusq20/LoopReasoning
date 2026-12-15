@@ -1,6 +1,7 @@
 """Can native-depth motion predict later gold-log-probability gain on the same question?"""
 import json
 from pathlib import Path
+from paper_depths import VAR_LOOPS
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from scipy.stats import rankdata
@@ -24,7 +25,7 @@ def main():
     rows=[]
     for model in MODELS:
         dest=ROOT/"results"/model
-        ref={"tml-d24-varloop-research":5,"inkling-2-mini":3,"huginn-0125":32,"parcae-770m":8}.get(model,4)
+        ref={"tml-d24-varloop-research":VAR_LOOPS,"inkling-2-mini":3,"huginn-0125":32,"parcae-770m":8}.get(model,4)
         deep=json.loads((dest/"manifest.json").read_text())["grid"][-1]
         for task in ("arc","lookup"):
             rr=[r for r in data if r["task"]==task]

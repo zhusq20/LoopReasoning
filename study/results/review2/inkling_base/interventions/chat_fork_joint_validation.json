@@ -1,0 +1,10 @@
+{
+  "fork": {
+    "n": 32,
+    "max_error": 0.0,
+    "choices_changed": 0,
+    "max_letter_error": 0.0,
+    "self_exact": 1104,
+    "input_sha256": "e50e662ad72841426d9dfdbecd2d486a930a3ca45044df6c65337915f26f5f15"
+  }
+}

@@ -8,11 +8,17 @@ from pathlib import Path
 import torch
 from tokenizers import Tokenizer
 
-from arithmetic_transfer import REF
+from paper_depths import DEFAULTS as DEPTH, VAR, BASE
 from coda_trajectory import ROOT, items, ink_steps, rlt_steps
 
-DEPTH = {**REF, "ouro-1.4b": 4, "inkling-2-mini": 3}
 DEST = ROOT / "results/token_positions"
+
+
+def input_dir(name):
+    return DEST.parent / "varloop3/token_positions" if name == VAR else DEST
+
+
+
 MATH_WORDS = set("total altogether each every per more less fewer left remaining remainder twice double triple half sum difference times plus minus divide divided multiply multiplied subtract subtracted add added equals equal".split())
 
 
@@ -39,7 +45,9 @@ def prompt_text(question, mode, name, tk):
     direct = mode == "direct"
     instruction = "Give only the final number." if direct else "Solve the problem step by step."
     content = question + "\n" + instruction
-    if name.startswith(("tml", "inkling")):
+    if name == BASE:
+        prompt = content + "\n"
+    elif name.startswith(("tml", "inkling")):
         prompt = tk.apply_chat_template([dict(role="user", content=content)], tokenize=False,
                     reasoning_effort="none") + "<|message_model|><|content_text|>"
     elif name.startswith("dory"):
@@ -170,19 +178,21 @@ def score(rows, steps, bos, depth, rng):
 
 
 @torch.inference_mode()
-def run(name, path, batch, with_rollout=False):
+def run(name, path, batch, with_rollout=False, *, loaded=None, out=None):
     path = path or (Path("/tmp/lk_parcae") if name.startswith("parcae") else
                     Path("/dev/shm/siqizhu4-loopstudy/inkling-2-mini") if name=="inkling-2-mini" else
                     ROOT.parent.parent/"models"/name)
-    model,tk = load(name,path)
+    model,tk = loaded if loaded is not None else load(name,path)
     bos = name.startswith(("parcae", "huginn"))
     depth = DEPTH[name]
     rng = torch.Generator(device="cuda").manual_seed(230819)
     decode = getattr(tk,"backend_tokenizer",tk).decode
     data = list(records())
     assert len(data) == len({r["id"] for r in data}) == 264
-    dest = DEST/(name+".jsonl.gz")
-    dest.parent.mkdir(exist_ok=True)
+    if out is None:
+        out = input_dir(name)
+    dest = out/(name+".jsonl.gz")
+    dest.parent.mkdir(parents=True, exist_ok=True)
     vocab = {}
     with gzip.open(dest.with_suffix(".tmp"), "wt", compresslevel=2) as f:
         for mode in ("direct", "worked"):
@@ -204,7 +214,7 @@ def run(name, path, batch, with_rollout=False):
                     f.write(json.dumps(r,allow_nan=False)+"\n")
                 if i % (batch*8) == 0:
                     print(mode, i, len(inputs), flush=True)
-    (DEST/(name+"_tokens.json")).write_text(json.dumps(vocab,ensure_ascii=False))
+    (out/(name+"_tokens.json")).write_text(json.dumps(vocab,ensure_ascii=False))
     dest.with_suffix(".tmp").replace(dest)
     if with_rollout:
         from token_rollout import run as rollout

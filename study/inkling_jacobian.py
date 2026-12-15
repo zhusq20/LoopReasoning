@@ -9,6 +9,7 @@ from tokenizers import Tokenizer
 
 from inkling_batch import PackedPrompt
 from loop_roles_engine import path_of
+from paper_depths import BASE
 from verify_loop_jacobian import ROOT
 
 
@@ -37,15 +38,21 @@ class InklingModel:
         self.name = name
         self.path = path_of(name)
         self.model = PackedPrompt(self.path).eval().requires_grad_(False)
-        self.revision = (
-            (
-                (self.path / "REVISION")
-                if (self.path / "REVISION").exists()
-                else self.path / ".cache/huggingface/download/config.json.metadata"
+        if name == BASE:
+            record = json.loads((ROOT / "results/review2/inkling_base/checkpoints.json").read_text())["base"]
+            import hashlib
+            assert hashlib.sha256((self.path / "config.json").read_bytes()).hexdigest() == record["files_sha256"]["config.json"]
+            self.revision = record["revision"]
+        else:
+            self.revision = (
+                (
+                    (self.path / "REVISION")
+                    if (self.path / "REVISION").exists()
+                    else self.path / ".cache/huggingface/download/config.json.metadata"
+                )
+                .read_text()
+                .splitlines()[0]
             )
-            .read_text()
-            .splitlines()[0]
-        )
         self.tokenizer = Tokenizer.from_file(str(self.path / "tokenizer.json"))
         self.prepared = False
         self.validation = {}
@@ -77,6 +84,11 @@ class InklingModel:
         m.lm = None
         m.tm.layers = m.tm.layers[:end]
         m.tm.float()
+        if self.name == BASE:
+            # Torch 2.8 grouped_mm only supports BF16 on this GPU.
+            for layer in m.tm.layers:
+                if hasattr(layer.mlp, "experts"):
+                    layer.mlp.experts.config._experts_implementation = "eager"
         self.experts = [layer.mlp.experts for layer in m.tm.layers[start:end]]
         self.gates = [layer.mlp.gate for layer in m.tm.layers[start:end]]
         self.original = [e.forward for e in self.experts]

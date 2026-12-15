@@ -1,0 +1,12 @@
+model,k,n,keep,switch_in_prev_top5,switch_new,fix,brk,beyond_R
+inkling-2-mini-base,2,37004,28678,7549,777,2845,1041,False
+inkling-2-mini-base,3,37004,28283,7515,1206,2980,1359,False
+inkling-2-mini-base,4,37004,31151,5125,728,1029,1764,True
+inkling-2-mini-base,5,37004,32384,4394,226,1155,966,True
+inkling-2-mini-base,6,37004,33608,3287,109,833,738,True
+inkling-2-mini-base,7,37004,33944,2922,138,554,819,True
+inkling-2-mini-base,8,37004,34561,2397,46,559,512,True
+inkling-2-mini-base,9,37004,34872,2075,57,451,529,True
+inkling-2-mini-base,10,37004,35065,1872,67,405,492,True
+inkling-2-mini-base,11,37004,35235,1741,28,405,410,True
+inkling-2-mini-base,12,37004,35320,1643,41,354,381,True

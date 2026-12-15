@@ -30,7 +30,8 @@ POLICY = {
     "parcae-770m": (8, 3),
     "huginn-0125": (32, 16),
     "inkling-2-mini": (3, 3),
-    "tml-d24-varloop-research": (5, 3),
+    "inkling-2-mini-base": (3, 3),
+    "tml-d24-varloop-research": (3, 3),
 }
 
 

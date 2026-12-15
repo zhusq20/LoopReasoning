@@ -27,19 +27,11 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from paper_depths import DEFAULTS as NATIVE
+
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
 OUT = RESULTS / "section5_grid"
-# Reference loop counts of the seven released checkpoints.
-NATIVE = {
-    "ouro-1.4b": 4,
-    "ouro-2.6b": 4,
-    "huginn-0125": 32,
-    "parcae-770m": 8,
-    "dory1.0-4b-bf16": 2,
-    "inkling-2-mini": 3,
-    "tml-d24-varloop-research": 5,
-}
 # IFM checkpoints are reported as secondary results only.
 IFM_LOOPED = ("ouro", "ouro-raw-injection", "middle", "middle-prelude-injection", "huginn")
 IFM_PLAIN = ("d112", "d28")

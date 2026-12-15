@@ -1,0 +1,16 @@
+{
+  "bridge": {
+    "n": 8,
+    "max_error": 0.0,
+    "choices_changed": 0,
+    "max_letter_error": 0.0,
+    "input_sha256": "091565f7a6c126696e055c72a712f438cd48c8af246c8f754cfae6f61a6d8978"
+  },
+  "sites": {
+    "n": 16,
+    "max_error": 0.0,
+    "choices_changed": 0,
+    "max_letter_error": 0.0,
+    "input_sha256": "f8d54603221f250b9c7f64ab124d3ff66d1d99a3e3447427f1c52969a3ef3126"
+  }
+}

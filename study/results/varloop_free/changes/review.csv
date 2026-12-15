@@ -1,0 +1,201 @@
+index,key,i,start,label,local_comparison
+0,GSM8K:1248,17,1,U,"omitted object, different next premise"
+1,GSM8K:784,206,1,W,route in words or with arrow
+2,GSM8K:950,164,1,M,"equivalent equation, next step differs"
+3,GSM8K:116,173,1,D,state result or set up variables
+4,GSM8K:667,116,1,W,omit auxiliary
+5,GSM8K:909,153,1,M,forward derivation or reverse check
+6,GSM8K:355,197,1,F,line break before same sentence
+7,GSM8K:1112,161,1,W,"same subtraction, different subject wording"
+8,GSM8K:760,155,1,W,unit repeated or implicit
+9,GSM8K:1124,345,1,F,line breaks
+10,GSM8K:1192,138,1,D,attendance assumption or multiply workdays
+11,GSM8K:896,41,1,W,same hourly rate
+12,SVAMP:chal-600,51,1,W,same assumption
+13,GSM8K:943,216,1,D,sale proceeds or purchase cost first
+14,SVAMP:chal-674,81,1,M,include or omit capacity arithmetic
+15,SVAMP:chal-888,39,1,D,give conclusion or recap facts
+16,GSM8K:632,100,1,W,added verbal description of identical addition
+17,SVAMP:chal-660,125,1,W,same difference and check
+18,GSM8K:523,193,1,W,explicit or implicit unit
+19,GSM8K:170,118,1,M,name the sum or give its value
+20,GSM8K:943,396,1,W,numeral or spelled number
+21,SVAMP:chal-331,241,1,D,question target or expand counted group
+22,GSM8K:1015,144,1,W,explicit or implicit unit
+23,GSM8K:555,49,1,W,slash or per
+24,GSM8K:54,209,1,W,same question about excluding adults
+25,GSM8K:392,61,1,W,name services or leave implicit
+26,GSM8K:375,64,1,W,request concise presentation
+27,GSM8K:833,181,1,W,same interpretation
+28,GSM8K:1312,106,1,U,"customer versus person, possible change of counting unit"
+29,GSM8K:535,242,1,W,answer label
+30,GSM8K:111,464,1,W,same multiplication with or without description
+31,GSM8K:148,33,1,W,connective
+32,SVAMP:chal-325,58,1,F,question mark or colon and quote
+33,GSM8K:532,12,1,W,extra presentation instruction before restatement
+34,SVAMP:chal-857,25,1,W,"omitted sale detail, same quantities and events"
+35,SVAMP:chal-902,132,1,W,"omit cause, same subtraction"
+36,GSM8K:124,110,1,W,explicit unknown
+37,GSM8K:696,75,1,W,article
+38,GSM8K:974,184,1,W,optional adverb
+39,GSM8K:1039,214,1,U,different guidance about what to mention
+40,SVAMP:chal-614,77,1,D,initial amount or daily harvest
+41,GSM8K:1233,275,1,M,include decimal conversion or jump to result
+42,GSM8K:789,164,1,W,connective
+43,GSM8K:909,110,1,W,introductory verb
+44,SVAMP:chal-729,122,1,D,different point in timeline
+45,GSM8K:1155,33,1,W,same percentage calculation
+46,SVAMP:chal-179,33,1,D,restate input or report result
+47,GSM8K:985,76,1,W,request concise presentation
+48,SVAMP:chal-596,170,1,D,different question about oranges
+49,SVAMP:chal-179,5,1,W,same requested task
+50,GSM8K:1117,162,1,W,rate label shortened
+51,SVAMP:chal-459,86,1,D,assert ambiguity or proceed to parsing
+52,GSM8K:454,2,1,W,same task described from different perspectives
+53,GSM8K:985,98,1,W,omit subject
+54,GSM8K:898,366,1,D,stop or add interpretation check
+55,SVAMP:chal-829,97,1,D,subtract extra nails or revisit premise
+56,GSM8K:588,16,1,D,general caution or specific averaging plan
+57,GSM8K:588,196,1,W,same measurement described two ways
+58,SVAMP:chal-513,475,1,W,label total or answer
+59,GSM8K:885,91,1,D,recheck premise or calculate
+60,SVAMP:chal-622,108,1,W,connective
+61,GSM8K:490,21,1,W,same toy cost
+62,SVAMP:chal-968,262,1,W,add unit and label
+63,GSM8K:1153,19,1,U,different scope of restatement
+64,GSM8K:374,130,1,D,explicit quantity or stop
+65,SVAMP:chal-48,301,1,U,equation versus intended arithmetic
+66,GSM8K:648,455,1,D,affirm exclusion or check interpretation
+67,GSM8K:120,186,1,D,review conversion or assume weeks per month
+68,GSM8K:130,57,1,W,request concise presentation
+69,SVAMP:chal-968,138,1,M,state result or state subtraction as well
+70,SVAMP:chal-299,62,1,W,same aggregation
+71,GSM8K:418,180,1,W,shortened quotation
+72,GSM8K:1188,5,1,W,modifier
+73,GSM8K:111,229,1,W,trap or trick
+74,GSM8K:1057,232,1,W,repeated noun
+75,GSM8K:361,397,1,F,whitespace and punctuation
+76,GSM8K:1103,266,1,W,implicit color
+77,GSM8K:1134,258,1,W,explicit name
+78,GSM8K:974,44,1,W,dollars per hour in symbols
+79,GSM8K:928,24,1,D,quote setup or count weekdays
+80,GSM8K:653,121,1,U,fees versus all transactions
+81,GSM8K:964,229,1,F,whitespace
+82,GSM8K:364,143,1,F,"line break, case and punctuation"
+83,SVAMP:chal-853,124,1,M,include intermediate values or skip
+84,GSM8K:352,132,1,W,active or passive voice
+85,GSM8K:757,21,1,U,different scope of restatement
+86,GSM8K:633,134,1,W,unit repeated or implicit
+87,GSM8K:697,244,1,M,state result or expand multiplication
+88,GSM8K:21,179,1,W,quoted subject shortened
+89,SVAMP:chal-577,63,1,W,preposition
+90,SVAMP:chal-209,185,1,D,distinguish groups or infer expected answer
+91,SVAMP:chal-48,392,1,W,same shelf inconsistency
+92,GSM8K:972,450,1,W,phrasal verb
+93,GSM8K:678,8,1,W,same instruction
+94,GSM8K:722,408,1,W,cost of damage described two ways
+95,GSM8K:670,97,1,U,pooling versus no remainder
+96,SVAMP:chal-386,85,1,W,unit labels or bare subtraction
+97,GSM8K:540,214,1,W,repeat question before same interpretation
+98,GSM8K:697,218,1,W,expand group names
+99,GSM8K:1312,292,1,W,relocate unit label
+100,GSM8K:923,220,2,M,expand or omit division
+101,GSM8K:1142,111,2,W,same presentation instruction
+102,GSM8K:761,344,2,W,omit introductory words
+103,GSM8K:368,156,2,U,contradictory time phrasing
+104,GSM8K:188,68,2,W,word order
+105,GSM8K:1212,388,2,W,possessive
+106,GSM8K:973,271,2,W,presentation detail
+107,GSM8K:355,28,2,W,unit abbreviated
+108,SVAMP:chal-888,39,2,D,recap or state answer
+109,GSM8K:1133,50,2,W,same speed ratio
+110,SVAMP:chal-281,294,2,W,same addition
+111,GSM8K:1192,181,2,W,same presentation goal
+112,GSM8K:1143,147,2,W,same multiplication with verbal label
+113,GSM8K:591,220,2,D,list values or discuss equations
+114,GSM8K:312,8,2,W,same task instruction
+115,GSM8K:823,147,2,W,verbal or symbolic subtraction
+116,SVAMP:chal-476,190,2,D,accept premise or question it
+117,SVAMP:chal-133,169,2,U,equation versus steps
+118,GSM8K:1167,179,2,W,same addition with longer explanation
+119,GSM8K:810,375,2,W,same doubling
+120,GSM8K:664,114,2,W,same multiplication
+121,GSM8K:317,58,2,F,decimal display precision only
+122,GSM8K:495,66,2,D,flag ambiguity or introduce hours
+123,SVAMP:chal-246,161,2,W,omit units inside addition
+124,SVAMP:chal-143,5,2,W,same task description and addition
+125,SVAMP:chal-600,140,2,F,typesetting of same equation
+126,GSM8K:947,52,2,D,stop or restate calculation
+127,GSM8K:1221,194,2,W,specify seasoning
+128,GSM8K:1112,79,2,D,solve or reread problem
+129,GSM8K:412,23,2,W,slash or per
+130,GSM8K:545,98,2,W,hyphenation and presentation style
+131,SVAMP:chal-373,248,2,W,tense
+132,GSM8K:1167,51,2,W,explicit recipient
+133,GSM8K:623,148,2,F,spacing
+134,GSM8K:561,179,2,F,spacing and punctuation
+135,GSM8K:60,64,2,U,identify goal versus categories
+136,GSM8K:126,59,2,W,request concise presentation
+137,SVAMP:chal-846,162,2,W,location repeated
+138,GSM8K:928,239,2,W,considering or including
+139,SVAMP:chal-251,227,2,D,question group membership or calculate
+140,GSM8K:521,50,2,M,combine steps or compute subtotal first
+141,GSM8K:463,334,2,W,presentation detail
+142,GSM8K:457,10,2,W,same task instructions
+143,GSM8K:435,150,2,W,same subtraction and label
+144,GSM8K:164,378,2,W,same opportunity cost
+145,GSM8K:564,220,2,F,line break
+146,GSM8K:40,67,2,U,potentially ambiguous age comparison
+147,GSM8K:1074,251,2,D,check scope or quote problem
+148,GSM8K:767,37,2,W,explicit referent
+149,SVAMP:chal-501,326,2,F,line break
+150,GSM8K:1107,136,2,D,repeat value or end planning
+151,GSM8K:847,276,2,F,formula spacing
+152,GSM8K:1313,27,2,W,same profit base
+153,GSM8K:294,103,2,W,hyphenation and presentation style
+154,SVAMP:chal-64,214,2,W,same subtraction with unit
+155,GSM8K:1059,184,2,W,same alternative reading
+156,GSM8K:617,95,2,W,explicit assumption or yes
+157,GSM8K:886,107,2,F,hyphenation
+158,GSM8K:1210,27,2,W,explicit unit per pack
+159,GSM8K:774,62,2,W,explicit origin
+160,GSM8K:909,245,2,D,stop or provide numerical result
+161,GSM8K:355,82,2,D,apply relation or reconsider wording
+162,GSM8K:234,558,2,W,tentative note
+163,SVAMP:chal-323,333,2,F,bold marker
+164,GSM8K:67,130,2,U,implicit multiplication or quantity
+165,GSM8K:79,129,2,W,same discount
+166,GSM8K:243,161,2,W,same calls
+167,GSM8K:198,110,2,D,different temporal interpretation
+168,GSM8K:1036,66,2,F,quotation marks
+169,GSM8K:65,261,2,M,change order of deriving same result
+170,GSM8K:733,145,2,D,check referent or state value
+171,GSM8K:895,69,2,W,numbered steps versus labeled list
+172,GSM8K:854,283,2,U,same total but different tentative reasoning
+173,SVAMP:chal-136,151,2,D,combined total or feasibility check
+174,SVAMP:chal-842,28,2,W,same total used
+175,GSM8K:784,79,2,W,round trip description
+176,GSM8K:1214,83,2,W,explicit time unit
+177,GSM8K:1108,142,2,F,line break
+178,GSM8K:797,116,2,D,assume no breaks or mark unknown
+179,GSM8K:1214,40,2,D,introduce premise or multiply
+180,SVAMP:chal-874,84,2,W,same pooling
+181,GSM8K:243,115,2,D,interpret rate or compute duration
+182,GSM8K:414,73,2,M,commute product
+183,GSM8K:496,280,2,U,possible change in assumption handling
+184,SVAMP:chal-933,372,2,M,simplify before substitution
+185,GSM8K:839,19,2,F,capitalization
+186,GSM8K:294,107,2,W,request concise presentation
+187,GSM8K:547,191,2,D,restate or enumerate
+188,GSM8K:1284,373,2,D,interpret text or compute
+189,GSM8K:668,98,2,U,incomplete conditional
+190,GSM8K:374,90,2,W,omit pronoun
+191,GSM8K:468,197,2,W,add introduction to quotation
+192,GSM8K:1218,331,2,M,give product or elaborate conversion
+193,SVAMP:chal-136,542,2,W,same subtraction in words or symbols
+194,GSM8K:588,42,2,W,shortened measurement label
+195,SVAMP:chal-399,55,2,D,quote different premise or question
+196,GSM8K:188,72,2,W,same sum with labels
+197,SVAMP:chal-600,60,2,M,show subtraction or state remainder
+198,SVAMP:chal-618,41,2,W,question label
+199,GSM8K:722,176,2,D,include or omit possible fine

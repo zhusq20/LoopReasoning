@@ -1,0 +1,12 @@
+ouro-1.4b GSM8K stable 58 changed 7 after_state_reset 0
+ouro-1.4b WikiText stable 151 changed 28 after_state_reset 0
+ouro-1.4b 2Wiki stable 469 changed 56 after_state_reset 0
+ouro-1.4b MuSiQue stable 338 changed 49 after_state_reset 0
+ouro-2.6b GSM8K stable 61 changed 4 after_state_reset 0
+ouro-2.6b WikiText stable 144 changed 23 after_state_reset 0
+ouro-2.6b 2Wiki stable 473 changed 84 after_state_reset 0
+ouro-2.6b MuSiQue stable 338 changed 50 after_state_reset 0
+dory1.0-4b-bf16 GSM8K stable 59 changed 52 after_state_reset 1
+dory1.0-4b-bf16 WikiText stable 136 changed 124 after_state_reset 1
+dory1.0-4b-bf16 2Wiki stable 441 changed 394 after_state_reset 1
+dory1.0-4b-bf16 MuSiQue stable 316 changed 267 after_state_reset 3

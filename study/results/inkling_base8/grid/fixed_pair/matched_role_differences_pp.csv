@@ -1,0 +1,7 @@
+model,reference,first_round,component,value,low,high,valid_draws
+inkling-2-mini-base,inkling-2-mini,1,layer,-3.182304,-4.18550922870636,-2.219525277614595,2000
+inkling-2-mini-base,inkling-2-mini,1,loop,0.4397124,-0.04672013223171234,0.9345216855406759,2000
+inkling-2-mini-base,inkling-2-mini,1,interaction,2.7425914,1.982130727171898,3.5303545057773587,2000
+inkling-2-mini-base,inkling-2-mini,2,layer,-1.1633515,-1.5241119265556335,-0.7891093194484711,2000
+inkling-2-mini-base,inkling-2-mini,2,loop,0.20821024,0.13243130035698414,0.28901425376534456,2000
+inkling-2-mini-base,inkling-2-mini,2,interaction,0.9551413,0.5992689535021782,1.2948467046022412,2000

@@ -2,8 +2,6 @@
 
 import argparse
 import hashlib
-import json
-import math
 import random
 import sys
 import time
@@ -29,9 +27,17 @@ def main():
     ap.add_argument("--out", type=Path, default=OUT)
     ap.add_argument("--pilot", action="store_true")
     ap.add_argument("--profile", action="store_true")
+    ap.add_argument("--ink-direct", action="store_true",
+                    help="Read compact Inkling KV directly (use a separate output directory)")
     ap.add_argument("--cap", type=int)
     a = ap.parse_args()
+    if a.ink_direct and (not a.model.startswith(("inkling", "tml-")) or a.out.resolve() == OUT.resolve()):
+        ap.error("--ink-direct needs Inkling weights and a separate --out")
+    if a.model == "tml-d24-varloop-research" and a.out.resolve() == OUT.resolve():
+        ap.error("Use a separate --out for three passes. The archived sweep used five.")
     manifest = make_manifest(a.out)
+    if a.ink_direct:
+        manifest = dict(manifest, inkling_attention="direct")
     cap = a.cap or manifest["cap"]
     protocol_hash = digest(dict(protocol=manifest, cap=cap))
     root = a.out / a.model
@@ -66,11 +72,12 @@ def main():
         if not load_activity["foreign_samples"]:
             break
         write(directory/"interference"/f"loading-{load_start:.6f}.json", load_activity)
-        del runner
+        runner = None
         release()
     else:
         raise GPUInterferenceError("Another process repeatedly overlapped checkpoint loading")
     runner.broadcast_warmup = True
+    runner.ink_direct = a.ink_direct
     workload = Workload(a.weights, runner.bos, manifest)
     depth, donor = POLICY[a.model]
     source_files = ("bench_peak_serving.py", "serving_peak_protocol.py", "steady_serving.py",
@@ -78,12 +85,18 @@ def main():
                     "inkling_continuous_stages.py", "continuous_kv_decode.py", "batch_kv_decode.py",
                     "profile_inkling_serving_peak.py", "convergence_infra_engine.py",
                     "bench_serving_budget.py", "kv_rounds.py", "gpu_activity.py")
+    if a.ink_direct:
+        source_files += ("inkling_direct.py",)
     sources = {name: hashlib.sha256((Path(__file__).parent/name).read_bytes()).hexdigest() for name in source_files}
     metadata = dict(model=a.model, budget_gib=a.budget, gpu=card, cap=cap,
                     prompt_width=workload.width, protocol_hash=protocol_hash)
+    if a.model == "tml-d24-varloop-research":
+        metadata.update(loops=depth, draft_loop=(depth+1)//2, kv_loop=donor)
     environment_path = directory / ("profile-environment.json" if a.profile else "environment.json")
     if environment_path.exists():
         previous = read(environment_path)
+        if ("inkling_direct.py" in previous.get("sources", {})) != a.ink_direct and previous.get("status") != "device reserved":
+            ap.error("Use separate output directories for direct and packed attention")
         if previous.get("status") != "device reserved":
             write(directory / "environment_history" / f"{digest(previous)}.json", previous)
     for name, sha in sources.items():
@@ -202,8 +215,7 @@ def main():
             raise RuntimeError(f"No usable concurrency for {arm}: {result['status']}; inspect memory and device activity before retrying")
     # Method order is counterbalanced independently of the selected concurrency.
     seeds = confirmation_seeds(a.out, manifest)
-    for rep, seed in enumerate(seeds):
-        order = random.Random(seed).sample(workload.held, len(workload.held))
+    for rep in range(len(seeds)):
         arms = ARMS if rep == 0 else ARMS[::-1] if rep == 1 else ARMS[2:] + ARMS[:2]
         for arm in arms:
             chosen = selection[arm]

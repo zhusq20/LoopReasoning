@@ -1,0 +1,193 @@
+{
+  "model": "inkling-2-mini-base",
+  "updated": "2026-12-15 20:06:17 CST",
+  "records": [
+    {
+      "figure": "7、15",
+      "name": "逐层前向",
+      "n": 20965,
+      "target": 20965,
+      "done": true,
+      "path": "grid/status.json"
+    },
+    {
+      "figure": "7、15",
+      "name": "逐层跳过",
+      "n": 6144,
+      "target": 6144,
+      "done": true,
+      "path": "grid/status.json"
+    },
+    {
+      "figure": "7、15",
+      "name": "逐层统计与普通模型对照",
+      "n": 1,
+      "target": 1,
+      "done": true,
+      "path": "grid"
+    },
+    {
+      "figure": "2e、6a–b",
+      "name": "自然事实链和配对对照",
+      "n": 33344,
+      "target": 33344,
+      "done": true,
+      "path": "paired_multihop"
+    },
+    {
+      "figure": "4、5",
+      "name": "128 轮轨迹",
+      "n": 16,
+      "target": 16,
+      "done": true,
+      "path": "distance128.csv"
+    },
+    {
+      "figure": "4、5",
+      "name": "自然生成与重放",
+      "n": 48,
+      "target": 48,
+      "done": true,
+      "path": "profile_check.csv"
+    },
+    {
+      "figure": "8",
+      "name": "续训检查点",
+      "n": 14,
+      "target": 14,
+      "done": true,
+      "path": "phase/checkpoints.csv"
+    },
+    {
+      "figure": "8",
+      "name": "逐轮损失",
+      "n": 16,
+      "target": 16,
+      "done": true,
+      "path": "phase/losses.csv"
+    },
+    {
+      "figure": "8",
+      "name": "64 轮状态和门值",
+      "n": 512,
+      "target": 512,
+      "done": true,
+      "path": "phase/summary.csv"
+    },
+    {
+      "figure": "2a、表 3",
+      "name": "查表探针",
+      "n": 3000,
+      "target": 3000,
+      "done": true,
+      "path": "probes.csv"
+    },
+    {
+      "figure": "2c",
+      "name": "一至十跳查表",
+      "n": 5000,
+      "target": 5000,
+      "done": true,
+      "path": "lookup"
+    },
+    {
+      "figure": "2c",
+      "name": "十二跳扩展",
+      "n": 500,
+      "target": 500,
+      "done": true,
+      "path": "lookup"
+    },
+    {
+      "figure": "2b",
+      "name": "原审稿完整数值候选",
+      "n": 714,
+      "target": 714,
+      "done": true,
+      "path": "../review2/inkling_base/candidate_summary.csv"
+    },
+    {
+      "figure": "2d、表 2",
+      "name": "按 12 个深度写出数值",
+      "n": 12,
+      "target": 12,
+      "done": true,
+      "path": "math_depth.csv"
+    },
+    {
+      "figure": "2d、表 2",
+      "name": "与审稿读出方式对齐",
+      "n": 12,
+      "target": 12,
+      "done": true,
+      "path": "matched_math"
+    },
+    {
+      "figure": "3a",
+      "name": "主体替换条件",
+      "n": 9,
+      "target": 9,
+      "done": true,
+      "path": "subject"
+    },
+    {
+      "figure": "3b",
+      "name": "桥接向量和文字对照",
+      "n": 12,
+      "target": 12,
+      "done": true,
+      "path": "transfer.csv"
+    },
+    {
+      "figure": "6c–d",
+      "name": "输出层前后状态和分布",
+      "n": 18,
+      "target": 18,
+      "done": true,
+      "path": "coda_correlations.csv"
+    },
+    {
+      "figure": "10",
+      "name": "草稿和等长句点",
+      "n": 3840,
+      "target": 3840,
+      "done": true,
+      "path": "budget"
+    },
+    {
+      "figure": "11a",
+      "name": "给定答案与解析的位置",
+      "n": 264,
+      "target": 264,
+      "done": true,
+      "path": "positions.csv"
+    },
+    {
+      "figure": "11c",
+      "name": "缓存共享",
+      "n": 512,
+      "target": 512,
+      "done": true,
+      "path": "../kv_rounds/inkling-2-mini-base/summary.json"
+    },
+    {
+      "figure": "11d–f",
+      "name": "独占 GPU 吞吐和质量",
+      "n": 12,
+      "target": 12,
+      "done": true,
+      "path": "serving_budget"
+    },
+    {
+      "figure": "11b",
+      "name": "不同并发数下每个输出 token 的耗时",
+      "n": 63,
+      "target": 63,
+      "done": true,
+      "path": "serving_latency"
+    }
+  ],
+  "errors": {},
+  "latency_points": 63,
+  "complete": true
+}

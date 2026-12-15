@@ -1,0 +1,13 @@
+model,window,field,target,estimate,rho,low,high,valid_draws
+tml-d24-varloop-research,R_to_2R,prefix_step,flip,raw,0.1717759878,0.04118667489,0.2959561017,1200
+tml-d24-varloop-research,R_to_2R,prefix_step,flip,adjusted,0.1642568315,0.0244777917,0.2992052067,1200
+tml-d24-varloop-research,R_to_2R,prefix_step,net_correct_gain,raw,-0.03059061718,-0.1614000397,0.1103791691,1200
+tml-d24-varloop-research,R_to_2R,prefix_step,net_correct_gain,adjusted,-0.08526884535,-0.2250134971,0.06932672995,1200
+tml-d24-varloop-research,R_to_2R,prefix_step,change_gold_logp,raw,-0.05339141117,-0.1885517021,0.09481223756,1200
+tml-d24-varloop-research,R_to_2R,prefix_step,change_gold_logp,adjusted,-0.1004982849,-0.223438542,0.04948502862,1200
+tml-d24-varloop-research,R_to_2R,answer_step,flip,raw,-0.07121886986,-0.1901246947,0.05190623277,1200
+tml-d24-varloop-research,R_to_2R,answer_step,flip,adjusted,0.03673301717,-0.07224134953,0.1460899388,1200
+tml-d24-varloop-research,R_to_2R,answer_step,net_correct_gain,raw,-0.04404220443,-0.1730692756,0.1075148357,1200
+tml-d24-varloop-research,R_to_2R,answer_step,net_correct_gain,adjusted,0.006337992404,-0.08894977502,0.1128395811,1200
+tml-d24-varloop-research,R_to_2R,answer_step,change_gold_logp,raw,-0.1028056553,-0.2426842911,0.03963286006,1200
+tml-d24-varloop-research,R_to_2R,answer_step,change_gold_logp,adjusted,-0.003210466627,-0.1403962639,0.139355585,1200

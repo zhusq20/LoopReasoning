@@ -3,6 +3,7 @@ import csv
 import json
 import re
 from pathlib import Path
+from paper_depths import VAR_LOOPS
 
 import matplotlib
 matplotlib.use("Agg")
@@ -10,7 +11,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 DEST = Path(__file__).resolve().parent/"results/coda_trajectory"
-MODELS = {"tml-d24-varloop-research":5, "parcae-770m":8, "ouro-2.6b":4}
+MODELS = {"tml-d24-varloop-research":VAR_LOOPS, "parcae-770m":8, "ouro-2.6b":4}
 NAMES = {"tml-d24-varloop-research":"Inkling varloop", "parcae-770m":"Parcae-770M", "ouro-2.6b":"Ouro-2.6B"}
 
 

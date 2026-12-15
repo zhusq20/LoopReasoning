@@ -73,6 +73,9 @@ class VisitCache:
         )
 
     def update(self, keys, values, layer_idx, **kwargs):
+        if self.engine.ink_direct:
+            visits = [(e, layer_idx + offset) for e, offset in self.visits]
+            return (keys, visits), values
         b = self.engine.b
         n, heads, _, dim = keys.shape
         repeats = self.engine.ink_repeats[layer_idx + self.visits[0][1]]

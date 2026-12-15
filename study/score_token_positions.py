@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 from tokenizers import Tokenizer
 
-from token_positions import DEPTH, DEST, ROOT, records
+from token_positions import DEPTH, DEST, ROOT, input_dir, records
 
 
 def write(name, rows):
@@ -132,7 +132,7 @@ def lexical_semantics(name,rows,trials):
     # Limit the vocabulary diagnostic to questions with two independently validated
     # single-token numbers at the direct answer. At text sites compare decoded numbers.
     eligible={s["id"] for s in trials if s["role"]=="direct_answer"}
-    vocab=json.loads((DEST/(name+"_tokens.json")).read_text())
+    vocab=json.loads((input_dir(name)/(name+"_tokens.json")).read_text())
     numbers={int(k):v.strip() for k,v in vocab.items() if re.fullmatch(r"[0-9]+",v.strip())}
     out=[]
     for r in rows:
@@ -157,7 +157,7 @@ def lexical_semantics(name,rows,trials):
 
 
 def rollout(name):
-    rr=[json.loads(l) for l in (DEST/(name+"_rollout.jsonl")).read_text().splitlines()]
+    rr=[json.loads(l) for l in (input_dir(name)/(name+"_rollout.jsonl")).read_text().splitlines()]
     assert len({r["id"] for r in rr})==len(rr)==32
     weights=np.random.default_rng(994).multinomial(32,np.full(32,1/32),size=5000)
     arr=[]
@@ -246,11 +246,11 @@ def main(models):
     generated_classes=[]
     source={r["id"]:r for r in records()}
     for name in models:
-        with gzip.open(DEST/(name+".jsonl.gz"),"rt") as f:
+        with gzip.open(input_dir(name)/(name+".jsonl.gz"),"rt") as f:
             rows=list(map(json.loads,f))
         assert {r["id"] for r in rows}==source.keys()
         stats.extend(summary(name,rows))
-        vocab=json.loads((DEST/(name+"_tokens.json")).read_text())
+        vocab=json.loads((input_dir(name)/(name+"_tokens.json")).read_text())
         for r in rows:
             if r["id"]==1:
                 for t in r["targets"]:

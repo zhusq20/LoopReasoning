@@ -1,0 +1,9 @@
+{
+  "sites": {
+    "n": 16,
+    "max_error": 0.0,
+    "choices_changed": 0,
+    "max_letter_error": 0.0,
+    "input_sha256": "080d6286efa95ab9b060363d7510890344cd527ee74ab51b8666e708948e2061"
+  }
+}

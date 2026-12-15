@@ -133,12 +133,15 @@ def _pack_ink(
 
 
 class ContinuousBatch(BatchDecode):
+    ink_direct = False
+
     def __init__(self, runner, prompts, items, depth, source, width, cap):
         super().__init__(runner, prompts, items, depth, source, width, cap)
         self.ages = torch.zeros_like(self.lengths)
         self.rows = torch.arange(self.b, device="cuda")
         self.bucket = 0
         self.ink_pack_max_bytes = 0
+        self.ink_direct = getattr(runner, "ink_direct", False)
         self.ink_repeats = {}
         self.ink_attentions = []
         if self.cache is not None:
@@ -182,6 +185,12 @@ class ContinuousBatch(BatchDecode):
 
     @contextmanager
     def ink_attention_context(self):
+        if self.ink_direct:
+            from inkling_direct import direct_context
+
+            with direct_context(self.ink_attentions):
+                yield
+            return
         # The packed inputs already contain one row per query head. Restore the
         # release's GQA counts before any prompt admission uses its normal cache.
         previous = [(attention, attention.num_key_value_groups)
@@ -205,6 +214,8 @@ class ContinuousBatch(BatchDecode):
 
     def ink_update(self, idx, packed=None):
         def update(k, v, *args, **kwargs):
+            if self.ink_direct:
+                return (k, [(self, idx)]), v
             pk, pv = self.prefix[idx]
             gk, gv = self.tail[self.route[idx]]
             length = self.seen() + 1

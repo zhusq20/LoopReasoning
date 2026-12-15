@@ -19,7 +19,7 @@ def collect_text(effects, back, means):
     return len(common)
 
 
-def summarize(dest: Path, means, grids, source_texts, used, units, draws, plain):
+def summarize(dest: Path, means, grids, source_texts, used, units, draws, plain, *, write_notes=True):
     cells, counts = [], []
     for name, rows in means.items():
         core = [g for g in grids[name] if g[0] in ("loop", "segment")]
@@ -79,6 +79,8 @@ def summarize(dest: Path, means, grids, source_texts, used, units, draws, plain)
     table = pd.DataFrame(cells)
     table.to_csv(dest / "later_text_by_layer_round.csv", index=False)
     pd.DataFrame(counts).to_csv(dest / "later_text_models.csv", index=False)
+    if not write_notes:
+        return
     lines = [
         "# 在不同轮次跳过同一层，对后文预测有什么影响？",
         "",

@@ -1,0 +1,8 @@
+{
+  "model": "inkling-2-mini-base",
+  "revision": "b733a3f3232b24bf3f8015d80ca16705d972d40a",
+  "recurrent_dtype": "float32",
+  "distance_dtype": "float64",
+  "passes": 128,
+  "torch": "2.8.0+cu128"
+}

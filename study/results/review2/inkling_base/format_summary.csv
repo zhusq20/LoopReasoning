@@ -1,0 +1,7 @@
+variant,loop,strict_correct,checked,recovered,format_correct,n
+base,1,28,5,0,28,714
+base,2,185,6,0,185,714
+base,3,473,1,0,473,714
+post,1,13,3,0,13,714
+post,2,110,4,0,110,714
+post,3,385,72,0,385,714

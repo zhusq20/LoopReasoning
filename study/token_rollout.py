@@ -5,7 +5,7 @@ import random
 from pathlib import Path
 
 import torch
-from token_positions import DEPTH, DEST, ROOT, dory_steps, ink_steps, load, prompt_text, records, rlt_steps
+from token_positions import DEPTH, input_dir, ROOT, dory_steps, ink_steps, load, prompt_text, records, rlt_steps
 
 
 @torch.inference_mode()
@@ -15,8 +15,8 @@ def run(name, path, batch, loaded=None):
     depth = DEPTH[name]
     gen = torch.Generator(device="cuda").manual_seed(17892)
     examples = random.Random(219).sample(list(records()),32)
-    dest = DEST/(name+"_rollout.jsonl")
-    dest.parent.mkdir(exist_ok=True)
+    dest = input_dir(name)/(name+"_rollout.jsonl")
+    dest.parent.mkdir(parents=True, exist_ok=True)
     cfg = json.loads((path/"config.json").read_text())
     # Use the published generation EOS list when present, plus tokenizer EOS for chat models.
     generation = path/"generation_config.json"

@@ -1,0 +1,23 @@
+{
+  "model": "tml-d24-varloop-research",
+  "loops": 3,
+  "draft_loop": 2,
+  "kv_loop": 3,
+  "stage": "audited",
+  "updated": "2026-12-15 22:42:56 +0800",
+  "budget_results": 12,
+  "budget_target": 12,
+  "latency_points": 63,
+  "latency_target": 63,
+  "complete": true,
+  "gpus": [
+    6,
+    4,
+    5
+  ],
+  "budgets_gib": [
+    56,
+    59,
+    67
+  ]
+}

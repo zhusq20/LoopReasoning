@@ -1,0 +1,15 @@
+{
+  "repo": "thinkingmachines/Inkling-2-Mini-Base",
+  "revision": "b733a3f3232b24bf3f8015d80ca16705d972d40a",
+  "files_sha256": {
+    "config.json": "cd497f62c2e3f94a5a4ae325f6bb2bce538e5649b868301a75d803693644a17a",
+    "generation_config.json": "6068fba873353838de0c45c625c0d97709425088f6e23cb29f960c599039710d",
+    "hf_quant_config.json": "48acaac6b6d0ce6628b3179fb29c18807e9a44fc1fb4fa36115cbc047e8a3330",
+    "model.safetensors.index.json": "c1631065b7b00787993522dddc66a68b3abee869192977fb3dcb796e63bc5838",
+    "processor_config.json": "d7350adce18c8be4b607f261c8f0f7eabbf720bb7aaf648a43d4f8372bbacc2d",
+    "special_tokens_map.json": "f3e540f4a2dae8fbeb0ea58508da86dea29eca0390071e9ef07e5af27b31029e",
+    "tokenizer.json": "7f332727f9a3f093dd452a39cc978e6757627e5dad1b0673aa4e75174f236dd6",
+    "tokenizer_config.json": "6be7fc24fd1262ca149adc1fa8d7c1e34f91c5d74e62ee91d9ce6b56c985c193",
+    "model-00001-of-00001.safetensors": "7a728d33fe4b5f3a385ba147330cbbf57590419eb2c11eab6af85d04656480b0"
+  }
+}

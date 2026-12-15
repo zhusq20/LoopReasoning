@@ -1,0 +1,18 @@
+{
+  "model": "inkling-2-mini-base",
+  "loops": 3,
+  "expected": {
+    "forward": 20965,
+    "skip": 6144
+  },
+  "completed": {
+    "forward": 20965,
+    "skip": 6144
+  },
+  "archived": {
+    "forward": 20965,
+    "skip": 6144
+  },
+  "updated": "2026-12-15 16:39:05 CST",
+  "scored": true
+}

@@ -4,6 +4,20 @@
 
 **论文补充（2026-12-15）**　[预测精化的定义、频率与逐题数据](study/results/prediction_refinement/README.md)。用完整答案的首轮偏好和后续概率增益衡量精化，比较同一批纠错题里精化迹象与先答出中间数的频率。见[论文规划](PAPER_STRUCTURE_8_SECTIONS_zh.md)第 3.4、4.3 节。
 
+## 新论文实验与审稿回复
+
+| 写作时要核对的问题 | 结论、数据和复现方法 |
+| --- | --- |
+| 审稿人提出的各项问题有哪些实验证据？ | [第一轮回复依据](study/REVIEW_RESULTS_zh.md) · [第二轮五项实验](study/results/review2/README.md) · [计算量对照](study/results/review2/flops/README.md) |
+| VarLoop 按发布配置运行三轮，哪些结论仍然成立？ | [三轮复跑与原五轮结果的对照](study/results/varloop3/README.md) · [图 11 的测量](study/results/varloop3/figure11/README.md) |
+| 模型自己写完整解答时，多算一轮会改选什么？ | [相同前缀下逐位置比较](study/results/varloop_free/README.md) · [数字、运算符、措辞和标点的分类与抽样复核](study/results/varloop_free/changes/README.md) |
+| Inkling 2 Mini Base 在同一套实验中的表现如何？ | [第八个模型的结果](study/results/inkling_base8/README_zh.md) · [23 项完成记录](study/results/inkling_base8/progress_zh.md) · [复跑命令](study/results/inkling_base8/reproduce.md) |
+| 共享 KV 和推测解码各自贡献多少？ | [直接读取 KV](study/results/inkling_direct/README_zh.md) · [逐方法重选并发后的复测](study/results/inkling_direct_retuned/README_zh.md) · [比较条件与归因限制](study/results/inkling_fairness/README_zh.md) |
+
+完整答案的预测精化以题目为单位。逐位置实验固定模型已经写出的前缀，比较相邻两轮对下一段文字的首选及其概率。同一题里可以有多次改选，两种比例的分母不同。
+
+## 获取与复现实验
+
 克隆本仓库后，在仓库根目录运行 `git submodule update --init -- vllm-rlt`，即可取得实验所用版本的推理引擎。随后在仓库根目录运行实验说明中的命令。
 
 ```bash

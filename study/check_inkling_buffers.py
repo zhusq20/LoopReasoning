@@ -112,6 +112,7 @@ def model_check(args):
     from serving_peak_protocol import Workload, read, write
 
     runner = InklingRunner(args.model, args.weights)
+    runner.ink_direct = args.direct
     runner.broadcast_warmup = True
     workload = Workload(args.weights, runner.bos, read(args.protocol))
     depth, donor = POLICY[args.model]
@@ -139,7 +140,7 @@ def model_check(args):
                             peak_reserved_bytes=torch.cuda.max_memory_reserved())
         del server
         gc.collect()
-    result = dict(model=args.model, legacy=bool(args.legacy), records=records)
+    result = dict(model=args.model, legacy=bool(args.legacy), direct=args.direct, records=records)
     if args.compare:
         before = read(args.compare)
         for arm, record in records.items():
@@ -153,6 +154,7 @@ def model_check(args):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--model")
+    ap.add_argument("--direct", action="store_true")
     ap.add_argument("--weights", type=Path)
     ap.add_argument("--protocol", type=Path, default=Path("study/results/serving_budget/model_budgets/protocol.json"))
     ap.add_argument("--legacy", type=Path)

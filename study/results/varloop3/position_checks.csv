@@ -1,0 +1,2 @@
+model,R,questions,steps,stops,greedy_same,greedy_rate,greedy_lo,greedy_hi,draw_same,draw_rate,expected_collision,sampling_lo,sampling_hi,suffix_checks,top_equal,max_change
+tml-d24-varloop-research,3,32,1024,0,947,0.9248046875,0.9072265625,0.9423828125,786,0.767578125,0.7715993164,0.7440314091,0.7983244514,144,144,3.576278687e-07

@@ -1,0 +1,10 @@
+{
+  "selections_replayed": 16,
+  "probes_and_tuning_windows": 335,
+  "held_out_windows": 40,
+  "length_control_windows": 8,
+  "answers_rescored": 8192,
+  "foreign_gpu_samples": 0,
+  "budget_violations": 0,
+  "direct_attention": true
+}
