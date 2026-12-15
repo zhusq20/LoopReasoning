@@ -2,6 +2,8 @@
 
 [论文草稿](ICML2027_THESIS_zh.md) 汇总主要结论。[实验说明](study/README.md) 给出各项实验的运行方法，并链接到逐轮测量、汇总表和图。
 
+**论文补充（2026-12-15）**　[预测精化的定义、频率与逐题数据](study/results/prediction_refinement/README.md)。用完整答案的首轮偏好和后续概率增益衡量精化，比较同一批纠错题里精化迹象与先答出中间数的频率。见[论文规划](PAPER_STRUCTURE_8_SECTIONS_zh.md)第 3.4、4.3 节。
+
 克隆本仓库后，在仓库根目录运行 `git submodule update --init -- vllm-rlt`，即可取得实验所用版本的推理引擎。随后在仓库根目录运行实验说明中的命令。
 
 ```bash
