@@ -1,5 +1,7 @@
 # 冻结 Looped LM 的深度实验
 
+[Inkling 2 Mini Base 的 23 项实验](results/inkling_base8/README_zh.md) · [三轮 VarLoop 和 Base 的逐层原始数据与还原方法](results/RAW_DATA_zh.md)
+
 [VarLoop 自生成解题过程的逐轮统计](results/varloop_free/README.md)在 714 道数学题上分别测量草稿和正式解答中，额外一轮让模型更确信原来首选或改变首选的频率。
 
 [Inkling 可变版三轮的同预算并发搜索与长度对照](results/inkling_direct_retuned/README_zh.md)在新内核上为四种方案独立选择并发，并比较 256 和 512 两种输出上限下的吞吐、完成题数和正确率。
